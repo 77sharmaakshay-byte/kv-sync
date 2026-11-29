@@ -12,6 +12,7 @@ import time
 
 T0 = time.time()
 START, COUNT = int("__START__"), int("__COUNT__")
+KHAALI = "__KHAALI__" == "1"   # sirf woh faisle jinka vishay database mein khaali (pehle wahi)
 LIMIT_SEC = 11 * 3600          # Kaggle session 12 ghante
 BASE = "Qwen/Qwen2.5-7B-Instruct"
 IN_TOK, V_TOK = 1536, 128
@@ -44,11 +45,16 @@ def main():
     opener = gzip.open if src.endswith(".gz") else open
     rows = []
     with opener(src, "rt", encoding="utf-8") as f:
-        for i, line in enumerate(f):
+        i = 0   # kram: KHAALI ho to sirf khaali-vishay wale faislon mein
+        for line in f:
             if i >= START + COUNT:
                 break
+            r = json.loads(line)
+            if KHAALI and r["gold"].get("vishay"):
+                continue
             if i >= START:
-                rows.append(json.loads(line))
+                rows.append(r)
+            i += 1
     log(f"faisle {START}..{START + len(rows)} · adapter round {state.get('round')} · rank {rank}")
 
     tok = AutoTokenizer.from_pretrained(BASE)
@@ -81,12 +87,12 @@ def main():
     log("GPU:", [torch.cuda.get_device_name(i) for i in range(ngpu)])
     llm = LLM(model=BASE, dtype="half", tensor_parallel_size=ngpu, enable_lora=True,
               max_lora_rank=max(8, 1 << (rank - 1).bit_length()), max_model_len=IN_TOK + 512,
-              gpu_memory_utilization=0.85, enforce_eager=True, max_num_seqs=48)
+              gpu_memory_utilization=0.85, enforce_eager=True, max_num_seqs=96)   # penalty hatne ke baad memory mein jagah (500 ke test mein 48 par ~0.5 faisle/sec)
     sp = SamplingParams(temperature=0, max_tokens=V_TOK)   # repetition penalty T4 par OOM (29 Nov); chhota jawab, zaroorat nahi
     lora = LoRARequest("nyay", 1, ADAPTER)
     log("model taiyaar")
 
-    OUT = f"/kaggle/working/chhantai-{START}.jsonl"
+    OUT = f"/kaggle/working/chhantai-{'k' if KHAALI else ''}{START}.jsonl"
     agree = {"shreni": [0, 0], "nateeja": [0, 0], "vishay": [0, 0]}
     done, B = 0, 1000
     with open(OUT, "w", encoding="utf-8") as out:
@@ -112,10 +118,10 @@ def main():
             done += len(part)
             sec = time.time() - T0
             log(f"{START + done} tak · {done / max(sec, 1):.2f} faisle/sec (install aur load mila kar)")
-    report = {"start": START, "count": done, "seconds": round(time.time() - T0), "gpus": ngpu,
+    report = {"start": START, "khaali": KHAALI, "count": done, "seconds": round(time.time() - T0), "gpus": ngpu,
               "adapter_round": state.get("round"),
               "mel": {k: (round(a / n, 3) if n else None, n) for k, (a, n) in agree.items()}}
-    json.dump(report, open(f"/kaggle/working/report-{START}.json", "w"), indent=1)
+    json.dump(report, open(f"/kaggle/working/report-{'k' if KHAALI else ''}{START}.json", "w"), indent=1)
     log(report)
 
 

@@ -19,6 +19,9 @@ on:
       count:
         description: 'Kitne faisle'
         default: '500'
+      khaali:
+        description: 'Sirf woh faisle jinka vishay database mein khaali (1 = haan)'
+        default: '1'
 
 permissions:
   contents: write
@@ -91,9 +94,10 @@ jobs:
         env:
           START: ${{ inputs.start }}
           COUNT: ${{ inputs.count }}
+          KHAALI: ${{ inputs.khaali }}
         run: |
           mkdir -p kt
-          sed -e "s/__START__/$START/" -e "s/__COUNT__/$COUNT/" kaggle/chhantai/chhantai.py > kt/chhantai.py
+          sed -e "s/__START__/$START/" -e "s/__COUNT__/$COUNT/" -e "s/__KHAALI__/$KHAALI/" kaggle/chhantai/chhantai.py > kt/chhantai.py
           cat > kt/kernel-metadata.json <<META
           {"id": "$KERNEL", "title": "nyay-chhantai", "code_file": "chhantai.py", "language": "python",
            "kernel_type": "script", "is_private": true, "enable_gpu": true, "enable_internet": true,
