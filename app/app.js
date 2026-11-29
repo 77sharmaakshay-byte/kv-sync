@@ -526,14 +526,14 @@
         });
       });
     }).catch(function (err) {
-      box.innerHTML = '<div class="empty">Vakil ka record nahi khula: ' + esc(err.message) + '. Mac chalu ho aur chaabi sahi ho (Main mein).</div>';
+      box.innerHTML = '<div class="empty">Vakil ka record nahi khula: ' + esc(err.message) + '. Mac chalu ho aur PIN sahi ho (Main mein).</div>';
     });
   }
   function viewVakil(params) {
     setTab('category');
     var v = params.v || '', up = params.up || '';
     var back = '<a class="back" href="#/category">' + ICON_BACK + 'Category</a>';
-    if (!vkey()) return render('<header class="hero">' + back + '<h1>' + esc(v) + '</h1></header><div class="pad"><div class="empty">Yeh hissa sirf chaabi se khulta hai. Main mein apni chaabi daalo.</div></div>');
+    if (!vkey()) return render('<header class="hero">' + back + '<h1>' + esc(v) + '</h1></header><div class="pad"><div class="empty">Yeh hissa sirf PIN se khulta hai. Main mein apna PIN daalo.</div></div>');
     render('<header class="hero">' + back + '<div class="kicker">Vakil</div><h1>' + esc(v) + '</h1></header><div class="pad"><div class="empty">La rahe hain…</div></div>');
     vakilApi('/vakil/naam?v=' + encodeURIComponent(v) + (up ? '&upvishay=' + encodeURIComponent(up) : '')).then(function (d) {
       if (!d.cases.length && d.milte_naam) {
@@ -557,7 +557,7 @@
             (c.nateeja || c.disposal ? '<span class="muted">Court: ' + esc(c.nateeja || c.disposal) + '</span>' : '') + '</a>';
         }).join('') + '<p class="muted">Jeet / haar vakil ki taraf se, court ke nateeje se — machine ki chhantai, jaanch baaki. Ek naam ke do vakil jud sakte hain. Data aapke Mac se, kisi aur ko nahi dikhta.</p></div>');
     }).catch(function (err) {
-      render('<header class="hero">' + back + '<h1>' + esc(v) + '</h1></header><div class="pad"><div class="empty">Nahi khula: ' + esc(err.message) + '. Mac chalu ho aur chaabi sahi ho.</div></div>');
+      render('<header class="hero">' + back + '<h1>' + esc(v) + '</h1></header><div class="pad"><div class="empty">Nahi khula: ' + esc(err.message) + '. Mac chalu ho aur PIN sahi ho.</div></div>');
     });
   }
 
@@ -1214,10 +1214,10 @@
       '<button class="btn" type="submit">Save karo</button></form>') +
       '<div class="card"><span class="lbl">Main kaun hoon</span><p class="p">' + (party ? 'Party / aam vyakti' : 'Advocate') + '</p>' +
       '<button type="button" id="sw" class="btn ghost">' + (party ? 'Advocate wala app dikhao' : 'Party (apna case) wala app dikhao') + '</button></div>' +
-      (party ? '' : '<form id="vkset" class="card"><label class="field"><span>Private chaabi (vakil record ke liye)</span>' +
-        '<input id="vkin" type="password" autocomplete="off" placeholder="Mac se mili chaabi" value="' + esc(vkey()) + '"></label>' +
-        '<button class="btn ghost" type="submit">' + (vkey() ? 'Chaabi badlo' : 'Chaabi save karo') + '</button>' +
-        '<span class="muted">Chaabi ho to Category mein vakil ke case aur jeet-haar dikhte hain — data aapke Mac se aata hai, public site par nahi.</span></form>') +
+      (party ? '' : '<form id="vkset" class="card"><label class="field"><span>Private PIN (vakil record ke liye)</span>' +
+        '<input id="vkin" type="password" inputmode="numeric" autocomplete="off" placeholder="Apna PIN" value="' + esc(vkey()) + '"></label>' +
+        '<button class="btn ghost" type="submit">' + (vkey() ? 'PIN badlo' : 'PIN save karo') + '</button>' +
+        '<span class="muted" id="vkmsg">PIN ho to Category mein vakil ke case aur jeet-haar dikhte hain — data aapke Mac se aata hai, public site par nahi.</span></form>') +
       '<a class="card link" href="#/model"><span class="lbl brand">Apna model</span><span class="p">Kitna padh liya, kaisa likh raha hai' + ICON_NEXT + '</span></a>' +
       '<div class="card"><span class="lbl">Phone par app ki tarah</span><p class="p"><b>iPhone:</b> Safari → Share → "Add to Home Screen".<br><b>Android:</b> Chrome → ⋮ menu → "Add to Home screen" / "Install app".</p></div>' +
       '<p class="muted">Cause list apne aap aati hai: court ki site se shaam 5 se 9 baje tak har ghante (agle din ki) aur subah; eCourts se subah 6, 8, 10 aur shaam 6, 7 baje.</p></div>');
@@ -1231,7 +1231,11 @@
     if (vs) vs.addEventListener('submit', function (ev) {
       ev.preventDefault();
       store('ns-vkey', document.getElementById('vkin').value.trim());
-      go('#/category');
+      var m = document.getElementById('vkmsg');
+      m.textContent = 'PIN jaanch rahe hain…';
+      vakilApi('/vakil/khoj?q=a').then(function () { go('#/category'); }, function (err) {
+        m.textContent = 'Nahi chala: ' + err.message + '. (PIN sahi ho aur Mac chalu ho.)';
+      });
     });
     document.getElementById('sw').addEventListener('click', function () {
       store('ns-role', party ? 'advocate' : 'party'); drawNav(); go('#/');

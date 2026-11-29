@@ -132,9 +132,13 @@ def search(params):
 
 # ---------- Vakil record (sirf malik ke liye, chaabi se) ----------
 # DATA_DIR/vakil/cases.csv (scripts/export_vakil_sab.py se Mac par banta hai; GitHub par nahi jaata).
-# Chaabi: env VAKIL_KEY, warna DATA_DIR/vakil_key file (pehli baar apne aap banti hai). App 'X-Key' header bhejta hai.
+# PIN/chaabi: env VAKIL_KEY, warna DATA_DIR/vakil_key file (malik khud set karta hai; na ho to lambi chaabi banti hai). App 'X-Key' header bhejta hai.
 VAKIL_DIR = os.path.join(DATA, "vakil")
 vakil_cache = {"mtime": None, "rows": []}
+# PIN chhota hai, isliye: 1 ghante mein 10 galat koshish ke baad /vakil/* 1 ghante band.
+PIN_MAX_FAILS, PIN_WINDOW = 10, 3600
+pin_fails = []
+pin_lock = threading.Lock()
 
 
 def vakil_key():
@@ -260,9 +264,17 @@ class Handler(BaseHTTPRequestHandler):
             return self._send(200, {k: state[k] for k in ("ready", "error", "faisle")})
         if url.path.startswith("/vakil/"):
             import hmac
-            if not hmac.compare_digest(self.headers.get("X-Key", ""), vakil_key()):
+            now = time.time()
+            with pin_lock:
+                pin_fails[:] = [t for t in pin_fails if now - t < PIN_WINDOW]
+                band = len(pin_fails) >= PIN_MAX_FAILS
+            if band:  # bahut galat koshish: sahi PIN bhi kuch der band (andaaze se todna na ho)
+                return self._send(429, {"error": "Bahut baar galat PIN. 1 ghante baad try karo"})
+            if not hmac.compare_digest(self.headers.get("X-Key", "").strip(), vakil_key()):
+                with pin_lock:
+                    pin_fails.append(now)
                 time.sleep(1)
-                return self._send(403, {"error": "chaabi galat"})
+                return self._send(403, {"error": "PIN galat"})
             code, body = vakil_api(url.path, params)
             return self._send(code, body)
         if url.path == "/stats":
