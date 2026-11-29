@@ -25,91 +25,99 @@ def log(*a):
     print(*a, f"[{time.time() - T0:.0f}s]", flush=True)
 
 
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "vllm"], check=True)
-log("vllm install ho gaya")
-import torch  # noqa: E402
-from transformers import AutoTokenizer  # noqa: E402
-from vllm import LLM, SamplingParams  # noqa: E402
-from vllm.lora.request import LoRARequest  # noqa: E402
+def main():
+    global tok
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "vllm"], check=True)
+    log("vllm install ho gaya")
+    import torch  # noqa: E402
+    from transformers import AutoTokenizer  # noqa: E402
+    from vllm import LLM, SamplingParams  # noqa: E402
+    from vllm.lora.request import LoRARequest  # noqa: E402
 
-FILES = {f: os.path.join(r, f) for r, _, fs in os.walk("/kaggle/input") for f in fs}
-ADAPTER = os.path.dirname(FILES["adapter_config.json"])
-rank = json.load(open(FILES["adapter_config.json"])).get("r", 16)
-state = json.load(open(FILES["state.json"])) if "state.json" in FILES else {}
-src = FILES.get("faisle.jsonl.gz") or FILES["faisle.jsonl"]
-opener = gzip.open if src.endswith(".gz") else open
-rows = []
-with opener(src, "rt", encoding="utf-8") as f:
-    for i, line in enumerate(f):
-        if i >= START + COUNT:
-            break
-        if i >= START:
-            rows.append(json.loads(line))
-log(f"faisle {START}..{START + len(rows)} · adapter round {state.get('round')} · rank {rank}")
+    FILES = {f: os.path.join(r, f) for r, _, fs in os.walk("/kaggle/input") for f in fs}
+    ADAPTER = os.path.dirname(FILES["adapter_config.json"])
+    rank = json.load(open(FILES["adapter_config.json"])).get("r", 16)
+    state = json.load(open(FILES["state.json"])) if "state.json" in FILES else {}
+    src = FILES.get("faisle.jsonl.gz") or FILES["faisle.jsonl"]
+    opener = gzip.open if src.endswith(".gz") else open
+    rows = []
+    with opener(src, "rt", encoding="utf-8") as f:
+        for i, line in enumerate(f):
+            if i >= START + COUNT:
+                break
+            if i >= START:
+                rows.append(json.loads(line))
+    log(f"faisle {START}..{START + len(rows)} · adapter round {state.get('round')} · rank {rank}")
 
-tok = AutoTokenizer.from_pretrained(BASE)
-
-
-def clip(text, n=IN_TOK):
-    ids = tok(text, add_special_tokens=False)["input_ids"]
-    if len(ids) <= n:
-        return text
-    head = int(n * 0.7)
-    return tok.decode(ids[:head]) + "\n[...]\n" + tok.decode(ids[-(n - head):])
+    tok = AutoTokenizer.from_pretrained(BASE)
 
 
-def prompt(r):
-    msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": "Faisla:\n" + clip(r["input"]) + "\n\n" + ASK}]
-    return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
+    def clip(text, n=IN_TOK):
+        ids = tok(text, add_special_tokens=False)["input_ids"]
+        if len(ids) <= n:
+            return text
+        head = int(n * 0.7)
+        return tok.decode(ids[:head]) + "\n[...]\n" + tok.decode(ids[-(n - head):])
 
 
-def fields(text):
-    d = {}
-    for line in text.splitlines():
-        k, _, v = line.partition(":")
-        d[k.strip().lower()] = v.strip()
-    vis = [x.strip() for x in d.get("vishay", "").split(";") if x.strip()]
-    return {"shreni": d.get("shreni", ""), "vishay": vis, "upvishay": [x.split(">")[-1].strip() for x in vis],
-            "mudda": d.get("mudda", ""), "nateeja": d.get("nateeja", "")}
+    def prompt(r):
+        msgs = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": "Faisla:\n" + clip(r["input"]) + "\n\n" + ASK}]
+        return tok.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
 
 
-ngpu = torch.cuda.device_count()
-log("GPU:", [torch.cuda.get_device_name(i) for i in range(ngpu)])
-llm = LLM(model=BASE, dtype="half", tensor_parallel_size=ngpu, enable_lora=True,
-          max_lora_rank=max(8, 1 << (rank - 1).bit_length()), max_model_len=IN_TOK + 512,
-          gpu_memory_utilization=0.9, enforce_eager=False)
-sp = SamplingParams(temperature=0, max_tokens=V_TOK, repetition_penalty=1.05)
-lora = LoRARequest("nyay", 1, ADAPTER)
-log("model taiyaar")
+    def fields(text):
+        d = {}
+        for line in text.splitlines():
+            k, _, v = line.partition(":")
+            d[k.strip().lower()] = v.strip()
+        vis = [x.strip() for x in d.get("vishay", "").split(";") if x.strip()]
+        return {"shreni": d.get("shreni", ""), "vishay": vis, "upvishay": [x.split(">")[-1].strip() for x in vis],
+                "mudda": d.get("mudda", ""), "nateeja": d.get("nateeja", "")}
 
-OUT = f"/kaggle/working/chhantai-{START}.jsonl"
-agree = {"shreni": [0, 0], "nateeja": [0, 0], "vishay": [0, 0]}
-done, B = 0, 1000
-with open(OUT, "w", encoding="utf-8") as out:
-    for i in range(0, len(rows), B):
-        if time.time() - T0 > LIMIT_SEC:
-            log("samay khatam, yahan ruke:", START + i)
-            break
-        part = rows[i:i + B]
-        res = llm.generate([prompt(r) for r in part], sp, lora_request=lora, use_tqdm=False)
-        for r, o in zip(part, res):
-            text = o.outputs[0].text.strip()
-            f = fields(text)
-            out.write(json.dumps({"id": r["id"], "case_no": r["case_no"], "cnr": r["cnr"], "date": r["date"], **f,
-                                  "raw": text[:600]}, ensure_ascii=False) + "\n")
-            g = r["gold"]
-            for k in ("shreni", "nateeja"):
-                if g.get(k):
-                    agree[k][1] += 1
-                    agree[k][0] += f[k] == g[k]
-            if g.get("vishay"):
-                agree["vishay"][1] += 1
-                agree["vishay"][0] += bool(f["upvishay"]) and f["upvishay"][0] in g["vishay"]
-        done += len(part)
-        sec = time.time() - T0
-        log(f"{START + done} tak · {done / max(sec, 1):.2f} faisle/sec (install aur load mila kar)")
-report = {"start": START, "count": done, "seconds": round(time.time() - T0), "gpus": ngpu,
-          "adapter_round": state.get("round"),
-          "mel": {k: (round(a / n, 3) if n else None, n) for k, (a, n) in agree.items()}}
-json.dump(report, open(f"/kaggle/working/report-{START}.json", "w"), indent=1)
-log(report)
+
+    ngpu = torch.cuda.device_count()
+    log("GPU:", [torch.cuda.get_device_name(i) for i in range(ngpu)])
+    llm = LLM(model=BASE, dtype="half", tensor_parallel_size=ngpu, enable_lora=True,
+              max_lora_rank=max(8, 1 << (rank - 1).bit_length()), max_model_len=IN_TOK + 512,
+              gpu_memory_utilization=0.9, enforce_eager=False)
+    sp = SamplingParams(temperature=0, max_tokens=V_TOK, repetition_penalty=1.05)
+    lora = LoRARequest("nyay", 1, ADAPTER)
+    log("model taiyaar")
+
+    OUT = f"/kaggle/working/chhantai-{START}.jsonl"
+    agree = {"shreni": [0, 0], "nateeja": [0, 0], "vishay": [0, 0]}
+    done, B = 0, 1000
+    with open(OUT, "w", encoding="utf-8") as out:
+        for i in range(0, len(rows), B):
+            if time.time() - T0 > LIMIT_SEC:
+                log("samay khatam, yahan ruke:", START + i)
+                break
+            part = rows[i:i + B]
+            res = llm.generate([prompt(r) for r in part], sp, lora_request=lora, use_tqdm=False)
+            for r, o in zip(part, res):
+                text = o.outputs[0].text.strip()
+                f = fields(text)
+                out.write(json.dumps({"id": r["id"], "case_no": r["case_no"], "cnr": r["cnr"], "date": r["date"], **f,
+                                      "raw": text[:600]}, ensure_ascii=False) + "\n")
+                g = r["gold"]
+                for k in ("shreni", "nateeja"):
+                    if g.get(k):
+                        agree[k][1] += 1
+                        agree[k][0] += f[k] == g[k]
+                if g.get("vishay"):
+                    agree["vishay"][1] += 1
+                    agree["vishay"][0] += bool(f["upvishay"]) and f["upvishay"][0] in g["vishay"]
+            done += len(part)
+            sec = time.time() - T0
+            log(f"{START + done} tak · {done / max(sec, 1):.2f} faisle/sec (install aur load mila kar)")
+    report = {"start": START, "count": done, "seconds": round(time.time() - T0), "gpus": ngpu,
+              "adapter_round": state.get("round"),
+              "mel": {k: (round(a / n, 3) if n else None, n) for k, (a, n) in agree.items()}}
+    json.dump(report, open(f"/kaggle/working/report-{START}.json", "w"), indent=1)
+    log(report)
+
+
+# vLLM do GPU ke liye naye process 'spawn' karta hai; woh is file ko dobara import karte hain —
+# isliye saara kaam sirf asli process mein (warna har process model dobara load karta: 29 Nov ki galti)
+if __name__ == "__main__":
+    main()
