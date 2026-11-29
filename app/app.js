@@ -256,15 +256,23 @@
     });
     return out;
   }
-  function judgGroups(list, label) {
+  function judgGroups(list, label, jump) {
     var card = function (j) { return judgCard(j, label); };
     var seen = {}, uniq = list.filter(function (j) { var k = j.title + j.cite; if (seen[k]) return false; seen[k] = 1; return true; });
     var good = uniq.filter(function (j) { return GOOD.indexOf(j.tag.split(' · ')[0]) >= 0; });
     var bad = uniq.filter(function (j) { return /^Khilaf/.test(j.tag); });
     var other = uniq.filter(function (j) { return good.indexOf(j) < 0 && bad.indexOf(j) < 0; });
-    return (good.length ? '<span class="lbl good">Aapke paksh mein ja sakte hain · ' + good.length + '</span>' + good.map(card).join('') : '') +
-      (bad.length ? '<span class="lbl bad">Dhyaan rahe: in mein court ne maang nahi maani · ' + bad.length + '</span>' + bad.map(card).join('') : '') +
-      (other.length ? '<span class="lbl">Anya (nipataara / nateeja saaf nahi) · ' + other.length + '</span>' + other.map(card).join('') : '');
+    var sec = function (k) { return jump ? ' data-sec="' + k + '"' : ''; };
+    return (jump && (good.length || bad.length) ? '<div class="jump" role="group" aria-label="Seedha jaao">' +
+        '<button type="button" class="good" data-jump="good">Paksh · ' + good.length + '</button>' +
+        '<button type="button" class="bad" data-jump="bad">Khilaf · ' + bad.length + '</button>' +
+        (other.length ? '<button type="button" data-jump="other">Anya · ' + other.length + '</button>' : '') + '</div>' : '') +
+      (good.length ? '<span class="lbl good"' + sec('good') + '>Aapke paksh mein ja sakte hain · ' + good.length + '</span>' + good.map(card).join('') : '') +
+      (bad.length ? '<span class="lbl bad"' + sec('bad') + '>Dhyaan rahe: in mein court ne maang nahi maani · ' + bad.length + '</span>' + bad.map(card).join('') : '') +
+      (other.length ? '<span class="lbl"' + sec('other') + '>Anya (nipataara / nateeja saaf nahi) · ' + other.length + '</span>' + other.map(card).join('') : '');
+  }
+  function copyBtn(title, cite, date) {
+    return '<button type="button" class="btn ghost" data-copy="' + esc([title, cite, dmy(date)].filter(Boolean).join(', ')) + '">Citation copy karo</button>';
   }
   function topicResult(t, text, others) {
     return getJSON('data/khoj/t/' + t.id + '.json').then(function (d) {
@@ -292,10 +300,10 @@
         html += '<div class="card key"><span class="lbl brand">Aapke sawaal par court ka rukh</span><p class="p">' + esc(found.map(function (x) { return x.mudda; }).join(', ')) +
           ' ke ' + focus.length + ' chune faislon mein: <b>' + g + '</b> mein court ne maang maani ya vibhag ko dobara vichaar karne ko kaha, <b>' + b + '</b> mein nahi maani.</p>' +
           '<span class="muted">Har faisla apne tathyon par hai — kaunsa aap par lagta hai, neeche padh kar dekho.</span></div>' +
-          judgGroups(focus, found[0].mudda) +
+          judgGroups(focus, found[0].mudda, true) +
           '<details class="order"><summary><b>Is vishay ke aur faisle</b><span class="muted">' + d.judgments.length + '</span></summary><div class="pad">' + judgGroups(d.judgments, t.upvishay) + '</div></details>';
       } else {
-        html += judgGroups(d.judgments, t.upvishay);
+        html += judgGroups(d.judgments, t.upvishay, true);
       }
       html += '<p class="muted">Faisle niyamon se machine ne chune hain; quote faisle ka asli paragraph hai. Har faisla aapke tathyon par lagta hai ya nahi, yeh vakeel se jaanch lein. Koi jeetne ka % nahi.</p>';
       return html;
@@ -380,6 +388,7 @@
         }).join('') : '') +
         '<div class="card"><span class="lbl">Record</span><p class="p">' + [['Court', d.court], ['Tareekh', dmy(d.date)], ['Bench', (d.judges || '').replace(/[\[\]"]/g, '')], ['Citation', cite],
           ['Court ka nateeja', d.disposal], ['Pages', d.pages]].filter(function (x) { return x[1]; }).map(function (x) { return '<b>' + x[0] + ':</b> ' + esc(x[1]); }).join('<br>') + '</p></div>' +
+        copyBtn(d.title, cite, d.date) +
         '<details class="order" open><summary><b>Poora faisla</b><span class="muted">' + d.paras.length + ' hisse</span></summary><div class="ft">' +
         d.paras.map(function (p) { return '<p class="p serif' + (seen[p.seq] ? ' hit' : '') + '">' + (p.no ? '<b>' + esc(p.no) + '.</b> ' : '') + esc(p.text) + '</p>'; }).join('') + '</div></details>' +
         '<p class="muted">Text court ki PDF se nikala gaya hai; court mein asli copy hi padhein.</p></div>';
@@ -462,6 +471,7 @@
         top.map(function (q) { var p = bySeq[q]; return '<div class="card key"><span class="lbl">' + (p.no ? 'Para ' + esc(p.no) : 'Paragraph') + '</span><p class="p serif">' + esc(p.text) + '</p></div>'; }).join('');
       html += '<div class="card"><span class="lbl">Record</span><p class="p">' + [['Court', d.court], ['Tareekh', dmy(d.date)], ['Bench', d.judges], ['Citation', cite],
         ['Court ka nateeja', d.disposal], ['Pages', d.pages]].filter(function (x) { return x[1]; }).map(function (x) { return '<b>' + x[0] + ':</b> ' + esc(x[1]); }).join('<br>') + '</p></div>';
+      html += copyBtn(d.title, cite, d.date);
       html += '<details class="order" open><summary><b>Poora faisla</b><span class="muted">' + d.paras.length + ' hisse</span></summary><div class="ft">' +
         d.paras.map(function (p) { return '<p class="p serif' + (seen[p.seq] ? ' hit' : '') + '">' + (p.no ? '<b>' + esc(p.no) + '.</b> ' : '') + esc(p.text) + '</p>'; }).join('') + '</div></details>';
       html += '<p class="muted">Text court ki PDF se nikala gaya hai; court mein asli copy hi padhein. Faisla machine ne chuna hai — aapke tathyon par lagta hai ya nahi, vakeel se jaanch lein.</p>';
@@ -497,14 +507,134 @@
             '<a class="btn" href="#/settings">Naam likho</a></div><a class="btn ghost" href="#/list">Poori cause list dekho</a></div>');
         }
         var r = courtsHtml(data, words(name), known);
-        render(head + '<div class="pad"><div class="count"><b>' + r.total + '</b><span>case ' + esc(dayWord(date)) + ' · ' + r.courts +
+        render(head.replace('</header>', updPill(idx.generated_at) + '</header>') + '<div class="pad"><div id="aaj-live"></div><div class="count"><b>' + r.total + '</b><span>case ' + esc(dayWord(date)) + ' · ' + r.courts +
           ' court mein</span></div>' + (r.html || '<div class="empty">' + esc(dayWord(date)) + ' ki list mein "' + esc(name) +
           '" nahi mila. Naam ki spelling "Main" tab mein jaancho.</div>') +
           aage(idx.dates, date) + '<p class="muted">Court ki PDF cause list se. Update: ' + esc((idx.generated_at || '').replace('T', ' ').slice(0, 16)) +
           ' UTC. Jaane se pehle court ki list se ek baar mila lein.</p></div>');
+        wireRefresh();
+        if (date === todayIso()) homeLive(data, name);
       });
     }).catch(fail);
   }
+
+  // ---------- Aaj: upar update ka samay + Refresh ----------
+  function ago(iso) { // 'generated_at' (UTC) -> '12 min pehle'
+    var t = Date.parse((iso || '').replace(' ', 'T') + (/Z|[+-]\d\d:?\d\d$/.test(iso || '') ? '' : 'Z'));
+    if (isNaN(t)) return '';
+    var m = Math.max(0, Math.round((Date.now() - t) / 60000));
+    return m < 60 ? m + ' min pehle' : m < 1440 ? Math.round(m / 60) + ' ghante pehle' : Math.round(m / 1440) + ' din pehle';
+  }
+  function updPill(iso) {
+    var a = ago(iso);
+    return '<div class="chips"><button type="button" class="pill" id="refresh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg>' +
+      (a ? 'List ' + esc(a) + ' · ' : '') + 'Refresh</button>' + (navigator.onLine === false ? '<span class="pill warn">Net nahi · purani copy</span>' : '') + '</div>';
+  }
+  function wireRefresh() {
+    var b = document.getElementById('refresh');
+    if (b) b.addEventListener('click', function () { cache.index = null; cache.lists = {}; cache.cases = {}; route(); });
+  }
+
+  // ---------- Aaj: mere cases ka live board (court ka display board) + alarm + client ko bhejo ----------
+  var homeTimer = null, alarms = {}, lastBoard = null;
+  function shareText(t) {
+    if (navigator.share) return navigator.share({ text: t }).catch(function () {});
+    window.open('https://wa.me/?text=' + encodeURIComponent(t), '_blank', 'noopener');
+  }
+  function homeLive(data, name) {
+    if (homeTimer) { clearInterval(homeTimer); homeTimer = null; }
+    var ws = words(name), groups = [];
+    data.courts.forEach(function (c) {
+      var rows = c.entries.filter(function (e) { return hit(e, ws); });
+      if (rows.length) groups.push({ c: c, bn: boardName(c), rows: rows });
+    });
+    if (!groups.length) return;
+    function draw(board) {
+      var box = document.getElementById('aaj-live');
+      if (!box) return;
+      lastBoard = board;
+      box.innerHTML = groups.map(function (g) {
+        var b = board && board.courts.filter(function (x) { return x.court === g.bn; })[0], now = boardItem(b && b.now);
+        var items = g.rows.map(function (e) { return parseInt(e.item, 10); }).filter(function (n) { return !isNaN(n); });
+        var next = now == null ? items[0] : items.filter(function (n) { return n >= now; })[0];
+        var left = now != null && next != null ? next - now : null;
+        var key = g.bn + '|' + next, on = !!alarms[key];
+        var share = g.rows.map(function (e) {
+          var t = e.case_no + ' · aaj ' + courtName(g.c) + ' · item ' + e.item + (now != null ? ' · abhi item ' + now + ' chal raha' : '') + ' (Nyay Sahayak)';
+          return '<button type="button" class="btn ghost-l" data-share="' + esc(t) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg>' +
+            esc(e.case_no) + ' · client / munshi ko bhejo</button>';
+        }).join('');
+        return '<section class="card dark live"><div class="lv-top"><span class="lbl light"><i class="dot' + (now != null ? ' on' : '') + '"></i>' +
+          (board ? (now != null ? 'Live · ' : '') + esc(courtName(g.c)) : esc(courtName(g.c)) + ' · board nahi khula') + '</span><span class="lv-ts">' +
+          esc(board && board.timestamp ? (board.timestamp || '').split(' ').pop() : '') + '</span></div>' +
+          '<div class="lv-nums"><div><small>Abhi chal raha</small><b>' + (now != null ? now : '–') + '</b></div>' +
+          items.slice(0, 3).map(function (n) { return '<div class="mine"><small>Aapka</small><b>' + n + '</b></div>'; }).join('') + '</div>' +
+          (now != null && next != null ? '<div class="meter lv"><i style="width:' + Math.max(4, Math.min(100, Math.round(100 * now / next))) + '%"></i></div>' +
+            '<p class="p">' + (left === 0 ? '<b>Aapka item ' + next + ' abhi chal raha hai</b>' : 'Item ' + next + ' tak <b>' + left + ' item baaki</b>') + '</p>' :
+            '<p class="p">' + (b && b.msg ? esc(b.msg) : now == null && board ? 'Court abhi baitha nahi' : next == null && items.length ? 'Aapke items nikal gaye?' : 'Board ka intezaar') + '</p>') +
+          '<p class="lv-note">Samay ka andaza nahi dete — judge item chhod ya pass-over kar sakte hain.</p>' +
+          (next != null ? '<button type="button" class="btn amber" data-alarm="' + esc(key) + '">' + (on ? '✓ Alarm laga · ' + next + ' se 5 item pehle (band karo)' :
+            next + ' se 5 item pehle bajao') + '</button>' : '') + share + '</section>';
+      }).join('') + '<p class="muted">Alarm tabhi bajega jab app khuli ho (screen band ho to bhi chalega agar app peeche khuli hai). Board court ki site se, har 1 minute.</p>';
+      Object.keys(alarms).forEach(function (k) {
+        var p = k.split('|'), b2 = board && board.courts.filter(function (x) { return x.court === p[0]; })[0], n2 = boardItem(b2 && b2.now);
+        if (n2 != null && +p[1] - n2 <= 5 && alarms[k] !== 'done') {
+          alarms[k] = 'done';
+          if (navigator.vibrate) navigator.vibrate([400, 150, 400, 150, 400]);
+          try { if (window.Notification && Notification.permission === 'granted') new Notification('Aapka item ' + p[1] + ' paas hai', { body: 'Abhi item ' + n2 + ' · ' + p[0] }); } catch (e) { /* phone par mana */ }
+          var bar = document.createElement('div'); bar.className = 'net alarm'; bar.textContent = 'Aapka item ' + p[1] + ' paas hai — abhi item ' + n2 + ' chal raha (' + p[0] + ')';
+          document.body.appendChild(bar); setTimeout(function () { bar.remove(); }, 15000);
+        }
+      });
+    }
+    config().then(function (cfg) {
+      function tick() {
+        if (cur !== '#/' && cur !== '#') { clearInterval(homeTimer); homeTimer = null; return; }
+        if (document.hidden && !Object.keys(alarms).length) return;
+        if (!cfg.board) return draw(null);
+        fetch(cfg.board, { cache: 'no-store' }).then(function (r) { return r.json(); })
+          .then(function (b) { draw(b && b.ok ? b : null); }, function () { draw(lastBoard); });
+      }
+      tick();
+      homeTimer = setInterval(tick, 60000);
+    });
+  }
+  // Ek jagah se: alarm, share, citation copy, page ke andar jump
+  document.addEventListener('click', function (ev) {
+    var t = ev.target.closest && ev.target.closest('[data-alarm],[data-share],[data-copy],[data-jump]');
+    if (!t) return;
+    if (t.hasAttribute('data-share')) return shareText(t.getAttribute('data-share'));
+    if (t.hasAttribute('data-copy')) {
+      var txt = t.getAttribute('data-copy'), done = function () { t.textContent = '✓ Copy ho gaya'; setTimeout(function () { t.textContent = 'Citation copy karo'; }, 2000); };
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(done, function () { window.prompt('Copy karo:', txt); });
+      else window.prompt('Copy karo:', txt);
+      return;
+    }
+    if (t.hasAttribute('data-jump')) {
+      var el = document.querySelector('[data-sec="' + t.getAttribute('data-jump') + '"]');
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+    var k = t.getAttribute('data-alarm');
+    if (alarms[k]) delete alarms[k];
+    else {
+      alarms[k] = 1;
+      try { if (window.Notification && Notification.permission === 'default') Notification.requestPermission(); } catch (e) { /* ok */ }
+    }
+    var box = document.getElementById('aaj-live');
+    if (box && lastBoard !== undefined) t.textContent = alarms[k] ? '✓ Alarm laga · ' + k.split('|')[1] + ' se 5 item pehle (band karo)' : k.split('|')[1] + ' se 5 item pehle bajao';
+  });
+  // Net jaane/aane par upar patti
+  function netBar() {
+    var bar = document.getElementById('netbar');
+    if (navigator.onLine !== false) { if (bar) bar.remove(); return; }
+    if (bar) return;
+    bar = document.createElement('div'); bar.id = 'netbar'; bar.className = 'net';
+    bar.textContent = 'Net nahi hai — phone mein save pichhli copy dikh rahi hai. Net aate hi naya.';
+    document.body.appendChild(bar);
+  }
+  window.addEventListener('offline', netBar);
+  window.addEventListener('online', function () { netBar(); cache.index = null; cache.lists = {}; });
 
   function aage(dates, shown) { // aage ki tareekhon ki list bhi aa chuki ho to link
     var later = dates.filter(function (d) { return d > shown; }).sort();
@@ -639,6 +769,12 @@
   }
 
   // ---------- Mere cases ----------
+  function recentHtml() {
+    var rc = []; try { rc = JSON.parse(store('ns-recent') || '[]'); } catch (e) { /* ok */ }
+    return rc.length ? '<span class="lbl">Haal mein dekhe</span><div class="chips">' + rc.map(function (id) {
+      return '<a class="pill" href="#/case/' + esc(id) + '">' + esc(id.replace(/-/g, '/')) + '</a>';
+    }).join('') + '</div>' : '';
+  }
   function viewMine() {
     setTab('mine');
     var name = store('ns-name');
@@ -666,7 +802,7 @@
         Object.keys(seen).forEach(function (k) { items.push(seen[k]); });
         items.sort(function (a, b) { return ((b.listed[0] || {}).date || '').localeCompare((a.listed[0] || {}).date || ''); });
         render('<header class="hero"><div class="kicker">' + esc(name) + '</div><h1>Mere cases</h1><div class="sub">' +
-          items.length + ' case · pichhle ' + dates.length + ' din ki cause list + court record se</div></header><div class="pad">' +
+          items.length + ' case · pichhle ' + dates.length + ' din ki cause list + court record se</div></header><div class="pad">' + recentHtml() +
           items.map(function (x) {
             var l = x.listed[0];
             return '<a class="card" style="text-decoration:none;color:inherit" href="#/case/' + esc(x.id) + '"><div style="display:flex;justify-content:space-between;gap:8px"><b>' +
@@ -718,6 +854,7 @@
   function viewCase(id, params) {
     setTab(role() === 'party' ? 'mycase' : 'mine');
     var tab = params.t || 'saar';
+    try { var rc = JSON.parse(store('ns-recent') || '[]').filter(function (x) { return x !== id; }); rc.unshift(id); store('ns-recent', JSON.stringify(rc.slice(0, 6))); } catch (e) { /* ok */ }
     index().then(function (idx) {
       var known = idx.cases.some(function (c) { return c.id === id; });
       if (!known) return caseFromLists(idx, id);
@@ -763,7 +900,8 @@
       (n.badge ? '<span class="chip good">' + esc(n.badge) + '</span>' : '') + (c.bench_type ? '<span class="chip dark">' + esc(c.bench_type) + '</span>' : '') +
       '</div><h1 style="font-size:25px">' + esc(title) + '</h1><div class="sub">' + esc(c.case_no) + ' · CNR ' + esc(c.cnr) + '</div>' +
       (c.next_date ? '<div class="today"><b>' + esc(fmtDate(c.next_date)) + '</b><span>Agli tareekh' + (c.next_date === latest ? ' · aaj' : '') +
-        '<small>' + esc(c.coram || '') + ' · ' + esc(c.stage || '') + '</small></span></div>' : '') +
+        '<small>' + esc(c.coram || '') + ' · ' + esc(c.stage || '') + '</small></span></div>' +
+        '<button type="button" class="btn ghost" data-share="' + esc(c.case_no + ' · ' + title + ' · agli tareekh ' + dmy(c.next_date) + (c.coram ? ' · ' + c.coram : '') + ' (Nyay Sahayak)') + '">Client / munshi ko bhejo</button>' : '') +
       '</header><div class="tabs" role="tablist">' + tabs.map(function (t) {
         return '<button type="button" role="tab" data-t="' + t[0] + '" class="' + (t[0] === tab ? 'on' : '') + '" aria-selected="' + (t[0] === tab) + '">' + esc(t[1]) + '</button>';
       }).join('') + '</div><div class="pad">';
@@ -777,7 +915,8 @@
       if (!(n.similar && n.similar.length) && !n.pros) html += caseKhojCard(c.id, 'Court ke orders mein abhi sirf tareekhein / kaam-kaaj hai, case ka vishay nahi likha — isliye machine faisle nahi chun paayi. Ek-do line likhiye, turant isi vishay ke SC aur Nainital HC ke faisle (court ne maana / nahi maana) yahin aa jaayenge.');
       else if (n.free) html += caseKhojCard(c.id, 'Neeche ke faisle orders ke shabdon se mile hain (kamzor milaan). Case ki baat likhenge to vishay ke hisaab se pakke faisle aayenge.');
       if (!(n.similar && n.similar.length) && !n.pros && !c.orders.length) html += maangoCard(c.case_no, 'Is case ka order abhi app mein nahi');
-      if (n.summary) html += '<div class="card key"><span class="lbl brand">Case kya hai</span><p class="p">' + esc(n.summary) + '</p>' + (n.source ? '<span class="muted">Srot: ' + esc(n.source) + '</span>' : '') + '</div>';
+      var srcLink = c.orders.length ? '<a class="btn ghost src" href="#/case/' + esc(c.id) + '?t=orders">Asli order padho · ' + esc(dmy(c.orders[c.orders.length - 1].date)) + ICON_NEXT + '</a>' : '';
+      if (n.summary) html += '<div class="card key"><span class="lbl brand">Case kya hai</span><p class="p">' + esc(n.summary) + '</p>' + (n.source ? '<span class="muted">Srot: ' + esc(n.source) + '</span>' : '') + srcLink + '</div>';
       if (n.status) html += '<div class="card"><span class="lbl">Abhi kya sthiti hai</span><p class="p">' + esc(n.status) + '</p></div>';
       html += '<div class="card"><span class="lbl">Paksh</span>' +
         c.petitioners.map(function (p, i) { return '<p class="p"><b>Petitioner' + (c.petitioners.length > 1 ? ' ' + (i + 1) : '') + ':</b> ' + esc(p.name) + (p.advocate ? '<br><span class="muted">' + esc(p.advocate) + '</span>' : '') + '</p>'; }).join('') +
@@ -786,7 +925,7 @@
         '<br>Registration: ' + esc(dmy(c.registered)) + '<br>Act: ' + esc((c.acts[0] || {}).act || '-') + '</p></div>';
       if (!n.summary && c.orders.length) {
         var last = c.orders[c.orders.length - 1];
-        html += '<div class="card"><span class="lbl">Aakhri order · ' + esc(dmy(last.date)) + '</span><p class="p" style="white-space:pre-wrap">' + esc(last.text.slice(0, 900)) + (last.text.length > 900 ? '…' : '') + '</p></div>';
+        html += '<div class="card"><span class="lbl">Aakhri order · ' + esc(dmy(last.date)) + '</span><p class="p" style="white-space:pre-wrap">' + esc(last.text.slice(0, 900)) + (last.text.length > 900 ? '…' : '') + '</p>' + srcLink + '</div>';
       }
     } else if (tab === 'dates') {
       var ev = (n.timeline || []).concat(c.history.map(function (h) { return { date: dmy(h.hearing_date || h.business_on_date), text: h.purpose || '' }; }));
@@ -865,6 +1004,7 @@
       html += pts('Aapke kaam ki baat', 'good', '+', n.use) + pts('Dhyaan rahe', 'bad', '!', n.caution);
       html += '<div class="card"><span class="lbl">Record</span><p class="p">' + [['Court', d.court], ['Tareekh', dmy(d.date)], ['Bench', n.bench || d.judges], ['Citation', cite], ['Nateeja', d.disposal], ['Pages', d.pages]]
         .filter(function (x) { return x[1]; }).map(function (x) { return '<b>' + x[0] + ':</b> ' + esc(x[1]); }).join('<br>') + '</p></div>';
+      html += copyBtn(n.title || (rel && rel.title) || d.title, cite, d.date);
       var paras = {}; d.paras.forEach(function (p) { paras[p.no] = p.text; });
       (n.key_paras || []).forEach(function (no) {
         if (paras[no]) html += '<div class="card"><span class="lbl brand">Para ' + esc(no) + '</span><p class="p serif">' + esc(paras[no]) + '</p></div>';
@@ -1008,6 +1148,7 @@
   });
   window.addEventListener('pageshow', function (ev) { if (ev.persisted) { cache = { index: null, lists: {}, cases: {} }; go('#/'); } });
   drawNav();
+  netBar();
   route();
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });

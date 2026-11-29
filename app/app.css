@@ -166,3 +166,39 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .btn.play { min-height: 44px; font-size: 15px; align-self: flex-start; padding: 0 14px; }
 .btn.play svg { width: 16px; height: 16px; fill: currentColor; stroke: none; margin-right: 6px; }
 .row .btn.play { margin-top: 4px; }
+
+/* Aaj: navy live board */
+.card.live { gap: 10px; }
+.lv-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.lv-top .lbl { display: inline-flex; align-items: center; gap: 6px; }
+.lv-top .dot { width: 9px; height: 9px; border-radius: 50%; background: #8FA9C4; display: inline-block; }
+.lv-top .dot.on { background: #F59E0B; }
+.lv-ts { font-size: 13px; color: var(--on-brand-sub); }
+.lv-nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 8px; text-align: center; }
+.lv-nums > div { border: 1px solid #2E5A86; border-radius: 12px; padding: 8px 4px; }
+.lv-nums small { display: block; font-size: 12px; color: var(--on-brand-sub); }
+.lv-nums b { font-size: 34px; line-height: 1.1; }
+.lv-nums .mine { border-color: #FBBF24; background: #1B4A75; }
+.lv-nums .mine small, .lv-nums .mine b { color: #FBBF24; }
+.meter.lv { background: #2E5A86; }
+.meter.lv > i { background: #FBBF24; }
+.lv-note { margin: 0; font-size: 13px; color: var(--on-brand-sub); }
+.btn.amber { background: #FBBF24; color: var(--deep); font-weight: 700; }
+.btn.ghost-l { min-height: 44px; font-size: 14px; background: transparent; color: var(--on-brand); border: 1px solid #2E5A86; }
+.btn.ghost-l svg { width: 18px; height: 18px; }
+/* Update / refresh */
+.pill { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; border-radius: 20px; border: 1px solid var(--day-line); background: var(--card); color: var(--ink); font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; }
+.pill svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
+.pill.warn { background: var(--warn-soft); color: var(--warn); border-color: transparent; }
+.hero .btn.ghost { min-height: 44px; font-size: 15px; }
+.btn.ghost.src { min-height: 44px; font-size: 15px; color: var(--brand); }
+.btn.ghost.src svg { margin: 0 0 0 4px; width: 16px; height: 16px; }
+/* Khoj: Paksh / Khilaf par seedha */
+.jump { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); gap: 6px; position: sticky; top: 0; z-index: 2; background: var(--paper); padding: 4px 0; }
+.jump button { min-height: 44px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--card); font-size: 15px; font-weight: 700; color: var(--ink-2); cursor: pointer; }
+.jump button.good { color: var(--good); }
+.jump button.bad { color: var(--bad); }
+[data-sec] { scroll-margin-top: 60px; }
+/* Net nahi / alarm patti */
+.net { position: fixed; left: 50%; transform: translateX(-50%); top: calc(8px + env(safe-area-inset-top)); width: calc(100% - 24px); max-width: 600px; z-index: 20; padding: 12px 14px; border-radius: 14px; background: var(--deep); color: var(--on-brand); font-size: 15px; line-height: 1.4; box-shadow: 0 6px 20px rgba(16, 42, 67, .25); }
+.net.alarm { background: #FBBF24; color: var(--deep); font-weight: 700; }
