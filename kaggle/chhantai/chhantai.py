@@ -27,9 +27,8 @@ def log(*a):
 
 def main():
     global tok
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "vllm"], check=True)
-    # 29 Nov: warm-up mein "No module named 'cutlass'" (T4 par compile) — library daalo, aur compile band (enforce_eager)
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "nvidia-cutlass-dsl"], check=False)
+    # vLLM ka version tay: 29 Nov ke naye version mein warm-up hamesha MiniMax ka code (cutlass) kholta tha -> T4 par fail
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "vllm==" + os.environ.get("NYAY_VLLM", "0.11.0")], check=True)
     log("vllm install ho gaya")
     import torch  # noqa: E402
     from transformers import AutoTokenizer  # noqa: E402
