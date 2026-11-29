@@ -77,20 +77,25 @@
     live: ['#/live', 'Live', '<rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9l5 2.5-5 2.5z"/>'],
     mycase: ['#/', 'Mera case', '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h4"/>'],
     khoj: ['#/khoj', 'Khoj', '<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>'],
+    research: ['#/khoj', 'Research', '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>'],
+    casetab: ['#/mine', 'Case', '<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>'],
+    category: ['#/category', 'Category', '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'],
     list: ['#/list', 'Cause list', '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/>'],
     mine: ['#/mine', 'Mere cases', '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/>'],
     settings: ['#/settings', 'Main', '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>']
   };
   function role() { return store('ns-role') || (store('ns-name') ? 'advocate' : null); } // purane users: naam hai to advocate
   function drawNav() {
-    var tabs = role() === 'party' ? ['mycase', 'khoj', 'list', 'settings'] : ['home', 'live', 'list', 'khoj', 'mine', 'settings'];
+    var tabs = role() === 'party' ? ['mycase', 'khoj', 'list', 'settings'] : ['home', 'research', 'casetab', 'category'];
     var nav = document.querySelector('.nav');
     nav.hidden = !role();
     nav.innerHTML = tabs.map(function (t) {
       return '<a href="' + NAV[t][0] + '" data-tab="' + t + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + NAV[t][2] + '</svg>' + NAV[t][1] + '</a>';
     }).join('');
   }
+  var TAB_ALIAS = { khoj: 'research', mine: 'casetab' }; // advocate ke naye tab: Khoj = Research, Mere cases = Case
   function setTab(name) {
+    if (role() !== 'party' && TAB_ALIAS[name]) name = TAB_ALIAS[name];
     Array.prototype.forEach.call(document.querySelectorAll('.nav a'), function (a) {
       a.classList.toggle('on', a.getAttribute('data-tab') === name);
       if (a.getAttribute('data-tab') === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -498,9 +503,12 @@
       if (!date) return render('<div class="pad"><div class="empty">Aaj ya aage ki cause list abhi nahi aayi. Court shaam ko agle din ki list daalta hai; aate hi yahan dikhegi.</div></div>');
       return list(date).then(function (data) {
         var known = {}; idx.cases.forEach(function (c) { known[c.id] = c.a || 1; });
-        var head = '<header class="hero"><div class="kicker">Nyay Sahayak</div><h1>' +
+        var head = '<header class="hero"><div class="hero-top"><div><div class="kicker">' + esc(fmtDate(todayIso(), true)) + '</div><h1>' +
           (name ? 'Namaste, ' + esc(name.split(' ')[0]) + ' ji' : 'Namaste') + '</h1><div class="sub">' +
-          esc(fmtDate(date, true)) + ' · Nainital High Court</div></header>';
+          esc(dayWord(date) === 'aaj' ? 'Aaj ki list' : 'Agli list: ' + fmtDate(date, true)) + ' · Nainital High Court</div></div>' +
+          '<a class="me" href="#/settings" aria-label="Main: naam aur settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></a></div>' +
+          '<div class="chips"><a class="pill" href="#/live"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="13" rx="2"/><path d="M10 9l5 2.5-5 2.5z"/></svg>Live court</a>' +
+          '<a class="pill" href="#/list"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Poori cause list</a></div></header>';
         if (!name) {
           return render(head + '<div class="pad"><div class="card key"><span class="lbl brand">Pehle ek kaam</span>' +
             '<p class="p">Apna naam likho jaisa cause list mein aata hai (jaise "Bhagwat Mehra"). Phir roz aapke cases yahan apne aap dikhenge.</p>' +
@@ -509,11 +517,11 @@
         var r = courtsHtml(data, words(name), known);
         render(head.replace('</header>', updPill(idx.generated_at) + '</header>') + '<div class="pad"><div id="aaj-live"></div><div class="count"><b>' + r.total + '</b><span>case ' + esc(dayWord(date)) + ' · ' + r.courts +
           ' court mein</span></div>' + (r.html || '<div class="empty">' + esc(dayWord(date)) + ' ki list mein "' + esc(name) +
-          '" nahi mila. Naam ki spelling "Main" tab mein jaancho.</div>') +
+          '" nahi mila. Naam ki spelling upar profile (Main) mein jaancho.</div>') +
           aage(idx.dates, date) + '<p class="muted">Court ki PDF cause list se. Update: ' + esc((idx.generated_at || '').replace('T', ' ').slice(0, 16)) +
           ' UTC. Jaane se pehle court ki list se ek baar mila lein.</p></div>');
         wireRefresh();
-        if (date === todayIso()) homeLive(data, name);
+        homeLive(data, name, date === todayIso() ? '' : date);
       });
     }).catch(fail);
   }
@@ -541,7 +549,14 @@
     if (navigator.share) return navigator.share({ text: t }).catch(function () {});
     window.open('https://wa.me/?text=' + encodeURIComponent(t), '_blank', 'noopener');
   }
-  function homeLive(data, name) {
+  function shareBtns(rows, when, c, now) {
+    return rows.map(function (e) {
+      var t = e.case_no + ' · ' + when + ' ' + courtName(c) + ' · item ' + e.item + (c.time ? ' · ' + c.time : '') + (now != null ? ' · abhi item ' + now + ' chal raha' : '') + ' (Nyay Sahayak)';
+      return '<button type="button" class="btn ghost-l" data-share="' + esc(t) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg>' +
+        esc(e.case_no) + ' · client / munshi ko bhejo</button>';
+    }).join('');
+  }
+  function homeLive(data, name, later) { // later = aage ki tareekh (aaj list nahi): bina board ka card
     if (homeTimer) { clearInterval(homeTimer); homeTimer = null; }
     var ws = words(name), groups = [];
     data.courts.forEach(function (c) {
@@ -549,6 +564,19 @@
       if (rows.length) groups.push({ c: c, bn: boardName(c), rows: rows });
     });
     if (!groups.length) return;
+    if (later) {
+      var box0 = document.getElementById('aaj-live'), when = dayWord(later);
+      if (box0) box0.innerHTML = groups.map(function (g) {
+        var items = g.rows.map(function (e) { return e.item; });
+        return '<section class="card dark live"><div class="lv-top"><span class="lbl light"><i class="dot"></i>' + esc(when === 'kal' ? 'Kal' : fmtDate(later)) + ' · ' + esc(courtName(g.c)) +
+          '</span><span class="lv-ts">' + esc(g.c.time || '') + '</span></div>' +
+          '<div class="lv-nums">' + items.slice(0, 4).map(function (n) { return '<div class="mine"><small>Aapka item</small><b' + (String(n).length > 3 ? ' class="sm"' : '') + '>' + esc(n) + '</b></div>'; }).join('') + '</div>' +
+          (items.length > 4 ? '<p class="p">Aur ' + (items.length - 4) + ' item: ' + esc(items.slice(4).join(', ')) + '</p>' : '') +
+          '<p class="lv-note">' + esc(benchText(g.c)) + (benchText(g.c) ? ' · ' : '') + 'Live board aur alarm us din court baithne par yahin chalu honge.</p>' +
+          shareBtns(g.rows, when, g.c, null) + '</section>';
+      }).join('');
+      return;
+    }
     function draw(board) {
       var box = document.getElementById('aaj-live');
       if (!box) return;
@@ -559,11 +587,7 @@
         var next = now == null ? items[0] : items.filter(function (n) { return n >= now; })[0];
         var left = now != null && next != null ? next - now : null;
         var key = g.bn + '|' + next, on = !!alarms[key];
-        var share = g.rows.map(function (e) {
-          var t = e.case_no + ' · aaj ' + courtName(g.c) + ' · item ' + e.item + (now != null ? ' · abhi item ' + now + ' chal raha' : '') + ' (Nyay Sahayak)';
-          return '<button type="button" class="btn ghost-l" data-share="' + esc(t) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg>' +
-            esc(e.case_no) + ' · client / munshi ko bhejo</button>';
-        }).join('');
+        var share = shareBtns(g.rows, 'aaj', g.c, now);
         return '<section class="card dark live"><div class="lv-top"><span class="lbl light"><i class="dot' + (now != null ? ' on' : '') + '"></i>' +
           (board ? (now != null ? 'Live · ' : '') + esc(courtName(g.c)) : esc(courtName(g.c)) + ' · board nahi khula') + '</span><span class="lv-ts">' +
           esc(board && board.timestamp ? (board.timestamp || '').split(' ').pop() : '') + '</span></div>' +
@@ -714,7 +738,7 @@
           }).join('') : '';
           box.innerHTML = (name ? '<span class="lbl brand">Aaj mere cases</span>' + (mine || '<div class="empty">' + (data ?
             'Aaj ki list mein "' + esc(name) + '" nahi mila.' : 'Aaj ki cause list nahi hai (chhutti?).') + '</div>') :
-            '<div class="empty">"Main" tab mein apna naam likho; phir aapke cases yahan court ke saath dikhenge.</div>') +
+            '<div class="empty">Upar profile (Main) mein apna naam likho; phir aapke cases yahan court ke saath dikhenge.</div>') +
             (all ? '<span class="lbl">Saare court</span><section class="court">' + all + '</section>' : '') +
             '<p class="muted">Board court ki site se; thodi der ho sakti hai, court mein confirm karein. "Live" court ki apni streaming kholta hai ' +
             '(pehli baar "I Agree"). Court ke niyam: recording ya share karna mana hai.</p>';
@@ -775,10 +799,25 @@
       return '<a class="pill" href="#/case/' + esc(id) + '">' + esc(id.replace(/-/g, '/')) + '</a>';
     }).join('') + '</div>' : '';
   }
+  function caseSearchForm() {
+    return '<form id="csf" class="card key"><span class="lbl brand">Case number se dhoondho</span><div class="trio">' +
+      '<label class="field"><span>Type</span><select id="cst">' + TYPES.map(function (t) { return '<option>' + t + '</option>'; }).join('') + '</select></label>' +
+      '<label class="field"><span>Number</span><input id="csn" inputmode="numeric" pattern="[0-9]*" placeholder="557" required></label>' +
+      '<label class="field"><span>Saal</span><input id="csy" inputmode="numeric" pattern="[0-9]*" placeholder="2023" maxlength="4" required></label></div>' +
+      '<button class="btn" type="submit">' + ICON_SEARCH + 'Dekho</button></form>' + recentHtml();
+  }
+  function caseSearchWire() {
+    var f = document.getElementById('csf');
+    if (f) f.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var no = document.getElementById('cst').value + '/' + (+document.getElementById('csn').value) + '/' + document.getElementById('csy').value.trim();
+      if (/^[A-Z0-9]+\/\d+\/\d{4}$/.test(no)) go('#/case/' + caseId(no));
+    });
+  }
   function viewMine() {
     setTab('mine');
     var name = store('ns-name');
-    if (!name) return render('<header class="hero"><h1>Mere cases</h1></header><div class="pad"><div class="empty">Pehle "Main" tab mein apna naam likho.</div><a class="btn" href="#/settings">Naam likho</a></div>');
+    if (!name) { render('<header class="hero"><h1>Case dhoondho</h1></header><div class="pad">' + caseSearchForm() + '<div class="empty">Apne saare cases yahan dekhne ke liye upar profile (Main) mein apna naam likho.</div><a class="btn ghost" href="#/settings">Naam likho</a></div>'); return caseSearchWire(); }
     index().then(function (idx) {
       var dates = (idx.allDates || idx.dates).slice(0, 14);
       return Promise.all(dates.map(function (d) { return list(d).catch(function () { return null; }); })).then(function (lists) {
@@ -801,8 +840,9 @@
         });
         Object.keys(seen).forEach(function (k) { items.push(seen[k]); });
         items.sort(function (a, b) { return ((b.listed[0] || {}).date || '').localeCompare((a.listed[0] || {}).date || ''); });
-        render('<header class="hero"><div class="kicker">' + esc(name) + '</div><h1>Mere cases</h1><div class="sub">' +
-          items.length + ' case · pichhle ' + dates.length + ' din ki cause list + court record se</div></header><div class="pad">' + recentHtml() +
+        render('<header class="hero"><div class="kicker">Case</div><h1>Case dhoondho</h1><div class="sub">Case number se, ya neeche aapke ' +
+          items.length + ' case (pichhle ' + dates.length + ' din ki cause list + court record se)</div></header><div class="pad">' + caseSearchForm() +
+          '<span class="lbl">Mere cases · ' + esc(name) + '</span>' +
           items.map(function (x) {
             var l = x.listed[0];
             return '<a class="card" style="text-decoration:none;color:inherit" href="#/case/' + esc(x.id) + '"><div style="display:flex;justify-content:space-between;gap:8px"><b>' +
@@ -811,8 +851,28 @@
               '</div><span>' + esc(x.title) + '</span>' + (l ? '<span class="muted">' + esc(l.court) + '</span>' : '') +
               (x.full ? '<span class="chips"><span class="chip good">Poori jaankari</span></span>' : '') + '</a>';
           }).join('') + '</div>');
+        caseSearchWire();
       });
     }).catch(fail);
+  }
+
+  // ---------- Category: vishay ki suchi (shreni -> vishay -> faisle). Ginti faislon ki, vakilon ki nahi. ----------
+  function viewCategory() {
+    setTab('category');
+    khojIndex().then(function (idx) {
+      var byShreni = {};
+      idx.topics.forEach(function (t) { (byShreni[t.shreni] = byShreni[t.shreni] || []).push(t); });
+      var names = Object.keys(byShreni);
+      render('<header class="hero"><div class="kicker">Category</div><h1>Vishay chuno</h1>' +
+        '<div class="sub">Shreni → vishay → us vishay ke SC aur Nainital HC ke faisle (court ne maana / nahi maana)</div>' +
+        '<div class="chips">' + names.map(function (sh) { return '<button type="button" class="pill" data-jump="sh-' + esc(sh) + '">' + esc(sh) + '</button>'; }).join('') + '</div></header><div class="pad">' +
+        names.map(function (sh) {
+          var ts = byShreni[sh], n = ts.reduce(function (a, t) { return a + (t.faisle || 0); }, 0);
+          return '<section class="court" data-sec="sh-' + esc(sh) + '"><div class="court-h"><div><strong>' + esc(sh) + '</strong><span>' + ts.length + ' vishay · ' + n + ' faisle</span></div></div>' +
+            ts.map(function (t) { return '<a class="row" href="#/khoj/t/' + t.id + '"><span class="body"><span class="no">' + esc(t.upvishay) + '</span><span class="adv">' + esc(t.vishay) + ' · ' + t.faisle + ' faisle</span></span>' + ICON_NEXT.replace('<svg', '<svg class="chev"') + '</a>'; }).join('') + '</section>';
+        }).join('') +
+        '<p class="muted">Ginti faislon ki hai, vakilon ki nahi. Kisi vakil ki jeet-haar ya tulna yahan nahi dikhate (BCI Rule 36).</p></div>');
+    }).catch(function () { render('<div class="pad"><div class="empty">Category ka data abhi nahi khula. Net check karke dobara kholo.</div></div>'); });
   }
 
   // ---------- Case ----------
@@ -1070,7 +1130,7 @@
     setTab('settings');
     var name = store('ns-name') || '';
     var party = role() === 'party', mine = myCases();
-    render('<header class="hero"><h1>Main</h1><div class="sub">Ye jaankari sirf is phone par rehti hai.</div></header><div class="pad">' +
+    render('<header class="hero">' + (party ? '' : '<a class="back" href="#/">' + ICON_BACK + 'Aaj</a>') + '<h1>Main</h1><div class="sub">Ye jaankari sirf is phone par rehti hai.</div></header><div class="pad">' +
       (party ? '<div class="card"><span class="lbl">Mere case</span>' + (mine.length ? mine.map(function (no) {
         return '<div class="mc-top"><b>' + esc(no) + '</b><button type="button" class="chip warn rm" data-no="' + esc(no) + '">Hatao</button></div>';
       }).join('') : '<span class="muted">Abhi koi case nahi jodha.</span>') + '</div>' :
@@ -1129,6 +1189,7 @@
     if (path === '/s') return viewSearch(params);
     if (path.indexOf('/sj/') === 0) return viewSearchJudgment(path.slice(4), params);
     if (path === '/mine') return viewMine();
+    if (path === '/category') return viewCategory();
     if (path === '/settings') return viewSettings();
     if (path === '/model') return viewModel();
     if (path.indexOf('/case/') === 0) return viewCase(path.slice(6), params);
