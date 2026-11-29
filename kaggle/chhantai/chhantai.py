@@ -28,6 +28,8 @@ def log(*a):
 def main():
     global tok
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "vllm"], check=True)
+    # 29 Nov: warm-up mein "No module named 'cutlass'" (T4 par compile) — library daalo, aur compile band (enforce_eager)
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "nvidia-cutlass-dsl"], check=False)
     log("vllm install ho gaya")
     import torch  # noqa: E402
     from transformers import AutoTokenizer  # noqa: E402
@@ -79,7 +81,7 @@ def main():
     log("GPU:", [torch.cuda.get_device_name(i) for i in range(ngpu)])
     llm = LLM(model=BASE, dtype="half", tensor_parallel_size=ngpu, enable_lora=True,
               max_lora_rank=max(8, 1 << (rank - 1).bit_length()), max_model_len=IN_TOK + 512,
-              gpu_memory_utilization=0.9, enforce_eager=False)
+              gpu_memory_utilization=0.9, enforce_eager=True)
     sp = SamplingParams(temperature=0, max_tokens=V_TOK, repetition_penalty=1.05)
     lora = LoRARequest("nyay", 1, ADAPTER)
     log("model taiyaar")
