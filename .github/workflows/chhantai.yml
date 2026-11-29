@@ -115,7 +115,8 @@ jobs:
               ev = []
           lines = "".join(e.get("data", "") for e in ev).splitlines()
           key = re.compile(r"error|exception|cuda|memory|capability|not supported|unsupported|faisle|taiyaar|GPU|adapter|round", re.I)
-          print("\n".join([l for l in lines if key.search(l)][-80:]))
+          hits = [l for l in lines if key.search(l)]
+          print("\n".join(hits[:70])); print("...."); print("\n".join(hits[-30:]))
           print("---- aakhri 25 ----"); print("\n".join(lines[-25:]))
           PY
           ls out/report-*.json >/dev/null 2>&1 || { echo "Abhi nateeja nahi (kernel chal raha / fail — upar log)"; exit 1; }
