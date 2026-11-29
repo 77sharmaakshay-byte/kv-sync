@@ -1,0 +1,21 @@
+{
+ "start": 0,
+ "count": 500,
+ "seconds": 1539,
+ "gpus": 2,
+ "adapter_round": 43,
+ "mel": {
+  "shreni": [
+   0.828,
+   499
+  ],
+  "nateeja": [
+   0.859,
+   483
+  ],
+  "vishay": [
+   0.925,
+   293
+  ]
+ }
+}
