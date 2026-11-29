@@ -107,7 +107,17 @@ jobs:
           kaggle kernels status "$KERNEL" | tee -a "$GITHUB_STEP_SUMMARY"
           mkdir -p out && kaggle kernels output "$KERNEL" -p out
           ls -la out
-          tail -30 out/*.log 2>/dev/null || true
+          python3 - out/*.log <<'PY' || true
+          import json, re, sys
+          try:
+              ev = json.load(open(sys.argv[1]))
+          except Exception:
+              ev = []
+          lines = "".join(e.get("data", "") for e in ev).splitlines()
+          key = re.compile(r"error|exception|cuda|memory|capability|not supported|unsupported|faisle|taiyaar|GPU|adapter|round", re.I)
+          print("\n".join([l for l in lines if key.search(l)][-80:]))
+          print("---- aakhri 25 ----"); print("\n".join(lines[-25:]))
+          PY
           ls out/report-*.json >/dev/null 2>&1 || { echo "Abhi nateeja nahi (kernel chal raha / fail — upar log)"; exit 1; }
           cat out/report-*.json | tee -a "$GITHUB_STEP_SUMMARY"
           git config --global user.name "krishivlaw-bot"
