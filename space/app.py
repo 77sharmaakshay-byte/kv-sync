@@ -130,6 +130,77 @@ def search(params):
             "page": page, "results": out, "ms": int((time.time() - t) * 1000)}
 
 
+# ---------- Vakil record (sirf malik ke liye, chaabi se) ----------
+# DATA_DIR/vakil/cases.csv (scripts/export_vakil_sab.py se Mac par banta hai; GitHub par nahi jaata).
+# Chaabi: env VAKIL_KEY, warna DATA_DIR/vakil_key file (pehli baar apne aap banti hai). App 'X-Key' header bhejta hai.
+VAKIL_DIR = os.path.join(DATA, "vakil")
+vakil_cache = {"mtime": None, "rows": []}
+
+
+def vakil_key():
+    k = os.environ.get("VAKIL_KEY", "").strip()
+    if k:
+        return k
+    path = os.path.join(DATA, "vakil_key")
+    if not os.path.exists(path):
+        import secrets
+        fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+        with os.fdopen(fd, "w") as f:
+            f.write(secrets.token_urlsafe(24))
+    return open(path).read().strip()
+
+
+def vakil_rows():
+    import csv
+    path = os.path.join(VAKIL_DIR, "cases.csv")
+    if not os.path.exists(path):
+        return []
+    mt = os.path.getmtime(path)
+    if vakil_cache["mtime"] != mt:
+        with open(path, newline="", encoding="utf-8") as f:
+            vakil_cache["rows"] = list(csv.DictReader(f))
+        vakil_cache["mtime"] = mt
+    return vakil_cache["rows"]
+
+
+def tally(rows):
+    c = Counter(r["vakil_ki_kismat"] for r in rows)
+    return {"kul": len(rows), "jeet": c["jeet"], "haar": c["haar"], "vichaar": c["vichaar"], "baaki": c["baaki"]}
+
+
+def vakil_api(path, params):
+    rows = vakil_rows()
+    if not rows:
+        return 503, {"error": "Vakil ka data Mac par abhi nahi bana (scripts/export_vakil_sab.py)"}
+    up = (params.get("upvishay") or "").strip().lower()
+    if path == "/vakil/vishay":   # is vishay ke saare vakil, A-Z
+        groups = {}
+        for r in rows:
+            if r["upvishay"].lower() == up:
+                groups.setdefault(r["vakil"], []).append(r)
+        out = [dict(vakil=v, **tally(rs)) for v, rs in sorted(groups.items())]
+        return 200, {"upvishay": params.get("upvishay"), "vakil": out, "kul_case": sum(x["kul"] for x in out)}
+    if path == "/vakil/naam":     # ek vakil ke case (vishay ho to sirf uske)
+        v = re.sub(r"\s+", " ", (params.get("v") or "").upper()).strip()
+        mine = [r for r in rows if r["vakil"] == v]
+        if not mine:
+            words = v.split()
+            names = sorted({r["vakil"] for r in rows if words and all(w in r["vakil"] for w in words)})[:30]
+            return 200, {"vakil": v, "milte_naam": names, "cases": []}
+        shreni = Counter(r["upvishay"] or r["shreni"] or "(pata nahi)" for r in mine).most_common()
+        sel = [r for r in mine if not up or r["upvishay"].lower() == up]
+        sel.sort(key=lambda r: r["aakhri_order"], reverse=True)
+        keep = ("case_no", "cnr", "petitioner", "respondent", "aakhri_order", "taraf", "upvishay", "disposal",
+                "nateeja", "vakil_ki_kismat", "saamne_vakil")
+        return 200, {"vakil": v, "sab": tally(mine), "is_vishay": tally(sel), "vishay": shreni[:30],
+                     "cases": [{k: r[k] for k in keep} for r in sel[:200]]}
+    if path == "/vakil/khoj":     # naam ke shabd -> milte vakil
+        words = re.sub(r"[^A-Z ]", " ", (params.get("q") or "").upper()).split()
+        names = Counter(r["vakil"] for r in rows if words and all(w in r["vakil"] for w in words))
+        return 200, {"naam": [{"vakil": n, "kul": k} for n, k in sorted(names.items())[:40]]}
+    return 404, {"error": "nahi mila"}
+
+
 def judgment(jid, params):
     con = db()
     row = con.execute("SELECT j.court, j.title, j.case_no, j.neutral_citation, j.report_citation, j.decision_date, "
@@ -162,20 +233,38 @@ class Handler(BaseHTTPRequestHandler):
     def _send(self, code, body):
         data = json.dumps(body, ensure_ascii=False).encode()
         self.send_response(code)
-        origin = self.headers.get("Origin", "")
-        if origin in ORIGINS or origin.startswith("http://127.0.0.1"):
-            self.send_header("Access-Control-Allow-Origin", origin)
-            self.send_header("Vary", "Origin")
+        self._cors()
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(data)))
         self.end_headers()
         self.wfile.write(data)
+
+    def _cors(self):
+        origin = self.headers.get("Origin", "")
+        if origin in ORIGINS or origin.startswith("http://127.0.0.1"):
+            self.send_header("Access-Control-Allow-Origin", origin)
+            self.send_header("Vary", "Origin")
+
+    def do_OPTIONS(self):  # noqa: N802 — 'X-Key' header ke liye browser pehle poochhta hai
+        self.send_response(204)
+        self._cors()
+        self.send_header("Access-Control-Allow-Methods", "GET")
+        self.send_header("Access-Control-Allow-Headers", "X-Key")
+        self.send_header("Access-Control-Max-Age", "86400")
+        self.end_headers()
 
     def do_GET(self):  # noqa: N802
         url = urlparse(self.path)
         params = {k: v[0] for k, v in parse_qs(url.query).items()}
         if url.path in ("/", "/health"):
             return self._send(200, {k: state[k] for k in ("ready", "error", "faisle")})
+        if url.path.startswith("/vakil/"):
+            import hmac
+            if not hmac.compare_digest(self.headers.get("X-Key", ""), vakil_key()):
+                time.sleep(1)
+                return self._send(403, {"error": "chaabi galat"})
+            code, body = vakil_api(url.path, params)
+            return self._send(code, body)
         if url.path == "/stats":
             if not ADMIN_KEY or params.get("key") != ADMIN_KEY:
                 return self._send(403, {"error": "nahi"})

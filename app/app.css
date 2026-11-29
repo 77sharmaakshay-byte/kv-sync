@@ -175,6 +175,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .row .chev { flex: none; width: 18px; height: 18px; align-self: center; fill: none; stroke: var(--ink-3); stroke-width: 2.4; }
 #csf select { height: 52px; padding: 0 10px; border: 1.5px solid var(--line); border-radius: 14px; font-size: 16px; background: var(--card); color: var(--ink); min-width: 0; width: 100%; }
 
+/* Vakil record (private) */
+.vk-row { display: grid; grid-template-columns: minmax(0, 1fr) 44px 48px 48px 52px; gap: 4px; align-items: center; padding: 11px 14px; border-top: 1px solid var(--line-2); font-size: 14px; color: var(--ink); text-decoration: none; text-align: right; }
+.vk-row > span:first-child { text-align: left; font-weight: 600; overflow-wrap: anywhere; }
+.vk-row.vk-h { font-size: 12px; font-weight: 700; color: var(--ink-3); }
+.vk-row .g, .vk-stats .g b { color: var(--good); font-weight: 700; }
+.vk-row .b, .vk-stats .b b { color: var(--bad); font-weight: 700; }
+.vk-stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; text-align: center; }
+.vk-stats b { display: block; font-family: var(--serif); font-size: 22px; }
+.vk-stats small { font-size: 12px; color: var(--ink-3); }
+.pill.on { background: var(--brand-fill); color: var(--on-brand); border-color: var(--brand-fill); }
+
 /* Aaj: navy live board */
 .card.live { gap: 10px; }
 .lv-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
