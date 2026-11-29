@@ -484,14 +484,81 @@
     }).catch(fail);
   }
   function viewKhojTopic(id) {
-    setTab('khoj');
+    setTab('category');
     khojIndex().then(function (idx) {
       var t = idx.topics.filter(function (x) { return x.id === id; })[0];
       if (!t) return viewKhoj();
       return topicResult(t, '', []).then(function (h) {
-        render('<header class="hero"><a class="back" href="#/khoj">' + ICON_BACK + 'Khoj</a><div class="kicker">' + esc(t.shreni + ' · ' + t.vishay) + '</div><h1>' + esc(t.upvishay) + '</h1></header><div class="pad">' + h + '</div>');
+        render('<header class="hero"><a class="back" href="#/category">' + ICON_BACK + 'Category</a><div class="kicker">' + esc(t.shreni + ' · ' + t.vishay) + '</div><h1>' + esc(t.upvishay) + '</h1></header><div class="pad">' +
+          (vkey() ? '<div id="vk-box"><div class="empty">Is vishay ke vakil la rahe hain (aapke Mac se)…</div></div>' : '') + h + '</div>');
+        if (vkey()) vakilVishay(t.upvishay, document.getElementById('vk-box'));
       });
     }).catch(fail);
+  }
+
+  // ---------- Vakil record: sirf is phone ke malik ke liye (Mac server, chaabi se). Public site par yeh data nahi. ----------
+  function vkey() { return store('ns-vkey') || ''; }
+  function vakilApi(path) {
+    return searchUrl().then(function (u) {
+      if (!u) throw new Error('Mac server ka pata nahi');
+      return fetch(u.replace(/\/$/, '') + path, { headers: { 'X-Key': vkey() }, cache: 'no-store' }).then(function (r) {
+        return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || r.status); return d; });
+      });
+    });
+  }
+  var KISMAT = { jeet: ['Jeete', 'good'], haar: ['Haare', 'warn'], vichaar: ['Dobara vichaar', 'blue'], baaki: ['Baaki / nipataara', ''] };
+  function vakilVishay(up, box) {
+    vakilApi('/vakil/vishay?upvishay=' + encodeURIComponent(up)).then(function (d) {
+      if (!d.vakil.length) { box.innerHTML = '<div class="empty">Is vishay mein vakil ka record nahi mila.</div>'; return; }
+      box.innerHTML = '<section class="court vk"><div class="court-h"><div><strong>Is vishay ke vakil · ' + d.vakil.length + '</strong><span>' + d.kul_case +
+        ' case · A-Z · sirf aapke phone par</span></div></div>' +
+        '<div class="ft"><label class="search">' + ICON_SEARCH + '<input id="vkfilter" type="search" autocomplete="off" aria-label="Vakil ke naam se chhaanto" placeholder="Naam se chhaanto"></label></div>' +
+        '<div class="vk-row vk-h"><span>Vakil</span><span>Kul</span><span>Jeete</span><span>Haare</span><span>Vichaar</span></div>' +
+        d.vakil.map(function (v) {
+          return '<a class="vk-row" data-n="' + esc(v.vakil) + '" href="#/vakil?v=' + encodeURIComponent(v.vakil) + '&up=' + encodeURIComponent(up) + '"><span>' + esc(v.vakil) + '</span><span>' + v.kul +
+            '</span><span class="g">' + v.jeet + '</span><span class="b">' + v.haar + '</span><span>' + v.vichaar + '</span></a>';
+        }).join('') + '</section><p class="muted">Jeet / haar vakil ki taraf se, court ke nateeje se (machine ki chhantai — jaanch baaki). Ek naam ke do vakil jud sakte hain. Sirf aapke kaam ke liye.</p>';
+      document.getElementById('vkfilter').addEventListener('input', function (ev) {
+        var ws = words(ev.target.value);
+        Array.prototype.forEach.call(box.querySelectorAll('.vk-row[data-n]'), function (r) {
+          var n = r.getAttribute('data-n');
+          r.style.display = ws.every(function (w) { return n.indexOf(w) >= 0; }) ? '' : 'none';
+        });
+      });
+    }).catch(function (err) {
+      box.innerHTML = '<div class="empty">Vakil ka record nahi khula: ' + esc(err.message) + '. Mac chalu ho aur chaabi sahi ho (Main mein).</div>';
+    });
+  }
+  function viewVakil(params) {
+    setTab('category');
+    var v = params.v || '', up = params.up || '';
+    var back = '<a class="back" href="#/category">' + ICON_BACK + 'Category</a>';
+    if (!vkey()) return render('<header class="hero">' + back + '<h1>' + esc(v) + '</h1></header><div class="pad"><div class="empty">Yeh hissa sirf chaabi se khulta hai. Main mein apni chaabi daalo.</div></div>');
+    render('<header class="hero">' + back + '<div class="kicker">Vakil</div><h1>' + esc(v) + '</h1></header><div class="pad"><div class="empty">La rahe hain…</div></div>');
+    vakilApi('/vakil/naam?v=' + encodeURIComponent(v) + (up ? '&upvishay=' + encodeURIComponent(up) : '')).then(function (d) {
+      if (!d.cases.length && d.milte_naam) {
+        return render('<header class="hero">' + back + '<h1>' + esc(v) + '</h1></header><div class="pad"><span class="lbl">Milte naam</span>' +
+          (d.milte_naam.map(function (n) { return '<a class="row" href="#/vakil?v=' + encodeURIComponent(n) + '"><span class="body"><span class="no">' + esc(n) + '</span></span></a>'; }).join('') || '<div class="empty">Koi vakil nahi mila. Sirf surname likh kar dekho.</div>') + '</div>');
+      }
+      var stat = function (t, title) {
+        return '<div class="card"><span class="lbl">' + esc(title) + '</span><div class="vk-stats"><div><b>' + t.kul + '</b><small>Kul case</small></div><div class="g"><b>' + t.jeet + '</b><small>Jeete</small></div>' +
+          '<div class="b"><b>' + t.haar + '</b><small>Haare</small></div><div><b>' + t.vichaar + '</b><small>Vichaar</small></div><div><b>' + t.baaki + '</b><small>Baaki</small></div></div></div>';
+      };
+      render('<header class="hero">' + back + '<div class="kicker">Vakil · sirf aapke phone par</div><h1>' + esc(d.vakil) + '</h1></header><div class="pad">' +
+        (up ? stat(d.is_vishay, up) : '') + stat(d.sab, 'Saare vishay') +
+        '<span class="lbl">Vishay chuno</span><div class="chips">' + (up ? '<a class="pill" href="#/vakil?v=' + encodeURIComponent(d.vakil) + '">Sab</a>' : '') +
+        d.vishay.map(function (x) { return '<a class="pill' + (x[0] === up ? ' on' : '') + '" href="#/vakil?v=' + encodeURIComponent(d.vakil) + '&up=' + encodeURIComponent(x[0]) + '">' + esc(x[0]) + ' · ' + x[1] + '</a>'; }).join('') + '</div>' +
+        '<span class="lbl">' + (up ? esc(up) + ' ke case' : 'Saare case') + ' · naye pehle' + (d.cases.length >= 200 ? ' (pehle 200)' : '') + '</span>' +
+        d.cases.map(function (c) {
+          var k = KISMAT[c.vakil_ki_kismat] || ['', ''];
+          return '<a class="card link" href="#/case/' + esc(caseId(c.case_no)) + '"><div class="mc-top"><b>' + esc(c.case_no) + '</b>' + (k[0] ? '<span class="chip ' + k[1] + '">' + k[0] + '</span>' : '') + '</div>' +
+            '<span>' + esc([c.petitioner, c.respondent].filter(Boolean).join(' v. ')) + '</span><span class="muted">' + esc([dmy(c.aakhri_order), c.taraf === 'petitioner' ? 'Petitioner ki taraf' : 'Respondent ki taraf',
+              c.upvishay, c.saamne_vakil ? 'saamne: ' + c.saamne_vakil : ''].filter(Boolean).join(' · ')) + '</span>' +
+            (c.nateeja || c.disposal ? '<span class="muted">Court: ' + esc(c.nateeja || c.disposal) + '</span>' : '') + '</a>';
+        }).join('') + '<p class="muted">Jeet / haar vakil ki taraf se, court ke nateeje se — machine ki chhantai, jaanch baaki. Ek naam ke do vakil jud sakte hain. Data aapke Mac se, kisi aur ko nahi dikhta.</p></div>');
+    }).catch(function (err) {
+      render('<header class="hero">' + back + '<h1>' + esc(v) + '</h1></header><div class="pad"><div class="empty">Nahi khula: ' + esc(err.message) + '. Mac chalu ho aur chaabi sahi ho.</div></div>');
+    });
   }
 
   // ---------- Aaj ----------
@@ -866,12 +933,20 @@
       render('<header class="hero"><div class="kicker">Category</div><h1>Vishay chuno</h1>' +
         '<div class="sub">Shreni → vishay → us vishay ke SC aur Nainital HC ke faisle (court ne maana / nahi maana)</div>' +
         '<div class="chips">' + names.map(function (sh) { return '<button type="button" class="pill" data-jump="sh-' + esc(sh) + '">' + esc(sh) + '</button>'; }).join('') + '</div></header><div class="pad">' +
+        (vkey() ? '<form id="vkf" class="card key"><label class="field"><span>Vakil ka naam (sirf aapke phone par)</span><input id="vkq" placeholder="Jaise: Bhagwat Mehra" autocomplete="off"></label>' +
+          '<button class="btn" type="submit">' + ICON_SEARCH + 'Vakil ke case dekho</button></form>' : '') +
         names.map(function (sh) {
           var ts = byShreni[sh], n = ts.reduce(function (a, t) { return a + (t.faisle || 0); }, 0);
           return '<section class="court" data-sec="sh-' + esc(sh) + '"><div class="court-h"><div><strong>' + esc(sh) + '</strong><span>' + ts.length + ' vishay · ' + n + ' faisle</span></div></div>' +
             ts.map(function (t) { return '<a class="row" href="#/khoj/t/' + t.id + '"><span class="body"><span class="no">' + esc(t.upvishay) + '</span><span class="adv">' + esc(t.vishay) + ' · ' + t.faisle + ' faisle</span></span>' + ICON_NEXT.replace('<svg', '<svg class="chev"') + '</a>'; }).join('') + '</section>';
         }).join('') +
-        '<p class="muted">Ginti faislon ki hai, vakilon ki nahi. Kisi vakil ki jeet-haar ya tulna yahan nahi dikhate (BCI Rule 36).</p></div>');
+        '<p class="muted">' + (vkey() ? 'Vishay kholo: upar "Is vishay ke vakil" (sirf aapke phone par, Mac se), neeche faisle.' : 'Ginti faislon ki hai.') + '</p></div>');
+      var vf = document.getElementById('vkf');
+      if (vf) vf.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var q = document.getElementById('vkq').value.trim();
+        if (q) go('#/vakil?v=' + encodeURIComponent(q.toUpperCase()));
+      });
     }).catch(function () { render('<div class="pad"><div class="empty">Category ka data abhi nahi khula. Net check karke dobara kholo.</div></div>'); });
   }
 
@@ -1139,6 +1214,10 @@
       '<button class="btn" type="submit">Save karo</button></form>') +
       '<div class="card"><span class="lbl">Main kaun hoon</span><p class="p">' + (party ? 'Party / aam vyakti' : 'Advocate') + '</p>' +
       '<button type="button" id="sw" class="btn ghost">' + (party ? 'Advocate wala app dikhao' : 'Party (apna case) wala app dikhao') + '</button></div>' +
+      (party ? '' : '<form id="vkset" class="card"><label class="field"><span>Private chaabi (vakil record ke liye)</span>' +
+        '<input id="vkin" type="password" autocomplete="off" placeholder="Mac se mili chaabi" value="' + esc(vkey()) + '"></label>' +
+        '<button class="btn ghost" type="submit">' + (vkey() ? 'Chaabi badlo' : 'Chaabi save karo') + '</button>' +
+        '<span class="muted">Chaabi ho to Category mein vakil ke case aur jeet-haar dikhte hain — data aapke Mac se aata hai, public site par nahi.</span></form>') +
       '<a class="card link" href="#/model"><span class="lbl brand">Apna model</span><span class="p">Kitna padh liya, kaisa likh raha hai' + ICON_NEXT + '</span></a>' +
       '<div class="card"><span class="lbl">Phone par app ki tarah</span><p class="p"><b>iPhone:</b> Safari → Share → "Add to Home Screen".<br><b>Android:</b> Chrome → ⋮ menu → "Add to Home screen" / "Install app".</p></div>' +
       '<p class="muted">Cause list apne aap aati hai: court ki site se shaam 5 se 9 baje tak har ghante (agle din ki) aur subah; eCourts se subah 6, 8, 10 aur shaam 6, 7 baje.</p></div>');
@@ -1147,6 +1226,12 @@
       ev.preventDefault();
       store('ns-name', document.getElementById('name').value.trim());
       go('#/');
+    });
+    var vs = document.getElementById('vkset');
+    if (vs) vs.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      store('ns-vkey', document.getElementById('vkin').value.trim());
+      go('#/category');
     });
     document.getElementById('sw').addEventListener('click', function () {
       store('ns-role', party ? 'advocate' : 'party'); drawNav(); go('#/');
@@ -1190,6 +1275,7 @@
     if (path.indexOf('/sj/') === 0) return viewSearchJudgment(path.slice(4), params);
     if (path === '/mine') return viewMine();
     if (path === '/category') return viewCategory();
+    if (path === '/vakil') return viewVakil(params);
     if (path === '/settings') return viewSettings();
     if (path === '/model') return viewModel();
     if (path.indexOf('/case/') === 0) return viewCase(path.slice(6), params);
