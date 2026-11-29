@@ -130,8 +130,8 @@ def collate(batch):
 OFFSETS = dict(prev.get("offsets") or {})
 OFFSETS.setdefault(prev.get("data", V1), prev["offset"])
 FROM = os.environ.get("NYAY_FROM", "")   # plan ka "from": is daur mein data shuru se/yahan se (jaise kaam dobara)
-if prev.get("data", V1) == DATA:
-    OFF = prev["offset"]
+if prev.get("data", V1) == DATA and not (FROM.isdigit() and prev.get("total") and prev["offset"] >= prev["total"]):
+    OFF = prev["offset"]   # isi data par aage (lekin data khatam ho chuka aur plan mein "from" hai to naya daur: wahan se)
 elif FROM.isdigit():
     OFF = int(FROM)
 else:
