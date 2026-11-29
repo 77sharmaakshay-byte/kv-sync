@@ -1,5 +1,5 @@
 {
- "kab": "2026-11-29T01:13+00:00",
+ "kab": "2026-11-29T08:01+00:00",
  "courts": {
   "SC": {
    "faisle": 57374,
@@ -336,31 +336,31 @@
    ]
   },
   "UKHC": {
-   "faisle": 244887,
-   "vishay_mila": 140023,
+   "faisle": 245230,
+   "vishay_mila": 140230,
    "shreni": {
-    "Criminal": 112268,
-    "Service": 52265,
-    "Writ": 39502,
-    "Civil": 15909,
+    "Criminal": 112492,
+    "Service": 52300,
+    "Writ": 39555,
+    "Civil": 15924,
     "Contempt": 7604,
-    "Special Appeal": 4827,
-    "Tax": 3347,
-    "PIL": 2266,
-    "Constitutional": 1952,
+    "Special Appeal": 4832,
+    "Tax": 3350,
+    "PIL": 2267,
+    "Constitutional": 1953,
     "Land": 1696,
-    "Commercial": 1349,
+    "Commercial": 1351,
     "Labour": 912,
-    "null": 790,
+    "null": 794,
     "Family": 200
    },
    "nateeja": {
-    "Khilaf": 69776,
+    "Khilaf": 69803,
     "Nipataara": 64122,
-    "Paksh mein": 59895,
+    "Paksh mein": 59938,
     "Wapas / bekaar": 27591,
-    "Nirdesh: vibhag vichaar kare": 12284,
-    "null": 6395,
+    "Nirdesh: vibhag vichaar kare": 12292,
+    "null": 6660,
     "Default mein khaarij": 4199,
     "Aanshik paksh mein": 625
    },
@@ -368,27 +368,27 @@
     [
      "Criminal",
      "Regular bail",
-     42814
+     42912
     ],
     [
      "Criminal",
      "FIR quashing / arrest stay (writ)",
-     26562
+     26612
     ],
     [
      "Criminal",
      "Quashing (482 CrPC / 528 BNSS)",
-     25276
+     25302
     ],
     [
      "Criminal",
      "Cheating / fraud (420)",
-     7378
+     7381
     ],
     [
      "Criminal",
      "Dowry / 498A",
-     5221
+     5222
     ],
     [
      "Criminal",
@@ -398,12 +398,12 @@
     [
      "Criminal",
      "Anticipatory bail",
-     4885
+     4893
     ],
     [
      "Criminal",
      "NDPS",
-     4722
+     4730
     ],
     [
      "Service",
@@ -413,7 +413,7 @@
     [
      "Criminal",
      "POCSO",
-     3824
+     3830
     ],
     [
      "Service",
@@ -428,17 +428,17 @@
     [
      "Service",
      "Termination / dismissal",
-     3291
+     3292
     ],
     [
      "Service",
      "Gratuity / leave encashment",
-     2617
+     2618
     ],
     [
      "Criminal",
      "Cheque bounce (138 NI)",
-     2106
+     2107
     ],
     [
      "Criminal",
@@ -453,12 +453,12 @@
     [
      "Tax",
      "Income tax",
-     1776
+     1778
     ],
     [
      "Civil",
      "Injunction",
-     1757
+     1758
     ],
     [
      "Labour",
@@ -478,7 +478,7 @@
     [
      "Commercial",
      "Arbitration",
-     1404
+     1411
     ],
     [
      "Land",
@@ -488,7 +488,7 @@
     [
      "Criminal",
      "Circumstantial evidence",
-     1274
+     1275
     ],
     [
      "Land",
@@ -498,7 +498,7 @@
     [
      "Criminal",
      "SC/ST Atrocities Act",
-     1164
+     1166
     ],
     [
      "Civil",
@@ -508,12 +508,12 @@
     [
      "Service",
      "Selection / merit list",
-     1090
+     1091
     ],
     [
      "Tax",
      "GST / VAT",
-     1086
+     1089
     ],
     [
      "Family",
@@ -538,7 +538,7 @@
     [
      "Commercial",
      "Bank recovery / SARFAESI",
-     1018
+     1020
     ],
     [
      "Service",
@@ -558,17 +558,17 @@
     [
      "Criminal",
      "Cancellation of bail",
-     656
+     660
     ],
     [
      "Service",
      "Recovery of excess payment",
-     652
+     653
     ],
     [
      "Criminal",
      "Habeas corpus",
-     644
+     648
     ],
     [
      "Family",
@@ -623,7 +623,7 @@
     [
      "Civil",
      "Specific performance",
-     251
+     252
     ],
     [
      "Constitutional",
@@ -648,7 +648,7 @@
     [
      "Constitutional",
      "Article 14 / 21",
-     171
+     172
     ],
     [
      "Civil",
