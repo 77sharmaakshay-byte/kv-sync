@@ -28,7 +28,8 @@ def log(*a):
 def main():
     global tok
     # vLLM ka version tay: 29 Nov ke naye version mein warm-up hamesha MiniMax ka code (cutlass) kholta tha -> T4 par fail
-    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "vllm==" + os.environ.get("NYAY_VLLM", "0.11.0")], check=True)
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "vllm==" + os.environ.get("NYAY_VLLM", "0.11.0"),
+                    "transformers==4.57.1"], check=True)   # Kaggle ka transformers 5 vLLM 0.11 se mel nahi khaata
     log("vllm install ho gaya")
     import torch  # noqa: E402
     from transformers import AutoTokenizer  # noqa: E402
