@@ -6,7 +6,7 @@
  "registration_number": "WPMS /1819/2026",
  "registration_date": "2026-06-11",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-16",
+ "next_hearing_date": null,
  "decision_date": null,
  "case_stage": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
  "status": "",
@@ -60,6 +60,20 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -260",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-30",
+   "purpose": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-16",
+   "purpose": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+   "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
