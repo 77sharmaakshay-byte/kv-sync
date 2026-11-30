@@ -6,9 +6,9 @@
  "registration_number": "WPSS /1414/2023",
  "registration_date": "2023-08-07",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-30",
+ "next_hearing_date": "2026-12-01",
  "decision_date": null,
- "case_stage": "PART HEARD MATTERS -132",
+ "case_stage": "ADMISSION MATTERS -35",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -74,6 +74,13 @@
    "hearing_date": "2025-06-16",
    "business_date": null,
    "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-01",
+   "business_date": "2026-10-30",
+   "purpose": "PART HEARD MATTERS -132",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -163,14 +170,14 @@
   },
   {
    "hearing_date": null,
-   "business_date": null,
+   "business_date": "2025-10-27",
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
-   "business_date": "2025-10-27",
+   "business_date": null,
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -526,6 +533,15 @@
    "order_type": "WPSS/1414/2023",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYwbfaKYZTTAiWCP%2Bd33UMHxf2AURGNFRrbwF8K7nwsRs&caseno=WPSS/1414/2023&cCode=1&cino=UKHC010126722023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-30",
+   "order_type": "WPSS/1414/2023",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYwbfaKYZTTAiWCP%2Bd33UMHyqhPVCZSppfwvmmfLYtaCH&caseno=WPSS/1414/2023&cCode=1&cino=UKHC010126722023&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

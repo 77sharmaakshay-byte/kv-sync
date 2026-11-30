@@ -6,9 +6,9 @@
  "registration_number": "WPSS /2030/2024",
  "registration_date": "2024-10-23",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-30",
+ "next_hearing_date": "2026-12-01",
  "decision_date": null,
- "case_stage": "PART HEARD MATTERS -132",
+ "case_stage": "ADMISSION MATTERS -35",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -55,6 +55,13 @@
    "hearing_date": "2024-10-24",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-01",
+   "business_date": "2026-10-30",
+   "purpose": "PART HEARD MATTERS -132",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },

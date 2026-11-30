@@ -6,7 +6,7 @@
  "registration_number": "AO /539/2015",
  "registration_date": "2015-10-26",
  "first_hearing_date": "2016-02-26",
- "next_hearing_date": "2026-10-30",
+ "next_hearing_date": "2026-12-01",
  "decision_date": null,
  "case_stage": "DIRECTIONS MATTERS -101",
  "status": "",
@@ -39,6 +39,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-01",
+   "business_date": "2026-10-30",
+   "purpose": "DIRECTIONS MATTERS -101",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-10-30",
    "business_date": "2026-09-25",
@@ -237,6 +244,15 @@
    "order_type": "AO/539/2015",
    "judge": "Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWRISHpZ2Y2jEm%2FkOBGKvYfHsgFpqvNegjHj%2BBDuyHDwh&caseno=AO/539/2015&cCode=1&cino=UKHC010015162015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-30",
+   "order_type": "AO/539/2015",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWRISHpZ2Y2jEm%2FkOBGKvYfE%2B8ArfVTqMZHPoygVarRSm&caseno=AO/539/2015&cCode=1&cino=UKHC010015162015&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

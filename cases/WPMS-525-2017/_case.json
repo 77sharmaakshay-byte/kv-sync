@@ -6,9 +6,9 @@
  "registration_number": "WPMS /525/2017",
  "registration_date": "2017-03-08",
  "first_hearing_date": "2018-05-04",
- "next_hearing_date": "2026-10-27",
+ "next_hearing_date": "2026-12-02",
  "decision_date": null,
- "case_stage": "ORDERS ON APPLICATIONS -22",
+ "case_stage": "FOR FINAL HEARING (AFTER FRESH) -45",
  "status": "",
  "coram": "Hon'ble Mr. Justice Ravindra Maithani",
  "bench_type": "Division Bench",
@@ -45,6 +45,13 @@
    "purpose": "ADMISSION MATTERS -35",
    "judge": "",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-02",
+   "business_date": "2026-10-27",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-10-14",
@@ -117,16 +124,16 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2024-10-17",
+   "hearing_date": null,
    "business_date": "2024-08-13",
-   "purpose": "Restored",
+   "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Vivek Bharti Sharma",
    "cause_list_type": ""
   },
   {
-   "hearing_date": null,
+   "hearing_date": "2024-10-17",
    "business_date": "2024-08-13",
-   "purpose": "Disposed",
+   "purpose": "Restored",
    "judge": "Hon'ble Mr. Justice Vivek Bharti Sharma",
    "cause_list_type": ""
   },
@@ -387,6 +394,15 @@
    "order_type": "WPMS/525/2017",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh5XusG%2FUgXBouOVhTjby4g%2BjsHD31BubH5w0mPyM7RhJ&caseno=WPMS/525/2017&cCode=1&cino=UKHC010001252017&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-27",
+   "order_type": "WPMS/525/2017",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh5XusG%2FUgXBouOVhTjby4g%2FaZ6Ywqp3gjEkmm2lrehF%2F&caseno=WPMS/525/2017&cCode=1&cino=UKHC010001252017&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

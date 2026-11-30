@@ -6,7 +6,7 @@
  "registration_number": "WPMS /2439/2026",
  "registration_date": "2026-08-07",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-26",
+ "next_hearing_date": "2026-12-01",
  "decision_date": null,
  "case_stage": "FRESH CASES AS DEFECTIVE -236",
  "status": "",
@@ -86,6 +86,13 @@
   {
    "hearing_date": "2026-08-10",
    "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-26",
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"

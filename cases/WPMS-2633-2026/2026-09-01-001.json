@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2633/2026:2026-09-01-001",
+ "title": "REENA versus SAJID",
+ "petitioner": "REENA",
+ "respondent": "SAJID",
+ "case_no": "WPMS/2633/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-09-01",
+ "cnr": "UKHC010153072026",
+ "doc_kind": "order",
+ "order_type": "WPMS/2633/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqx6LcWSlDUI5QQ2NrfCsKSAHh1qsMbqqGHyD5NywOqH&caseno=WPMS/2633/2026&cCode=1&cino=UKHC010153072026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3c090ea5a592db7800a5d3c4639f78f7e56be5c30c01cbfd2d7abcc8d4ca7576",
+ "fetched_at": "2026-11-30T14:22:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -6,7 +6,7 @@
  "registration_number": "WPSS /103/2024",
  "registration_date": "2024-01-12",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-13",
+ "next_hearing_date": "2026-12-01",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
@@ -124,6 +124,27 @@
  ],
  "history": [
   {
+   "hearing_date": "2026-12-01",
+   "business_date": "2026-11-21",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-21",
+   "business_date": "2026-10-28",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-10-28",
+   "business_date": "2026-10-13",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-10-13",
    "business_date": "2026-08-31",
    "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
@@ -151,6 +172,15 @@
    "order_type": "WPSS/103/2024",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcI1VeL6H2o%2BbT9WW1N1tfPjmbUrv68Lon2cMEClISrH3&caseno=WPSS/103/2024&cCode=1&cino=UKHC010008282024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-21",
+   "order_type": "WPSS/103/2024",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcI1VeL6H2o%2BbT9WW1N1tfPh6YMGxfkiR9xc2tzq8HCpJ&caseno=WPSS/103/2024&cCode=1&cino=UKHC010008282024&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -6,7 +6,7 @@
  "registration_number": "WPSS /2330/2026",
  "registration_date": "2026-09-02",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-03",
+ "next_hearing_date": "2026-12-01",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -35",
  "status": "",
@@ -51,6 +51,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-01",
+   "business_date": "2026-11-03",
+   "purpose": "ADMISSION MATTERS -35",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-11-03",
    "business_date": "2026-09-07",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -64,6 +71,15 @@
    "order_type": "WPSS/2330/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQo8tc10dMfvQLZvmO%2FRsEMLTqCwyo5o6H0VFuh6CFpYx&caseno=WPSS/2330/2026&cCode=1&cino=UKHC010156062026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-03",
+   "order_type": "WPSS/2330/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQo8tc10dMfvQLZvmO%2FRsEMLlsUKEr5F2MHKAxMaNb1XS&caseno=WPSS/2330/2026&cCode=1&cino=UKHC010156062026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

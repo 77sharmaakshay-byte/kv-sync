@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/300/2026:2026-04-28-004",
+ "title": "SALMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SALMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/300/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-04-28",
+ "cnr": "UKHC010029602026",
+ "doc_kind": "order",
+ "order_type": "BA1/300/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "BAIL MATTERS -98",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQkvsPo4mx42W9iKfT1KmJmQSnLop7yBWsJYQWX5HVJnT&caseno=BA1/300/2026&cCode=1&cino=UKHC010029602026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "61c79132e582041a665959064f333e8f26d6627bfae7e0da81d8fba37752fd30",
+ "fetched_at": "2026-11-30T13:56:42+00:00",
+ "fetched_by": "fetch_live.py"
+}
