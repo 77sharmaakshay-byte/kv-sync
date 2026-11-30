@@ -39,6 +39,7 @@ jobs:
       INPUT: krishivlaw/nyay-chhantai-input
       MODEL: krishivlaw/nyay-model
       KERNEL: krishivlaw/nyay-chhantai
+      GCP_SA: nyay-train@cs-project-bllkpmrc.iam.gserviceaccount.com
     steps:
       - name: Disk khaali karo (database ~9 GB)
         if: inputs.action == 'export'
