@@ -3,6 +3,8 @@
 #   export  -> database se faisle (scripts/export_chhantai.py) -> Kaggle dataset nyay-chhantai-input (ek baar)
 #   run     -> kernel nyay-chhantai: faisle [start, start+count) par model (kaggle/chhantai/chhantai.py)
 #   collect -> kernel ka nateeja data branch ke lists/chhantai/ mein (raftaar + database se mel: report-*.json)
+#   gcp / gcp-collect -> wahi kaam Google Cloud L4 par (Kaggle T4 par ~0.34 faisle/sec tha); ghante models/nyay/gcp_hours
+#                        mein jud kar 200 ki seema mein gine jaate hain. Training Google Cloud par chal rahi ho to mat chalao.
 # Pehle chhota test (count 500), phir bade hisse (ek Kaggle session ~11 ghante).
 name: Faislon ki chhantai
 
@@ -11,7 +13,7 @@ on:
     inputs:
       action:
         type: choice
-        options: [export, run, collect]
+        options: [export, run, collect, gcp, gcp-collect]
         default: run
       start:
         description: 'Kahan se (faisle ka kram)'
@@ -25,6 +27,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write
 
 jobs:
   chhantai:
@@ -77,6 +80,55 @@ jobs:
           [ -n "$g" ] && gunzip -c "$g" > krishivlaw.db.tmp && rm "$g" && mv krishivlaw.db.tmp krishivlaw.db
           [ -f krishivlaw.db ] || { d=$(ls -S *.db *.sqlite 2>/dev/null | head -1 || true); [ -n "$d" ] && mv "$d" krishivlaw.db; }
           test -f krishivlaw.db
+      - name: Google Cloud login
+        if: startsWith(inputs.action, 'gcp')
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: projects/422782385271/locations/global/workloadIdentityPools/github/providers/kv-sync
+          service_account: nyay-train@cs-project-bllkpmrc.iam.gserviceaccount.com
+      - name: Google Cloud
+        if: startsWith(inputs.action, 'gcp')
+        run: |
+          gcloud config set project cs-project-bllkpmrc -q
+          git config --global user.name "krishivlaw-bot"
+          git config --global user.email "krishivlaw-bot@users.noreply.github.com"
+          git fetch --depth 1 origin data:data && git worktree add databranch data
+          echo "N=$((9000 + ${{ inputs.start }} / 1000))" >> "$GITHUB_ENV"
+      - name: Google Cloud -> chhantai machine
+        if: inputs.action == 'gcp'
+        env:
+          START: ${{ inputs.start }}
+          COUNT: ${{ inputs.count }}
+          KHAALI: ${{ inputs.khaali }}
+        run: |
+          M=databranch/models/nyay; h=$(cat $M/gcp_hours 2>/dev/null || echo 0)
+          [ "$(cat $M/runner 2>/dev/null)" = gcp ] && [ -n "$(cat $M/pushed 2>/dev/null)" ] && [ "$(cat $M/pushed)" != "$(cat $M/done_round)" ] \
+            && { echo "::error::Training abhi Google Cloud par chal rahi hai (GPU quota 1) — baad mein"; exit 1; }
+          python3 -c "import sys;sys.exit(float(sys.argv[1]) + 12 > 200)" "$h" || { echo "::error::Google Cloud seema: $h + 12 > 200 ghante"; exit 1; }
+          mkdir -p kt
+          sed -e "s/__START__/$START/" -e "s/__COUNT__/$COUNT/" -e "s/__KHAALI__/$KHAALI/" kaggle/chhantai/chhantai.py > kt/chhantai.py
+          bash kaggle/train/gcp.sh start "$N" kt/chhantai.py "$INPUT" "$MODEL"
+          # seema ke liye pehle hi poore 12 ghante gino (machine --max-run-duration 12h); gcp-collect asli ghante se theek karta hai
+          python3 -c "import sys;print(round(float(sys.argv[1]) + 12, 2))" "$h" > $M/gcp_hours
+          cd databranch && git add models && git commit -qm "Chhantai Google Cloud par: $N (12 ghante gine)" && git push -q origin data
+          echo "Google Cloud chhantai $N: faisle $START + $COUNT (khaali=$KHAALI). Baad mein action=gcp-collect, start=$START." >> "$GITHUB_STEP_SUMMARY"
+      - name: Google Cloud -> nateeja
+        if: inputs.action == 'gcp-collect'
+        run: |
+          st=$(bash kaggle/train/gcp.sh status "$N" || true); echo "machine $N: $st" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$st" = running ] && { echo "Abhi chal rahi hai"; exit 0; }
+          mkdir -p out && bash kaggle/train/gcp.sh fetch "$N" out || true
+          ls -la out; grep -E "faisle|taiyaar|Error|error|memory|samay|start" out/vm.log 2>/dev/null | tail -40 || true
+          ls out/report-*.json >/dev/null 2>&1 || { echo "Nateeja nahi mila (upar log)"; bash kaggle/train/gcp.sh natoff; exit 1; }
+          cat out/report-*.json | tee -a "$GITHUB_STEP_SUMMARY"
+          real=$(bash kaggle/train/gcp.sh hours "$N")
+          M=databranch/models/nyay
+          python3 -c "import sys;print(round(float(sys.argv[1]) - 12 + float(sys.argv[2]), 2))" "$(cat $M/gcp_hours)" "$real" > $M/gcp_hours
+          mkdir -p databranch/lists/chhantai
+          for f in out/chhantai-*.jsonl; do gzip -9 -c "$f" > "databranch/lists/chhantai/$(basename "$f").gz"; done
+          cp out/report-*.json databranch/lists/chhantai/
+          cd databranch && git add lists/chhantai models && git commit -qm "Chhantai Google Cloud nateeja: $N ($real ghante)" && git push -q origin data
+          cd .. && bash kaggle/train/gcp.sh clean "$N" && bash kaggle/train/gcp.sh natoff
       - name: Export -> Kaggle dataset
         if: inputs.action == 'export'
         run: |

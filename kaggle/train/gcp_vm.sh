@@ -13,7 +13,8 @@ D="gs://$B/round-$R"
 bye() {   # nateeja / log bucket mein, phir machine delete
   echo "bye $1"
   gcloud storage cp /var/log/nyay.log "$D/vm.log"   # log hamesha (shuru mein hi atke to bhi)
-  for f in /kaggle/working/adapter /kaggle/working/eval.json /kaggle/working/nyay-train.log; do
+  for f in /kaggle/working/adapter /kaggle/working/eval.json /kaggle/working/nyay-train.log \
+           /kaggle/working/chhantai-*.jsonl /kaggle/working/report-*.json; do   # chhantai (kaggle/chhantai) ka nateeja bhi
     [ -e "$f" ] && gcloud storage cp -r "$f" "$D/"
   done
   echo "$1" | gcloud storage cp - "$D/rc"

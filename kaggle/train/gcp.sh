@@ -42,6 +42,10 @@ case "$cmd" in
   clean)
     gcloud storage rm -r "gs://$B/round-$1" >/dev/null 2>&1 || true ;;
   natoff)
+    # koi nyay machine (training ya chhantai) chal rahi ho to NAT mat hatao — uska internet kat jaata
+    if [ -n "$(gcloud compute instances list --filter='name~^nyay-train-' --format='value(name)' 2>/dev/null)" ]; then
+      echo "NAT nahi hataya: nyay machine chal rahi hai"; exit 0
+    fi
     { gcloud compute routers list --filter="name=nyay-nat-router" --format='value(name,region.basename())' \
       | while read -r n r; do [ -n "$r" ] && gcloud compute routers delete "$n" --region "$r" -q && echo "NAT hataya: $r"; done; } \
       || echo "NAT hatane mein dikkat (permission?)" >&2
