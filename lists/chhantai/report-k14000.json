@@ -1,0 +1,22 @@
+{
+ "start": 14000,
+ "khaali": true,
+ "count": 81823,
+ "seconds": 17729,
+ "gpus": 1,
+ "adapter_round": 46,
+ "mel": {
+  "shreni": [
+   0.554,
+   81153
+  ],
+  "nateeja": [
+   0.815,
+   79195
+  ],
+  "vishay": [
+   null,
+   0
+  ]
+ }
+}
