@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/951/2026:2026-11-17-002",
+ "title": "SATISH CHANDRA PANDEY versus STATE OF UTTARAKHAND",
+ "petitioner": "SATISH CHANDRA PANDEY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMB/951/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-11-17",
+ "cnr": "UKHC010202392026",
+ "doc_kind": "order",
+ "order_type": "WPMB/951/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "AFTER FRESH MATTERS -128",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmnirlS6kmzckCbR4f83yvhsloKklDQuawyBB7NaXyHg&caseno=WPMB/951/2026&cCode=1&cino=UKHC010202392026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "79f13702e37fca6f98ad8169bbe853c0556da7efa3161e3cc0de0416ed31e256",
+ "fetched_at": "2026-11-30T16:05:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

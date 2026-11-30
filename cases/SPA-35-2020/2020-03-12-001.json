@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/35/2020:2020-03-12-001",
+ "title": "STATE OF UTTARAKHAND versus MANGAL JYOTI SANSTHAN",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "MANGAL JYOTI SANSTHAN",
+ "case_no": "SPA/35/2020",
+ "case_type": "SPA",
+ "decision_date": "2020-03-12",
+ "cnr": "UKHC010007532020",
+ "doc_kind": "order",
+ "order_type": "SPA/35/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMzB5O2MArjK5Zn%2BR09mbPtVAKGu%2Bo%2B%2BENTNiV%2Fii0Wk&caseno=SPA/35/2020&cCode=1&cino=UKHC010007532020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c2acf084232e7f54284e73646eb8bb932ff60038691c7c9af6578bd84a4348fd",
+ "fetched_at": "2026-11-30T16:01:46+00:00",
+ "fetched_by": "fetch_live.py"
+}
