@@ -6,7 +6,7 @@
  "registration_number": "AO /499/2014",
  "registration_date": "2014-11-05",
  "first_hearing_date": "2015-03-12",
- "next_hearing_date": "2026-10-13",
+ "next_hearing_date": "2026-12-02",
  "decision_date": null,
  "case_stage": "DIRECTIONS MATTERS -101",
  "status": "",
@@ -47,6 +47,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-02",
+   "business_date": "2026-10-13",
+   "purpose": "DIRECTIONS MATTERS -101",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-10-13",
    "business_date": "2026-09-28",
@@ -213,6 +220,15 @@
    "order_type": "AO/499/2014",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobAZ0pLKUOUMkf3Z14vjgTGgNXID8gi8tpZzkPabMrIp6&caseno=AO/499/2014&cCode=1&cino=UKHC010027552014&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-13",
+   "order_type": "AO/499/2014",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobAZ0pLKUOUMkf3Z14vjgTGhBD%2F2E4j%2BPzLSn81qUXZhE&caseno=AO/499/2014&cCode=1&cino=UKHC010027552014&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/1341/2025:2025-08-13-001",
+ "title": "SUMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SUMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSS/1341/2025",
+ "case_type": "WPSS",
+ "decision_date": "2025-08-13",
+ "cnr": "UKHC010124142025",
+ "doc_kind": "order",
+ "order_type": "WPSS/1341/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -35",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxuFkYLgC8y3bpzrsmMa3mUue1En48cGsVKGpcENyAL9&caseno=WPSS/1341/2025&cCode=1&cino=UKHC010124142025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "767bc3b22197deea5807684b21c652d04093539b3530ca428e27b80a6bb0f3db",
+ "fetched_at": "2026-12-01T13:52:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

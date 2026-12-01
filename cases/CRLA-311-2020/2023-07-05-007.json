@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/311/2020:2023-07-05-007",
+ "title": "ANIL KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ANIL KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLA/311/2020",
+ "case_type": "CRLA",
+ "decision_date": "2023-07-05",
+ "cnr": "UKHC010083882020",
+ "doc_kind": "order",
+ "order_type": "CRLA/311/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKHNryZsQ2T7BeAXsfWWR2ZEzOMqOsGYmWj1rWXq8iuK&caseno=CRLA/311/2020&cCode=1&cino=UKHC010083882020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "74bd7bac6821dad4eea2203dd8d8152b002cef9f608c935e73395f796435a5fa",
+ "fetched_at": "2026-12-01T14:30:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

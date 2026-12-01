@@ -6,7 +6,7 @@
  "registration_number": "WPSS /3222/2018",
  "registration_date": "2018-09-13",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-16",
+ "next_hearing_date": "2026-12-02",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -35",
  "status": "",
@@ -51,6 +51,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-02",
+   "business_date": "2026-11-16",
+   "purpose": "ADMISSION MATTERS -35",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
    "hearing_date": "2026-11-05",
    "business_date": "2026-10-16",
    "purpose": "ADMISSION MATTERS -35",
@@ -66,14 +73,14 @@
   },
   {
    "hearing_date": "2026-09-16",
-   "business_date": "2026-08-24",
+   "business_date": null,
    "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-09-16",
-   "business_date": null,
+   "business_date": "2026-08-24",
    "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"

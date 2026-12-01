@@ -6,7 +6,7 @@
  "registration_number": "WPMS /1168/2018",
  "registration_date": "2018-04-24",
  "first_hearing_date": "2018-05-31",
- "next_hearing_date": "2026-10-26",
+ "next_hearing_date": "2026-12-02",
  "decision_date": null,
  "case_stage": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
  "status": "",
@@ -47,6 +47,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-26",
+   "purpose": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": null,
    "business_date": "2026-09-16",

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPLA/136/2026:2026-07-06-001",
+ "title": "BABITA versus STATE OF UTTARAKHAND",
+ "petitioner": "BABITA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPLA/136/2026",
+ "case_type": "SPLA",
+ "decision_date": "2026-07-06",
+ "cnr": "UKHC010110242026",
+ "doc_kind": "order",
+ "order_type": "SPLA/136/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhKKtNwuScgEdLsQS22o2qQXWY5V7FjGwjCC0nqO3oi4&caseno=SPLA/136/2026&cCode=1&cino=UKHC010110242026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8306664d6b5ba475a825c1a1388b6c8b65c45accff866763fbbd8ec810ee7a99",
+ "fetched_at": "2026-12-01T14:30:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

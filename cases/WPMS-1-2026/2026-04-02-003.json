@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1/2026:2026-04-02-003",
+ "title": "CHANDRA SHEKHAR versus UNION OF INDIA",
+ "petitioner": "CHANDRA SHEKHAR",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPMS/1/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-04-02",
+ "cnr": "UKHC010000012026",
+ "doc_kind": "order",
+ "order_type": "WPMS/1/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmqXcYVBpOPm8n9UaE9SIsITw%2BBR7p%2FyxzKam0nB5CRy&caseno=WPMS/1/2026&cCode=1&cino=UKHC010000012026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ee57521fbb22731e995eab8c3d01f8dd1663610e8eef63bda5ea72d3175cbe1e",
+ "fetched_at": "2026-12-01T14:03:57+00:00",
+ "fetched_by": "fetch_live.py"
+}
