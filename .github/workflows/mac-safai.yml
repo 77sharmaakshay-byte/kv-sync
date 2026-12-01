@@ -48,7 +48,7 @@ jobs:
       - name: Drive dekho (sirf padhta hai)
         if: inputs.action == 'drive-dekho'
         run: |
-          cd "$HOME"; echo "== disk"; df -h "$HOME" | tail -1
+          set +e; cd "$HOME"; echo "== disk"; df -h "$HOME" | tail -1
           M="$HOME/Documents/Mere Apps aur Systems"
           echo "== $M"; ls -la "$M" 2>&1
           for e in "$M"/*; do
