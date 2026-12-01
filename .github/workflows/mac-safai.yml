@@ -1,0 +1,62 @@
+# Mac ki safai: pehle 'dekho' (sirf padhta hai — krishiv / kv-sync / database wale folder, size, andar kya hai),
+# phir 'hatao' (sirf woh raaste jo aap 'raaste' mein do; $HOME ke andar, naam mein krishiv / kv-sync / nyay-search,
+# aur GitHub runner ka apna folder kabhi nahi). Database ki asli copy Kaggle (krishivlaw/sc-data-set) par hai.
+name: Mac safai
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        type: choice
+        options: [dekho, hatao]
+        default: dekho
+      raaste:
+        description: "hatao ke liye: \$HOME ke andar ke raaste, space se alag (jaise krishiv Downloads/krishivlaw)"
+        default: ''
+
+permissions:
+  contents: read
+
+jobs:
+  safai:
+    runs-on: [self-hosted, macOS]
+    timeout-minutes: 30
+    steps:
+      - name: Dekho
+        if: inputs.action == 'dekho'
+        run: |
+          cd "$HOME"
+          echo "== disk"; df -h "$HOME" | tail -1
+          echo "== runner ka folder (isko kabhi nahi hatana): ${RUNNER_WORKSPACE:-?}"
+          echo "== krishiv / kv-sync / nyay-search wale folder (HOME se 3 star tak)"
+          find "$HOME" -maxdepth 3 \( -iname '*krishiv*' -o -iname 'kv-sync' -o -iname 'nyay-search' \) \
+               -not -path '*/Library/*' -not -path '*/.Trash/*' 2>/dev/null | while read -r p; do
+            s=$(du -sh "$p" 2>/dev/null | cut -f1)
+            g=""; [ -d "$p/.git" ] && g="git: $(git -C "$p" remote get-url origin 2>/dev/null) · aakhri commit $(git -C "$p" log -1 --format=%cs 2>/dev/null) · badle hue: $(git -C "$p" status --porcelain 2>/dev/null | wc -l | tr -d ' ')"
+            echo "$s	${p#$HOME/}	$g"
+          done
+          echo "== har folder ke andar sabse bade 12"
+          find "$HOME" -maxdepth 3 \( -iname '*krishiv*' -o -iname 'kv-sync' -o -iname 'nyay-search' \) -type d \
+               -not -path '*/Library/*' -not -path '*/.Trash/*' 2>/dev/null | while read -r p; do
+            echo "-- ${p#$HOME/}"; du -sh "$p"/* "$p"/.[!.]* 2>/dev/null | sort -rh | head -12
+          done
+          echo "== 500 MB se bade database / gz (HOME se 5 star tak)"
+          find "$HOME" -maxdepth 5 \( -name '*.db' -o -name '*.db.gz' -o -name '*.sqlite' \) -size +500M \
+               -not -path '*/Library/*' 2>/dev/null | while read -r f; do echo "$(du -sh "$f" | cut -f1)	${f#$HOME/}"; done
+          echo "== chal rahe process (search server / scraper)"; pgrep -fl "app.py|fetch_live|maango" || echo "koi nahi"
+          echo "== Trash"; du -sh "$HOME/.Trash" 2>/dev/null || true
+      - name: Hatao
+        if: inputs.action == 'hatao'
+        env:
+          RAASTE: ${{ inputs.raaste }}
+        run: |
+          cd "$HOME"; echo "pehle: $(df -h "$HOME" | tail -1)"
+          for r in $RAASTE; do
+            p="$HOME/${r#/}"; p=$(cd "$(dirname "$p")" 2>/dev/null && echo "$(pwd -P)/$(basename "$p")")
+            case "$p" in "$HOME"/*) ;; *) echo "chhoda (HOME ke bahar): $r"; continue ;; esac
+            echo "$(basename "$p")" | grep -qiE 'krishiv|kv-sync|nyay-search' || { echo "chhoda (naam match nahi): $r"; continue; }
+            case "${RUNNER_WORKSPACE:-/nahi}" in "$p"|"$p"/*) echo "chhoda (GitHub runner ka folder): $r"; continue ;; esac
+            [ -e "$p" ] || { echo "mila nahi: $r"; continue; }
+            echo "hata raha: ${p#$HOME/} ($(du -sh "$p" | cut -f1))"; rm -rf "$p"
+          done
+          echo "baad mein: $(df -h "$HOME" | tail -1)"
