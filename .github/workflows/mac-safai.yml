@@ -11,7 +11,7 @@ on:
         options: [dekho, hatao]
         default: dekho
       raaste:
-        description: "hatao ke liye: \$HOME ke andar ke raaste, space se alag (jaise krishiv Downloads/krishivlaw)"
+        description: 'hatao ke liye: HOME ke andar ke raaste, space se alag (jaise krishiv Downloads/krishivlaw)'
         default: ''
 
 permissions:
