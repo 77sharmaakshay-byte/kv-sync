@@ -54,7 +54,12 @@ jobs:
           for r in $RAASTE; do
             p="$HOME/${r#/}"; p=$(cd "$(dirname "$p")" 2>/dev/null && echo "$(pwd -P)/$(basename "$p")")
             case "$p" in "$HOME"/*) ;; *) echo "chhoda (HOME ke bahar): $r"; continue ;; esac
-            echo "$(basename "$p")" | grep -qiE 'krishiv|kv-sync|nyay-search' || { echo "chhoda (naam match nahi): $r"; continue; }
+            rel="${p#$HOME/}"
+            echo "$rel" | grep -qiE 'krishiv|kv-sync|nyay-search' || { echo "chhoda (naam match nahi): $r"; continue; }
+            # chalu cheezein kabhi nahi: search server, scraper ka code / data, live orders, doosre project
+            echo "$rel" | grep -qiE 'kundli|sanatana|tattva|/live(/|$)' && { echo "chhoda (suraksha): $r"; continue; }
+            case "$rel" in nyay-search|nyay-search/krishivlaw.db|krishivlaw|krishivlaw-data|Documents/krishivlaw|Documents/krishivlaw-data|Documents/nyay-search)
+              echo "chhoda (chalu kaam ka folder): $r"; continue ;; esac
             case "${RUNNER_WORKSPACE:-/nahi}" in "$p"|"$p"/*) echo "chhoda (GitHub runner ka folder): $r"; continue ;; esac
             [ -e "$p" ] || { echo "mila nahi: $r"; continue; }
             echo "hata raha: ${p#$HOME/} ($(du -sh "$p" | cut -f1))"; rm -rf "$p"
