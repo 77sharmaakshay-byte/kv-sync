@@ -8,7 +8,7 @@ on:
     inputs:
       action:
         type: choice
-        options: [dekho, hatao, drive-dekho]
+        options: [dekho, hatao, drive-dekho, drive-bhejo]
         default: dekho
       raaste:
         description: 'hatao ke liye: HOME ke andar ke raaste, space se alag (jaise krishiv Downloads/krishivlaw)'
@@ -20,7 +20,7 @@ permissions:
 jobs:
   safai:
     runs-on: [self-hosted, macOS]
-    timeout-minutes: 30
+    timeout-minutes: 300
     steps:
       - name: Dekho
         if: inputs.action == 'dekho'
@@ -60,6 +60,38 @@ jobs:
           for g in "$HOME"/Library/CloudStorage/GoogleDrive-*/"My Drive"; do [ -d "$g" ] && { echo "My Drive: $g"; ls "$g" | head -20; }; done
           ls -d "/Applications/Google Drive.app" 2>&1
           echo "== chal rahe process"; pgrep -fl "app.py|fetch_live|cloudflared|Google Drive" || true
+      - name: Drive par bhejo (Mere Apps aur Systems -> My Drive, phir Mac se hatao)
+        if: inputs.action == 'drive-bhejo'
+        run: |
+          set +e; cd "$HOME"; echo "pehle: $(df -h "$HOME" | tail -1)"
+          M="$HOME/Documents/Mere Apps aur Systems"
+          G=$(ls -d "$HOME"/Library/CloudStorage/GoogleDrive-*/"My Drive" 2>/dev/null | head -1)
+          [ -d "$G" ] || { echo "::error::Google Drive (My Drive) nahi mila"; exit 1; }
+          DEST="$G/Mere Apps aur Systems"; mkdir -p "$DEST"
+          # chalu server / tunnel / scraper band (inke folder bhi ja rahe hain)
+          pkill -f "nyay-search" ; pkill -f "cloudflared tunnel" ; pkill -f "fetch_live.py" ; pkill -f "python app.py"; sleep 3
+          # dobara banne layak cheezein Drive par nahi jaatin (bas Mac se hatti hain); GitHub token bhi nahi
+          EX="--exclude=node_modules --exclude=.venv* --exclude=__pycache__ --exclude=.next --exclude=.cache --exclude=gh_token"
+          for e in "$M"/*; do
+            n=$(basename "$e"); [ -L "$e" ] || continue
+            t=$(cd "$e" 2>/dev/null && pwd -P) || { echo "chhoda (raasta nahi khula): $n"; continue; }
+            case "$t" in "$HOME"/*) ;; *) echo "chhoda (HOME ke bahar): $n"; continue ;; esac
+            case "$t" in "$HOME"/actions-runner*|"$HOME"/Library*|"$HOME"|"$HOME"/Documents) echo "chhoda (suraksha): $n -> $t"; continue ;; esac
+            echo "== $n ($(du -sh "$t" | cut -f1)) -> Drive"
+            mkdir -p "$DEST/$n"
+            rsync -a --remove-source-files $EX "$t/" "$DEST/$n/"; rc=$?
+            left=$(find "$t" -type f -not -path '*/node_modules/*' -not -path '*/.venv*' -not -path '*/__pycache__/*' \
+                   -not -path '*/.next/*' -not -path '*/.cache/*' -not -name gh_token 2>/dev/null | wc -l | tr -d ' ')
+            if [ "$rc" = 0 ] && [ "$left" = 0 ]; then
+              rm -rf "$t" && rm -f "$e" && echo "   ho gaya: Drive par, Mac se hataya"
+            else
+              echo "   ADHOORA (rsync $rc, Mac par bachi files $left) — Mac wala folder rakha"
+            fi
+          done
+          [ -f "$M/00-KAHAN-KYA-HAI.md" ] && mv "$M/00-KAHAN-KYA-HAI.md" "$DEST/"
+          rmdir "$M" 2>/dev/null && echo "Mere Apps aur Systems (Mac) khaali, hataya"
+          echo "Drive mein: $(ls "$DEST" | wc -l | tr -d ' ') folder"; ls "$DEST"
+          echo "baad mein: $(df -h "$HOME" | tail -1)"
       - name: Hatao
         if: inputs.action == 'hatao'
         env:
