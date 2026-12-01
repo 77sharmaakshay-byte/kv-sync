@@ -62,6 +62,8 @@ jobs:
           echo "== chal rahe process"; pgrep -fl "app.py|fetch_live|cloudflared|Google Drive" || true
       - name: Drive par bhejo (Mere Apps aur Systems -> My Drive, phir Mac se hatao)
         if: inputs.action == 'drive-bhejo'
+        env:
+          RAASTE: ${{ inputs.raaste }}   # yahan likha naam (jaise Katha Sagar) is baar nahi jaata
         run: |
           set +e; cd "$HOME"; echo "pehle: $(df -h "$HOME" | tail -1)"
           M="$HOME/Documents/Mere Apps aur Systems"
@@ -77,6 +79,7 @@ jobs:
             t=$(cd "$e" 2>/dev/null && pwd -P) || { echo "chhoda (raasta nahi khula): $n"; continue; }
             case "$t" in "$HOME"/*) ;; *) echo "chhoda (HOME ke bahar): $n"; continue ;; esac
             case "$t" in "$HOME"/actions-runner*|"$HOME"/Library*|"$HOME"|"$HOME"/Documents) echo "chhoda (suraksha): $n -> $t"; continue ;; esac
+            [ -n "$RAASTE" ] && echo "$t" | grep -qiF "$RAASTE" && { echo "chhoda (aapne kaha / chalu kaam): $n"; continue; }
             need=$(du -sk "$t" | cut -f1); free=$(df -k "$HOME" | tail -1 | awk '{print $4}')
             # Drive upload hone tak copy Mac par hi rehti hai: project jitni jagah + 8 GB khaali ho tabhi (warna disk bhar jaati, 1 Dec)
             if [ "$free" -lt $((need + 8*1024*1024)) ]; then
