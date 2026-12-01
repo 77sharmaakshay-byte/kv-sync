@@ -8,7 +8,7 @@ on:
     inputs:
       action:
         type: choice
-        options: [dekho, hatao]
+        options: [dekho, hatao, drive-dekho]
         default: dekho
       raaste:
         description: 'hatao ke liye: HOME ke andar ke raaste, space se alag (jaise krishiv Downloads/krishivlaw)'
@@ -45,6 +45,21 @@ jobs:
                -not -path '*/Library/*' 2>/dev/null | while read -r f; do echo "$(du -sh "$f" | cut -f1)	${f#$HOME/}"; done
           echo "== chal rahe process (search server / scraper)"; pgrep -fl "app.py|fetch_live|maango" || echo "koi nahi"
           echo "== Trash"; du -sh "$HOME/.Trash" 2>/dev/null || true
+      - name: Drive dekho (sirf padhta hai)
+        if: inputs.action == 'drive-dekho'
+        run: |
+          cd "$HOME"; echo "== disk"; df -h "$HOME" | tail -1
+          M="$HOME/Documents/Mere Apps aur Systems"
+          echo "== $M"; ls -la "$M" 2>&1
+          for e in "$M"/*; do
+            [ -e "$e" ] || continue
+            t=$(cd "$e" 2>/dev/null && pwd -P); echo "-- $(basename "$e") -> ${t:-?} ($(du -sh "${t:-$e}" 2>/dev/null | cut -f1))"
+            [ -d "${t:-$e}/.git" ] && echo "   git: $(git -C "$t" remote get-url origin 2>/dev/null) · GitHub par na gaye badlav: $(git -C "$t" status --porcelain 2>/dev/null | wc -l | tr -d ' ') · na bheje commit: $(git -C "$t" log --oneline @{u}.. 2>/dev/null | wc -l | tr -d ' ')"
+          done
+          echo "== Google Drive app"; ls -d "$HOME"/Library/CloudStorage/GoogleDrive-* 2>&1; ls "$HOME"/Library/CloudStorage/ 2>&1
+          for g in "$HOME"/Library/CloudStorage/GoogleDrive-*/"My Drive"; do [ -d "$g" ] && { echo "My Drive: $g"; ls "$g" | head -20; }; done
+          ls -d "/Applications/Google Drive.app" 2>&1
+          echo "== chal rahe process"; pgrep -fl "app.py|fetch_live|cloudflared|Google Drive" || true
       - name: Hatao
         if: inputs.action == 'hatao'
         env:
