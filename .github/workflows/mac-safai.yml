@@ -77,6 +77,11 @@ jobs:
             t=$(cd "$e" 2>/dev/null && pwd -P) || { echo "chhoda (raasta nahi khula): $n"; continue; }
             case "$t" in "$HOME"/*) ;; *) echo "chhoda (HOME ke bahar): $n"; continue ;; esac
             case "$t" in "$HOME"/actions-runner*|"$HOME"/Library*|"$HOME"|"$HOME"/Documents) echo "chhoda (suraksha): $n -> $t"; continue ;; esac
+            need=$(du -sk "$t" | cut -f1); free=$(df -k "$HOME" | tail -1 | awk '{print $4}')
+            # Drive upload hone tak copy Mac par hi rehti hai: project jitni jagah + 8 GB khaali ho tabhi (warna disk bhar jaati, 1 Dec)
+            if [ "$free" -lt $((need + 8*1024*1024)) ]; then
+              echo "== $n ($((need/1024/1024)) GB): ABHI NAHI — Mac par sirf $((free/1024/1024)) GB khaali; Drive upload ke baad dobara chalao"; continue
+            fi
             echo "== $n ($(du -sh "$t" | cut -f1)) -> Drive"
             mkdir -p "$DEST/$n"
             rsync -a --remove-source-files $EX "$t/" "$DEST/$n/"; rc=$?
