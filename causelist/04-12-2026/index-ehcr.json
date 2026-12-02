@@ -1,0 +1,37 @@
+{
+ "date": "04-12-2026",
+ "fetched": "02-12-2026",
+ "source": "ehcr",
+ "uploads": [
+  "DAILY CAUSE LIST (ADVANCE)|02.12.2026 06:45 PM"
+ ],
+ "benches": [
+  {
+   "kind": "Daily",
+   "bench": "Court 02",
+   "type": "DAILY CAUSE LIST (ADVANCE)",
+   "file": "ehcr-20261204_990_0-01-court-02.pdf",
+   "source_pdf": "20261204_990_0.pdf",
+   "uploaded": "02.12.2026 06:45 PM",
+   "chars": 5515
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 03",
+   "type": "DAILY CAUSE LIST (ADVANCE)",
+   "file": "ehcr-20261204_990_0-02-court-03.pdf",
+   "source_pdf": "20261204_990_0.pdf",
+   "uploaded": "02.12.2026 06:45 PM",
+   "chars": 16369
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 02",
+   "type": "DAILY CAUSE LIST (ADVANCE)",
+   "file": "ehcr-20261204_990_0-03-court-02.pdf",
+   "source_pdf": "20261204_990_0.pdf",
+   "uploaded": "02.12.2026 06:45 PM",
+   "chars": 8076
+  }
+ ]
+}
