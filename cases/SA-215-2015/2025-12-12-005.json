@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/215/2015:2025-12-12-005",
+ "title": "MADAN SINGH versus KUNDAN LAL",
+ "petitioner": "MADAN SINGH",
+ "respondent": "KUNDAN LAL",
+ "case_no": "SA/215/2015",
+ "case_type": "SA",
+ "decision_date": "2025-12-12",
+ "cnr": "UKHC010017592015",
+ "doc_kind": "order",
+ "order_type": "SA/215/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWV2FGZKf5ky37WG6ynCGnCa0yO0jltcX2yIqyzFpYOkI&caseno=SA/215/2015&cCode=1&cino=UKHC010017592015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "275803cc84e8e2474bb6f7ccd6c5843b57384380fe44298c5826c75a15126af1",
+ "fetched_at": "2026-12-02T14:24:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

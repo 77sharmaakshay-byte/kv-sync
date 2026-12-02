@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:FA/18/2018:2025-12-08-019",
+ "title": "Smt. Sunita Chettri versus Sh. Bijoy Chettri",
+ "petitioner": "Smt. Sunita Chettri",
+ "respondent": "Sh. Bijoy Chettri",
+ "case_no": "FA/18/2018",
+ "case_type": "FA",
+ "decision_date": "2025-12-08",
+ "cnr": "UKHC010076592018",
+ "doc_kind": "order",
+ "order_type": "FA/18/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "ORDER MATTERS -17",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL5eiqPQSPxQwNcfVb422g9QIiCg7cRQoLwgoXsklnIbf&caseno=FA/18/2018&cCode=1&cino=UKHC010076592018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9321851c0770727ce32b5f8cee47bace4a1bddd12bcce1538989cb6f52128ef7",
+ "fetched_at": "2026-12-02T14:37:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

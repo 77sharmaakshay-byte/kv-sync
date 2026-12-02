@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/215/2015:2020-03-11-002",
+ "title": "MADAN SINGH versus KUNDAN LAL",
+ "petitioner": "MADAN SINGH",
+ "respondent": "KUNDAN LAL",
+ "case_no": "SA/215/2015",
+ "case_type": "SA",
+ "decision_date": "2020-03-11",
+ "cnr": "UKHC010017592015",
+ "doc_kind": "order",
+ "order_type": "SA/215/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWV2FGZKf5ky37WG6ynCGnCZN%2BEuzzIIqPJHodK%2B3kvLy&caseno=SA/215/2015&cCode=1&cino=UKHC010017592015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "150b771573dc43cd6d9f126e8c7dca980e50b61676ad73edc6e5245d8f7aebe1",
+ "fetched_at": "2026-12-02T14:24:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

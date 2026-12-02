@@ -6,7 +6,7 @@
  "registration_number": "SPA /254/2026",
  "registration_date": "2026-06-06",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-02",
+ "next_hearing_date": "2026-12-03",
  "decision_date": null,
  "case_stage": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
  "status": "",
@@ -52,6 +52,13 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-02",
+   "purpose": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+   "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {

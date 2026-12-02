@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:FA/18/2018:2018-06-27-001",
+ "title": "Smt. Sunita Chettri versus Sh. Bijoy Chettri",
+ "petitioner": "Smt. Sunita Chettri",
+ "respondent": "Sh. Bijoy Chettri",
+ "case_no": "FA/18/2018",
+ "case_type": "FA",
+ "decision_date": "2018-06-27",
+ "cnr": "UKHC010076592018",
+ "doc_kind": "order",
+ "order_type": "FA/18/2018",
+ "judges": [
+  "Hon'ble Mr. Justice V. K. Bist,Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "ORDER MATTERS -17",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL5eiqPQSPxQwNcfVb422g9TB7g39qIK%2FJ1hk0Wd7ZzcF&caseno=FA/18/2018&cCode=1&cino=UKHC010076592018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4bd2fbb495718ed25fb86aac93256b7f8533bb71faae13e56f88311ad75325b0",
+ "fetched_at": "2026-12-02T14:36:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

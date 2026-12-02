@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:FA/18/2018:2024-05-01-013",
+ "title": "Smt. Sunita Chettri versus Sh. Bijoy Chettri",
+ "petitioner": "Smt. Sunita Chettri",
+ "respondent": "Sh. Bijoy Chettri",
+ "case_no": "FA/18/2018",
+ "case_type": "FA",
+ "decision_date": "2024-05-01",
+ "cnr": "UKHC010076592018",
+ "doc_kind": "order",
+ "order_type": "FA/18/2018",
+ "judges": [
+  "Hon'ble Ms. Justice Ritu Bahri,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "ORDER MATTERS -17",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL5eiqPQSPxQwNcfVb422g9TaHfk4ux8qLe%2BTzHqifxlG&caseno=FA/18/2018&cCode=1&cino=UKHC010076592018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "eafd1e2b06d855db448b053633d42fa88bb90f767f2a98c482fd54b18bdcf3d0",
+ "fetched_at": "2026-12-02T14:37:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

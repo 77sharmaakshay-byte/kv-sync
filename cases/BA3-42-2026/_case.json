@@ -6,7 +6,7 @@
  "registration_number": "BA3 /42/2026",
  "registration_date": "2026-09-10",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-26",
+ "next_hearing_date": "2026-12-03",
  "decision_date": null,
  "case_stage": "BAIL MATTERS -98",
  "status": "",
@@ -25,7 +25,7 @@
  "respondents": [
   {
    "name": "STATE OF UTTARAKHAND",
-   "advocate": "G.A."
+   "advocate": "G.A.,"
   }
  ],
  "acts": [
@@ -39,6 +39,34 @@
    "hearing_date": "2026-09-15",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-03",
+   "business_date": "2026-11-27",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-27",
+   "business_date": "2026-11-21",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-21",
+   "business_date": "2026-11-18",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-18",
+   "business_date": "2026-10-26",
+   "purpose": "BAIL MATTERS -98",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -79,6 +107,15 @@
    "order_type": "BA3/42/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoFstXuOCtGsF2AEgCv59G5Osms%2BQeSiIV189yEqLkGC&caseno=BA3/42/2026&cCode=1&cino=UKHC010161122026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-26",
+   "order_type": "BA3/42/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoFstXuOCtGsF2AEgCv59G6bXwrha2Q75tUyDEqd1DkO&caseno=BA3/42/2026&cCode=1&cino=UKHC010161122026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

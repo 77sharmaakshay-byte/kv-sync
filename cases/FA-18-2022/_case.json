@@ -6,11 +6,11 @@
  "registration_number": "FA /18/2022",
  "registration_date": "2022-01-07",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-03",
+ "next_hearing_date": "2026-12-03",
  "decision_date": null,
- "case_stage": "Order on Applications (Time Barred Cases) -250",
+ "case_stage": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
  "status": "",
- "coram": "Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Registrar (Judicial)",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -101,6 +101,13 @@
    "purpose": "Time Barred (Fresh Cases) -247",
    "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
    "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-03",
+   "purpose": "Order on Applications (Time Barred Cases) -250",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
@@ -411,6 +418,15 @@
    "order_type": "FA/18/2022",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0z%2BDi8XEBkdK3aef%2Bpvwh6wI9nfdLjwhyC9SyPaz0fxP&caseno=FA/18/2022&cCode=1&cino=UKHC010003332022&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-03",
+   "order_type": "FA/18/2022",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0z%2BDi8XEBkdK3aef%2Bpvwh6yNiW0GkDmD7Gb3GGKYmJ%2FJ&caseno=FA/18/2022&cCode=1&cino=UKHC010003332022&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -6,7 +6,7 @@
  "registration_number": "BA3 /16/2026",
  "registration_date": "2026-04-07",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-06",
+ "next_hearing_date": "2026-12-03",
  "decision_date": null,
  "case_stage": "BAIL MATTERS -98",
  "status": "",
@@ -40,6 +40,13 @@
  ],
  "history": [
   {
+   "hearing_date": "2026-07-30",
+   "business_date": null,
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
    "hearing_date": "2026-04-09",
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
@@ -47,10 +54,24 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-07-30",
-   "business_date": null,
-   "purpose": "ORDER MATTERS -17",
-   "judge": "",
+   "hearing_date": "2026-12-03",
+   "business_date": "2026-11-25",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-25",
+   "business_date": "2026-11-18",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-18",
+   "business_date": "2026-11-06",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -96,16 +117,16 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": null,
+   "hearing_date": "2026-07-30",
    "business_date": "2026-07-23",
-   "purpose": "Disposed",
+   "purpose": "Restored",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2026-07-30",
+   "hearing_date": null,
    "business_date": "2026-07-23",
-   "purpose": "Restored",
+   "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": ""
   },
@@ -261,6 +282,33 @@
    "order_type": "BA3/16/2026",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpHigbdiFGc6HEkzLN8nkkfEmhd%2BeJeiNdWV%2BXGgN3In&caseno=BA3/16/2026&cCode=1&cino=UKHC010055192026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-06",
+   "order_type": "BA3/16/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpHigbdiFGc6HEkzLN8nkkcH0l2%2BKWXC6fNpueFHUYOB&caseno=BA3/16/2026&cCode=1&cino=UKHC010055192026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-18",
+   "order_type": "BA3/16/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpHigbdiFGc6HEkzLN8nkkco%2FLZoaPthZ71rcL07y3OZ&caseno=BA3/16/2026&cCode=1&cino=UKHC010055192026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-25",
+   "order_type": "BA3/16/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpHigbdiFGc6HEkzLN8nkkfgJYLyKWExAV4igFY%2Bx%2FQO&caseno=BA3/16/2026&cCode=1&cino=UKHC010055192026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

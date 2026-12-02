@@ -6,7 +6,7 @@
  "registration_number": "BA1 /1225/2026",
  "registration_date": "2026-07-13",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-31",
+ "next_hearing_date": "2026-12-03",
  "decision_date": null,
  "case_stage": "BAIL MATTERS -98",
  "status": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "SHANU",
-   "advocate": "MOHD SAFDAR,GAURAV SINGH,GAURAV SINGH, ,GAURAV SINGH"
+   "advocate": "MOHD SAFDAR,RAJAT MITTAL,RAJAT MITTAL, ,RAJAT MITTAL"
   }
  ],
  "respondents": [
@@ -40,6 +40,20 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-03",
+   "business_date": "2026-11-04",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-05",
+   "business_date": "2026-10-31",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -112,6 +126,15 @@
    "order_type": "BA1/1225/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnKGqts29UD7HHuGP0FQx53HbREFMa80rsmztW%2Bx5nrU&caseno=BA1/1225/2026&cCode=1&cino=UKHC010121942026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-04",
+   "order_type": "BA1/1225/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnKGqts29UD7HHuGP0FQx513gcc0dUjr7B%2BYWFomrgUj&caseno=BA1/1225/2026&cCode=1&cino=UKHC010121942026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

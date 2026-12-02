@@ -6,9 +6,9 @@
  "registration_number": "WPSS /500/2026",
  "registration_date": "2026-02-18",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-03",
+ "next_hearing_date": "2026-12-03",
  "decision_date": null,
- "case_stage": "ADMISSION MATTERS -35",
+ "case_stage": "AFTER FRESH MATTERS -128",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -43,6 +43,20 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-03",
+   "business_date": "2026-11-18",
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-18",
+   "business_date": "2026-11-03",
+   "purpose": "ADMISSION MATTERS -35",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-11-03",
    "business_date": "2026-08-31",
@@ -121,6 +135,15 @@
    "order_type": "WPSS/500/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgmXLkoV52sCfZsRFV6TWoj8f6AhaO9Z8Sw8JZ4Vv180&caseno=WPSS/500/2026&cCode=1&cino=UKHC010024742026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-18",
+   "order_type": "WPSS/500/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgmXLkoV52sCfZsRFV6TWog%2FnOArKxf25UEndzST4%2FSa&caseno=WPSS/500/2026&cCode=1&cino=UKHC010024742026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
