@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/107/2021:2022-04-20-005",
+ "title": "RAKESH TOMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "RAKESH TOMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/107/2021",
+ "case_type": "WPPIL",
+ "decision_date": "2022-04-20",
+ "cnr": "UKHC010079132021",
+ "doc_kind": "order",
+ "order_type": "WPPIL/107/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkCCha8IiS69D7iHlXb4fdUoGuPvG2Wv7PNfrLe0%2Bzpeu&caseno=WPPIL/107/2021&cCode=1&cino=UKHC010079132021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "46b70ce31670dd5ace6274f0819d48584a4df31a525337cf22d6f202aa1db348",
+ "fetched_at": "2026-12-02T14:53:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

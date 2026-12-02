@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/410/2025:2025-12-17-001",
+ "title": "GANGA SINGH LWANL versus DARIYAB SINGH NEGI",
+ "petitioner": "GANGA SINGH LWANL",
+ "respondent": "DARIYAB SINGH NEGI",
+ "case_no": "SPA/410/2025",
+ "case_type": "SPA",
+ "decision_date": "2025-12-17",
+ "cnr": "UKHC010198482025",
+ "doc_kind": "order",
+ "order_type": "SPA/410/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmx%2F5D2MCi1EHqR830ofoXuvmq71BZgNUCM9uEdVg8MJA&caseno=SPA/410/2025&cCode=1&cino=UKHC010198482025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1b8a0e4c3a00bf35dfa3c3870e2d5a3a67291eed17dbd8d134a8224d669be8c7",
+ "fetched_at": "2026-12-02T15:05:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -6,7 +6,7 @@
  "registration_number": "WPSB /527/2023",
  "registration_date": "2023-11-30",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-30",
+ "next_hearing_date": "2026-12-04",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -80,6 +80,13 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-04",
+   "business_date": "2026-10-30",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -290,6 +297,15 @@
    "order_type": "WPSB/527/2023",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY2JntChMcjHfx6R1ypY0NfiJneXOs%2BZ80WcP3rkHzNLO&caseno=WPSB/527/2023&cCode=1&cino=UKHC010191122023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-30",
+   "order_type": "WPSB/527/2023",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal,Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY2JntChMcjHfx6R1ypY0NfhL4aTYC%2Bh35dol4XFLPGzB&caseno=WPSB/527/2023&cCode=1&cino=UKHC010191122023&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

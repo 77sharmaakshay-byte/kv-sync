@@ -6,9 +6,9 @@
  "registration_number": "SPA /189/2026",
  "registration_date": "2026-05-21",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-30",
+ "next_hearing_date": "2026-12-04",
  "decision_date": null,
- "case_stage": "ADMISSION MATTERS -25",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal , Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Division Bench",
@@ -39,6 +39,20 @@
    "hearing_date": "2026-07-08",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-20",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-20",
+   "business_date": "2026-10-30",
+   "purpose": "ADMISSION MATTERS -25",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -79,6 +93,15 @@
    "order_type": "SPA/189/2026",
    "judge": "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqchRH6aPv9JWUziRhHaDr5JmuMxat8VFewhG%2B7sS29v&caseno=SPA/189/2026&cCode=1&cino=UKHC010087252026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-31",
+   "order_type": "SPA/189/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal,Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqchRH6aPv9JWUziRhHaDr54LT2RgmA1P6CQ2HuFCAqZ&caseno=SPA/189/2026&cCode=1&cino=UKHC010087252026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

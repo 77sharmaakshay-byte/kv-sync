@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/63/2023:2026-10-30-004",
+ "title": "GIRISH PRASAD PANDAY versus STATE OF UTTARAKHAND",
+ "petitioner": "GIRISH PRASAD PANDAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/63/2023",
+ "case_type": "WPSB",
+ "decision_date": "2026-10-30",
+ "cnr": "UKHC010022952023",
+ "doc_kind": "order",
+ "order_type": "WPSB/63/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY6hfdGFX0E%2Fxy%2B0sb44aCv5e15lZIiA6xt9WbwYOxAXg&caseno=WPSB/63/2023&cCode=1&cino=UKHC010022952023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1a26af6ef1626b1fc34d866878d5b7df9eb753348ac9a832321ffcf6d4dced6a",
+ "fetched_at": "2026-12-02T15:03:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3455/2026:2026-11-18-002",
+ "title": "MAAN SINGH versus ANITA",
+ "petitioner": "MAAN SINGH",
+ "respondent": "ANITA",
+ "case_no": "WPMS/3455/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-11-18",
+ "cnr": "UKHC010199692026",
+ "doc_kind": "order",
+ "order_type": "WPMS/3455/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhK4sA1cAWHuc%2B9VGJPo2VKpZerhJv4BXH55M8cTJi6C&caseno=WPMS/3455/2026&cCode=1&cino=UKHC010199692026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "05d1b0ba3f770440c597089d8e6c9eca244da3b9e079b6d48d581fa75d750685",
+ "fetched_at": "2026-12-02T14:57:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

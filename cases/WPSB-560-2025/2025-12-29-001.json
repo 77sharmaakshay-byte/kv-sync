@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/560/2025:2025-12-29-001",
+ "title": "DR. DINESH KUMAR SHARMA versus STATE OF UTTARAKHAND",
+ "petitioner": "DR. DINESH KUMAR SHARMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/560/2025",
+ "case_type": "WPSB",
+ "decision_date": "2025-12-29",
+ "cnr": "UKHC010204202025",
+ "doc_kind": "order",
+ "order_type": "WPSB/560/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxwT66TS2Ja5ZQyvAWX4oW5BcHjHDtCr1fOvMoV%2B9fRg&caseno=WPSB/560/2025&cCode=1&cino=UKHC010204202025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "43efae098886cf1922069b62598b2f8d05d6e45137d73a9a59386e182b1b4094",
+ "fetched_at": "2026-12-02T14:56:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

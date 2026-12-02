@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/578/2026:2026-10-30-002",
+ "title": "ARUN KUMAR GOEL versus STATE OF UTTARAKHAND",
+ "petitioner": "ARUN KUMAR GOEL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/578/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-10-30",
+ "cnr": "UKHC010156482026",
+ "doc_kind": "order",
+ "order_type": "WPSB/578/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgtRe7sp8iC%2BdYYjG%2FIUBI%2BRLplIIt7WaBFB3pspfRJa&caseno=WPSB/578/2026&cCode=1&cino=UKHC010156482026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9cd1f91500c3b0a6b53469566b7c6aaa3392dc71022021a6442472bd093b1131",
+ "fetched_at": "2026-12-02T15:04:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

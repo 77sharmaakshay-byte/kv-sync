@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/98/2025:2026-09-03-010",
+ "title": "PAWAN KUMAR MISHRA versus STATE OF UTTARAKHAND",
+ "petitioner": "PAWAN KUMAR MISHRA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/98/2025",
+ "case_type": "WPSB",
+ "decision_date": "2026-09-03",
+ "cnr": "UKHC010048052025",
+ "doc_kind": "order",
+ "order_type": "WPSB/98/2025",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm7RXmCyg3ZDX3mI2IjKqRSlbEZdSp%2BWWmytor2KuWYe5&caseno=WPSB/98/2025&cCode=1&cino=UKHC010048052025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ed539f5cc0c1e8a3108018b21084df8749294d78136bc22553339734556b0df0",
+ "fetched_at": "2026-12-02T14:50:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

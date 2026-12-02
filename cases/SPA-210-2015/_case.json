@@ -6,7 +6,7 @@
  "registration_number": "SPA /210/2015",
  "registration_date": "2015-05-19",
  "first_hearing_date": "2015-06-16",
- "next_hearing_date": "2026-10-30",
+ "next_hearing_date": "2026-12-04",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -63,6 +63,20 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-20",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-20",
+   "business_date": "2026-10-30",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2025-08-21",
    "business_date": "2025-08-04",
@@ -374,6 +388,15 @@
    "order_type": "SPA/210/2015",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Vivek Bharti Sharma",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWWSSWUmooF7wQ2F9rNgPfIHMxgxLKfc%2FjLhqzDcn2G70&caseno=SPA/210/2015&cCode=1&cino=UKHC010032862015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-30",
+   "order_type": "SPA/210/2015",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal,Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWWSSWUmooF7wQ2F9rNgPfIH7bqfTuhJ9yLbZqA1DKy5X&caseno=SPA/210/2015&cCode=1&cino=UKHC010032862015&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

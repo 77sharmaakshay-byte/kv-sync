@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/98/2025:2025-12-24-005",
+ "title": "PAWAN KUMAR MISHRA versus STATE OF UTTARAKHAND",
+ "petitioner": "PAWAN KUMAR MISHRA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/98/2025",
+ "case_type": "WPSB",
+ "decision_date": "2025-12-24",
+ "cnr": "UKHC010048052025",
+ "doc_kind": "order",
+ "order_type": "WPSB/98/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm7RXmCyg3ZDX3mI2IjKqRSlcyTGMGsw%2BVf65a8avVd0W&caseno=WPSB/98/2025&cCode=1&cino=UKHC010048052025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "03edc7cc902823d2b55c5d6e1db50fc9f6a37294bc4d1ec0549f45b61417da03",
+ "fetched_at": "2026-12-02T14:50:42+00:00",
+ "fetched_by": "fetch_live.py"
+}
