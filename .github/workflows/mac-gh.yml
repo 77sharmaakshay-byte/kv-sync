@@ -1,0 +1,37 @@
+# Mac par aapke GitHub login (gh CLI) se: 'dekho' = login hai ya nahi; 'kv-data' = private repo kv-data banao.
+name: Mac GitHub
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        type: choice
+        options: [dekho, kv-data]
+        default: dekho
+
+permissions:
+  contents: read
+
+jobs:
+  gh:
+    runs-on: [self-hosted, macOS]
+    timeout-minutes: 10
+    steps:
+      - name: Dekho
+        run: |
+          set +e
+          unset GH_TOKEN GITHUB_TOKEN
+          export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+          echo "== gh: $(command -v gh || echo nahi)"; gh --version 2>&1 | head -1
+          gh auth status 2>&1 | sed -E 's/(gho_|ghp_|github_pat_)[A-Za-z0-9_]+/\1***/g'
+          echo "== git credential (sirf host, password nahi)"; git config --global --get credential.helper
+          printf 'protocol=https\nhost=github.com\n\n' | git credential fill 2>/dev/null | grep -E '^(username)=' || echo "git credential nahi mila"
+          ls -d "$HOME/.config/gh" 2>&1
+      - name: kv-data banao
+        if: inputs.action == 'kv-data'
+        run: |
+          unset GH_TOKEN GITHUB_TOKEN
+          export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
+          gh repo view 77sharmaakshay-byte/kv-data --json visibility 2>/dev/null && { echo "pehle se hai"; exit 0; }
+          gh repo create 77sharmaakshay-byte/kv-data --private --description "Nyay Sahayak: private data + Poochho" --add-readme
+          gh repo view 77sharmaakshay-byte/kv-data --json name,visibility
