@@ -8,6 +8,12 @@ on:
       type:
         description: 'Case type (case number ka pehla hissa), jaise WPSS, WPSB, WPMS, CRLMC'
         default: 'WPSS'
+      shreni:
+        description: 'Sirf is shreni ke case (jaise Service); WPSS/WPSB hamesha poore. Khaali = sab'
+        default: ''
+      naam:
+        description: 'File / folder ka naam (khaali = type se)'
+        default: ''
 
 permissions:
   contents: write
@@ -65,9 +71,12 @@ jobs:
       - name: List
         env:
           TYPE: ${{ inputs.type }}
+          SHRENI: ${{ inputs.shreni }}
+          NAAM: ${{ inputs.naam }}
         run: |
-          [[ "$TYPE" =~ ^[A-Za-z]{2,10}$ ]] || { echo "::error::type sirf akshar"; exit 1; }
-          python scripts/export_case_type.py --db "$RUNNER_TEMP/db/krishivlaw.db" --type "$TYPE" \
+          [[ "$TYPE" =~ ^[A-Za-z,]{2,60}$ ]] || { echo "::error::type sirf akshar / comma"; exit 1; }
+          [[ "$NAAM" =~ ^[a-z0-9-]{0,40}$ ]] || { echo "::error::naam chhote akshar / -"; exit 1; }
+          python scripts/export_case_type.py --db "$RUNNER_TEMP/db/krishivlaw.db" --type "$TYPE" --shreni "$SHRENI" --naam "$NAAM" \
             --chhantai databranch/lists/chhantai --out "$RUNNER_TEMP/out"
           ls -la "$RUNNER_TEMP/out"; cat "$RUNNER_TEMP"/out/*.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
@@ -77,10 +86,11 @@ jobs:
       - name: Data branch par save
         env:
           TYPE: ${{ inputs.type }}
+          NAAM: ${{ inputs.naam }}
         run: |
           git config --global user.name "krishivlaw-bot"
           git config --global user.email "krishivlaw-bot@users.noreply.github.com"
-          d="databranch/lists/${TYPE,,}"; mkdir -p "$d" && cp "$RUNNER_TEMP"/out/* "$d/"
+          d="databranch/lists/${NAAM:-${TYPE,,}}"; d="${d//,/-}"; mkdir -p "$d" && cp "$RUNNER_TEMP"/out/* "$d/"
           cd databranch && git add lists
           git diff --cached --quiet || git commit -qm "Case type ki list: $TYPE"
           git push -q origin data || { git pull -q --rebase origin data && git push -q origin data; }

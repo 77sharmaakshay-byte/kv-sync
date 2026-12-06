@@ -6,7 +6,7 @@
 Banta hai (out/ mein, <type> = wpss):
   <type>-ukhc.xlsx           Excel: 'Saransh' (ginti), 'Case-wise' (har case ek line, aakhri order se),
                              'Har order' (har order / faisla ek line)
-  <type>-ukhc-case.csv       Case-wise wali sheet
+  <type>-ukhc-case.csv.gz    Case-wise wali sheet
   <type>-ukhc-sab.csv.gz     Har order wali sheet (badi, isliye gz)
   <type>-ukhc.md             Saransh: saal, vishay, nateeja, judge ke hisaab se ginti
 
@@ -31,10 +31,10 @@ from export_vishay import advocates, judges  # noqa: E402
 
 MAANG = re.compile(r"[^.]{0,200}\b(?:seek(?:s|ing)?|pray(?:s|ing|er)|challeng\w*|assail\w*|impugn\w*|aggriev\w*|"
                    r"claim\w*|quash\w*|direct(?:ion)? to the respondents?|grievance)\b[^.]{0,350}", re.I)
-COLS = ["case_no", "date", "title", "petitioner", "respondent", "judges", "disposal", "nateeja", "nateeja_kahan",
+COLS = ["case_type", "case_no", "date", "title", "petitioner", "respondent", "judges", "disposal", "nateeja", "nateeja_kahan",
         "shreni", "vishay", "vishay_kahan", "mudda", "vakil_pet", "vakil_res", "matter", "aakhri_hissa", "cnr",
         "judgment_id"]
-CASE_COLS = ["case_no", "saal", "petitioner", "respondent", "orders", "pehla_order", "aakhri_order", "judges",
+CASE_COLS = ["case_type", "case_no", "saal", "petitioner", "respondent", "orders", "pehla_order", "aakhri_order", "judges",
              "disposal", "nateeja", "nateeja_kahan", "shreni", "vishay", "vishay_kahan", "vakil_pet", "vakil_res",
              "matter", "aakhri_hissa", "cnr"]
 
@@ -62,11 +62,22 @@ def case_key(no):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--db", required=True, type=Path)
-    ap.add_argument("--type", default="WPSS")
+    ap.add_argument("--type", default="WPSS", help="case type; kai ho to comma se (WPSS,WPSB,SPA); ALL = saare")
+    ap.add_argument("--shreni", default="", help="sirf is shreni ke (jaise Service); --hamesha wale type hamesha")
+    ap.add_argument("--hamesha", default="WPSS,WPSB", help="--shreni ke saath bhi in type ke saare case")
+    ap.add_argument("--naam", default="", help="file ka naam (khaali = type se)")
     ap.add_argument("--chhantai", default="", help="lists/chhantai folder (model ki chhantai)")
     ap.add_argument("--out", required=True, type=Path)
     args = ap.parse_args()
     typ = args.type.upper()
+    types = [t for t in typ.split(",") if t and t != "ALL"]
+    where = " AND (" + " OR ".join("j.case_no LIKE ?" for _ in types) + ")" if types else ""
+    wargs = [t + "/%" for t in types]
+    hamesha = {t.strip().upper() for t in args.hamesha.split(",") if t.strip()}
+    def keep(no, cat, m):
+        if not args.shreni:
+            return True
+        return (no or "").split("/")[0].upper() in hamesha or (cat or m.get("shreni", "")) == args.shreni
     con = sqlite3.connect(f"file:{args.db}?mode=ro", uri=True)
     model = chhantai_map(args.chhantai) if args.chhantai else {}
     print(f"model ki chhantai: {len(model)} faisle", flush=True)
@@ -74,16 +85,18 @@ def main():
     lab = defaultdict(list)
     for jid, v, up, hits in con.execute(
             "SELECT l.judgment_id, l.vishay, l.upvishay, l.hits FROM labels l JOIN judgments j ON j.id = l.judgment_id "
-            "WHERE j.court = 'UKHC' AND j.case_no LIKE ? AND l.strength = 'mukhya' AND l.mudda = ''", (typ + "/%",)):
+            "WHERE j.court = 'UKHC' AND l.strength = 'mukhya' AND l.mudda = ''" + where, wargs):
         lab[jid].append((hits or 0, v, up))
 
     rows = []
     q = ("SELECT j.id, j.case_no, j.cnr, j.title, j.petitioner, j.respondent, j.decision_date, j.judges, j.disposal, "
          "c.category, c.outcome, t.clean FROM judgments j LEFT JOIN categories c ON c.judgment_id = j.id "
-         "LEFT JOIN texts t ON t.judgment_id = j.id WHERE j.court = 'UKHC' AND j.case_no LIKE ?")
-    for jid, no, cnr, title, pet, res, date, jud, disp, cat, out, clean in con.execute(q, (typ + "/%",)):
-        text = re.sub(r"\s+", " ", clean or "")
+         "LEFT JOIN texts t ON t.judgment_id = j.id WHERE j.court = 'UKHC'" + where)
+    for jid, no, cnr, title, pet, res, date, jud, disp, cat, out, clean in con.execute(q, wargs):
         m = model.get(jid, {})
+        if not keep(no, cat, m):
+            continue
+        text = re.sub(r"\s+", " ", clean or "")
         ups = [f"{v} > {u}" for _, v, u in sorted(lab.get(jid, []), reverse=True)[:3]]
         vk = "database" if ups else ""
         if not ups and m.get("vishay"):
@@ -92,7 +105,7 @@ def main():
         if not nat and m.get("nateeja"):
             nat, nk = m["nateeja"], "model"
         pv, rv = advocates(text, no or "") if text else ("", "")
-        rows.append(dict(case_no=no or "", date=date or "", title=(title or "")[:200], petitioner=(pet or "")[:150],
+        rows.append(dict(case_type=(no or "").split("/")[0], case_no=no or "", date=date or "", title=(title or "")[:200], petitioner=(pet or "")[:150],
                          respondent=(res or "")[:150], judges=judges(jud), disposal=disp or "", nateeja=nat,
                          nateeja_kahan=nk, shreni=cat or m.get("shreni", ""), vishay="; ".join(ups), vishay_kahan=vk,
                          mudda=m.get("mudda", ""), vakil_pet=pv, vakil_res=rv,
@@ -113,7 +126,7 @@ def main():
         pick = lambda k: next((x[k] for x in reversed(rs) if x[k]), "")  # noqa: E731
         vrow = next((x for x in reversed(rs) if x["vishay"]), {})
         nrow = next((x for x in reversed(rs) if x["nateeja"]), {})
-        cases.append(dict(case_no=no, saal=case_key(no)[0] or "", petitioner=pick("petitioner"),
+        cases.append(dict(case_type=rs[0]["case_type"], case_no=no, saal=case_key(no)[0] or "", petitioner=pick("petitioner"),
                           respondent=pick("respondent"), orders=len(rs), pehla_order=rs[0]["date"],
                           aakhri_order=last["date"], judges=last["judges"], disposal=pick("disposal"),
                           nateeja=nrow.get("nateeja", ""), nateeja_kahan=nrow.get("nateeja_kahan", ""),
@@ -123,8 +136,8 @@ def main():
                           aakhri_hissa=last["aakhri_hissa"], cnr=pick("cnr")))
 
     args.out.mkdir(parents=True, exist_ok=True)
-    name = f"{typ.lower()}-ukhc"
-    with open(args.out / f"{name}-case.csv", "w", newline="", encoding="utf-8-sig") as f:
+    name = (args.naam or re.sub(r"[^a-z0-9]+", "-", typ.lower())) + "-ukhc"
+    with gzip.open(args.out / f"{name}-case.csv.gz", "wt", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, CASE_COLS)
         w.writeheader()
         w.writerows(cases)
@@ -141,18 +154,19 @@ def main():
         return c.most_common(n)
 
     saal = Counter(c["saal"] for c in cases)
+    ctype = Counter(c["case_type"] for c in cases)
     jud = Counter(j.strip() for r in rows for j in r["judges"].split(",") if j.strip())
     summary = [("Kul case", len(cases)), ("Kul order / faisle", len(rows)),
                ("Vishay database se (case)", sum(c["vishay_kahan"] == "database" for c in cases)),
                ("Vishay model se (case)", sum(c["vishay_kahan"] == "model" for c in cases)),
                ("Vishay nahi (case)", sum(not c["vishay"] for c in cases)),
                ("Text nahi (scan PDF) order", sum(r["matter"].startswith("(text nahi") for r in rows))]
-    L = [f"# Nainital High Court · saare {typ} case", "",
+    L = [f"# Nainital High Court · saare {typ} case" + (f" (shreni: {args.shreni})" if args.shreni else ""), "",
          "Database (Kaggle) se. Vishay / nateeja jahan database mein khaali the wahan Nyay model ki chhantai "
          "('model' likha). Machine ka kaam — case par bharosa karne se pehle faisla padhein. Poori list: "
          f"`{name}.xlsx` (Case-wise, Har order).", ""]
     L += [f"- {k}: **{v:,}**" for k, v in summary] + [""]
-    sections = [("Saal (case number ka saal)", sorted(saal.items(), key=lambda x: str(x[0]))),
+    sections = [("Case type", ctype.most_common(40)), ("Saal (case number ka saal)", sorted(saal.items(), key=lambda x: str(x[0]))),
                 ("Nateeja (case-wise, aakhri)", top("nateeja", cases, 20)),
                 ("Disposal (case-wise, aakhri)", top("disposal", cases, 20)),
                 ("Vishay (upvishay, case-wise)", top("vishay", cases, 60)),
