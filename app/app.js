@@ -82,11 +82,12 @@
     category: ['#/category', 'Category', '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>'],
     list: ['#/list', 'Cause list', '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/>'],
     mine: ['#/mine', 'Mere cases', '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/>'],
+    poochho: ['#/poochho', 'Poochho', '<path d="M4 5h16v11H9l-5 4z"/><path d="M9 10h6"/>'],
     settings: ['#/settings', 'Main', '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>']
   };
   function role() { return store('ns-role') || (store('ns-name') ? 'advocate' : null); } // purane users: naam hai to advocate
   function drawNav() {
-    var tabs = role() === 'party' ? ['mycase', 'khoj', 'list', 'settings'] : ['home', 'research', 'casetab', 'category'];
+    var tabs = role() === 'party' ? ['mycase', 'khoj', 'list', 'settings'] : ['home', 'research', 'poochho', 'casetab', 'category'];
     var nav = document.querySelector('.nav');
     nav.hidden = !role();
     nav.innerHTML = tabs.map(function (t) {
@@ -1201,6 +1202,136 @@
     }).catch(function () { render(head + '<div class="pad"><div class="empty">Model ka haal abhi nahi mila.</div></div>'); });
   }
 
+  // ---- Poochho: sawaal -> private repo (kv-data) mein GitHub issue -> wahan Claude data se jawab likhta hai (comment).
+  // Token sirf is phone par (localStorage); public site par na data, na sawaal.
+  var PQ_REPO = '77sharmaakshay-byte/kv-data';
+  function ghTok() { return store('ns-gh') || ''; }
+  function ghApi(path, opt) {
+    opt = opt || {};
+    return fetch('https://api.github.com/repos/' + (store('ns-ghrepo') || PQ_REPO) + path, {
+      method: opt.method || 'GET', cache: 'no-store',
+      headers: { 'Authorization': 'Bearer ' + ghTok(), 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' },
+      body: opt.body ? JSON.stringify(opt.body) : undefined
+    }).then(function (r) {
+      return r.json().catch(function () { return {}; }).then(function (d) {
+        if (!r.ok) throw new Error(r.status === 401 ? 'token galat / purana' : r.status === 404 ? 'repo nahi mila (token ko kv-data ki ijaazat?)' : (d.message || r.status));
+        return d;
+      });
+    });
+  }
+  function md(src) { // chhota markdown: heading, table, list, bold, code — pehle escape
+    var lines = esc(src || '').replace(/\r/g, '').split('\n'), out = [], i = 0;
+    function inl(s) { return s.replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>').replace(/(^|[\s(])\*([^*\s][^*]*)\*/g, '$1<i>$2</i>').replace(/(^|[\s(])_([^_]+)_(?=$|[\s).,])/g, '$1<i>$2</i>'); }
+    function cells(l) { return l.replace(/^\s*\|/, '').replace(/\|\s*$/, '').split('|').map(function (c) { return c.trim(); }); }
+    while (i < lines.length) {
+      var l = lines[i];
+      if (/^\s*\|/.test(l) && i + 1 < lines.length && /^\s*\|?\s*:?-{2,}/.test(lines[i + 1])) {
+        var head = cells(l), body = []; i += 2;
+        while (i < lines.length && /^\s*\|/.test(lines[i])) { body.push(cells(lines[i])); i++; }
+        out.push('<div class="md-t"><table><thead><tr>' + head.map(function (c) { return '<th>' + inl(c) + '</th>'; }).join('') + '</tr></thead><tbody>' +
+          body.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + inl(c) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>');
+        continue;
+      }
+      var h = l.match(/^(#{1,4})\s+(.*)/);
+      if (h) { out.push('<h' + (h[1].length + 2) + '>' + inl(h[2]) + '</h' + (h[1].length + 2) + '>'); i++; continue; }
+      if (/^\s*([-*•]|\d+[.)])\s+/.test(l)) {
+        var ol = /^\s*\d/.test(l), items = [];
+        while (i < lines.length && /^\s*([-*•]|\d+[.)])\s+/.test(lines[i])) { items.push('<li>' + inl(lines[i].replace(/^\s*([-*•]|\d+[.)])\s+/, '')) + '</li>'); i++; }
+        out.push((ol ? '<ol>' : '<ul>') + items.join('') + (ol ? '</ol>' : '</ul>'));
+        continue;
+      }
+      if (/^\s*(---+|\*\*\*+)\s*$/.test(l)) { out.push('<hr>'); i++; continue; }
+      if (!l.trim()) { i++; continue; }
+      var para = [];
+      while (i < lines.length && lines[i].trim() && !/^\s*(\||#|[-*•]\s|\d+[.)]\s)/.test(lines[i])) { para.push(inl(lines[i])); i++; }
+      if (para.length) out.push('<p>' + para.join('<br>') + '</p>'); else { out.push('<p>' + inl(l) + '</p>'); i++; }
+    }
+    return out.join('');
+  }
+  var PQ_EG = ['Bhagwat Mehra ne kitne compassionate case lade, kitne jeete?', 'Transfer ke case mein petitioner ki taraf se sabse strong vakil kaun?',
+    'WPSS/1445/2014 mein kya hua tha?', 'Pension ke case mein petitioner kitni baar jeete?'];
+  var pqTimer = null;
+  function pqSetup(head) {
+    render(head + '<div class="pad"><div class="card"><span class="lbl brand">Pehle ek baar</span><p class="p">Poochho ke liye is phone par ek GitHub token chahiye ' +
+      '(sirf private <b>kv-data</b> repo ke liye). Token sirf is phone par rehta hai.</p>' +
+      '<p class="muted">GitHub → Settings → Developer settings → Fine-grained tokens → Generate: Repository = kv-data; Permissions: Issues = Read and write. Token copy karke yahan daalein.</p>' +
+      '<form id="ghf" class="field"><input id="ghin" type="password" autocomplete="off" placeholder="github_pat_…"><button class="btn" type="submit">Save karo</button></form>' +
+      '<span class="muted" id="ghmsg"></span></div></div>');
+    document.getElementById('ghf').addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      store('ns-gh', document.getElementById('ghin').value.trim());
+      var m = document.getElementById('ghmsg'); m.textContent = 'Jaanch rahe hain…';
+      ghApi('').then(function () { go('#/poochho'); }, function (e) { m.textContent = 'Nahi chala: ' + e.message; });
+    });
+  }
+  function viewPoochho() {
+    setTab('poochho');
+    if (pqTimer) { clearInterval(pqTimer); pqTimer = null; }
+    var head = '<header class="hero"><div class="kicker">Poochho</div><h1>Kuch bhi poochhiye</h1>' +
+      '<div class="sub">Vakil, vishay, case — 51,784 service matter ke data se jawab. 1–3 minute lagte hain.</div></header>';
+    if (!ghTok()) return pqSetup(head);
+    render(head + '<div class="pad"><form id="pq" class="card"><label class="field"><span>Aapka sawaal</span>' +
+      '<textarea id="pqt" rows="3" placeholder="Jaise: C K Sharma ke compassionate case kaise rahe?"></textarea></label>' +
+      '<div class="chips">' + PQ_EG.map(function (e) { return '<button type="button" class="chip eg">' + esc(e) + '</button>'; }).join('') + '</div>' +
+      '<button class="btn" type="submit">Poochho</button><span class="muted" id="pqmsg"></span></form>' +
+      '<div id="pql"><div class="empty">Pichhle sawaal aa rahe hain…</div></div></div>');
+    Array.prototype.forEach.call(document.querySelectorAll('.eg'), function (b) {
+      b.addEventListener('click', function () { document.getElementById('pqt').value = b.textContent; });
+    });
+    document.getElementById('pq').addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var q = document.getElementById('pqt').value.trim(), m = document.getElementById('pqmsg');
+      if (q.length < 5) { m.textContent = 'Sawaal thoda poora likhiye.'; return; }
+      m.textContent = 'Bhej rahe hain…';
+      ghApi('/issues', { method: 'POST', body: { title: q.length > 120 ? q.slice(0, 117) + '…' : q, body: q.length > 120 ? q : '', labels: ['poochho'] } })
+        .then(function (d) { go('#/poochho/' + d.number); }, function (e) { m.textContent = 'Nahi gaya: ' + e.message; });
+    });
+    ghApi('/issues?state=all&labels=poochho&per_page=30').then(function (list) {
+      var box = document.getElementById('pql'); if (!box) return;
+      box.innerHTML = list.length ? '<span class="lbl">Pichhle sawaal</span>' + list.map(function (it) {
+        var done = it.comments > 0;
+        return '<a class="card link pq-i" href="#/poochho/' + it.number + '"><span class="p">' + esc(it.title) + '</span><span class="muted">' +
+          fmtDate(it.created_at.slice(0, 10)) + ' · ' + (done ? 'jawab aaya' : 'soch raha hai…') + '</span></a>';
+      }).join('') : '<div class="empty">Abhi koi sawaal nahi. Upar likh kar poochhiye.</div>';
+    }, function (e) { var box = document.getElementById('pql'); if (box) box.innerHTML = '<div class="empty">Pichhle sawaal nahi mile: ' + esc(e.message) + '</div>'; });
+  }
+  function viewPoochhoOne(n) {
+    setTab('poochho');
+    if (pqTimer) { clearInterval(pqTimer); pqTimer = null; }
+    var head = '<header class="hero"><a class="back" href="#/poochho">' + ICON_BACK + 'Poochho</a></header>';
+    if (!ghTok()) return pqSetup(head);
+    var me = '#/poochho/' + n, shown = '';
+    function draw() {
+      if (cur !== me) { clearInterval(pqTimer); pqTimer = null; return; }
+      Promise.all([ghApi('/issues/' + n), ghApi('/issues/' + n + '/comments?per_page=100')]).then(function (r) {
+        var it = r[0], cs = r[1];
+        var msgs = [{ q: true, t: it.body || it.title }].concat(cs.map(function (c) {
+          var j = c.body.indexOf('<!-- jawab -->') === 0;
+          return { q: !j, t: j ? c.body.replace('<!-- jawab -->', '') : c.body };
+        }));
+        var waiting = !msgs[msgs.length - 1].q ? false : true;
+        var sig = msgs.length + ':' + waiting;
+        if (sig === shown) return;
+        shown = sig;
+        render(head + '<div class="pad pq">' + msgs.map(function (m) {
+          return m.q ? '<div class="pq-q">' + esc(m.t) + '</div>' : '<div class="card pq-a">' + md(m.t) + '</div>';
+        }).join('') + (waiting ? '<div class="empty pq-w">Claude data dekh raha hai… (1–3 minute; yeh page apne aap badlega)</div>' : '') +
+          '<form id="pqf" class="card"><label class="field"><span>Isi par aage poochho</span><textarea id="pqt" rows="2"></textarea></label>' +
+          '<button class="btn ghost" type="submit">Bhejo</button><span class="muted" id="pqmsg"></span></form></div>');
+        document.getElementById('pqf').addEventListener('submit', function (ev) {
+          ev.preventDefault();
+          var q = document.getElementById('pqt').value.trim(); if (!q) return;
+          document.getElementById('pqmsg').textContent = 'Bhej rahe hain…';
+          ghApi('/issues/' + n + '/comments', { method: 'POST', body: { body: q } }).then(function () { shown = ''; draw(); },
+            function (e) { document.getElementById('pqmsg').textContent = 'Nahi gaya: ' + e.message; });
+        });
+      }, function (e) { render(head + '<div class="pad"><div class="empty">Nahi mila: ' + esc(e.message) + '</div></div>'); });
+    }
+    render(head + '<div class="pad"><div class="empty">Aa raha hai…</div></div>');
+    draw();
+    pqTimer = setInterval(draw, 10000);
+  }
+
   function viewSettings() {
     setTab('settings');
     var name = store('ns-name') || '';
@@ -1218,6 +1349,8 @@
         '<input id="vkin" type="password" inputmode="numeric" autocomplete="off" placeholder="Apna PIN" value="' + esc(vkey()) + '"></label>' +
         '<button class="btn ghost" type="submit">' + (vkey() ? 'PIN badlo' : 'PIN save karo') + '</button>' +
         '<span class="muted" id="vkmsg">PIN ho to Category mein vakil ke case aur jeet-haar dikhte hain — data aapke Mac se aata hai, public site par nahi.</span></form>') +
+      (party ? '' : '<div class="card"><span class="lbl">Poochho (GitHub token)</span><p class="p">' + (ghTok() ? 'Token is phone par hai.' : 'Abhi token nahi.') + '</p>' +
+        (ghTok() ? '<button type="button" id="ghrm" class="btn ghost">Token hatao</button>' : '<a class="btn ghost" href="#/poochho">Token daalo</a>') + '</div>') +
       '<a class="card link" href="#/model"><span class="lbl brand">Apna model</span><span class="p">Kitna padh liya, kaisa likh raha hai' + ICON_NEXT + '</span></a>' +
       '<div class="card"><span class="lbl">Phone par app ki tarah</span><p class="p"><b>iPhone:</b> Safari → Share → "Add to Home Screen".<br><b>Android:</b> Chrome → ⋮ menu → "Add to Home screen" / "Install app".</p></div>' +
       '<p class="muted">Cause list apne aap aati hai: court ki site se shaam 5 se 9 baje tak har ghante (agle din ki) aur subah; eCourts se subah 6, 8, 10 aur shaam 6, 7 baje.</p></div>');
@@ -1237,6 +1370,8 @@
         m.textContent = 'Nahi chala: ' + err.message + '. (PIN sahi ho aur Mac chalu ho.)';
       });
     });
+    var ghrm = document.getElementById('ghrm');
+    if (ghrm) ghrm.addEventListener('click', function () { store('ns-gh', ''); viewSettings(); });
     document.getElementById('sw').addEventListener('click', function () {
       store('ns-role', party ? 'advocate' : 'party'); drawNav(); go('#/');
     });
@@ -1281,6 +1416,8 @@
     if (path === '/category') return viewCategory();
     if (path === '/vakil') return viewVakil(params);
     if (path === '/settings') return viewSettings();
+    if (path === '/poochho') return viewPoochho();
+    if (path.indexOf('/poochho/') === 0) return viewPoochhoOne(path.slice(9));
     if (path === '/model') return viewModel();
     if (path.indexOf('/case/') === 0) return viewCase(path.slice(6), params);
     if (path.indexOf('/j/') === 0) return viewJudgment(decodeURIComponent(path.slice(3)), params);
