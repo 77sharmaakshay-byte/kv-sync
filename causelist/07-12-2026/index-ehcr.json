@@ -1,11 +1,12 @@
 {
  "date": "07-12-2026",
- "fetched": "06-12-2026",
+ "fetched": "07-12-2026",
  "source": "ehcr",
  "uploads": [
   "DAILY CAUSE LIST (ADVANCE)|04.12.2026 05:56 PM",
   "DAILY CAUSELIST|05.12.2026 05:43 PM",
-  "DAILY LIST REGISTRAR JUDICIAL|05.12.2026 05:43 PM"
+  "DAILY LIST REGISTRAR JUDICIAL|05.12.2026 05:43 PM",
+  "HON'BLE MR. JUSTICE RAKESH THAPLIYAL   SUPPLEMENTARY 1|07.12.2026 10:04 AM"
  ],
  "benches": [
   {
@@ -61,6 +62,15 @@
    "source_pdf": "20261207_1013_0.pdf",
    "uploaded": "05.12.2026 05:43 PM",
    "chars": 5883
+  },
+  {
+   "kind": "Supplementary",
+   "bench": "Court 03",
+   "type": "HON'BLE MR. JUSTICE RAKESH THAPLIYAL   SUPPLEMENTARY 1",
+   "file": "ehcr-20261207_1003_1172-01-court-03.pdf",
+   "source_pdf": "20261207_1003_1172.pdf",
+   "uploaded": "07.12.2026 10:04 AM",
+   "chars": 910
   }
  ]
 }
