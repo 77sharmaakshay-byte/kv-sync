@@ -176,6 +176,8 @@ def main():
     (args.out / f"{name}.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 
     try:
+        if len(rows) > 120000:
+            raise ImportError("bahut bade data ka xlsx nahi (GitHub 100 MB seema) — csv.gz dekhein")
         from openpyxl import Workbook
         from openpyxl.styles import Alignment, Font
         wb = Workbook()
@@ -206,8 +208,8 @@ def main():
             for c in s[1]:
                 c.alignment = Alignment(wrap_text=True)
         wb.save(args.out / f"{name}.xlsx")
-    except ImportError:
-        print("openpyxl nahi — xlsx nahi bana", flush=True)
+    except ImportError as e:
+        print("xlsx nahi bana:", e, flush=True)
     print(f"{len(cases)} case, {len(rows)} order -> {args.out}/{name}.*")
 
 

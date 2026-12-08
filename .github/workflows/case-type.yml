@@ -1,5 +1,5 @@
 # Ek case type (jaise WPSS) ke Nainital HC ke saare order / faisle — matter, nateeja, vishay, vakil, aakhri hissa.
-# Data branch ke lists/<type>/ mein: <type>-ukhc.xlsx, -case.csv, -sab.csv.gz, .md. Actions > "Case type ki list".
+# Nateeja taala laga kar (config/kv-data.pub) 'sealed' branch par — kholne ki chaabi sirf private kv-data repo mein.
 name: Case type ki list
 
 on:
@@ -78,19 +78,24 @@ jobs:
           [[ "$NAAM" =~ ^[a-z0-9-]{0,40}$ ]] || { echo "::error::naam chhote akshar / -"; exit 1; }
           python scripts/export_case_type.py --db "$RUNNER_TEMP/db/krishivlaw.db" --type "$TYPE" --shreni "$SHRENI" --naam "$NAAM" \
             --chhantai databranch/lists/chhantai --out "$RUNNER_TEMP/out"
-          ls -la "$RUNNER_TEMP/out"; cat "$RUNNER_TEMP"/out/*.md >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        with:
-          name: case-type-list
-          path: ${{ runner.temp }}/out
-      - name: Data branch par save
+          ls -la "$RUNNER_TEMP/out"; grep -E '^- ' "$RUNNER_TEMP"/out/*.md | head -8 >> "$GITHUB_STEP_SUMMARY"
+      # Vakil ka record public nahi hona chahiye: nateeja taala laga kar (config/kv-data.pub) 'sealed' branch par;
+      # chaabi sirf private kv-data repo mein (wahan ka data-khol workflow kholta hai).
+      - name: Taala laga kar 'sealed' branch par
         env:
-          TYPE: ${{ inputs.type }}
           NAAM: ${{ inputs.naam }}
+          TYPE: ${{ inputs.type }}
         run: |
+          d="${NAAM:-${TYPE,,}}"; d="${d//,/-}"
+          mkdir -p sealed/$d
+          K=$(openssl rand -hex 32); export K
+          for f in "$RUNNER_TEMP"/out/*; do openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:K -in "$f" -out "sealed/$d/$(basename "$f").enc"; done
+          printf %s "$K" | openssl pkeyutl -encrypt -pubin -inkey config/kv-data.pub -pkeyopt rsa_padding_mode:oaep -out "sealed/$d/key.bin"
+          unset K; rm -rf "$RUNNER_TEMP/out"
+          ls -la sealed/$d
           git config --global user.name "krishivlaw-bot"
           git config --global user.email "krishivlaw-bot@users.noreply.github.com"
-          d="databranch/lists/${NAAM:-${TYPE,,}}"; d="${d//,/-}"; mkdir -p "$d" && cp "$RUNNER_TEMP"/out/* "$d/"
-          cd databranch && git add lists
-          git diff --cached --quiet || git commit -qm "Case type ki list: $TYPE"
-          git push -q origin data || { git pull -q --rebase origin data && git push -q origin data; }
+          git fetch --depth 1 origin sealed:sealed 2>/dev/null || true
+          git worktree add -f sealbr sealed 2>/dev/null || { git worktree add --detach sealbr && (cd sealbr && git checkout --orphan sealed && git rm -rqf . ); }
+          rm -rf "sealbr/$d" && cp -r "sealed/$d" sealbr/
+          cd sealbr && git add -A && git commit -qm "sealed: $d" && git checkout -q --orphan tmp && git commit -qm "sealed (sirf aakhri)" && git push -qf origin HEAD:sealed
