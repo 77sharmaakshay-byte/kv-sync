@@ -1249,7 +1249,7 @@
     return out.join('');
   }
   var PQ_EG = ['Bhagwat Mehra ne kitne compassionate case lade, kitne jeete?', 'Transfer ke case mein petitioner ki taraf se sabse strong vakil kaun?',
-    'WPSS/1445/2014 mein kya hua tha?', 'Pension ke case mein petitioner kitni baar jeete?'];
+    'Bail mein sabse strong vakil kaun?', 'WPSS/1445/2014 mein kya hua tha?'];
   var pqTimer = null;
   function pqSetup(head) {
     render(head + '<div class="pad"><div class="card"><span class="lbl brand">Pehle ek baar</span><p class="p">Poochho ke liye is phone par ek GitHub token chahiye ' +
@@ -1268,7 +1268,7 @@
     setTab('poochho');
     if (pqTimer) { clearInterval(pqTimer); pqTimer = null; }
     var head = '<header class="hero"><div class="kicker">Poochho</div><h1>Kuch bhi poochhiye</h1>' +
-      '<div class="sub">Vakil, vishay, case — 51,784 service matter ke data se jawab. 1–3 minute lagte hain.</div></header>';
+      '<div class="sub">Nainital HC ke 2.4 lakh faisle — vakil, vishay, bail, service, case. Jawab 1–2 minute mein.</div></header>';
     if (!ghTok()) return pqSetup(head);
     render(head + '<div class="pad"><form id="pq" class="card"><label class="field"><span>Aapka sawaal</span>' +
       '<textarea id="pqt" rows="3" placeholder="Jaise: C K Sharma ke compassionate case kaise rahe?"></textarea></label>' +
