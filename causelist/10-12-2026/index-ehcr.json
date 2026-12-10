@@ -1,9 +1,12 @@
 {
  "date": "10-12-2026",
- "fetched": "09-12-2026",
+ "fetched": "10-12-2026",
  "source": "ehcr",
  "uploads": [
-  "DAILY CAUSE LIST (ADVANCE)|08.12.2026 06:29 PM"
+  "DAILY CAUSE LIST (ADVANCE)|08.12.2026 06:29 PM",
+  "DAILY CAUSELIST|09.12.2026 06:07 PM",
+  "DAILY LIST REGISTRAR JUDICIAL|09.12.2026 06:49 PM",
+  "HON'BLE MR. JUSTICE RAVINDRA MAITHANI HON'BLE MR. JUSTICE SIDDHARTHA SAH   SUPPLEMENTARY 2|09.12.2026 06:49 PM"
  ],
  "benches": [
   {
@@ -14,6 +17,69 @@
    "source_pdf": "20261210_990_0.pdf",
    "uploaded": "08.12.2026 06:29 PM",
    "chars": 11497
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 02",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261210_1001_0-01-court-02.pdf",
+   "source_pdf": "20261210_1001_0.pdf",
+   "uploaded": "09.12.2026 06:07 PM",
+   "chars": 3072
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 03",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261210_1001_0-02-court-03.pdf",
+   "source_pdf": "20261210_1001_0.pdf",
+   "uploaded": "09.12.2026 06:07 PM",
+   "chars": 44055
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 04",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261210_1001_0-03-court-04.pdf",
+   "source_pdf": "20261210_1001_0.pdf",
+   "uploaded": "09.12.2026 06:07 PM",
+   "chars": 19528
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 05",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261210_1001_0-04-court-05.pdf",
+   "source_pdf": "20261210_1001_0.pdf",
+   "uploaded": "09.12.2026 06:07 PM",
+   "chars": 12481
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 07",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261210_1001_0-05-court-07.pdf",
+   "source_pdf": "20261210_1001_0.pdf",
+   "uploaded": "09.12.2026 06:07 PM",
+   "chars": 10112
+  },
+  {
+   "kind": "Daily",
+   "bench": "DAILY LIST REGISTRAR JUDICIAL",
+   "type": "DAILY LIST REGISTRAR JUDICIAL",
+   "file": "ehcr-20261210_1013_0-01.pdf",
+   "source_pdf": "20261210_1013_0.pdf",
+   "uploaded": "09.12.2026 06:49 PM",
+   "chars": 10128
+  },
+  {
+   "kind": "Supplementary",
+   "bench": "Court 02",
+   "type": "HON'BLE MR. JUSTICE RAVINDRA MAITHANI HON'BLE MR. JUSTICE SIDDHARTHA SAH   SUPPLEMENTARY 2",
+   "file": "ehcr-20261210_1004_1249-01-court-02.pdf",
+   "source_pdf": "20261210_1004_1249.pdf",
+   "uploaded": "09.12.2026 06:49 PM",
+   "chars": 1294
   }
  ]
 }
