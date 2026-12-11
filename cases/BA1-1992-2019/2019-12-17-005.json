@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1992/2019:2019-12-17-005",
+ "title": "LOKENDRA versus STATE OF UTTARAKHAND",
+ "petitioner": "LOKENDRA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1992/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-12-17",
+ "cnr": "UKHC010148622019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1992/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFxB10JOni20E6lY%2FMpGeRznJGDyAMZgn3usM3DQY6MLP&caseno=BA1/1992/2019&cCode=1&cino=UKHC010148622019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8336a858fce494f66054dd4807bb966dd3be9eb11889ca300f3e2f071bb34526",
+ "fetched_at": "2026-12-11T19:27:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

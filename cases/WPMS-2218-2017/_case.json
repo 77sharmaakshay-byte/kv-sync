@@ -6,7 +6,7 @@
  "registration_number": "WPMS /2218/2017",
  "registration_date": "2017-08-31",
  "first_hearing_date": "2017-09-07",
- "next_hearing_date": "2026-12-01",
+ "next_hearing_date": "2026-12-15",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -112,6 +112,13 @@
  ],
  "history": [
   {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-12-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-12-01",
    "business_date": "2026-10-28",
    "purpose": "ADMISSION MATTERS -25",
@@ -192,14 +199,14 @@
    "hearing_date": null,
    "business_date": "2023-05-04",
    "purpose": "ORDER MATTERS -17",
-   "judge": "",
+   "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
    "business_date": "2023-05-04",
    "purpose": "ORDER MATTERS -17",
-   "judge": "Registrar (Judicial)",
+   "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {

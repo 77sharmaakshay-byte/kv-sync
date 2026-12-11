@@ -6,11 +6,11 @@
  "registration_number": "WPSB /611/2026",
  "registration_date": "2026-09-17",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-28",
+ "next_hearing_date": "2026-12-15",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+ "case_stage": "AFTER FRESH MATTERS -128",
  "status": "",
- "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Pankaj Purohit",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Subhash Upadhyay",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -51,6 +51,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-11-28",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": null,
    "business_date": "2026-11-21",
@@ -134,6 +141,15 @@
    "order_type": "WPSB/611/2026",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqDc2kV%2FDxRGyCckar9uK1z0UeVCIkpb7fZsK8PabE0l&caseno=WPSB/611/2026&cCode=1&cino=UKHC010165262026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-28",
+   "order_type": "WPSB/611/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqDc2kV%2FDxRGyCckar9uK1x9if9N4EeogSjM1O%2B9odTS&caseno=WPSB/611/2026&cCode=1&cino=UKHC010165262026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

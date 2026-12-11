@@ -6,7 +6,7 @@
  "registration_number": "WPMS /135/2011",
  "registration_date": "2011-01-18",
  "first_hearing_date": "2013-04-30",
- "next_hearing_date": "2026-10-14",
+ "next_hearing_date": "2026-12-15",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
@@ -67,6 +67,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-11-17",
+   "business_date": "2026-10-14",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-08-31",
    "business_date": "2026-08-04",
@@ -908,6 +915,15 @@
    "order_type": "WPMS/135/2011",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYob0ci8HPK2Pw9qeUC%2FqeYQWCkaPIcNknPjwhXidOYHbK&caseno=WPMS/135/2011&cCode=1&cino=UKHC010002792011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-14",
+   "order_type": "WPMS/135/2011",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYob0ci8HPK2Pw9qeUC%2FqeYQVKa1x9dEcveGy9QMbNt5Ks&caseno=WPMS/135/2011&cCode=1&cino=UKHC010002792011&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

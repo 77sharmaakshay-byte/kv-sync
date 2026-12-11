@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2078/2019:2019-09-24-001",
+ "title": "FAREEDA versus STATE OF UTTARAKHAND",
+ "petitioner": "FAREEDA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2078/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-09-24",
+ "cnr": "UKHC010155762019",
+ "doc_kind": "order",
+ "order_type": "BA1/2078/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF2LW8TfMpP1D1FGfAnTyFZYJ1nP3cptblODtNPCgKkdC&caseno=BA1/2078/2019&cCode=1&cino=UKHC010155762019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "36377186190ca896e21a4e452ab60f39d313609ef42d7f19909988c873382a08",
+ "fetched_at": "2026-12-11T19:25:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

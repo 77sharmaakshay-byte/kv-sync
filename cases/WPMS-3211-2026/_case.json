@@ -6,9 +6,9 @@
  "registration_number": "WPMS /3211/2026",
  "registration_date": "2026-10-13",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-26",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "ADMISSION MATTERS -25",
  "status": "",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
@@ -29,11 +29,11 @@
   },
   {
    "name": "EXECUTIVE OFFICER",
-   "advocate": "BHUWAN BHATT"
+   "advocate": "BHUWAN BHATT,LALIT MIGLANI"
   },
   {
    "name": "THE TOWN VENDING COMMITTEE",
-   "advocate": "BHUWAN BHATT"
+   "advocate": "BHUWAN BHATT,LALIT MIGLANI"
   }
  ],
  "acts": [
@@ -51,6 +51,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-11-25",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-25",
+   "business_date": "2026-10-26",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": null,
    "business_date": "2026-10-15",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -64,6 +78,15 @@
    "order_type": "WPMS/3211/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQovNRyhr0Vqq0CALv17X1R2tKcnQFz5VuwGzQtA7mXmk&caseno=WPMS/3211/2026&cCode=1&cino=UKHC010184972026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-26",
+   "order_type": "WPMS/3211/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQovNRyhr0Vqq0CALv17X1R0b5qa%2FtcIfwePRhMibALFC&caseno=WPMS/3211/2026&cCode=1&cino=UKHC010184972026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

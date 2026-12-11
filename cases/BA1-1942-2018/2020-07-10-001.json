@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1942/2018:2020-07-10-001",
+ "title": "RAKESH versus STATE OF UTTARAKHAND",
+ "petitioner": "RAKESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1942/2018",
+ "case_type": "BA1",
+ "decision_date": "2020-07-10",
+ "cnr": "UKHC010176512018",
+ "doc_kind": "order",
+ "order_type": "BA1/1942/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL8Pz9P0Z1%2F8GpMwBLFyeSJxXk11KeIxlV86l0ta8EHE4&caseno=BA1/1942/2018&cCode=1&cino=UKHC010176512018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a7101478245b5448a9d6a7f0fbca29df9d794a545f86741486db3f2a3cb6132e",
+ "fetched_at": "2026-12-11T19:29:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

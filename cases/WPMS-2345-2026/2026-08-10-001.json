@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2345/2026:2026-08-10-001",
+ "title": "SHRI BAIJNATH versus SHRI RAM DAS",
+ "petitioner": "SHRI BAIJNATH",
+ "respondent": "SHRI RAM DAS",
+ "case_no": "WPMS/2345/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-08-10",
+ "cnr": "UKHC010136572026",
+ "doc_kind": "order",
+ "order_type": "WPMS/2345/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQu6QbC%2B2zLY3n%2FlwoB8w63b4k%2FUtYV5R3UDbvZbbXhP2&caseno=WPMS/2345/2026&cCode=1&cino=UKHC010136572026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "85cefbe6f281c7f36064e6a8e5db1670adb475a86c1520d25a8868795dd100dd",
+ "fetched_at": "2026-12-11T19:19:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

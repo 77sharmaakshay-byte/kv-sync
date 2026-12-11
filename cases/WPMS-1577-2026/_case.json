@@ -6,7 +6,7 @@
  "registration_number": "WPMS /1577/2026",
  "registration_date": "2026-05-26",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-02",
+ "next_hearing_date": "2026-12-15",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS (AFTER FRESH) -30",
  "status": "",
@@ -52,6 +52,27 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-12-08",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": "2026-12-08",
+   "business_date": "2026-12-07",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-07",
+   "business_date": "2026-12-02",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -103,6 +124,15 @@
    "order_type": "WPMS/1577/2026",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrbQjGrC3VGRUVl1QGoyInjPJTu3sklEQvZAbIJM4uN8&caseno=WPMS/1577/2026&cCode=1&cino=UKHC010090522026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-02",
+   "order_type": "WPMS/1577/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrbQjGrC3VGRUVl1QGoyInhoO9szBJF%2FIX5s73RcnOXZ&caseno=WPMS/1577/2026&cCode=1&cino=UKHC010090522026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

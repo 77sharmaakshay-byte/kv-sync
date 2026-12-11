@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1974/2019:2023-05-25-011",
+ "title": "RAJENDRA SINGH versus MADAN SINGH",
+ "petitioner": "RAJENDRA SINGH",
+ "respondent": "MADAN SINGH",
+ "case_no": "WPMS/1974/2019",
+ "case_type": "WPMS",
+ "decision_date": "2023-05-25",
+ "cnr": "UKHC010104042019",
+ "doc_kind": "order",
+ "order_type": "WPMS/1974/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "URGENCY APPLICATIONS -140",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF9QY%2BGByqz8CKZaDc74sxED6BBTwLQd2hHIyK0fieLff&caseno=WPMS/1974/2019&cCode=1&cino=UKHC010104042019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1a5b1b7dd5dc6ce725ac88b093985e1be42aaa463a2a68c291b9135f235c9615",
+ "fetched_at": "2026-12-11T19:20:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

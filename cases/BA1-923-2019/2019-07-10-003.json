@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/923/2019:2019-07-10-003",
+ "title": "BOBY versus STATE OF UTTARAKHAND",
+ "petitioner": "BOBY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/923/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-07-10",
+ "cnr": "UKHC010062982019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/923/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFyCumOKU%2BljAWdp9u2D6ZIJFdzX3ctnxjuvjTj9pkleF&caseno=BA1/923/2019&cCode=1&cino=UKHC010062982019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e1c125efce8296330a77316a9d353cfe4dfb3104ab214538412401694911bfea",
+ "fetched_at": "2026-12-11T19:26:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

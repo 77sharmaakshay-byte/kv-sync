@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3097/2026:2026-11-04-002",
+ "title": "MEENA versus RAJIV BERRY",
+ "petitioner": "MEENA",
+ "respondent": "RAJIV BERRY",
+ "case_no": "WPMS/3097/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-11-04",
+ "cnr": "UKHC010177442026",
+ "doc_kind": "order",
+ "order_type": "WPMS/3097/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgFnIpHOMPkNqHu41vDBxdYBgQiN3yUdZ9gxg13lm%2BXj&caseno=WPMS/3097/2026&cCode=1&cino=UKHC010177442026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "abc50873c28c68ffc67670bb500fb4b8d664dc3b05bd364cb7c7b4de9c4bb946",
+ "fetched_at": "2026-12-11T19:21:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

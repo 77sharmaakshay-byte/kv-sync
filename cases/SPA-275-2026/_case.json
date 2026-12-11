@@ -6,7 +6,7 @@
  "registration_number": "SPA /275/2026",
  "registration_date": "2026-06-17",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-04",
+ "next_hearing_date": "2026-12-15",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
@@ -57,6 +57,13 @@
    "purpose": "Time Barred (Fresh Cases) -247",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-12-04",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-12-04",
@@ -152,6 +159,15 @@
    "order_type": "SPA/275/2026",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgUk%2BPjDAZagatmUrcKJWJHn4TsS4PG3QgGB6PoBI6Sf&caseno=SPA/275/2026&cCode=1&cino=UKHC010107962026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-04",
+   "order_type": "SPA/275/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgUk%2BPjDAZagatmUrcKJWJG7Zja2jMy5mma5nYuH%2BsaO&caseno=SPA/275/2026&cCode=1&cino=UKHC010107962026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

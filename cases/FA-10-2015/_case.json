@@ -6,11 +6,11 @@
  "registration_number": "FA /10/2015",
  "registration_date": "2015-01-15",
  "first_hearing_date": "2015-02-24",
- "next_hearing_date": "2026-11-05",
+ "next_hearing_date": "2026-12-15",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
- "coram": "Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -49,6 +49,13 @@
    "purpose": "FOR FINAL HEARING -40",
    "judge": "",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-11-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-11-05",
@@ -524,6 +531,15 @@
    "order_type": "FA/10/2015",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQWa01yRqKp4Roeuh8MbX5GgAWIi9ywp%2BcCS2gv2r3dF&caseno=FA/10/2015&cCode=1&cino=UKHC010034822015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-05",
+   "order_type": "FA/10/2015",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQWa01yRqKp4Roeuh8MbX5EMbFHd5fXgMzUBZSNGY7ur&caseno=FA/10/2015&cCode=1&cino=UKHC010034822015&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2150/2019:2019-11-08-001",
+ "title": "ASHA versus STATE OF UTTARAKHAND",
+ "petitioner": "ASHA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2150/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-11-08",
+ "cnr": "UKHC010161932019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2150/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFw7PG4QM8ycb7UAVM7LGki%2BkhSwpAQ%2F%2BrBbNhRwIScXd&caseno=BA1/2150/2019&cCode=1&cino=UKHC010161932019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cd06e15636344cfde93eab4c72895392cfb0953cac3662c42d9f4517d95d04c6",
+ "fetched_at": "2026-12-11T19:23:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

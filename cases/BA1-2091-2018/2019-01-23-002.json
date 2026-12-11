@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2091/2018:2019-01-23-002",
+ "title": "AMZAD versus STATE OF UTTARAKHAND",
+ "petitioner": "AMZAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2091/2018",
+ "case_type": "BA1",
+ "decision_date": "2019-01-23",
+ "cnr": "UKHC010185062018",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2091/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL%2FuLAf2iYQ34GUEHUzCk4SYn7uT7iBSoQhgqQCmzA7B%2B&caseno=BA1/2091/2018&cCode=1&cino=UKHC010185062018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "81ed27a8a2312148ba5b6c186b58c55758e0122103b1e41a39b370c52d0e0db3",
+ "fetched_at": "2026-12-11T19:32:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

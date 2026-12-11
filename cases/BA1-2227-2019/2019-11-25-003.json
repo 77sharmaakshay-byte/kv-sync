@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2227/2019:2019-11-25-003",
+ "title": "SHAMMO versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAMMO",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2227/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-11-25",
+ "cnr": "UKHC010168542019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2227/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF3zSLSpjwDKrbNM3FtBnU0Iqa5QXufoKHWHsSb07arWz&caseno=BA1/2227/2019&cCode=1&cino=UKHC010168542019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8a069d83fe1ec7cbd47e1e7014219a3480a63c6eb334d631b5f8a880f39c6b0f",
+ "fetched_at": "2026-12-11T19:25:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,24 +1,236 @@
 {
  "cnr_number": "UKHC010131212026",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /6820/2026",
+ "filing_date": "2026-07-24",
+ "registration_number": "WPMS /2259/2026",
+ "registration_date": "2026-07-24",
  "first_hearing_date": null,
- "next_hearing_date": null,
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
- "case_stage": "",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
- "coram": "",
- "bench_type": "",
+ "coram": "Hon'ble Mr. Justice Alok Mahra",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "MURAD SHAH",
+   "advocate": "ANIL KUMAR JOSHI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "DIRECTOR",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "RAJKIYA SHIKSHAK SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "RAVINDRA SINGH RANA",
+   "advocate": "B D PANDE,RAVI JOSHI"
+  },
+  {
+   "name": "BHUWAN CHANDRA JOSHI",
+   "advocate": "B D PANDE,RAVI JOSHI"
+  },
+  {
+   "name": "ANKIT JOSHI",
+   "advocate": "B D PANDE,RAVI JOSHI"
+  },
+  {
+   "name": "VINOD KUMAR JEENA",
+   "advocate": "B D PANDE,RAVI JOSHI"
+  },
+  {
+   "name": "BADRI PRASAD SEMWAL",
+   "advocate": "NIRANJAN BHATT"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2026-07-28",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -260",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-12-03",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-18",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-04",
+   "business_date": "2026-10-06",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-10-06",
+   "business_date": "2026-09-22",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-09-16",
+   "business_date": "2026-08-24",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-09-23",
+   "business_date": "2026-08-12",
+   "purpose": "FRESH CASES FOR ADMISSION -260",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-08-12",
+   "business_date": "2026-08-10",
+   "purpose": "FRESH CASES FOR ADMISSION -260",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-08-10",
+   "business_date": "2026-08-05",
+   "purpose": "FRESH CASES FOR ADMISSION -260",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-08-05",
+   "business_date": "2026-08-03",
+   "purpose": "FRESH CASES FOR ADMISSION -260",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-08-03",
+   "business_date": "2026-07-28",
+   "purpose": "FRESH CASES FOR ADMISSION -260",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2026-07-28",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQep30EjzOcrXrwmQJ13%2BZyj&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-08-03",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQdFClVsP%2FJTYrsbeDaOWHns&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-08-05",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQf%2FrO2Y0%2FCCE%2FpnPoUdo%2F5f&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-08-10",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQd7v6xfxek9LllsaRzUxwoA&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-08-12",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQeDmcEXZkZKEDBnWLGiC6Sy&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-08-24",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQeeOFRdVSjDwcZRVu97ta0z&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-09-22",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQdA0xRsXxTCy7odniYXCd6J&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-06",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQeoDPlqO%2FCmpnnMoSeYpdG8&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-18",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQc%2FLeQqI0vxYP%2FPYdXjmgyQ&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-03",
+   "order_type": "WPMS/2259/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsHQ3dAgdE0SGapmdJnTsQedFhc29VuvsEeRxafDk7kB&caseno=WPMS/2259/2026&cCode=1&cino=UKHC010131212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

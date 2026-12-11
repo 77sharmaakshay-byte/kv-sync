@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1944/2018:2020-06-11-003",
+ "title": "SHADAB versus STATE OF UTTARAKHAND",
+ "petitioner": "SHADAB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1944/2018",
+ "case_type": "BA1",
+ "decision_date": "2020-06-11",
+ "cnr": "UKHC010176492018",
+ "doc_kind": "order",
+ "order_type": "BA1/1944/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL4Z5ADQLcmFuAdAv8BsVuZW3lIMRLQ%2FKp%2F%2BHzXw8QG20&caseno=BA1/1944/2018&cCode=1&cino=UKHC010176492018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "372f1c64c4f25c6e731d19d012ff7537eda96310ecf9cff6d6b49b495d8eb24e",
+ "fetched_at": "2026-12-11T19:32:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

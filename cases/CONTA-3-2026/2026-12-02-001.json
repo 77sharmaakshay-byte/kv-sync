@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CONTA/3/2026:2026-12-02-001",
+ "title": "SANJAY KUMAR PATHAK versus M/S RAM KRISHNA JAYARA A PARTNERSHIP FIRM",
+ "petitioner": "SANJAY KUMAR PATHAK",
+ "respondent": "M/S RAM KRISHNA JAYARA A PARTNERSHIP FIRM",
+ "case_no": "CONTA/3/2026",
+ "case_type": "CONTA",
+ "decision_date": "2026-12-02",
+ "cnr": "UKHC010161352026",
+ "doc_kind": "order",
+ "order_type": "CONTA/3/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrJAwuJTW%2BQAyXe8k3opAe40kw0mutyVzL59PKwliX3q&caseno=CONTA/3/2026&cCode=1&cino=UKHC010161352026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7c45cc053eb04f80e116689d2dc54535037662d2bf103a0ddf0b5443b94e3451",
+ "fetched_at": "2026-12-11T19:14:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

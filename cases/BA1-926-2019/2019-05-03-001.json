@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/926/2019:2019-05-03-001",
+ "title": "RINKU versus STATE OF UTTARAKHAND",
+ "petitioner": "RINKU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/926/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-05-03",
+ "cnr": "UKHC010063022019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/926/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF%2FejgQ4Y1HDVKgB%2FoQ%2FTbBAHTx0IZATaOyxkUGMVP56K&caseno=BA1/926/2019&cCode=1&cino=UKHC010063022019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c89f591478c48abf229830ceaedf86c713859f46ae539fd312094366f4b504aa",
+ "fetched_at": "2026-12-11T19:28:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

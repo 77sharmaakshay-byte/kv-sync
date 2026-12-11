@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/301/2019:2019-02-14-001",
+ "title": "ARUN versus STATE OF UTTARAKHAND",
+ "petitioner": "ARUN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/301/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-02-14",
+ "cnr": "UKHC010019382019",
+ "doc_kind": "order",
+ "order_type": "BA1/301/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF0%2BKCk0COaviqkvAzvN3mVb1H%2FG2yut2U7xodBH3Dzag&caseno=BA1/301/2019&cCode=1&cino=UKHC010019382019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "466b99262ce9cce761d3e12f411eec950ced9b0b7e1b5f50d4c3b11473ffa904",
+ "fetched_at": "2026-12-11T19:30:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

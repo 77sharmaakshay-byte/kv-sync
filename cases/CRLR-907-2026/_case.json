@@ -6,11 +6,11 @@
  "registration_number": "CRLR /907/2026",
  "registration_date": "2026-11-26",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-28",
+ "next_hearing_date": "2026-12-15",
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "AFTER FRESH MATTERS -128",
  "status": "",
- "coram": "Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "POONAM SHAH",
-   "advocate": "NEERAJ SINGH KAIRA,ANUGRAH ISSAIL MASSEY,ANUGRAH ISSAIL MASSEY, ,ANJU MEHTA,ANUGRAH ISSAIL MASSEY"
+   "advocate": "NEERAJ SINGH KAIRA,ANUGRAH ISSAIL MASSEY,ANUGRAH ISSAIL MASSEY, ,VIMAL SAINI,KUSH GOSWAMI,RAGHAV SINGHAL,ANJU MEHTA,ANUGRAH ISSAIL MASSEY"
   }
  ],
  "respondents": [
@@ -41,7 +41,47 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Siddhartha Sah",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-12-10",
+   "purpose": "JUST AFTER FRESH MATTERS -252",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-10",
+   "business_date": "2026-12-02",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-28",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-11-28",
+   "order_type": "CRLR/907/2026",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpRUkuase0tCS2JVDrCIceK9PCh20fjhyJo4JQd0a3bD&caseno=CRLR/907/2026&cCode=1&cino=UKHC010210802026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-02",
+   "order_type": "CRLR/907/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpRUkuase0tCS2JVDrCIceJ9rNQIWXY0xnaFwSgx6RT6&caseno=CRLR/907/2026&cCode=1&cino=UKHC010210802026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

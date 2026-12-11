@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/155/2020:2020-10-08-001",
+ "title": "STATE OF UTTARAKHAND versus GOPAL KRISHAN (DECEASED)",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "GOPAL KRISHAN (DECEASED)",
+ "case_no": "SPA/155/2020",
+ "case_type": "SPA",
+ "decision_date": "2020-10-08",
+ "cnr": "UKHC010078032020",
+ "doc_kind": "order",
+ "order_type": "SPA/155/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjEeODPFqMHPXOZDLtnF3oo2GP4NGPu0AhBAwPuCxxVvg&caseno=SPA/155/2020&cCode=1&cino=UKHC010078032020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1209dfe2616193c1224b9d3a8d2d03280f08c25a703cffb2afd2dce08a87f303",
+ "fetched_at": "2026-12-11T19:11:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

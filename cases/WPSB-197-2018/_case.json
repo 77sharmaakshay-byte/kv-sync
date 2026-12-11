@@ -6,7 +6,7 @@
  "registration_number": "WPSB /197/2018",
  "registration_date": "2018-05-28",
  "first_hearing_date": "2018-07-16",
- "next_hearing_date": "2026-11-06",
+ "next_hearing_date": "2026-12-15",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
@@ -43,6 +43,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-11-06",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-10-06",
    "business_date": "2026-09-02",
@@ -397,6 +404,15 @@
    "order_type": "WPSB/197/2018",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGLwv0CFm2FAJFZlK2khmRrcHqUFK1Ac2P13ieb01XfIa5&caseno=WPSB/197/2018&cCode=1&cino=UKHC010073382018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-06",
+   "order_type": "WPSB/197/2018",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGLwv0CFm2FAJFZlK2khmRrcFR4YIviDcsebBtTKGidaVc&caseno=WPSB/197/2018&cCode=1&cino=UKHC010073382018&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

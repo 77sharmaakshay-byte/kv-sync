@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1615/2018:2020-07-10-001",
+ "title": "KAMAL versus STATE OF UTTARAKHAND",
+ "petitioner": "KAMAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1615/2018",
+ "case_type": "BA1",
+ "decision_date": "2020-07-10",
+ "cnr": "UKHC010145162018",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1615/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL3XSpHGLAApbFYd7XmUHCP0bsNeEuG8aoaNQoN1GIHuy&caseno=BA1/1615/2018&cCode=1&cino=UKHC010145162018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "aaffaa527295e363b50750ffecd1bc93d952a4a9ce91542fd9118651cff09326",
+ "fetched_at": "2026-12-11T19:32:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

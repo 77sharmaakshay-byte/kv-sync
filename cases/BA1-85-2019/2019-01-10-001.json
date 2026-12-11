@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/85/2019:2019-01-10-001",
+ "title": "AHSAN versus STATE OF UTTARAKHAND",
+ "petitioner": "AHSAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/85/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-01-10",
+ "cnr": "UKHC010006492019",
+ "doc_kind": "order",
+ "order_type": "BA1/85/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFw%2FYc22yXMGO%2F8gIBpGCzYwSXK%2FyXvbkykhKLN%2FsBoeL&caseno=BA1/85/2019&cCode=1&cino=UKHC010006492019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "beaf3d92d2dcb3ea6a1b7d8a17478eb68f23c4defaf6b76a46ce79b6e1d5c4cf",
+ "fetched_at": "2026-12-11T19:28:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

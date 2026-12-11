@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/3/2026:2026-01-06-001",
+ "title": "AKHILESH KUMAR versus MAHESH CHANDRA JOSHI",
+ "petitioner": "AKHILESH KUMAR",
+ "respondent": "MAHESH CHANDRA JOSHI",
+ "case_no": "WPSB/3/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-01-06",
+ "cnr": "UKHC010000852026",
+ "doc_kind": "order",
+ "order_type": "WPSB/3/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqwZ1maNUAi5osKR%2F3fGAbyorskyTo5IJFAAFFocXViP&caseno=WPSB/3/2026&cCode=1&cino=UKHC010000852026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3699141ef2572ad888fed13c6c1d53361a4215101273a6c820ae68cdb4560b4f",
+ "fetched_at": "2026-12-11T19:13:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

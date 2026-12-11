@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/95/2025:2026-03-11-002",
+ "title": "PRADEEP SHAH versus STATE OF UTTARAKHAND",
+ "petitioner": "PRADEEP SHAH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/95/2025",
+ "case_type": "WPPIL",
+ "decision_date": "2026-03-11",
+ "cnr": "UKHC010078702025",
+ "doc_kind": "order",
+ "order_type": "WPPIL/95/2025",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4dMyAzYCgsGcQNmL4X9nJftMCOe33Hy0v%2B8h4gYnmfJ&caseno=WPPIL/95/2025&cCode=1&cino=UKHC010078702025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9861a6c48539634e5e4603937d5de0fa3fdbc681779d52ba74cbd4b1edc7628c",
+ "fetched_at": "2026-12-11T19:14:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

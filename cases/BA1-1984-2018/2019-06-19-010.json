@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1984/2018:2019-06-19-010",
+ "title": "DILSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "DILSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1984/2018",
+ "case_type": "BA1",
+ "decision_date": "2019-06-19",
+ "cnr": "UKHC010178802018",
+ "doc_kind": "order",
+ "order_type": "BA1/1984/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGLw%2BoEXVAABNy4e8Rb%2FSqsHfcNNjiA6tjc3SBwSHyxP1Z&caseno=BA1/1984/2018&cCode=1&cino=UKHC010178802018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0fa06f8b1b1948cea2ffc8d39e3d9534b02317a899bd7348d9830198ef547695",
+ "fetched_at": "2026-12-11T19:29:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

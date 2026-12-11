@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/155/2020:2021-01-08-004",
+ "title": "STATE OF UTTARAKHAND versus GOPAL KRISHAN (DECEASED)",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "GOPAL KRISHAN (DECEASED)",
+ "case_no": "SPA/155/2020",
+ "case_type": "SPA",
+ "decision_date": "2021-01-08",
+ "cnr": "UKHC010078032020",
+ "doc_kind": "order",
+ "order_type": "SPA/155/2020",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjEeODPFqMHPXOZDLtnF3oo2m4pR5viXgKdxjFKToWzD2&caseno=SPA/155/2020&cCode=1&cino=UKHC010078032020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "99bc28b765b7abf32d2772c653466eb63bd9d3eb50620b79e171199a21befae9",
+ "fetched_at": "2026-12-11T19:11:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

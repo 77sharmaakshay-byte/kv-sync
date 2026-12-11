@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/236/2013:2013-02-20-001",
+ "title": "SADDAM versus STATE",
+ "petitioner": "SADDAM",
+ "respondent": "STATE",
+ "case_no": "BA1/236/2013",
+ "case_type": "BA1",
+ "decision_date": "2013-02-20",
+ "cnr": "UKHC010030202013",
+ "doc_kind": "judgment",
+ "order_type": "BA1/236/2013",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIdYutibq6jnJpu6ez7JSHdlnCi9gvtbXlLAtLy1r7MYa&caseno=BA1/236/2013&cCode=1&cino=UKHC010030202013&state_code=15&court_code=1&&appFlag=",
+ "sha256": "eaa81e681aaaa50736f54440aa63cab8c64fd3962c0c184b50fee7cbb93d8ed0",
+ "fetched_at": "2026-12-11T19:33:11+00:00",
+ "fetched_by": "fetch_live.py"
+}
