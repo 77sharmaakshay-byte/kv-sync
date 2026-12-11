@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/78/2021:2021-09-01-002",
+ "title": "KHURSHID AHMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "KHURSHID AHMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/78/2021",
+ "case_type": "WPPIL",
+ "decision_date": "2021-09-01",
+ "cnr": "UKHC010063162021",
+ "doc_kind": "order",
+ "order_type": "WPPIL/78/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIrKbID6RMsnzXK%2BePRlkLlzbLQSglcW7U8Qinhalidk&caseno=WPPIL/78/2021&cCode=1&cino=UKHC010063162021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5e7f444148606c9902c7b8e27f4c0c4d4d80c2af479b28f10912212970ecf985",
+ "fetched_at": "2026-12-11T15:07:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

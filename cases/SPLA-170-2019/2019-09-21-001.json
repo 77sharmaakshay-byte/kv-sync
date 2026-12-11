@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPLA/170/2019:2019-09-21-001",
+ "title": "MAMTA versus ASHOK KUMAR",
+ "petitioner": "MAMTA",
+ "respondent": "ASHOK KUMAR",
+ "case_no": "SPLA/170/2019",
+ "case_type": "SPLA",
+ "decision_date": "2019-09-21",
+ "cnr": "UKHC010153282019",
+ "doc_kind": "order",
+ "order_type": "SPLA/170/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFxPzxLgEncJpV4pOqGKyHQ42Ejcp14coQggLQ9qnbkH6&caseno=SPLA/170/2019&cCode=1&cino=UKHC010153282019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "abbdde5efc912df4e02cd6527bef912922af90bc3df15c4bbef437fd20ce0e20",
+ "fetched_at": "2026-12-11T14:44:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

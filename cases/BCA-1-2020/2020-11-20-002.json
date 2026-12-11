@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BCA/1/2020:2020-11-20-002",
+ "title": "JANKI DEVI versus STATE OF UTTARAKHAND",
+ "petitioner": "JANKI DEVI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BCA/1/2020",
+ "case_type": "BCA",
+ "decision_date": "2020-11-20",
+ "cnr": "UKHC010000682020",
+ "doc_kind": "order",
+ "order_type": "BCA/1/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHd3env%2Flb33C8jlv%2FmTouE4K%2BR2U3tGuLHYwj221liL&caseno=BCA/1/2020&cCode=1&cino=UKHC010000682020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "495725482c70d040066206458b7dceea0c56d8aa71567dfd23c81c2306a71a34",
+ "fetched_at": "2026-12-11T14:41:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

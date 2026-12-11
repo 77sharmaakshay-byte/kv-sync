@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/208/2020:2020-01-22-001",
+ "title": "HITESH BHATNAGAR versus DISTRICT MAGISTRATE US NAGAR",
+ "petitioner": "HITESH BHATNAGAR",
+ "respondent": "DISTRICT MAGISTRATE US NAGAR",
+ "case_no": "WPMS/208/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-01-22",
+ "cnr": "UKHC010012982020",
+ "doc_kind": "order",
+ "order_type": "WPMS/208/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDd0GSe6FW8RbhcOP8WMOFbpogB6rGHaOuf00EEATvVD&caseno=WPMS/208/2020&cCode=1&cino=UKHC010012982020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4d39b32948fb353c35d7126d45283d896a701299f9fe82f6581b3e80c6bf64e4",
+ "fetched_at": "2026-12-11T14:59:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

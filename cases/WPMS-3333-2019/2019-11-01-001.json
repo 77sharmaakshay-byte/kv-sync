@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3333/2019:2019-11-01-001",
+ "title": "KHURSHEED AHMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "KHURSHEED AHMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/3333/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-11-01",
+ "cnr": "UKHC010175622019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/3333/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwHFPODJYHg4Q%2BACdqyBuCjSS3UjyGzlU77IcpNhYnt3&caseno=WPMS/3333/2019&cCode=1&cino=UKHC010175622019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1fc3c0c051626a4842f7645679db49d0502458b9b74156cd8c98f10aae30df92",
+ "fetched_at": "2026-12-11T14:59:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

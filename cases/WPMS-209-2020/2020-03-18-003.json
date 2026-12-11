@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/209/2020:2020-03-18-003",
+ "title": "JOGA SINGH versus DISTRICT MAGISTRATE UDHAM SINGH NAGAR",
+ "petitioner": "JOGA SINGH",
+ "respondent": "DISTRICT MAGISTRATE UDHAM SINGH NAGAR",
+ "case_no": "WPMS/209/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-03-18",
+ "cnr": "UKHC010012972020",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/209/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAdxwK0AfM12VGGcrX38AriDaVN6ZMcCyqanu0eOVEeR&caseno=WPMS/209/2020&cCode=1&cino=UKHC010012972020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bbab274d9220ffda5ec43e7d7c171faa6c5263245f1b078d4adb88f726bb69d5",
+ "fetched_at": "2026-12-11T14:58:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPLA/168/2020:2020-11-28-001",
+ "title": "STATE OF UTTARAKHAND versus ROSHAN ALIAS KHALEEL",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "ROSHAN ALIAS KHALEEL",
+ "case_no": "SPLA/168/2020",
+ "case_type": "SPLA",
+ "decision_date": "2020-11-28",
+ "cnr": "UKHC010108472020",
+ "doc_kind": "order",
+ "order_type": "SPLA/168/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Order on Applications (Time Barred Cases) -250",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIbyEHllpZ0ZyWkeqZxC2%2F35aWyaC0J%2FUyPdKUCA9gB0&caseno=SPLA/168/2020&cCode=1&cino=UKHC010108472020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "77108e878badb884b6cf81f1c549824a3a336be758234ff0e09697d4c4220a5a",
+ "fetched_at": "2026-12-11T14:43:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

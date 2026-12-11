@@ -1,0 +1,84 @@
+{
+ "cnr_number": "UKHC010044922020",
+ "case_type": "BAST",
+ "filing_number": "BAST /2491/2020",
+ "filing_date": "2020-05-14",
+ "registration_number": "BAST /9/2020",
+ "registration_date": "2020-05-14",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2020-05-26",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "SHIVAM BHATIA",
+   "advocate": "ABHISHEK VERMA"
+  },
+  {
+   "name": "RAKESH BHATIA",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "506"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2020-05-21",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-05-26",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-06-08",
+   "business_date": "2020-05-21",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2020-05-21",
+   "order_type": "BAST/9/2020",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjACfbUYAclIUoXGzljXHYKe%2F3Lc0MhRYw3mNTVAsbEiD&caseno=BAST/9/2020&cCode=1&cino=UKHC010044922020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-05-26",
+   "order_type": "BAST/9/2020",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjACfbUYAclIUoXGzljXHYKf9%2Bd0tHMeDc93n%2FYwnYI8M&caseno=BAST/9/2020&cCode=1&cino=UKHC010044922020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1017/2021:2022-03-15-003",
+ "title": "KANTA TALWAR versus STATE OF UTTARKAHAND",
+ "petitioner": "KANTA TALWAR",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "WPCRL/1017/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-03-15",
+ "cnr": "UKHC010071692021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/1017/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkH9AJaHxFD9COJQPccFZijgnpD6csYphECEpD6%2BlK4lr&caseno=WPCRL/1017/2021&cCode=1&cino=UKHC010071692021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3c66f4b0c4a66995bc3f2217e2daa12d570e75c4febaf18d9c1f3acd9ff61990",
+ "fetched_at": "2026-12-11T14:46:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

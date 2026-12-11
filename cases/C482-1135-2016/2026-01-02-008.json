@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C482/1135/2016:2026-01-02-008",
+ "title": "Farhat Hussain versus Afjal Hussain",
+ "petitioner": "Farhat Hussain",
+ "respondent": "Afjal Hussain",
+ "case_no": "C482/1135/2016",
+ "case_type": "C482",
+ "decision_date": "2026-01-02",
+ "cnr": "UKHC010032002016",
+ "doc_kind": "order",
+ "order_type": "C482/1135/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBZfdmkcAmAGlMTTyw2WptmgiXJqbk9Qt4Xnn7lZG9lMd&caseno=C482/1135/2016&cCode=1&cino=UKHC010032002016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "03f2a46e8ff541857bc895888a547423bda63365b3931d184f7d24c5b878b7f7",
+ "fetched_at": "2026-12-11T14:39:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

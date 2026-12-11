@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1284/2019:2019-07-31-001",
+ "title": "UPEKSHA versus SENIOR SUPERINTENDENT OF POLICE US NAGAR",
+ "petitioner": "UPEKSHA",
+ "respondent": "SENIOR SUPERINTENDENT OF POLICE US NAGAR",
+ "case_no": "WPCRL/1284/2019",
+ "case_type": "WPCRL",
+ "decision_date": "2019-07-31",
+ "cnr": "UKHC010118032019",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/1284/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF18gpqXvBW%2BRfOt8HsaPJMOT718pqVCDIu8Qq6z8aCU8&caseno=WPCRL/1284/2019&cCode=1&cino=UKHC010118032019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8d6de1e85604a4dd6cdb8ecb9cab48c728095198768dbd80b8d7ffc3d2fd043b",
+ "fetched_at": "2026-12-11T14:48:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

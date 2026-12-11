@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1943/2021:2021-09-20-002",
+ "title": "BABLU versus DISTRICT MAGISTRATE CHAMOLI",
+ "petitioner": "BABLU",
+ "respondent": "DISTRICT MAGISTRATE CHAMOLI",
+ "case_no": "WPMS/1943/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-09-20",
+ "cnr": "UKHC010114742021",
+ "doc_kind": "order",
+ "order_type": "WPMS/1943/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkB2ts07e8cr4rRMmmhvwslO9mKq%2B7aZmwGx7NiNIrMzP&caseno=WPMS/1943/2021&cCode=1&cino=UKHC010114742021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "51dd4ee261f7c44050547feef54b63be7147c668d35b09e5c7ca6b68b343f4b4",
+ "fetched_at": "2026-12-11T14:57:58+00:00",
+ "fetched_by": "fetch_live.py"
+}
