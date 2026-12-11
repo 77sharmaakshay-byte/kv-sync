@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1021/2020:2020-07-20-002",
+ "title": "GULAB versus STATE OF UTTARAKHAND",
+ "petitioner": "GULAB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1021/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-20",
+ "cnr": "UKHC010055872020",
+ "doc_kind": "order",
+ "order_type": "BA1/1021/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJ4ry0EZMvTCaC0Sy%2BsCMYI9mmSTq8N6qjKv6Y2IzSei&caseno=BA1/1021/2020&cCode=1&cino=UKHC010055872020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6465512406e65c263084054f1e233812feaff8b451395a216613acf09ae4519b",
+ "fetched_at": "2026-12-11T16:18:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:AO/106/2016:2016-12-01-002",
+ "title": "SMT. KAMLA DEVI versus RAMESH CHANDRA",
+ "petitioner": "SMT. KAMLA DEVI",
+ "respondent": "RAMESH CHANDRA",
+ "case_no": "AO/106/2016",
+ "case_type": "AO",
+ "decision_date": "2016-12-01",
+ "cnr": "UKHC010003452016",
+ "doc_kind": "order",
+ "order_type": "AO/106/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ORDER MATTERS -17",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBaRLx7OjHxs5ti2xvbGTsJeH9T%2BO8pHN19z%2BrwG7QPfj&caseno=AO/106/2016&cCode=1&cino=UKHC010003452016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3d05ea103d2fa78edb3de53466d62057bdfbe2718f46c47af245be98d5578523",
+ "fetched_at": "2026-12-11T15:46:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

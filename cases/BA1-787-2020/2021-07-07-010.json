@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/787/2020:2021-07-07-010",
+ "title": "JAVED versus STATE OF UTTARAKHAND",
+ "petitioner": "JAVED",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/787/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-07-07",
+ "cnr": "UKHC010046922020",
+ "doc_kind": "order",
+ "order_type": "BA1/787/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDI4odmZJDCvlPOyEY99%2Ft2QDbJcO2WuqsNxVneq3RIV&caseno=BA1/787/2020&cCode=1&cino=UKHC010046922020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4f9a92c031f0141cbab17b64e6f61e16eca7571433ca64bda73b6dc013665eb5",
+ "fetched_at": "2026-12-11T16:19:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1429/2020:2020-12-01-005",
+ "title": "ARSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "ARSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1429/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-01",
+ "cnr": "UKHC010075142020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1429/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKmuOuEFqdLNU5jiCL%2FgGp98uv9SoACcDzdlzSvq5Pne&caseno=BA1/1429/2020&cCode=1&cino=UKHC010075142020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "df51a8ce94caaa3301110764d66d67b209bb6b32c5366c64b5cd86918395ea6b",
+ "fetched_at": "2026-12-11T16:17:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

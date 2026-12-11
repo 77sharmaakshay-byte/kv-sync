@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1883/2020:2020-09-30-001",
+ "title": "AKASH versus STATE OF UTTARAKHAND",
+ "petitioner": "AKASH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1883/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-09-30",
+ "cnr": "UKHC010095682020",
+ "doc_kind": "order",
+ "order_type": "BA1/1883/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjOcIe4E8r4swoqNGbhC0R7bv2vvzNErl1U7Fh4UdV2TV&caseno=BA1/1883/2020&cCode=1&cino=UKHC010095682020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "009e7bd8e60087352febce19ac8e6f16425b35a51d40b3709d50dc2f5038cafc",
+ "fetched_at": "2026-12-11T16:14:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

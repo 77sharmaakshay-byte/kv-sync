@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2845/2026:2026-10-29-001",
+ "title": "M/S PRINCIPLE SECURITY AND ALLIED SERVICES LTD versus ALL INDIA INSTITUTE OF MEDICAL SCIENCES",
+ "petitioner": "M/S PRINCIPLE SECURITY AND ALLIED SERVICES LTD",
+ "respondent": "ALL INDIA INSTITUTE OF MEDICAL SCIENCES",
+ "case_no": "WPMS/2845/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-10-29",
+ "cnr": "UKHC010166372026",
+ "doc_kind": "order",
+ "order_type": "WPMS/2845/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS (AFTER FRESH) -30",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnp8tCawQmUVvczmzWXkvS2tov4bad8pFXtISDuNNtq1&caseno=WPMS/2845/2026&cCode=1&cino=UKHC010166372026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "701ee7a22966139ce42d98430c02520fd27db678696490263ab2a20a2c1befbf",
+ "fetched_at": "2026-12-11T16:11:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/981/2020:2020-07-08-001",
+ "title": "DINESH versus STATE OF UTTARAKHAND",
+ "petitioner": "DINESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/981/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-08",
+ "cnr": "UKHC010053872020",
+ "doc_kind": "order",
+ "order_type": "BA1/981/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMG8XkFn5ziGvhpvj0gbKqwILNFeXs3Fvyn0j8kSliH8&caseno=BA1/981/2020&cCode=1&cino=UKHC010053872020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f360476216c43f3fe8e4ffd26a8822a2a6090bded486e18245353f65f591836d",
+ "fetched_at": "2026-12-11T16:18:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

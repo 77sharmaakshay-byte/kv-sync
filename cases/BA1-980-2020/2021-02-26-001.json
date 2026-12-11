@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/980/2020:2021-02-26-001",
+ "title": "AJAD versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/980/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-02-26",
+ "cnr": "UKHC010053852020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/980/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjCck0X4NkT%2BH7BaboD5B74T0ZxweP7FbQDFvxcTg%2Fpiv&caseno=BA1/980/2020&cCode=1&cino=UKHC010053852020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a3e62e563084739d5a2d92940446d79ac0da9b72ae0963e2b894f6d5d0b99c2c",
+ "fetched_at": "2026-12-11T16:19:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

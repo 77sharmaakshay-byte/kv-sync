@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3002/2026:2026-09-29-001",
+ "title": "M/S PRINCIPLE SECURITY AND ALLIED SERVICES LTD versus ALL INDIA INSTITUTE OF MEDICAL SCIENCES",
+ "petitioner": "M/S PRINCIPLE SECURITY AND ALLIED SERVICES LTD",
+ "respondent": "ALL INDIA INSTITUTE OF MEDICAL SCIENCES",
+ "case_no": "WPMS/3002/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-09-29",
+ "cnr": "UKHC010172552026",
+ "doc_kind": "order",
+ "order_type": "WPMS/3002/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ADMISSION MATTERS (AFTER FRESH) -30",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQkTlVvU09cfI0BUKPxWLKvEdBrf4ayp4q1A3gxvKdK%2Fu&caseno=WPMS/3002/2026&cCode=1&cino=UKHC010172552026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ea0c6791d99076525b72bad4267b26a915fb6951b182977d94668af2727989b7",
+ "fetched_at": "2026-12-11T16:14:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/820/2020:2020-06-10-002",
+ "title": "KASIM versus STATE OF UTTARAKHAND",
+ "petitioner": "KASIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/820/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-10",
+ "cnr": "UKHC010048542020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/820/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjFfbiZKZ2vsskvvmLQsVL8Nx%2B8uA%2F1A59KbBJMmCLSpU&caseno=BA1/820/2020&cCode=1&cino=UKHC010048542020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7ca1383bd50961ce6b56dc267c11cd7a2de24a74aefaf71e7f6be019f729b6d1",
+ "fetched_at": "2026-12-11T16:19:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

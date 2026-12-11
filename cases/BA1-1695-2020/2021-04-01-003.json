@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1695/2020:2021-04-01-003",
+ "title": "GAUTAM versus STATE OF UTTARAKHAND",
+ "petitioner": "GAUTAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1695/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-04-01",
+ "cnr": "UKHC010086632020",
+ "doc_kind": "order",
+ "order_type": "BA1/1695/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKo%2F4ZMQ1tI9SfSridfPVlslxY%2BxGWYuhnuy33%2BBm010&caseno=BA1/1695/2020&cCode=1&cino=UKHC010086632020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "596b5ef7459792a0ea3045757f1125d496190c990aefc874b3fb778476a7eca3",
+ "fetched_at": "2026-12-11T16:15:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

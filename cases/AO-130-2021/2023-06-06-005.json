@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:AO/130/2021:2023-06-06-005",
+ "title": "PREM LAL versus MANISH KUMAR",
+ "petitioner": "PREM LAL",
+ "respondent": "MANISH KUMAR",
+ "case_no": "AO/130/2021",
+ "case_type": "AO",
+ "decision_date": "2023-06-06",
+ "cnr": "UKHC010080922021",
+ "doc_kind": "order",
+ "order_type": "AO/130/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ORDER MATTERS -17",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJquyEuIp1U1lsdVdi6anmll2pH5vGp3NWw8IUArUIGY&caseno=AO/130/2021&cCode=1&cino=UKHC010080922021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "601c9994b7c6ae515ee2846c9466be6bc9df4a8555b5e6329e435954d024a3bc",
+ "fetched_at": "2026-12-11T15:55:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

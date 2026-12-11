@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1370/2020:2021-04-06-006",
+ "title": "BABITA versus STATE OF UTTARAKHAND",
+ "petitioner": "BABITA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1370/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-04-06",
+ "cnr": "UKHC010072232020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1370/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjINH0Sh1f%2FaxxwlDb6maWSEXP34UCbtO7UQ%2Fdb45s7VV&caseno=BA1/1370/2020&cCode=1&cino=UKHC010072232020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "23419a23abd77afc2dc94ef42adaba79eb177503e6f0ab7d0dcba4ba92071920",
+ "fetched_at": "2026-12-11T16:17:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

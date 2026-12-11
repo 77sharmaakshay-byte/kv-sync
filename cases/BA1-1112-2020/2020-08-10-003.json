@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1112/2020:2020-08-10-003",
+ "title": "VINOD versus STATE OF UTTARAKHAND",
+ "petitioner": "VINOD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1112/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-08-10",
+ "cnr": "UKHC010060342020",
+ "doc_kind": "order",
+ "order_type": "BA1/1112/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKTj2C3HCiy%2FszEtKWDxsfecNQn1EkJBU3DeA6WYMxrF&caseno=BA1/1112/2020&cCode=1&cino=UKHC010060342020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "143f0245b6ba822078afe61b18b316a0d6c2775cf595ba5f7bfef9da1f431b8e",
+ "fetched_at": "2026-12-11T16:18:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

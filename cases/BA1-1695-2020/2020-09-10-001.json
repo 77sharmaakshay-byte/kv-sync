@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1695/2020:2020-09-10-001",
+ "title": "GAUTAM versus STATE OF UTTARAKHAND",
+ "petitioner": "GAUTAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1695/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-09-10",
+ "cnr": "UKHC010086632020",
+ "doc_kind": "order",
+ "order_type": "BA1/1695/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKo%2F4ZMQ1tI9SfSridfPVlvX8LPDVfoz2MSnTkCfPiDP&caseno=BA1/1695/2020&cCode=1&cino=UKHC010086632020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "92c84619ef3ac464c102165edff2ab6ebadae1cf166b41664e636d40cbed458c",
+ "fetched_at": "2026-12-11T16:15:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1817/2020:2020-09-23-001",
+ "title": "AEEK versus STATE OF UTTARAKHAND",
+ "petitioner": "AEEK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1817/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-09-23",
+ "cnr": "UKHC010092102020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1817/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKAgzkTBT4YhM3%2BAwYNw1aA3GrohRJhIOWP2523AD%2FCX&caseno=BA1/1817/2020&cCode=1&cino=UKHC010092102020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9e0932987877715b1214f9bd95ce3c4018cb11fbc15e1173152eaa47adfdb0fa",
+ "fetched_at": "2026-12-11T16:14:25+00:00",
+ "fetched_by": "fetch_live.py"
+}
