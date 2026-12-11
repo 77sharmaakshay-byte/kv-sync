@@ -1,0 +1,629 @@
+{
+ "cnr_number": "UKHC010021062011",
+ "case_type": "WPSS",
+ "filing_number": "WPSS /1011677/2011",
+ "filing_date": "2011-07-04",
+ "registration_number": "WPSS /802/2011",
+ "registration_date": "2011-07-04",
+ "first_hearing_date": "2014-07-17",
+ "next_hearing_date": null,
+ "decision_date": "2014-07-17",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Uttarkashi",
+ "petitioners": [
+  {
+   "name": "PANKAJ CHANDOLA and OTHERS",
+   "advocate": ""
+  },
+  {
+   "name": "1- PANKAJ CHANDOLA",
+   "advocate": ""
+  },
+  {
+   "name": "2- DEEPENDRA SINGH CHAUHAN",
+   "advocate": ""
+  },
+  {
+   "name": "3- NITIN KUMAR TIWARI",
+   "advocate": ""
+  },
+  {
+   "name": "4- AADESH TYAGI",
+   "advocate": ""
+  },
+  {
+   "name": "5- DEEPAK JOSHI",
+   "advocate": ""
+  },
+  {
+   "name": "6- SHIVANAND",
+   "advocate": ""
+  },
+  {
+   "name": "7- SANTOSH KUMAR PANDEY",
+   "advocate": ""
+  },
+  {
+   "name": "8- DINESH SEMWAL",
+   "advocate": ""
+  },
+  {
+   "name": "9- PANKAJ KUMAR",
+   "advocate": ""
+  },
+  {
+   "name": "10- ASHOK KUMAR SHARMA",
+   "advocate": ""
+  },
+  {
+   "name": "11- SANDEEP KUMAR NEGI",
+   "advocate": ""
+  },
+  {
+   "name": "12- YASHPAL NEGI",
+   "advocate": ""
+  },
+  {
+   "name": "13- RAJESH KUMAR SHARMA",
+   "advocate": ""
+  },
+  {
+   "name": "14- RUPESH KUMAR",
+   "advocate": ""
+  },
+  {
+   "name": "15- MAYANK GUPTA",
+   "advocate": ""
+  },
+  {
+   "name": "16- PRADEEP PRAKASH SHARMA",
+   "advocate": ""
+  },
+  {
+   "name": "17- UDYANT KUMAR",
+   "advocate": ""
+  },
+  {
+   "name": "18- MOHD. ANEES",
+   "advocate": ""
+  },
+  {
+   "name": "19- SANJEEV KUMAR ARYA",
+   "advocate": ""
+  },
+  {
+   "name": "20- KUNDAN SINGH RAJWAR",
+   "advocate": ""
+  },
+  {
+   "name": "21- SHYAM MOHAN",
+   "advocate": ""
+  },
+  {
+   "name": "22- SUDHIR KUMAR SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "23- AJAYJ KUMAR SINGH",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "CHAIRMAN  UTTARAKHAND JAL VIDYUT NIGAM and ORS",
+   "advocate": ""
+  },
+  {
+   "name": "1- CHAIRMAN",
+   "advocate": ""
+  },
+  {
+   "name": "2- MANAGING DIRECTOR",
+   "advocate": ""
+  },
+  {
+   "name": "3- GENERAL MANAGER",
+   "advocate": ""
+  },
+  {
+   "name": "4- UTTARAKHAND POWER CORPORATION LTD.",
+   "advocate": ""
+  },
+  {
+   "name": "5- SRI JAGDISH CHANDRA JOSHI",
+   "advocate": ""
+  },
+  {
+   "name": "6- SRI VIJAY KUMAR CHAUHAN",
+   "advocate": ""
+  },
+  {
+   "name": "7- SRI UMESH CHANDRA JOSHI",
+   "advocate": ""
+  },
+  {
+   "name": "8- SRI YASHPAL SINGH BISHT",
+   "advocate": ""
+  },
+  {
+   "name": "9- SRI KEDAR SINGH RANA",
+   "advocate": ""
+  },
+  {
+   "name": "10- SRI YASHPAL SIGH MAHAR",
+   "advocate": ""
+  },
+  {
+   "name": "11- SRI INSHARUL HAQUE",
+   "advocate": ""
+  },
+  {
+   "name": "12- SRI RAJESH KUMAR SAXENA",
+   "advocate": ""
+  },
+  {
+   "name": "13- SRI VIJAY SHANKAR TIWARI",
+   "advocate": ""
+  },
+  {
+   "name": "14- SRI VIRENDRA NATH RATH",
+   "advocate": ""
+  },
+  {
+   "name": "15- SRI RAGHUBIR SINGH KANDARI",
+   "advocate": ""
+  },
+  {
+   "name": "16- SRI SURENDRA SINGH RAMGARIYA",
+   "advocate": ""
+  },
+  {
+   "name": "17- SRI LAKHI GAIROLA",
+   "advocate": ""
+  },
+  {
+   "name": "18- SRI MUSHABBAR ALI",
+   "advocate": ""
+  },
+  {
+   "name": "19- SRI SHASHI KUMAR",
+   "advocate": ""
+  },
+  {
+   "name": "20- SRI SRINIVAS BHAMA",
+   "advocate": ""
+  },
+  {
+   "name": "21- SRI SUSHIL KUMAR GOEL",
+   "advocate": ""
+  },
+  {
+   "name": "22- SRI PRADEEP KUMAR SHAH",
+   "advocate": ""
+  },
+  {
+   "name": "23- SRI RAM SHARAN MEHRA",
+   "advocate": ""
+  },
+  {
+   "name": "24- SRI SAHAB RAM",
+   "advocate": ""
+  },
+  {
+   "name": "25- MOHAMMAND ATHAR JIYA",
+   "advocate": ""
+  },
+  {
+   "name": "26- SRI RAJ KUAMR SHARMA",
+   "advocate": ""
+  },
+  {
+   "name": "27- SRI RAM NATH SAINI",
+   "advocate": ""
+  },
+  {
+   "name": "28- SRI DEVEVNDRA PRASAD BHADULA",
+   "advocate": ""
+  },
+  {
+   "name": "29- SRI KANTA PRASAD MALASI",
+   "advocate": ""
+  },
+  {
+   "name": "30-  MANSOOR AHAMD",
+   "advocate": ""
+  },
+  {
+   "name": "31- SRI VIJENDRA KUMAR TYAGI",
+   "advocate": ""
+  },
+  {
+   "name": "32- SRI BHUPESH KUMAR",
+   "advocate": ""
+  },
+  {
+   "name": "33- SRI SULEKH CHANDRA",
+   "advocate": ""
+  },
+  {
+   "name": "34- SRI OM PRAKASH",
+   "advocate": ""
+  },
+  {
+   "name": "35- RAMAPATI PRASAD",
+   "advocate": ""
+  },
+  {
+   "name": "36- SRI MADAN SINGH RANA",
+   "advocate": ""
+  },
+  {
+   "name": "37- SRI SHOBHA RAM",
+   "advocate": ""
+  },
+  {
+   "name": "38- SRI GHASI RAM",
+   "advocate": ""
+  },
+  {
+   "name": "39- SRI VIRENDRA SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "40- SRI POORAN PRASAD",
+   "advocate": ""
+  },
+  {
+   "name": "41- IRPHAN MEHANDI",
+   "advocate": ""
+  },
+  {
+   "name": "42- SRI OM PRAKASH TYAGI",
+   "advocate": ""
+  },
+  {
+   "name": "43- SRI MAHENDAR PAL SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "44- SRI RAMESH CHANDRA DANGWAL",
+   "advocate": ""
+  },
+  {
+   "name": "45- SRI RAM SINGH ADHIKARI",
+   "advocate": ""
+  },
+  {
+   "name": "46- SRI YASHPAL SINGH RAWAT",
+   "advocate": ""
+  },
+  {
+   "name": "47- SRI HEM CHANDRA JOSHI",
+   "advocate": ""
+  },
+  {
+   "name": "48- SRI ATTAR SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "49- MOHAMMAD YAMIN",
+   "advocate": ""
+  },
+  {
+   "name": "50- SATYA PAL SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "51- KIRTRAM VERMA",
+   "advocate": ""
+  },
+  {
+   "name": "52- SRI DEVENDRA PRAKASH",
+   "advocate": ""
+  },
+  {
+   "name": "53- SRI PUSHKAR SINGH RAWAT",
+   "advocate": ""
+  },
+  {
+   "name": "54- OM PRAKASH RANA",
+   "advocate": ""
+  },
+  {
+   "name": "55- ABRAR AHMAD",
+   "advocate": ""
+  },
+  {
+   "name": "56- JAMADAR SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "57- HARPAL SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "58- HARPAL SINGH-II",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2014-07-17",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-07-17",
+   "business_date": "2014-07-17",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-07-17",
+   "business_date": "2014-06-18",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-06-18",
+   "business_date": "2014-06-16",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-06-16",
+   "business_date": "2014-05-28",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-06-23",
+   "business_date": "2014-05-15",
+   "purpose": "ORDERS ON APPLICATIONS -24",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-05-15",
+   "business_date": "2014-04-30",
+   "purpose": "ORDERS ON APPLICATIONS -24",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-04-30",
+   "business_date": "2014-02-25",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-02-25",
+   "business_date": "2013-12-24",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-12-24",
+   "business_date": "2013-12-18",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-12-18",
+   "business_date": "2013-11-19",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-11-19",
+   "business_date": "2013-07-09",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-07-09",
+   "business_date": "2013-06-14",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-06-14",
+   "business_date": "2013-05-22",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-05-22",
+   "business_date": "2013-05-21",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-05-21",
+   "business_date": "2013-04-12",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-04-12",
+   "business_date": "2013-03-06",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-02-25",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-12-18",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-12-14",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-11-09",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-10-08",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-08-17",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-07-25",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-07-16",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-06-14",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-05-01",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-02-27",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-12-08",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-09-30",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-08-26",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-07-05",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2012-02-27",
+   "order_type": "WPSS/802/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoVxkmXj1gUjMlewN6e3NTG%2FKgz05NvH6i%2B0Tvx8YHbo8&caseno=WPSS/802/2011&cCode=1&cino=UKHC010021062011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-06-14",
+   "order_type": "WPSS/802/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoVxkmXj1gUjMlewN6e3NTG8Ql4Scte4OpfOL54%2FzrBEb&caseno=WPSS/802/2011&cCode=1&cino=UKHC010021062011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-03-06",
+   "order_type": "WPSS/802/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoVxkmXj1gUjMlewN6e3NTG%2FKJVQmhtXiEJyvav2ZAJeN&caseno=WPSS/802/2011&cCode=1&cino=UKHC010021062011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-05-15",
+   "order_type": "WPSS/802/2011",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoVxkmXj1gUjMlewN6e3NTG%2BmRwMMYvj0Dl5iLYfCQ7PX&caseno=WPSS/802/2011&cCode=1&cino=UKHC010021062011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-07-17",
+   "order_type": "WPSS/802/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoVxkmXj1gUjMlewN6e3NTG8pABNkRKyEJ3a%2FERGDXeUf&caseno=WPSS/802/2011&cCode=1&cino=UKHC010021062011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

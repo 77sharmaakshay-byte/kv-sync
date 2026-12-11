@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/513/2019:2020-09-09-002",
+ "title": "AFSHA versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "AFSHA",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/513/2019",
+ "case_type": "WPSB",
+ "decision_date": "2020-09-09",
+ "cnr": "UKHC010176552019",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/513/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwso7UOPVY2hVPWvskbmUlXluzCle1xUpmeKHSDZeN1b&caseno=WPSB/513/2019&cCode=1&cino=UKHC010176552019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f97f4a4f7d2283d5726605349b836aa9b26cedadd5e8e8f118a11d507890a66d",
+ "fetched_at": "2026-12-11T12:41:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

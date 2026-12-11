@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/481/2019:2020-06-11-007",
+ "title": "ISHANK versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "ISHANK",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/481/2019",
+ "case_type": "WPSB",
+ "decision_date": "2020-06-11",
+ "cnr": "UKHC010165162019",
+ "doc_kind": "order",
+ "order_type": "WPSB/481/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7lp%2FhAVjlOB29UWG0HNMbu%2FSyTwWkl7jfhDQFcnwX3L&caseno=WPSB/481/2019&cCode=1&cino=UKHC010165162019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f0b1ed6dfaa83b20450191502e5b8d3076cafee37baf29306329a621d9e4a38a",
+ "fetched_at": "2026-12-11T12:41:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

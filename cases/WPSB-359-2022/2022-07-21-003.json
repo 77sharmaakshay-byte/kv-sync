@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/359/2022:2022-07-21-003",
+ "title": "SHANKER RAJ versus HONBLE HIGH COURT OF UTTARAKHAND",
+ "petitioner": "SHANKER RAJ",
+ "respondent": "HONBLE HIGH COURT OF UTTARAKHAND",
+ "case_no": "WPSB/359/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-07-21",
+ "cnr": "UKHC010092022022",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/359/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05ALQFQxSZuFXgM0STqlR6fRF%2FJEE8E7fjHivWBETa5j&caseno=WPSB/359/2022&cCode=1&cino=UKHC010092022022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7f6d2abbd481016829ca7004ea70d505a3d8ffd1c3ce1908f6a2878bb3f3abe5",
+ "fetched_at": "2026-12-11T12:41:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

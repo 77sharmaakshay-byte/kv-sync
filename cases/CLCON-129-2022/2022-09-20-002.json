@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/129/2022:2022-09-20-002",
+ "title": "RAJ KUMAR versus MAHABIR SINGH BISHT",
+ "petitioner": "RAJ KUMAR",
+ "respondent": "MAHABIR SINGH BISHT",
+ "case_no": "CLCON/129/2022",
+ "case_type": "CLCON",
+ "decision_date": "2022-09-20",
+ "cnr": "UKHC010060002022",
+ "doc_kind": "order",
+ "order_type": "CLCON/129/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT09pNXaoWlLL1SdmQGzUZvn0vGRNM0ejF2FPANcSX8gPs&caseno=CLCON/129/2022&cCode=1&cino=UKHC010060002022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b8863e2b48544651b262aeff40a02e59ea9513dbdfaa64dec7f1c531e656f88a",
+ "fetched_at": "2026-12-11T12:44:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

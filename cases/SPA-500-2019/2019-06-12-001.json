@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/500/2019:2019-06-12-001",
+ "title": "STATE OF UTTARAKHAND versus MADHURUBALONI (KOTHARI)",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "MADHURUBALONI (KOTHARI)",
+ "case_no": "SPA/500/2019",
+ "case_type": "SPA",
+ "decision_date": "2019-06-12",
+ "cnr": "UKHC010070392019",
+ "doc_kind": "order",
+ "order_type": "SPA/500/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF5a2%2Bn%2FgIg1w236ZK7Fp9TSflwk6DlLOsS3PhIA%2BuiNk&caseno=SPA/500/2019&cCode=1&cino=UKHC010070392019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7edfbc37b7f4a3e8e9cd2423a3df9d18b4f7a12aa32a31d33ada895c77c479a8",
+ "fetched_at": "2026-12-11T12:51:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

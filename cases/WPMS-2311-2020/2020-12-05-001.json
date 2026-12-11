@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2311/2020:2020-12-05-001",
+ "title": "RAJKUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJKUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2311/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-12-05",
+ "cnr": "UKHC010124922020",
+ "doc_kind": "order",
+ "order_type": "WPMS/2311/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJflDYVZnzf4nvG1zWX6HyI1S25w31IA2t6HGDz4rNoJ&caseno=WPMS/2311/2020&cCode=1&cino=UKHC010124922020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d867c15ace6cc8cb2f99bba734c9efd0ce57c0ab5dd79f6f4a1f274328b94be3",
+ "fetched_at": "2026-12-11T12:34:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/234/2018:2019-01-09-001",
+ "title": "MOHAN CHANDRA BAJETHA versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHAN CHANDRA BAJETHA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/234/2018",
+ "case_type": "WPPIL",
+ "decision_date": "2019-01-09",
+ "cnr": "UKHC010206032018",
+ "doc_kind": "judgment",
+ "order_type": "WPPIL/234/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGLzG%2FKy17l7pI4E2xqldbPCGS2K79JY5oAGnUhJAGB86l&caseno=WPPIL/234/2018&cCode=1&cino=UKHC010206032018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "916bbe286e0b816c1023684ea6e60815c0251f3eb27e2a8c7ea178f976c4fc23",
+ "fetched_at": "2026-12-11T12:56:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/143/2010:2010-07-27-001",
+ "title": "DR. HEM CHANDRA JOSHI versus STATE OF UTTARAKHAND AND ORS",
+ "petitioner": "DR. HEM CHANDRA JOSHI",
+ "respondent": "STATE OF UTTARAKHAND AND ORS",
+ "case_no": "SPA/143/2010",
+ "case_type": "SPA",
+ "decision_date": "2010-07-27",
+ "cnr": "UKHC010012012010",
+ "doc_kind": "judgment",
+ "order_type": "SPA/143/2010",
+ "judges": [
+  "Hon'ble Mr. Justice J. S. Khehar,Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdBjgrBgnfBTUFPNmci4dSk2Okeg8reHrwUpVnVQNNtsP&caseno=SPA/143/2010&cCode=1&cino=UKHC010012012010&state_code=15&court_code=1&&appFlag=",
+ "sha256": "89ea9fb54f9f5f032f55b6dbbee6205973d47191c7e40facd5bb72379bb2a72c",
+ "fetched_at": "2026-12-11T12:25:24+00:00",
+ "fetched_by": "fetch_live.py"
+}
