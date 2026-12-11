@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1638/2021:2021-09-30-005",
+ "title": "ABHINAV versus STATE OF UTTARAKHAND",
+ "petitioner": "ABHINAV",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1638/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-09-30",
+ "cnr": "UKHC010076382021",
+ "doc_kind": "order",
+ "order_type": "BA1/1638/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNNrBAZO9NiIAoeXegBYEFebwefYEUtBK2jvuvJG9PQ8&caseno=BA1/1638/2021&cCode=1&cino=UKHC010076382021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "993b250bdb4037bef79c26e37acf5031f7d55e5a093e2536778a66946a97c2eb",
+ "fetched_at": "2026-12-11T15:33:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

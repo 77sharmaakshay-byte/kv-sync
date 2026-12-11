@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/54/2025:2025-01-14-002",
+ "title": "CHANDRAPAL versus STATE OF UTTARAKHAND",
+ "petitioner": "CHANDRAPAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/54/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-01-14",
+ "cnr": "UKHC010005272025",
+ "doc_kind": "order",
+ "order_type": "BA1/54/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxzPajGYgpPZVvmeGhO121sAZz5n3Alb2MKaYVs2la10&caseno=BA1/54/2025&cCode=1&cino=UKHC010005272025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a059ce9b0fde6f6b4fc932e98baa7280f240caff414991f4499c65d6091e2ad4",
+ "fetched_at": "2026-12-11T15:16:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

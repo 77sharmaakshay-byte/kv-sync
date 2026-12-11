@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1900/2020:2020-10-01-001",
+ "title": "SAGAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SAGAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1900/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-10-01",
+ "cnr": "UKHC010097042020",
+ "doc_kind": "order",
+ "order_type": "BA1/1900/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjLNUpXbyhvfMPzJXVLeXBvikPLXHXtkWEUczsPO76J0T&caseno=BA1/1900/2020&cCode=1&cino=UKHC010097042020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6ce488262c201e29b8ca27031705419d2eb58e82e2dfe1efcfdb0f18446d1ada",
+ "fetched_at": "2026-12-11T15:35:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

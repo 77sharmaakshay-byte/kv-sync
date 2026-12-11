@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2027/2022:2023-02-25-002",
+ "title": "REHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "REHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2027/2022",
+ "case_type": "BA1",
+ "decision_date": "2023-02-25",
+ "cnr": "UKHC010130722022",
+ "doc_kind": "order",
+ "order_type": "BA1/2027/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0z9898BytpircAu8IpZNbYZaSs7KBSrUjVfkny3SPFpS&caseno=BA1/2027/2022&cCode=1&cino=UKHC010130722022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1245d586fefe029cba443d73010450685143d6e9950a3041a1152bac594108ad",
+ "fetched_at": "2026-12-11T15:23:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

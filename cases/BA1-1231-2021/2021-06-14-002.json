@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1231/2021:2021-06-14-002",
+ "title": "MOHAMMAD SAQLAIN versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHAMMAD SAQLAIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1231/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-06-14",
+ "cnr": "UKHC010062182021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1231/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkB9MPvNooLOtsyh08vEThcaItkO2yTSklqVHd4GTcCAk&caseno=BA1/1231/2021&cCode=1&cino=UKHC010062182021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "512708edccd35d8cd1608e0520726659feb15318fd20d1475b0cd30d9321545c",
+ "fetched_at": "2026-12-11T15:33:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

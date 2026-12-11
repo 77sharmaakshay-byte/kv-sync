@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1855/2021:2021-08-09-002",
+ "title": "LAXMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "LAXMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1855/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-09",
+ "cnr": "UKHC010087052021",
+ "doc_kind": "order",
+ "order_type": "BA1/1855/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNC7P%2BGHKoPDYBJRTcPWujB1szrNenr%2BCStCgZqoVyHJ&caseno=BA1/1855/2021&cCode=1&cino=UKHC010087052021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ee1413c812d65f5c5aafdff0fa70ca89bc42f98825d46dbf12fa18a4f44f7c7f",
+ "fetched_at": "2026-12-11T15:32:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

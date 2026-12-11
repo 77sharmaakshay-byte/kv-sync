@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/548/2021:2021-07-07-002",
+ "title": "ASHISH versus STATE OF UTTARAKHAND",
+ "petitioner": "ASHISH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/548/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-07-07",
+ "cnr": "UKHC010029782021",
+ "doc_kind": "order",
+ "order_type": "BA1/548/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIhko4QvC6p%2BUHVHbaz9OfIJ1IYjHqcAjiR7Y9PrxUle&caseno=BA1/548/2021&cCode=1&cino=UKHC010029782021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "22eb17cbe43f5aa68e008eb5dcd2b3c3132bcb06fdc249f237626f4dbaf089f8",
+ "fetched_at": "2026-12-11T15:35:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1235/2021:2021-06-10-001",
+ "title": "RINKU versus STATE OF UTTARAKHAND",
+ "petitioner": "RINKU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1235/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-06-10",
+ "cnr": "UKHC010062192021",
+ "doc_kind": "order",
+ "order_type": "BA1/1235/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGe%2Box5eoRqwhoB6fqx5MCf%2BU5HLGr7zv9OxL79Qt%2F0g&caseno=BA1/1235/2021&cCode=1&cino=UKHC010062192021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0381a36541b17898e5f9b2f8a3cefd0e37cbd181105531683f2d570f49ff2108",
+ "fetched_at": "2026-12-11T15:34:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

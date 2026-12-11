@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1900/2020:2021-05-19-004",
+ "title": "SAGAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SAGAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1900/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-05-19",
+ "cnr": "UKHC010097042020",
+ "doc_kind": "order",
+ "order_type": "BA1/1900/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjLNUpXbyhvfMPzJXVLeXBvg2Qg9HP4MvcJgXptraORUY&caseno=BA1/1900/2020&cCode=1&cino=UKHC010097042020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "713174685d7c8041301a837306d0ecc12311efd7c8283c576a078a06f7d5fba7",
+ "fetched_at": "2026-12-11T15:35:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

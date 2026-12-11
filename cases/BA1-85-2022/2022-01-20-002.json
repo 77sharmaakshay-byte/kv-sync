@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/85/2022:2022-01-20-002",
+ "title": "SUNNY KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SUNNY KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/85/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-01-20",
+ "cnr": "UKHC010008702022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/85/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05GJ9skanu4IqivHO0zRgyy4aVDvHshltntiwRTIBSfP&caseno=BA1/85/2022&cCode=1&cino=UKHC010008702022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "67fc6575e31eaa067d9d727cbc35282ce613bc1d45983250a82f0457ab229e47",
+ "fetched_at": "2026-12-11T15:26:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

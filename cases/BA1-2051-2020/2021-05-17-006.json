@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2051/2020:2021-05-17-006",
+ "title": "RAHISH versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHISH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2051/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-05-17",
+ "cnr": "UKHC010104972020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2051/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPcqYW%2BHwe5YCUXfMn%2BkYpN31Qjz1kH9wdHo45DuNP4V&caseno=BA1/2051/2020&cCode=1&cino=UKHC010104972020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "62bdbc38ed74306cf4b8f394cf78ffcc1e02ce0e76f17e4508d102f10233f148",
+ "fetched_at": "2026-12-11T15:36:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2001/2020:2020-12-02-003",
+ "title": "RAJEEV versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJEEV",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2001/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-02",
+ "cnr": "UKHC010102812020",
+ "doc_kind": "order",
+ "order_type": "BA1/2001/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBNd4x2%2BINggAVoQ6OS3KgspJIvw%2B0jC%2B5AcPVLqsELc&caseno=BA1/2001/2020&cCode=1&cino=UKHC010102812020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d685fc1cb358c8bbd4418303e91dc3eb906f1c6f6e2a2a2d1ce5fcfb14156647",
+ "fetched_at": "2026-12-11T15:35:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

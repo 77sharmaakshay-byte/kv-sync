@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2471/2020:2021-04-08-002",
+ "title": "FARMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "FARMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2471/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-04-08",
+ "cnr": "UKHC010131182020",
+ "doc_kind": "order",
+ "order_type": "BA1/2471/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAMFoJAQ7tZKHBHDZLqZ9kzXyQ3zGzhrDTfqRO%2F2RMT3&caseno=BA1/2471/2020&cCode=1&cino=UKHC010131182020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f1ad902eb31d1b09b2b9190426cd03ae6dc3c54916214db2278e80ee2b897364",
+ "fetched_at": "2026-12-11T15:35:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

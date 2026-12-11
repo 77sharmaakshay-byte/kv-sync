@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2346/2020:2020-12-01-001",
+ "title": "MAHENDRA versus STATE OF UTTARAKHAND",
+ "petitioner": "MAHENDRA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2346/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-01",
+ "cnr": "UKHC010122162020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2346/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMU%2Fm%2B%2BXmq8KIOo5rJtp%2BtFRL1r2fcBzSoN4A2dY73qV&caseno=BA1/2346/2020&cCode=1&cino=UKHC010122162020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "45229ee874e0af421999849cc2b6f1561187df41470c27d000a1f37ddf8b6133",
+ "fetched_at": "2026-12-11T15:36:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

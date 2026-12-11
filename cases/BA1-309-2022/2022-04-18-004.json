@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/309/2022:2022-04-18-004",
+ "title": "RAHUL versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/309/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-04-18",
+ "cnr": "UKHC010019552022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/309/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0w1Gq8TicJSh39dj1DMHQ1uR5CfF32j6SOO0l0agLWGQ&caseno=BA1/309/2022&cCode=1&cino=UKHC010019552022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a2b6ed853333d2318eb759aba158eb20adbe393d2ebe7cb182479bdeea05563f",
+ "fetched_at": "2026-12-11T15:26:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

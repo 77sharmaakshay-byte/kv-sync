@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1337/2023:2023-06-15-002",
+ "title": "VISHAL KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VISHAL KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1337/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-06-15",
+ "cnr": "UKHC010090172023",
+ "doc_kind": "order",
+ "order_type": "BA1/1337/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2FoMsye1Lyga26MsCVZ7N9IU09O5QkKxU%2Bz0DR%2FmMmrE&caseno=BA1/1337/2023&cCode=1&cino=UKHC010090172023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fadb9cdd3f1092a0867aecb3a8d8789bd83e30d4604ffe9d79b5ae4ad7ea4b16",
+ "fetched_at": "2026-12-11T15:11:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

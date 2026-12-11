@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/42/2026:2026-03-19-003",
+ "title": "MOHIT versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/42/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-03-19",
+ "cnr": "UKHC010006232026",
+ "doc_kind": "order",
+ "order_type": "BA1/42/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnUkbyJ%2FEKPP0%2BI1CehUGpP5Evrpj8ZYx5heNuz0%2FDss&caseno=BA1/42/2026&cCode=1&cino=UKHC010006232026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6d6faac59c1ef12a4a42eb9d16e24ffee5a3d7c4b569441b3ef0a8954f0702e8",
+ "fetched_at": "2026-12-11T15:13:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

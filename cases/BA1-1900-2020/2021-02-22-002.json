@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1900/2020:2021-02-22-002",
+ "title": "SAGAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SAGAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1900/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-02-22",
+ "cnr": "UKHC010097042020",
+ "doc_kind": "order",
+ "order_type": "BA1/1900/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjLNUpXbyhvfMPzJXVLeXBvj5s%2BVUImj%2FJtVK7n08bde2&caseno=BA1/1900/2020&cCode=1&cino=UKHC010097042020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "86e6673d89d8972128054c471d319a3c21f0c33e1428b16a9ce5e2c0dbf9bf69",
+ "fetched_at": "2026-12-11T15:35:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

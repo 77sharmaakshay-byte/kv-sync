@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/3202/2021:2022-02-22-002",
+ "title": "VIPIN versus STATE OF UTTARAKHAND",
+ "petitioner": "VIPIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/3202/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-02-22",
+ "cnr": "UKHC010157242021",
+ "doc_kind": "order",
+ "order_type": "BA1/3202/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkD8Qn0AKCOnLmkmM1T5fESJVpNfszBYYk%2FQ7ZGuvK5u7&caseno=BA1/3202/2021&cCode=1&cino=UKHC010157242021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b980f6dd09431e86afd569105172ac889466f59b0ad855adee32b416acd1f025",
+ "fetched_at": "2026-12-11T15:27:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

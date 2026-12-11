@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2021/2025:2025-12-04-002",
+ "title": "AARIS versus STATE OF UTTARAKHAND",
+ "petitioner": "AARIS",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2021/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-12-04",
+ "cnr": "UKHC010167962025",
+ "doc_kind": "order",
+ "order_type": "BA1/2021/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxgvAVGHrrRb9U9EyqxGdtUuFh5sYrBU5aVtzwigHQvY&caseno=BA1/2021/2025&cCode=1&cino=UKHC010167962025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c126bc057e56fd7fddc25273628be47288c32058235540f6dcc7417b0b6f321f",
+ "fetched_at": "2026-12-11T15:14:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

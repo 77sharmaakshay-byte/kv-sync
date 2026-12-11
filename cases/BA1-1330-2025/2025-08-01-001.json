@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1330/2025:2025-08-01-001",
+ "title": "ASHIF versus STATE OF UTTARAKHAND",
+ "petitioner": "ASHIF",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1330/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-08-01",
+ "cnr": "UKHC010115422025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1330/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxB36DlOMFVSAnnlKrwRVgVH%2BWhehfaLMPuWY5b7XPOa&caseno=BA1/1330/2025&cCode=1&cino=UKHC010115422025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "10a8d4c64f4b8a6e176d28b497ebd6dee3ee34efd720b8df13df49cb409adaa6",
+ "fetched_at": "2026-12-11T15:14:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

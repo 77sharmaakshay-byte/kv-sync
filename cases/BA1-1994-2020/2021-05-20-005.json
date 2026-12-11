@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1994/2020:2021-05-20-005",
+ "title": "AMAN KAMBOJ versus STATE OF UTTARAKHAND",
+ "petitioner": "AMAN KAMBOJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1994/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-05-20",
+ "cnr": "UKHC010102642020",
+ "doc_kind": "order",
+ "order_type": "BA1/1994/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjObZjzQYYdfAsCfJHVFD6fZ7XLkcUSBSp7LQ7DhW0wF7&caseno=BA1/1994/2020&cCode=1&cino=UKHC010102642020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0474def67c2aee59174b5bc6dd36412253da766538c76d002d6b9a3e3622bf23",
+ "fetched_at": "2026-12-11T15:37:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

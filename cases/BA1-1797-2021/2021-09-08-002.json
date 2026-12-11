@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1797/2021:2021-09-08-002",
+ "title": "RAHUL versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1797/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-09-08",
+ "cnr": "UKHC010083282021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1797/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkO%2B%2B4qxH6C6lq7wZCJADJ6bDGKliCHTBWu6%2FD59iENvO&caseno=BA1/1797/2021&cCode=1&cino=UKHC010083282021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "01528f5765dd737fbddf0ce8adb62f1f54edfcc4eeaaf135e05b8dd938c513a0",
+ "fetched_at": "2026-12-11T15:31:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

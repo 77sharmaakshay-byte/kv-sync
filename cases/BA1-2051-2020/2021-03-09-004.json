@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2051/2020:2021-03-09-004",
+ "title": "RAHISH versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHISH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2051/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-03-09",
+ "cnr": "UKHC010104972020",
+ "doc_kind": "order",
+ "order_type": "BA1/2051/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPcqYW%2BHwe5YCUXfMn%2BkYpNTKe%2FAvailjjPVDVyec1YD&caseno=BA1/2051/2020&cCode=1&cino=UKHC010104972020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "56941142e59542cdd6e4f2c5736b8c6aa9904b540720ba306929a4d0ba0869a2",
+ "fetched_at": "2026-12-11T15:36:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

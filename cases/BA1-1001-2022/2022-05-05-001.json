@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1001/2022:2022-05-05-001",
+ "title": "RAJKUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJKUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1001/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-05-05",
+ "cnr": "UKHC010056042022",
+ "doc_kind": "order",
+ "order_type": "BA1/1001/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05lDujQjnf3V6GACDy%2BRWS8AezttXbUv2hZMgWMMBfR6&caseno=BA1/1001/2022&cCode=1&cino=UKHC010056042022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3ac6933788c4bbd4933fa1dcc14bd5c1b494325f68b1ed36598058d9a85b39cb",
+ "fetched_at": "2026-12-11T15:25:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

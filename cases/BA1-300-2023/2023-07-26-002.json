@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/300/2023:2023-07-26-002",
+ "title": "SHAHBAZ versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHBAZ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/300/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-07-26",
+ "cnr": "UKHC010018252023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/300/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8kPv4zmP0YQf1XRgoNBoGbuYnu%2BtJyRKwo749bDLG%2BO&caseno=BA1/300/2023&cCode=1&cino=UKHC010018252023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4c7f03591ee4f2e3315b0b8b5a5fb652a53450c07be83b3eca5c5dd1b29e0bab",
+ "fetched_at": "2026-12-11T15:22:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

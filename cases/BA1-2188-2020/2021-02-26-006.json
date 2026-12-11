@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2188/2020:2021-02-26-006",
+ "title": "AASHIQ versus STATE OF UTTARAKHAND",
+ "petitioner": "AASHIQ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2188/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-02-26",
+ "cnr": "UKHC010112762020",
+ "doc_kind": "order",
+ "order_type": "BA1/2188/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPhlU%2BnjSpfYCva5PV%2FcFJ5LecW3vTLZJH5vT4GNUpkS&caseno=BA1/2188/2020&cCode=1&cino=UKHC010112762020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ff455792c8f34745c913d81cf47258465727218993721151d2ba75d46aab418f",
+ "fetched_at": "2026-12-11T15:37:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

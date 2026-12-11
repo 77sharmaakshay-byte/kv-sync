@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/79/2021:2021-01-14-001",
+ "title": "NASIBUDDIN versus STATE OF UTTARKAHAND",
+ "petitioner": "NASIBUDDIN",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "BA1/79/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-01-14",
+ "cnr": "UKHC010006002021",
+ "doc_kind": "order",
+ "order_type": "BA1/79/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBY7b0%2FcnzNLhyG9f1dyKibQ186rMHG%2BBnLs9wtrwCRh&caseno=BA1/79/2021&cCode=1&cino=UKHC010006002021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "66531e39c245188427f26e510cf01eb52de83963e9e95544d10359e2b0fedeec",
+ "fetched_at": "2026-12-11T15:36:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

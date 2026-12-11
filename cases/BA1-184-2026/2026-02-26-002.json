@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/184/2026:2026-02-26-002",
+ "title": "VICKY versus STATE OF UTTARAKHAND",
+ "petitioner": "VICKY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/184/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-02-26",
+ "cnr": "UKHC010019032026",
+ "doc_kind": "order",
+ "order_type": "BA1/184/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQv1kdO1ISVIsilRZbh2BTiHzqh63QEfToNh3su4l20jI&caseno=BA1/184/2026&cCode=1&cino=UKHC010019032026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "90dc58aae3c229cd5e9d892620e9cc3a232b0e218f6787711a76e024bdd42a39",
+ "fetched_at": "2026-12-11T15:13:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

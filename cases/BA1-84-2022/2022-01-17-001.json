@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/84/2022:2022-01-17-001",
+ "title": "MURSALIN versus STATE OF UTTARAKHAND",
+ "petitioner": "MURSALIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/84/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-01-17",
+ "cnr": "UKHC010008682022",
+ "doc_kind": "order",
+ "order_type": "BA1/84/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07WISn8XMU7xcGL0RV8CEzNqklELRMJgH%2FsLH58bzJN%2B&caseno=BA1/84/2022&cCode=1&cino=UKHC010008682022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1b61738734ffc9bedc4196754cef8246dc3eab60492bbc423dc5b75b00fef605",
+ "fetched_at": "2026-12-11T15:27:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

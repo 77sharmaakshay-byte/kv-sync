@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2118/2020:2021-06-11-004",
+ "title": "ANEES versus STATE OF UTTARAKHAND",
+ "petitioner": "ANEES",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2118/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-06-11",
+ "cnr": "UKHC010109342020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2118/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjEvew8ksR3dPHDFhozzh1vmum0FP9MzaX3GrFT5eiZ%2BZ&caseno=BA1/2118/2020&cCode=1&cino=UKHC010109342020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2983cea74a52459311a9b0aed87feb056ca2f119dcf5bdcbe3db0b94fb620ade",
+ "fetched_at": "2026-12-11T15:36:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

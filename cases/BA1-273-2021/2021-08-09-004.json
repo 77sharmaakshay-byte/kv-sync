@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/273/2021:2021-08-09-004",
+ "title": "SHAMIM versus STATE OF UTTARKHAND",
+ "petitioner": "SHAMIM",
+ "respondent": "STATE OF UTTARKHAND",
+ "case_no": "BA1/273/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-09",
+ "cnr": "UKHC010015242021",
+ "doc_kind": "order",
+ "order_type": "BA1/273/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGjXW4eISRcZsrzcZILLf3MmPtdt1IVk7hjYQINa08qe&caseno=BA1/273/2021&cCode=1&cino=UKHC010015242021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8b186129ae564581dd475d40c8df21e60295df97fdf8d767e67622476483d8e8",
+ "fetched_at": "2026-12-11T15:35:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

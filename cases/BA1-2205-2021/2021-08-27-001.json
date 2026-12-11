@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2205/2021:2021-08-27-001",
+ "title": "AJAY versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2205/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-27",
+ "cnr": "UKHC010102912021",
+ "doc_kind": "order",
+ "order_type": "BA1/2205/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkETWyYLoq2z%2FAhyUFb9l%2BTPNxjSU5QrHnD0oZhbUkbr0&caseno=BA1/2205/2021&cCode=1&cino=UKHC010102912021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fd5058bffaef6acc19f79307e661cffc1284a083a411aee0145481d09ca6bdd3",
+ "fetched_at": "2026-12-11T15:28:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

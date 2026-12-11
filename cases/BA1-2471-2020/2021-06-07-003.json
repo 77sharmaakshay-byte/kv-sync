@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2471/2020:2021-06-07-003",
+ "title": "FARMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "FARMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2471/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-06-07",
+ "cnr": "UKHC010131182020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2471/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAMFoJAQ7tZKHBHDZLqZ9kz5JE6sJbc%2BHsxLGXGnrao5&caseno=BA1/2471/2020&cCode=1&cino=UKHC010131182020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "97e0657490b19e125bd51c222750a25f93fe9dd93211f3786847482c992f1b15",
+ "fetched_at": "2026-12-11T15:35:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

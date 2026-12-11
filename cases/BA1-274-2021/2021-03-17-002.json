@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/274/2021:2021-03-17-002",
+ "title": "AKRAM versus STATE OF UTTARAKHAND",
+ "petitioner": "AKRAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/274/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-03-17",
+ "cnr": "UKHC010015252021",
+ "doc_kind": "order",
+ "order_type": "BA1/274/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGCnW7%2B%2FKL3iwh7Er8dt73gacLWcD6UtLohqeZ3JtUjO&caseno=BA1/274/2021&cCode=1&cino=UKHC010015252021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a6fa2028468368dbd51785a6533c59ec92adbcfbc5aa832bcc34bafa3ae64542",
+ "fetched_at": "2026-12-11T15:36:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

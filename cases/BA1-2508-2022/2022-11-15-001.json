@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2508/2022:2022-11-15-001",
+ "title": "SAMEER versus STATE OF UTTARAKHAND",
+ "petitioner": "SAMEER",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2508/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-11-15",
+ "cnr": "UKHC010165042022",
+ "doc_kind": "order",
+ "order_type": "BA1/2508/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0125sPrcMop713LSPRVo8Y9Si5MN9skTtkAz3S3Gcevn&caseno=BA1/2508/2022&cCode=1&cino=UKHC010165042022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a2259717a3c26a53387edc3155a65fc6b36e7664c3a89e3cf0c8ea3708cc8998",
+ "fetched_at": "2026-12-11T15:23:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

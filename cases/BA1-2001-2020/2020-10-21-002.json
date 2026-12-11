@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2001/2020:2020-10-21-002",
+ "title": "RAJEEV versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJEEV",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2001/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-10-21",
+ "cnr": "UKHC010102812020",
+ "doc_kind": "order",
+ "order_type": "BA1/2001/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBNd4x2%2BINggAVoQ6OS3KgtXJ1psNmX4Xz9NClmhLvp4&caseno=BA1/2001/2020&cCode=1&cino=UKHC010102812020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dea42f2d76fcbe4d454b576edfec3394e98e5d852fad1be9f190dda1bbedab65",
+ "fetched_at": "2026-12-11T15:35:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

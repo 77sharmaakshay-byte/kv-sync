@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1960/2021:2021-08-05-001",
+ "title": "AALIM versus STATE OF UTTARAKHAND",
+ "petitioner": "AALIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1960/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-05",
+ "cnr": "UKHC010091732021",
+ "doc_kind": "order",
+ "order_type": "BA1/1960/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNVziaPe2mA9EYK5MCCzfMFzhQe3NeitxjQclPkeL6M4&caseno=BA1/1960/2021&cCode=1&cino=UKHC010091732021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "db84d5b4991ff2baa3e6bf661458835da6219b88cd9bf697b73a95d0a4684926",
+ "fetched_at": "2026-12-11T15:32:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

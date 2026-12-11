@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1208/2021:2021-07-19-002",
+ "title": "ARVIND versus STATE OF UTTARAKHAND",
+ "petitioner": "ARVIND",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1208/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-07-19",
+ "cnr": "UKHC010062202021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1208/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEbeznZsnDULZHgPy%2BStwxUBh1dlYdJGo%2FZdwtbGU5SS&caseno=BA1/1208/2021&cCode=1&cino=UKHC010062202021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6019e9d5bb3584fa7fc354b7edaecc788568474e958e2e482bb748fd43487aaa",
+ "fetched_at": "2026-12-11T15:34:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2282/2020:2021-03-04-003",
+ "title": "SHAUKEEN versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAUKEEN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2282/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-03-04",
+ "cnr": "UKHC010118342020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2282/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjLuhOZA62CbDVhJQW6VKQmPr1CPAEeZW76In8nJTJrwD&caseno=BA1/2282/2020&cCode=1&cino=UKHC010118342020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f1e926eeb013a65fa430bbf1865afe313b7f48720c1f244102170b9526281895",
+ "fetched_at": "2026-12-11T15:37:00+00:00",
+ "fetched_by": "fetch_live.py"
+}
