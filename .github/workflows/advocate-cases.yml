@@ -61,7 +61,8 @@ jobs:
           import json, pathlib
           for f in sorted(pathlib.Path("databranch/advocates").glob("*.json")):
               d = json.loads(f.read_text(encoding="utf-8"))
-              print(f"{d['query']}\t{d.get('status', 'Pending')}")
+              for q in d.get("spellings") or [d["query"]]:
+                  print(f"{q}\t{d.get('status', 'Pending')}")
           PY
           fi
           cat names.tsv
@@ -80,9 +81,15 @@ jobs:
           out = pathlib.Path("databranch/advocates")
           out.mkdir(parents=True, exist_ok=True)
           today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date().isoformat()
+          docs = {}
           for f in sorted(src.glob("advocate-*.json")) if src.exists() else []:
               d = json.loads(f.read_text(encoding="utf-8"))
-              cases, seen = [], set()
+              # ek vakil court ki site par kai spelling mein (M.C. PANT / M C PANT): ek file, saari spelling ke case
+              slug = re.sub(r"[^a-z0-9]+", "-", re.sub(r"\.", " ", d["query"].lower())).strip("-")
+              doc = docs.setdefault(slug, {"query": d["query"], "spellings": [], "echo": d.get("echo"),
+                                           "status": d.get("status"), "fetched": today, "cases": []})
+              doc["spellings"].append(d["query"])
+              seen = {c["case"] for c in doc["cases"]}
               for c in d["cases"]:
                   label = re.sub(r"[^A-Z0-9]", "", re.split(r"[(\-]", c.get("case_type") or "")[0].upper())   # C482, BA1
                   if not label or not re.fullmatch(r"\d+/\d{4}", c.get("case_number") or ""):
@@ -91,13 +98,11 @@ jobs:
                   if no in seen:
                       continue
                   seen.add(no)
-                  cases.append({"case": no, "cnr": c.get("cnr_number"), "petitioner": c.get("petitioner"),
-                                "respondent": c.get("respondent")})
-              slug = re.sub(r"[^a-z0-9]+", "-", d["query"].lower()).strip("-")
-              doc = {"query": d["query"], "echo": d.get("echo"), "status": d.get("status"), "fetched": today,
-                     "cases": cases}
+                  doc["cases"].append({"case": no, "cnr": c.get("cnr_number"), "petitioner": c.get("petitioner"),
+                                       "respondent": c.get("respondent"), "naam": d["query"]})
+          for slug, doc in docs.items():
               (out / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
-              print(f"{d['query']} ({d.get('echo')}): {len(cases)} {d.get('status')} cases")
+              print(f"{' / '.join(doc['spellings'])}: {len(doc['cases'])} {doc['status']} cases")
           PY
       - name: Data branch par save
         run: |
