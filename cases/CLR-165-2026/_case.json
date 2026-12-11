@@ -6,11 +6,11 @@
  "registration_number": "CLR /165/2026",
  "registration_date": "2026-11-16",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-20",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
- "case_stage": "FRESH CASES AS DEFECTIVE -236",
+ "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
- "coram": "Registrar (Judicial)",
+ "coram": "Hon'ble Mr. Justice Subhash Upadhyay",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -19,11 +19,11 @@
  "petitioners": [
   {
    "name": "MITHLESH MADHUKAR DECEASED(Legal Heir)",
-   "advocate": "YASHPAL SINGH"
+   "advocate": "YASHPAL SINGH,RAJENDRA ARYA,RAJENDRA ARYA, ,PANKAJ KUMAR,RAJENDRA ARYA"
   },
   {
    "name": "SACHIN THAKUR",
-   "advocate": ""
+   "advocate": "YASHPAL SINGH,RAJENDRA ARYA"
   }
  ],
  "respondents": [
@@ -42,6 +42,13 @@
   {
    "hearing_date": "2026-11-20",
    "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-20",
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"

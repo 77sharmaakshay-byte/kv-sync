@@ -6,7 +6,7 @@
  "registration_number": "AO /326/2013",
  "registration_date": "2013-08-02",
  "first_hearing_date": "2013-09-27",
- "next_hearing_date": "2026-10-31",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
  "case_stage": "DIRECTIONS MATTERS -101",
  "status": "",
@@ -35,6 +35,20 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-11-27",
+   "purpose": "DIRECTIONS MATTERS -101",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-27",
+   "business_date": "2026-10-31",
+   "purpose": "DIRECTIONS MATTERS -101",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": null,
    "business_date": "2026-10-09",
@@ -201,6 +215,15 @@
    "order_type": "AO/326/2013",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIVo28rQeuyxXxIu0%2B6OIjSBCdslt%2FKUgJzwrxyejLsBm&caseno=AO/326/2013&cCode=1&cino=UKHC010014372013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-31",
+   "order_type": "AO/326/2013",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIVo28rQeuyxXxIu0%2B6OIjSAhX%2BGUGzUQ07gLfR1S4HLU&caseno=AO/326/2013&cCode=1&cino=UKHC010014372013&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

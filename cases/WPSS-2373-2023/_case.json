@@ -6,9 +6,9 @@
  "registration_number": "WPSS /2373/2023",
  "registration_date": "2023-12-29",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-20",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -1868,6 +1868,13 @@
   },
   {
    "hearing_date": "2026-12-11",
+   "business_date": "2026-11-20",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-11",
    "business_date": "2026-10-30",
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
@@ -2083,6 +2090,15 @@
    "order_type": "WPSS/2373/2023",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYyNOBR7fndAVv0Ixk4XZrTfpdso2KTM4SbIMsKedOsGv&caseno=WPSS/2373/2023&cCode=1&cino=UKHC010210162023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-20",
+   "order_type": "WPSS/2373/2023",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYyNOBR7fndAVv0Ixk4XZrTcFFENTBbiHKFhnx97hUU42&caseno=WPSS/2373/2023&cCode=1&cino=UKHC010210162023&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

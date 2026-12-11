@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/2264/2026:2025-07-17-001",
+ "title": "MEENA DEVI versus UNION OF INDIA",
+ "petitioner": "MEENA DEVI",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSS/2264/2026",
+ "case_type": "WPSS",
+ "decision_date": "2025-07-17",
+ "cnr": "UKHC010109132025",
+ "doc_kind": "order",
+ "order_type": "WPSS/2264/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -35",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzVKjO7hVAG2GoRTGztFkC9U3HyckeJ4zMaViE3YIGLs&caseno=WPSS/2264/2026&cCode=1&cino=UKHC010109132025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8d00f58f37dda1e7e3a95d433720c0d922d71b0b5233d39ed1aa151412702016",
+ "fetched_at": "2026-12-11T05:51:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -6,7 +6,7 @@
  "registration_number": "WPSS /638/2015",
  "registration_date": "2015-04-30",
  "first_hearing_date": "2018-04-05",
- "next_hearing_date": "2026-11-20",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -41,7 +41,7 @@
   },
   {
    "name": "NAVEEN SINGH",
-   "advocate": ""
+   "advocate": "BHAGWAT MEHRA"
   }
  ],
  "acts": [],
@@ -59,6 +59,13 @@
    "purpose": "ADMISSION MATTERS -25",
    "judge": "",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-11-20",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-03-16",
@@ -257,17 +264,17 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2019-11-29",
-   "business_date": "2019-10-16",
-   "purpose": "Restored",
-   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": null,
    "business_date": "2019-10-16",
    "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2019-11-29",
+   "business_date": "2019-10-16",
+   "purpose": "Restored",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
    "cause_list_type": ""
   },
   {
@@ -484,6 +491,15 @@
    "order_type": "WPSS/638/2015",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWWVj9v8H3h%2FkdTZQupYrKfl8lMMTmIngpuVpPGn%2FisJT&caseno=WPSS/638/2015&cCode=1&cino=UKHC010100292015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-20",
+   "order_type": "WPSS/638/2015",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWWVj9v8H3h%2FkdTZQupYrKfkj23uJ4waYtE98d7Axei3h&caseno=WPSS/638/2015&cCode=1&cino=UKHC010100292015&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

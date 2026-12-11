@@ -6,11 +6,11 @@
  "registration_number": "BA1 /1757/2026",
  "registration_date": "2026-10-14",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-28",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
  "case_stage": "BAIL MATTERS -98",
  "status": "",
- "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "DEEPNA",
-   "advocate": "SHASHI KANT SHANDILYA,RUCHI,RUCHI, ,RUCHI"
+   "advocate": "SHASHI KANT SHANDILYA,RUCHI,RUCHI, ,HARSHPAL SEKHON,RUCHI"
   }
  ],
  "respondents": [
@@ -41,6 +41,20 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-12-03",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-03",
+   "business_date": "2026-11-28",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST III"
   },
   {
    "hearing_date": "2026-11-28",
@@ -72,6 +86,15 @@
    "order_type": "BA1/1757/2026",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQiygtrGmU3%2BKk0nfON0yw5jB7ki3fW083kiZ5BeCv%2FAb&caseno=BA1/1757/2026&cCode=1&cino=UKHC010186192026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-03",
+   "order_type": "BA1/1757/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQiygtrGmU3%2BKk0nfON0yw5jV9%2B%2BjcGQPBq30Jg0gNftX&caseno=BA1/1757/2026&cCode=1&cino=UKHC010186192026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

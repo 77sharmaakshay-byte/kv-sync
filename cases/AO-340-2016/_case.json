@@ -6,7 +6,7 @@
  "registration_number": "AO /340/2016",
  "registration_date": "2016-06-23",
  "first_hearing_date": "2016-07-19",
- "next_hearing_date": "2026-11-20",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
@@ -32,8 +32,8 @@
  ],
  "respondents": [
   {
-   "name": "UNION OF INDIA   Advocate- ,SIDDHARTHA SINGH,DEPUTY  S.G. 1123",
-   "advocate": ""
+   "name": "UNION OF INDIA",
+   "advocate": "PIYUSH TIWARI,"
   },
   {
    "name": "SRI DIWAKAR GARG",
@@ -47,6 +47,20 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-12-04",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-04",
+   "business_date": "2026-11-20",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-11-20",
    "business_date": "2026-10-16",
@@ -142,6 +156,24 @@
    "order_type": "AO/340/2016",
    "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBa9TTyyf04OC0IS6hSboDW62LvffeDEqwb%2FmT%2BWf07Hl&caseno=AO/340/2016&cCode=1&cino=UKHC010028822016&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-20",
+   "order_type": "AO/340/2016",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBa9TTyyf04OC0IS6hSboDW5ZysjRf3RQbpJUUokRn001&caseno=AO/340/2016&cCode=1&cino=UKHC010028822016&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-04",
+   "order_type": "AO/340/2016",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBa9TTyyf04OC0IS6hSboDW70%2B14vNL%2FyQD14bwkq%2FiJF&caseno=AO/340/2016&cCode=1&cino=UKHC010028822016&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -6,11 +6,11 @@
  "registration_number": "C528 /2129/2026",
  "registration_date": "2026-09-29",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-30",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
- "case_stage": "ADMISSION MATTERS -25",
+ "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
- "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "PAWAN KUMAR",
-   "advocate": "ASHUTOSH POSTI,LALIT SHARMA,LALIT SHARMA, ,LALIT SHARMA"
+   "advocate": "LALIT SHARMA,KHUSHBOO TIWARI SHARMA,KHUSHBOO TIWARI SHARMA, ,GYANENDRA KUMAR SHARMA,KHUSHBOO TIWARI SHARMA"
   }
  ],
  "respondents": [
@@ -49,6 +49,20 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-12-03",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-11-30",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST III"
   },
   {
    "hearing_date": "2026-11-30",

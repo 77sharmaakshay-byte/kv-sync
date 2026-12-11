@@ -6,11 +6,11 @@
  "registration_number": "FA /61/2021",
  "registration_date": "2021-07-30",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-03",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
- "coram": "Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -62,6 +62,10 @@
   {
    "name": "INDIAN OVERSEAS BANK, THROUGH ITS BRANCH MANAGER HAZRATGANJ LUCKNOW (U.P.)",
    "advocate": "CHANDRAMAULI SHAH"
+  },
+  {
+   "name": "INDIAN OVERSEAS BANK",
+   "advocate": ""
   }
  ],
  "acts": [
@@ -76,6 +80,13 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-12-03",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -503,6 +514,15 @@
    "order_type": "FA/61/2021",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDsmQ%2F15wSVnmGc%2Bj743BqTOBFaFxKI58o3CsYNGra1F&caseno=FA/61/2021&cCode=1&cino=UKHC010088392021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-03",
+   "order_type": "FA/61/2021",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDsmQ%2F15wSVnmGc%2Bj743BqTPY1Top%2BaMlWRk6SHtAz3U&caseno=FA/61/2021&cCode=1&cino=UKHC010088392021&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

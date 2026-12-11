@@ -6,9 +6,9 @@
  "registration_number": "BA1 /1710/2026",
  "registration_date": "2026-10-09",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-05",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "BAIL MATTERS -98",
  "status": "",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "JAVED",
-   "advocate": "TAJHAR QAYYUM"
+   "advocate": "TAJHAR QAYYUM,LALIT SHARMA,LALIT SHARMA, ,LALIT SHARMA"
   }
  ],
  "respondents": [
@@ -43,6 +43,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-04",
+   "business_date": "2026-11-25",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-25",
+   "business_date": "2026-11-05",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-11-05",
    "business_date": "2026-10-13",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -56,6 +70,24 @@
    "order_type": "BA1/1710/2026",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqnF5PaPSqYGzqgTMJlqtan0f5YiyD6s1XxPKm%2B%2BKFkj&caseno=BA1/1710/2026&cCode=1&cino=UKHC010181822026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-05",
+   "order_type": "BA1/1710/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqnF5PaPSqYGzqgTMJlqtakb2fu2U%2BZjV55nkPF7gYm6&caseno=BA1/1710/2026&cCode=1&cino=UKHC010181822026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-25",
+   "order_type": "BA1/1710/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqnF5PaPSqYGzqgTMJlqtanG0VJnLdFucRZaL65c59ks&caseno=BA1/1710/2026&cCode=1&cino=UKHC010181822026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/302/2026:2026-07-14-001",
+ "title": "AGRICULTURE INSURANCE COMPANY OF INDIA LTD versus GURPREET SINGH",
+ "petitioner": "AGRICULTURE INSURANCE COMPANY OF INDIA LTD",
+ "respondent": "GURPREET SINGH",
+ "case_no": "SPA/302/2026",
+ "case_type": "SPA",
+ "decision_date": "2026-07-14",
+ "cnr": "UKHC010117372026",
+ "doc_kind": "order",
+ "order_type": "SPA/302/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhaprszC%2BJxSpE7k0vPsBJV4qJ7CkBh7mjVsDGwk%2FYXc&caseno=SPA/302/2026&cCode=1&cino=UKHC010117372026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d080eff33ca8b908ee940a67f185f1fc019e71ddd2b4c1355c6a1f49e3ce8e47",
+ "fetched_at": "2026-12-11T05:43:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/1234/2025:2026-09-18-004",
+ "title": "KAVITA versus STATE OF UTTARAKHAND",
+ "petitioner": "KAVITA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSS/1234/2025",
+ "case_type": "WPSS",
+ "decision_date": "2026-09-18",
+ "cnr": "UKHC010112942025",
+ "doc_kind": "order",
+ "order_type": "WPSS/1234/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "ORDERS ON APPLICATIONS -22",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmy07m2ezzEuqWVmL05JVTMzsVbdaXLaNnNh5%2FzgEEQGI&caseno=WPSS/1234/2025&cCode=1&cino=UKHC010112942025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ee15c8bb64132b39131b31f9b3237129e0c98be239d7689f359d324900a934ef",
+ "fetched_at": "2026-12-11T05:53:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

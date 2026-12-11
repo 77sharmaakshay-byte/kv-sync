@@ -6,11 +6,11 @@
  "registration_number": "CRLR /823/2026",
  "registration_date": "2026-10-26",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-03",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
- "case_stage": "FRESH CASES AS DEFECTIVE -236",
+ "case_stage": "AFTER FRESH MATTERS -128",
  "status": "",
- "coram": "Registrar (Judicial)",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -25,7 +25,7 @@
  "respondents": [
   {
    "name": "DIRECTORATE OF ENFORCEMENT (ED)",
-   "advocate": ""
+   "advocate": "DEPUTY  S.G."
   }
  ],
  "acts": [
@@ -41,7 +41,31 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-12-04",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-03",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-04",
+   "order_type": "CRLR/823/2026",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrm%2BmjSrRHGMJjMoaeXo2IxMehIafMhy2M4h02QYhW19&caseno=CRLR/823/2026&cCode=1&cino=UKHC010189992026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

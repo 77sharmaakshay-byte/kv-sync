@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1750/2026:2026-10-16-001",
+ "title": "JAYDEV versus STATE OF UTTARAKHAND",
+ "petitioner": "JAYDEV",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1750/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-10-16",
+ "cnr": "UKHC010185752026",
+ "doc_kind": "order",
+ "order_type": "BA1/1750/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "BAIL MATTERS -98",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQr0QPx3lUoHuaCKkz1Efl0v%2BE%2FT6cz6LDEZnIu354DRH&caseno=BA1/1750/2026&cCode=1&cino=UKHC010185752026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2f14dc2824c9e4c59a8bb66c259f0d3f50dd9a5b72ecad2f85ae6213760ae689",
+ "fetched_at": "2026-12-11T06:19:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

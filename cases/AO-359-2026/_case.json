@@ -1,24 +1,76 @@
 {
  "cnr_number": "UKHC010166642026",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "AO",
+ "filing_number": "AO /8639/2026",
+ "filing_date": "2026-09-18",
+ "registration_number": "AO /359/2026",
+ "registration_date": "2026-09-18",
  "first_hearing_date": null,
- "next_hearing_date": null,
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
- "case_stage": "",
+ "case_stage": "Time Barred (Fresh Cases) -247",
  "status": "",
- "coram": "",
- "bench_type": "",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "KUMUD VAIDYA",
+   "advocate": "AZMEEN"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "KAMAL PRASAD",
+   "advocate": ""
+  },
+  {
+   "name": "LAXMAN VAIDHYA",
+   "advocate": ""
+  },
+  {
+   "name": "CHAITANYA VAIDHYA",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Code of Civil Procedure, 1908 (Act No. 5 of 1908)",
+   "sections": "XLIII"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2026-09-23",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-08",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-31",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-09-23",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
  "orders": []
 }

@@ -6,7 +6,7 @@
  "registration_number": "WPSS /997/2013",
  "registration_date": "2013-07-30",
  "first_hearing_date": "2013-12-18",
- "next_hearing_date": "2026-11-06",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -48,6 +48,13 @@
    "purpose": "ADMISSION MATTERS -25",
    "judge": "Daily Lok Adalat",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-11-06",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-10-28",
@@ -295,16 +302,16 @@
    "cause_list_type": "WEEKLY CAUSE LIST"
   },
   {
-   "hearing_date": null,
+   "hearing_date": "2019-03-19",
    "business_date": "2019-03-14",
-   "purpose": "Disposed",
+   "purpose": "Restored",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2019-03-19",
+   "hearing_date": null,
    "business_date": "2019-03-14",
-   "purpose": "Restored",
+   "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
    "cause_list_type": ""
   },
@@ -316,13 +323,6 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2018-10-24",
-   "business_date": "2018-08-24",
-   "purpose": "ORDERS ON APPLICATIONS -22",
-   "judge": "",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": null,
    "business_date": "2018-08-24",
    "purpose": "Restored",
@@ -337,10 +337,10 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": null,
-   "business_date": "2018-04-06",
-   "purpose": "Disposed",
-   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "hearing_date": "2018-10-24",
+   "business_date": "2018-08-24",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
    "cause_list_type": ""
   },
   {
@@ -348,6 +348,13 @@
    "business_date": "2018-04-06",
    "purpose": "ADMISSION MATTERS -25",
    "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2018-04-06",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
    "cause_list_type": ""
   },
   {

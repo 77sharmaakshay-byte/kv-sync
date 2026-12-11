@@ -6,9 +6,9 @@
  "registration_number": "CLR /163/2026",
  "registration_date": "2026-11-06",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-20",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "ADMISSION MATTERS -25",
  "status": "",
  "coram": "Hon'ble Mr. Justice Subhash Upadhyay",
  "bench_type": "Single Bench",
@@ -25,7 +25,7 @@
  "respondents": [
   {
    "name": "NAVITA SHARMA",
-   "advocate": ""
+   "advocate": "ASHISH AGGARWAL,"
   },
   {
    "name": "MEENAKSHI",
@@ -37,7 +37,7 @@
   },
   {
    "name": "RAHA RASTOGI",
-   "advocate": ""
+   "advocate": "ASHISH AGGARWAL,SHANKAR AGGARWAL"
   }
  ],
  "acts": [
@@ -53,7 +53,40 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": "2026-12-04",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-04",
+   "business_date": "2026-11-20",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-11-20",
+   "order_type": "CLR/163/2026",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoBAieLV0kcqBZ7Pg7tB8zckdhdvR4gzHpFpu7mI8%2Fcp&caseno=CLR/163/2026&cCode=1&cino=UKHC010203202026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-04",
+   "order_type": "CLR/163/2026",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoBAieLV0kcqBZ7Pg7tB8zdPkbBPE6piel4rWhCSjpJF&caseno=CLR/163/2026&cCode=1&cino=UKHC010203202026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

@@ -6,7 +6,7 @@
  "registration_number": "AO /16/2014",
  "registration_date": "2014-01-16",
  "first_hearing_date": "2014-04-17",
- "next_hearing_date": "2026-11-03",
+ "next_hearing_date": "2026-12-11",
  "decision_date": null,
  "case_stage": "DIRECTIONS MATTERS -101",
  "status": "",
@@ -46,6 +46,13 @@
  ],
  "acts": [],
  "history": [
+  {
+   "hearing_date": "2026-12-08",
+   "business_date": "2026-11-03",
+   "purpose": "DIRECTIONS MATTERS -101",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-11-03",
    "business_date": "2026-09-07",
@@ -191,6 +198,15 @@
    "order_type": "AO/16/2014",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobLlwsRRWiS5ioBC7NUlwk2ZxLzdRsPBdVgYxewXC%2FB3V&caseno=AO/16/2014&cCode=1&cino=UKHC010021142014&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-03",
+   "order_type": "AO/16/2014",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobLlwsRRWiS5ioBC7NUlwk2auOaeALG6GZdo6t8rufunc&caseno=AO/16/2014&cCode=1&cino=UKHC010021142014&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
