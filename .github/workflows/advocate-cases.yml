@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       name:
-        description: 'Advocate ka naam (khaali = jo pehle se jude hain, sabki list dobara)'
+        description: 'Advocate ka naam; kai naam ho to ; se alag (khaali = jo pehle se jude hain, sabki list dobara)'
         default: 'BHAGWAT MEHRA'
       status:
         description: 'Kaunse cases'
@@ -29,7 +29,7 @@ concurrency:
 jobs:
   list:
     runs-on: [self-hosted, macOS]   # court ki site India se; Mac par
-    timeout-minutes: 60
+    timeout-minutes: 300
     env:
       PYTHONUNBUFFERED: '1'
     steps:
@@ -55,7 +55,7 @@ jobs:
           STATUS: ${{ inputs.status || 'Pending' }}
         run: |
           if [ -n "$NAME" ]; then
-            printf '%s\t%s\n' "$NAME" "$STATUS" > names.tsv
+            printf '%s\n' "$NAME" | tr ';' '\n' | sed 's/^ *//; s/ *$//' | grep -v '^$' | while read -r n; do printf '%s\t%s\n' "$n" "$STATUS"; done > names.tsv
           else
             python - > names.tsv <<'PY'
           import json, pathlib
