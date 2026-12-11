@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2286/2019:2019-11-05-002",
+ "title": "SHAHJAD versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHJAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2286/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-11-05",
+ "cnr": "UKHC010171822019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2286/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF4ULqT1jrkPT8r1SyBeIf83Znc70gJscf8elELfidNdk&caseno=BA1/2286/2019&cCode=1&cino=UKHC010171822019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d085e8ca031db142d728527627087d27ed3d4bdd9ec5843a3c006ef6f8f15173",
+ "fetched_at": "2026-12-11T17:07:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

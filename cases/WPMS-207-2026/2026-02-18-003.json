@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/207/2026:2026-02-18-003",
+ "title": "UCO BANK versus UNION OF INDIA",
+ "petitioner": "UCO BANK",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPMS/207/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-02-18",
+ "cnr": "UKHC010009812026",
+ "doc_kind": "order",
+ "order_type": "WPMS/207/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQh4i1s2DHaYAhoifd9i%2FJUG%2BAkTtNGD3IKfLIJMIw1gd&caseno=WPMS/207/2026&cCode=1&cino=UKHC010009812026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2eaf5e4e1e952a006595d06bfb6357b730cd3f693c3c4fa05252522f702d62c1",
+ "fetched_at": "2026-12-11T16:49:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

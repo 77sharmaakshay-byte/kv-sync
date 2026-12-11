@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/427/2020:2020-03-11-002",
+ "title": "NAZIM versus STATE OF UTTARAKHAND",
+ "petitioner": "NAZIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/427/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-03-11",
+ "cnr": "UKHC010029222020",
+ "doc_kind": "order",
+ "order_type": "BA1/427/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjEr%2FHGgTqbMroPXVqyA4oBidE4lq40vA0uQCpZOUENhe&caseno=BA1/427/2020&cCode=1&cino=UKHC010029222020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7f5e2cf0eb1b5e79c2cd8c2410a476bec5d2a538946b4408f7fe402a745ea225",
+ "fetched_at": "2026-12-11T17:01:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

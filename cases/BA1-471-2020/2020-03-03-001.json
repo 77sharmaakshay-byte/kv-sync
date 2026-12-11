@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/471/2020:2020-03-03-001",
+ "title": "BABLU versus STATE OF UTTARAKHAND",
+ "petitioner": "BABLU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/471/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-03-03",
+ "cnr": "UKHC010032302020",
+ "doc_kind": "order",
+ "order_type": "BA1/471/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHnJvYjKkLzxyaLU66sjjlh6ngWOwi0MGleaZk7vMBC%2B&caseno=BA1/471/2020&cCode=1&cino=UKHC010032302020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "11397a4b70d02553319f0df68364228b9a02a8a32e847a0f3c5a084441aa9c2e",
+ "fetched_at": "2026-12-11T17:02:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/169/2020:2020-01-21-001",
+ "title": "MOHD AAKEEL versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD AAKEEL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/169/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-01-21",
+ "cnr": "UKHC010011752020",
+ "doc_kind": "order",
+ "order_type": "BA1/169/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNdfw0wKk4vrUcoCOluVOTQnCfZJutU5g26ynETFBYp0&caseno=BA1/169/2020&cCode=1&cino=UKHC010011752020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3c2dfe0ee08f61039cfb19e0aaca00fc94f5b210463e6912474798c0a874a002",
+ "fetched_at": "2026-12-11T17:04:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

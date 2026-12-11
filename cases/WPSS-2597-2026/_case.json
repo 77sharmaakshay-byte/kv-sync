@@ -6,9 +6,9 @@
  "registration_number": "WPSS /2597/2026",
  "registration_date": "2026-10-06",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-02",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
- "case_stage": "TOP OF THE BOARD CASES -117",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -33,7 +33,7 @@
   },
   {
    "name": "THE DIRECTOR",
-   "advocate": "C.S.C."
+   "advocate": "C.S.C.,ASHISH JOSHI"
   },
   {
    "name": "CHIEF DEVELOPMENT OFFICER",
@@ -45,7 +45,7 @@
   },
   {
    "name": "EXECUTIVE OFFICER",
-   "advocate": ""
+   "advocate": "LALIT MIGLANI"
   }
  ],
  "acts": [
@@ -60,6 +60,20 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-11-19",
+   "purpose": "ADMISSION MATTERS -35",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-19",
+   "business_date": "2026-11-02",
+   "purpose": "TOP OF THE BOARD CASES -117",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -106,6 +120,15 @@
    "order_type": "WPSS/2597/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvVDV3bns7CyfhiRM%2F1Eyv4MMeMJhQE1WIbM03U08Tuo&caseno=WPSS/2597/2026&cCode=1&cino=UKHC010179312026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-02",
+   "order_type": "WPSS/2597/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvVDV3bns7CyfhiRM%2F1Eyv6wur3gbor4d5Szdhwa9A3S&caseno=WPSS/2597/2026&cCode=1&cino=UKHC010179312026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

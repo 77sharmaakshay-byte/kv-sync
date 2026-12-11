@@ -6,7 +6,7 @@
  "registration_number": "WPCRL /119/2026",
  "registration_date": "2026-01-12",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-04",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
@@ -73,6 +73,27 @@
    "purpose": "ORDER MATTERS - 106",
    "judge": "Hon'ble Mr. Justice Ashish Naithani",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-11-17",
+   "purpose": "JUST AFTER FRESH MATTERS -252",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-17",
+   "business_date": "2026-11-05",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-05",
+   "business_date": "2026-11-04",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-11-04",
@@ -271,16 +292,16 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-04-13",
+   "hearing_date": null,
    "business_date": "2026-01-13",
-   "purpose": "Restored",
+   "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Ashish Naithani",
    "cause_list_type": ""
   },
   {
-   "hearing_date": null,
+   "hearing_date": "2026-04-13",
    "business_date": "2026-01-13",
-   "purpose": "Disposed",
+   "purpose": "Restored",
    "judge": "Hon'ble Mr. Justice Ashish Naithani",
    "cause_list_type": ""
   }
@@ -453,6 +474,33 @@
    "order_type": "WPCRL/119/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQokPbdIV4mxLqlvirnLJ%2BuAPpYqyNJYm4sLvbePIbkIe&caseno=WPCRL/119/2026&cCode=1&cino=UKHC010009252026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-04",
+   "order_type": "WPCRL/119/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQokPbdIV4mxLqlvirnLJ%2BuCO%2BWfprgwYrRc1W3eImWrA&caseno=WPCRL/119/2026&cCode=1&cino=UKHC010009252026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-05",
+   "order_type": "WPCRL/119/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQokPbdIV4mxLqlvirnLJ%2BuB0gaVqdSRedi8fWaWr0LoF&caseno=WPCRL/119/2026&cCode=1&cino=UKHC010009252026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-17",
+   "order_type": "WPCRL/119/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQokPbdIV4mxLqlvirnLJ%2BuAEsHyPa3%2BDd5wNEihu5u5o&caseno=WPCRL/119/2026&cCode=1&cino=UKHC010009252026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

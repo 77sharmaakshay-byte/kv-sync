@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/13/2020:2020-01-06-001",
+ "title": "MUKUL versus STATE OF UTTARAKHAND",
+ "petitioner": "MUKUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/13/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-01-06",
+ "cnr": "UKHC010000212020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/13/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjOaGatbc3oyJF928w7GjCN7r99S3Vjfr5M6xcbLsknnY&caseno=BA1/13/2020&cCode=1&cino=UKHC010000212020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7a4e2c85730c485954f7f469985bcef6fe7418ef3e47f321de81e1608368b5b9",
+ "fetched_at": "2026-12-11T17:04:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

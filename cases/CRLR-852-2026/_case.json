@@ -6,11 +6,11 @@
  "registration_number": "CRLR /852/2026",
  "registration_date": "2026-11-02",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-02",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
- "case_stage": "PERSONAL APPEARANCE -4",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
- "coram": "Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -47,6 +47,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2027-02-04",
+   "business_date": "2026-12-02",
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-04",
+   "business_date": null,
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-12-02",
    "business_date": "2026-11-04",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -60,6 +74,24 @@
    "order_type": "CRLR/852/2026",
    "judge": "Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlfTNA0Lx5HOqPnFYQPSZESfAXXnMwVdToLoxxDRNS5w&caseno=CRLR/852/2026&cCode=1&cino=UKHC010198452026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-02",
+   "order_type": "CRLR/852/2026",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlfTNA0Lx5HOqPnFYQPSZEQDwjpDTO513LoCJgqHCMg2&caseno=CRLR/852/2026&cCode=1&cino=UKHC010198452026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-02",
+   "order_type": "CRLR/852/2026",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlfTNA0Lx5HOqPnFYQPSZETveYxvzDFOjJUWddproT7n&caseno=CRLR/852/2026&cCode=1&cino=UKHC010198452026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

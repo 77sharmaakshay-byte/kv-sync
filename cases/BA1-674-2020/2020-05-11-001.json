@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/674/2020:2020-05-11-001",
+ "title": "ANKIT versus STATE OF UTTARAKHAND",
+ "petitioner": "ANKIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/674/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-05-11",
+ "cnr": "UKHC010044282020",
+ "doc_kind": "order",
+ "order_type": "BA1/674/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjC6GnxbRBtagvDriKOwQF9vYgQWHxZLo1HJr4%2FsBAlSE&caseno=BA1/674/2020&cCode=1&cino=UKHC010044282020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b18d8604f84dcaf0795f1d1321c171bae7d63568f72dbf8ed96e48720cca8796",
+ "fetched_at": "2026-12-11T17:03:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

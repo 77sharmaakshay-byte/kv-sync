@@ -6,11 +6,11 @@
  "registration_number": "WPMS /2602/2024",
  "registration_date": "2024-09-24",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-26",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
- "coram": "Hon'ble Mr. Justice Ravindra Maithani",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -75,6 +75,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-10-26",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": null,
    "business_date": "2026-05-06",
    "purpose": "ORDERS ON APPLICATIONS -22",
@@ -134,6 +141,15 @@
    "order_type": "WPMS/2602/2024",
    "judge": "Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKKvotZKoqBNdzHqUcrxUaE7xmdhYQRQEjxJRS4RHFEr&caseno=WPMS/2602/2024&cCode=1&cino=UKHC010152832024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-26",
+   "order_type": "WPMS/2602/2024",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKKvotZKoqBNdzHqUcrxUaE2HA3pyFaegnmNy%2Fowoh51&caseno=WPMS/2602/2024&cCode=1&cino=UKHC010152832024&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

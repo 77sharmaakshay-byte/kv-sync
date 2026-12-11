@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/81/2020:2020-01-09-001",
+ "title": "HARI SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "HARI SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/81/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-01-09",
+ "cnr": "UKHC010005722020",
+ "doc_kind": "order",
+ "order_type": "BA1/81/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIUCLpjWLjSzHHaCxWWIHrvRCqTCyeGI2LC7aRMdFHcR&caseno=BA1/81/2020&cCode=1&cino=UKHC010005722020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "313d81da65dbf4304dcd63bf071d440e45ac7811f12f62fdd6c1c99ca37b6734",
+ "fetched_at": "2026-12-11T17:06:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

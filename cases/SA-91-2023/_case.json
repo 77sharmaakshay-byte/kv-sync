@@ -6,11 +6,11 @@
  "registration_number": "SA /91/2023",
  "registration_date": "2023-08-01",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-31",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+ "case_stage": "FOR FINAL HEARING -40",
  "status": "",
- "coram": "Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -71,6 +71,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-10-31",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": null,
    "business_date": "2026-09-24",
    "purpose": "ORDER MATTERS -17",
@@ -86,14 +93,14 @@
   },
   {
    "hearing_date": "2025-08-21",
-   "business_date": "2025-07-17",
+   "business_date": null,
    "purpose": "ADMISSION MATTERS -35",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2025-08-21",
-   "business_date": null,
+   "business_date": "2025-07-17",
    "purpose": "ADMISSION MATTERS -35",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -355,6 +362,15 @@
    "order_type": "SA/91/2023",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYznT3zJYwLiQnddOcMSfENle4nMr7CbG1fAFqNPnRvUv&caseno=SA/91/2023&cCode=1&cino=UKHC010122962023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-31",
+   "order_type": "SA/91/2023",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYznT3zJYwLiQnddOcMSfENlxk0ubSf1M%2FIOEoP6VVs5i&caseno=SA/91/2023&cCode=1&cino=UKHC010122962023&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

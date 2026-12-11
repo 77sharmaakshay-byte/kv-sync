@@ -6,9 +6,9 @@
  "registration_number": "WPMS /618/2008",
  "registration_date": "2008-04-08",
  "first_hearing_date": "2017-10-12",
- "next_hearing_date": "2026-11-02",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
- "case_stage": "JUST AFTER FRESH MATTERS -252",
+ "case_stage": "FOR FINAL HEARING -40",
  "status": "",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "",
@@ -52,6 +52,13 @@
    "purpose": "ADMISSION MATTERS -25",
    "judge": "",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-07",
+   "business_date": "2026-11-02",
+   "purpose": "JUST AFTER FRESH MATTERS -252",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-11-02",
@@ -167,15 +174,15 @@
   },
   {
    "hearing_date": "2025-09-12",
-   "business_date": "2025-08-06",
-   "purpose": "FOR FINAL HEARING -40",
+   "business_date": null,
+   "purpose": "PENSION MATTERS -258",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2025-09-12",
-   "business_date": null,
-   "purpose": "PENSION MATTERS -258",
+   "business_date": "2025-08-06",
+   "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -661,6 +668,15 @@
    "order_type": "WPMS/618/2008",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFIt1rsHXyoVW7J3sJyl6N2b78WtxO9KHj0aClgtTfDJu&caseno=WPMS/618/2008&cCode=1&cino=UKHC010092922008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-02",
+   "order_type": "WPMS/618/2008",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFIt1rsHXyoVW7J3sJyl6N2Ya4COCHRE4IEqGqPzaJ0tb&caseno=WPMS/618/2008&cCode=1&cino=UKHC010092922008&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

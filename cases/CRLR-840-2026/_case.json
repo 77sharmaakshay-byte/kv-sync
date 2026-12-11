@@ -6,11 +6,11 @@
  "registration_number": "CRLR /840/2026",
  "registration_date": "2026-10-30",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-02",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
- "case_stage": "Time Barred (Fresh Cases) -247",
+ "case_stage": "ADMISSION MATTERS -25",
  "status": "",
- "coram": "Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -38,6 +38,24 @@
    "sections": "307,323,504,506,34"
   }
  ],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-11-02",
+   "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2026-11-02",
+   "order_type": "CRLR/840/2026",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrUikyLD%2FMD6sWXYPKYzXI1PnUxe6zyCevLZiurqVdOo&caseno=CRLR/840/2026&cCode=1&cino=UKHC010195922026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

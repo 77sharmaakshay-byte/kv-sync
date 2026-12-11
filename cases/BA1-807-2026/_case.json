@@ -6,7 +6,7 @@
  "registration_number": "BA1 /807/2026",
  "registration_date": "2026-05-14",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-03",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
  "case_stage": "BAIL MATTERS -98",
  "status": "",
@@ -35,6 +35,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-12-03",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": null,
    "business_date": "2026-11-27",
@@ -132,6 +139,15 @@
    "order_type": "BA1/807/2026",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQiE0zjdlVyfUwj9%2Fo3%2FF8OSjr2aGN4jqohdbwENIp%2BCU&caseno=BA1/807/2026&cCode=1&cino=UKHC010081422026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-03",
+   "order_type": "BA1/807/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQiE0zjdlVyfUwj9%2Fo3%2FF8OTAdnldfZp6PEh3SsVoiWgz&caseno=BA1/807/2026&cCode=1&cino=UKHC010081422026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

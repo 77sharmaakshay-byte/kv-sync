@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/8/2020:2020-05-13-004",
+ "title": "VISHAL versus STATE OF UTTARAKHAND",
+ "petitioner": "VISHAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/8/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-05-13",
+ "cnr": "UKHC010000232020",
+ "doc_kind": "order",
+ "order_type": "BA1/8/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjONK1ZKfQ6%2FFDz1HJtJK2PWxiByvfMFBjmXS0j8l%2F6CN&caseno=BA1/8/2020&cCode=1&cino=UKHC010000232020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "78bfda3e8fa33ca683e87374b3702ad032f66ff63ed096ba3319cb930fd76c77",
+ "fetched_at": "2026-12-11T17:06:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

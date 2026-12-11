@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/221/2020:2020-07-03-003",
+ "title": "SUDHIR versus STATE OF UTTARAKHAND",
+ "petitioner": "SUDHIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/221/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-03",
+ "cnr": "UKHC010016152020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/221/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjI9If1Ds49nlyBwN7%2FjinuMoDCtK7wR2QpEZceWfqcVG&caseno=BA1/221/2020&cCode=1&cino=UKHC010016152020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "605e3dd49c6c01c6703965101bae380038055987854b9ae19bb4a4f65ca8c691",
+ "fetched_at": "2026-12-11T17:03:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

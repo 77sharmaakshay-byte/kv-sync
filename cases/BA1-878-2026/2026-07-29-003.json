@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/878/2026:2026-07-29-003",
+ "title": "FARMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "FARMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/878/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-07-29",
+ "cnr": "UKHC010087092026",
+ "doc_kind": "order",
+ "order_type": "BA1/878/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "BAIL MATTERS -98",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmaKim2mVVpOk7Po7WxIwHvdoE6yoQbsRiValOoNqhRB&caseno=BA1/878/2026&cCode=1&cino=UKHC010087092026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dd804e1cc8a7126de06a7735abf72a2416e0fd0d23df6f61520e0a3692e9ed2e",
+ "fetched_at": "2026-12-11T17:00:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/471/2020:2020-03-19-002",
+ "title": "BABLU versus STATE OF UTTARAKHAND",
+ "petitioner": "BABLU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/471/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-03-19",
+ "cnr": "UKHC010032302020",
+ "doc_kind": "order",
+ "order_type": "BA1/471/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHnJvYjKkLzxyaLU66sjjlgi9h4dHAf1D%2F7yymvwXtFL&caseno=BA1/471/2020&cCode=1&cino=UKHC010032302020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3aeb978e781099e1989f8cd7d2576733e1eefea91bc173302ba15322a8c34aa0",
+ "fetched_at": "2026-12-11T17:02:36+00:00",
+ "fetched_by": "fetch_live.py"
+}
