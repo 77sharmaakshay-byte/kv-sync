@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Civil",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "withdraw, readi, claimant, monei",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "withdraw",
+  "readi",
+  "claimant",
+  "monei",
+  "deposit",
+  "compens"
+ ],
+ "similar": [
+  {
+   "id": 290656,
+   "side": "good",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "M.D., T.N.S.T.C. LTD. versus K.I. BINDU .",
+   "cite": "C.A. No.-006143-006143 - 2005 · 05.10.2005 · [\"ARIJIT PASAYAT,ARUN KUMAR\"]",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“http://JUDIS.NIC.IN SUPREME COURT OF INDIA Page 5 of 5 In fact in Trilok Chand's case (supra), after reference to Second Schedule to the Act, it was noticed that the same suffers from many defects. It was pointed out that the same is to serve as a guide, but cannot be said to be invariable ready reckoner. However, the appropriate highest multiplier was held to be 18. The highest multiplier has to be for the age group…”"
+  },
+  {
+   "id": 279964,
+   "side": "other",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Supreme Court",
+   "tag": "Nateeja ? · shabdon se mila",
+   "verified": false,
+   "title": "H.V.  JAVA RAM versus INDUSTRIAL CREDIT AND INVESTMENT CORPORATION OF INDIA LTD.",
+   "cite": "- · 15.12.1999",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: record mein nahi.",
+   "quote": "“http://JUDIS.NIC.IN SUPREME COURT OF INDIA Page 3 of 3 liability of the appellant-Insurance Company is concerned. This Court by an order dated 24.10.94, while granting interim stay, directed the appellant-Insurance Company to deposit the entire Award money in the Tribunal. It further permitted the claimant to withdraw a sum of Rs. 50,000/- out such deposit. The balance amount was directed to be invested in a Long Ter…”"
+  },
+  {
+   "id": 285678,
+   "side": "good",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "NAYARA ENERGY LIMITED EARLIER KNOWN AS ESSAR OIL LIMITED versus THE STATE OF GUJARAT",
+   "cite": "C.A. No.-004102-004103 - 2020 · 18.12.2020 · [\"HON'BLE MR. JUSTICE ASHOK BHUSHAN, HON'BLE MR. JUSTICE R. SUBHASH REDDY\"]",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“Reference Court enhanced the amount of compensation. It is submitted that the original claimants are agriculturists and their lands have been acquired and that they are not in a position to furnish any security. It is submitted that the High Court has not committed any error in passing the impugned interim order and permitting the original claimants to withdraw 50% of the 80% of the enhanced amount of compensation aw…”"
+  },
+  {
+   "id": 279164,
+   "side": "bad",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "MAHAVIR versus UNION OF INDIA",
+   "cite": "SLP(C) No.-026281 - 2017 · 08.09.2017 · [\"HON'BLE MR. JUSTICE ARUN MISHRA, HON'BLE MR. JUSTICE MOHAN M. SHANTANAGOUDAR\"]",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“claimants/land owners deliberately or they had refused to collect it and are not ready and willing to accept it and, thereafter, it has been deposited in the name and account of the owners in the treasury which is also deposited as per the State Government's instructions issued time to time relating to how Government money is to be dealt with. The act of failure to deposit money under section 31 after possession is t…”"
+  },
+  {
+   "id": 1184,
+   "side": "bad",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AZIMUNISSA AND OTHERS versus THE DEPUTY CUSTODIAN, EVACUEE PROPERTIES,  DISTRICT  DEORIA.  AND  OTHERS.",
+   "cite": "1960 INSC 184 · 26.10.1960",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“~! S.C.R. 105 vested in the Custodian. Therefore the property in dispute does fall within the definition of composite Azimunissa property as given in s. 2(d) and cannot be held to be &- Others invalid. v. It was then argued that by the sale of the property The Deputy Cus-non-evacuees had been illegally deprived of their pro- todian, Evacuee Properties, District Deoria 6- Others perty and therefore s. 10, cl. (a) cont…”"
+  },
+  {
+   "id": 276500,
+   "side": "good",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "KAPILABEN versus ASHOK KUMAR JAYANTILAL SHETH THROUGH POA GOPALBHAI MADHUSUDAN PATEL",
+   "cite": "C.A. No.-010683-010686 - 2014 · 25.11.2019 · [\"HON'BLE MR. JUSTICE MOHAN M. SHANTANAGOUDAR, HON'BLE MR. JUSTICE SANJIV KHANNA\"]",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“their independent remedies, the withdrawal of the original vendees' suit could not prejudice the rights of Respondent Nos. 1 to specific performance. That actual tendering of money was not necessary to evince readiness and willingness to perform the contract as required under Section 16(c) of the Specific Relief Act, and the specific averments made in the pleadings by Respondent Nos. 1 would suffice. It may be releva…”"
+  },
+  {
+   "id": 19650,
+   "side": "bad",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "PUNJAB STATE ELECTRICITY BOARD LTD. versus ZORA SINGH AND ORS.",
+   "cite": "2005 INSC 354 · 11.08.2005",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“536 [2005] SUPP. 2 S.C.R. A having invited applications therefor from them. B c D In this case, apparently, the Board was not in a position to supply electrical energy to the consumers within a reasonable time from the date of issuance of the demand notice. It not only failed to supply electrical energy to the 7 l complainants who were before the National Commission but even failed to supply electrical energy to thos…”"
+  },
+  {
+   "id": 250714,
+   "side": "other",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/200/2012 of VIKRAM TYAGI Vs SMT. SAROJ DEVI",
+   "cite": "AO/200/2012 · 20.03.2025",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“5 today therefore both the matters are taken up before the Daily Lok Adalat. 9. Mr. Aditya Sharma, Nodal Officer on behalf of the insurance company who has stated to the following effect:- \"We are ready to withdraw the appeal no. 237 of 2012 and the amount awarded has already been deposited, the rest of the money can be withdrawn by the claimant. He has also stated that he will forgo the recovery rights.\" 10. The sta…”"
+  },
+  {
+   "id": 297308,
+   "side": "good",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "UNITED INDIA INSURANCE CO LTD versus MEENA DEVI   Advocate- ,CHANDRAMAULI SHAH 1123",
+   "cite": "AO/96/2025 · 11.09.2025 · [\"Hon'ble Mr. Justice Alok Mahra\"]",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“No Date Office Notes, reports, orders or proceedings or directions and Registrar's order with Signatures COURT'S OR JUDGES'S ORDERS I.A. No.2 of 2025 (Money Withdrawal Appl.) In A.O. No.96 of 2025 Hon'ble Alok Mahra, J. Mr. Shankar Aggarwal, Advocate, holding brief of Mr. Naresh Pant, Advocate for the appellant. Mr. Chandramauli Shah, Advocate for respondent no.1. Mr. B.S. Koranga, Advocate for respondent no.3. 2. Th…”"
+  },
+  {
+   "id": 113815,
+   "side": "good",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/414/2012 of UTTAR PRADESH STATE ROAD TRANSPORT CORPORATION Vs SMT. BALVINDRA KAUR and ANR.",
+   "cite": "AO/414/2012 · 24.09.2013",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“MCC No.598 of 2013 In AO No.414 of 2012 Honíble B.S. Verma, J. Mr. Abhishek Srivastava, Advocate holding brief of Mr. Ramji Srivastava, Advocate for the appellant. Instant money withdrawal application has been moved by the respondent/claimant to withdraw the amount of Rs.25,000/- deposited by the appellants before this Court. This appeal has been finally decided by this Court on 30.04.2013. Therefore, Registry is dir…”"
+  },
+  {
+   "id": 164327,
+   "side": "bad",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/249/2018 of United India Insurance Co. Ltd. Vs Smt. Kalawati Devi AND OTHERS",
+   "cite": "AO/249/2018 · 09.08.2018",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“the amount of Rs.25,000/-, which has been deposited by the appellant, as a condition precedent, being statutory deposit for the purposes of institution of Appeal from Order in the Registry. Because of the fact that the Appeal has been dismissed for want of prosecution, as on today, there is no legally sustainable Appeal pending before this Court. Obviously, the claimants would be entitled for the amount deposited to …”"
+  },
+  {
+   "id": 79303,
+   "side": "bad",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/191/2008 of USMAAN ALI and ORS Vs SMT NAFEESHA BEGUM and ORS",
+   "cite": "AO/191/2008 · 06.05.2008",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“AO No. 191/2008 Hon'ble B.C. Kandpal, J. Mr. B.S. Parihar, learned counsel for the appellants has stated before the Court that the appellants want to withdraw this appeal. Accordingly, the appeal is dismissed as withdrawn. However, the appellants/claimants are permitted to withdraw the money deposed by the Insurance Company in compliance of the impugned judgment and award dated 4.2.2008, in order to deposit the same …”"
+  },
+  {
+   "id": 108289,
+   "side": "good",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "FA/10/2002 of M/S SIKAND CONSTRUCTION COMP. Vs U.P.STATE ELECTRICITY BOARD and ANR.",
+   "cite": "FA/10/2002 · 18.09.2013",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“MCC No. 590 of 2013 In FA No. 10 of 2002 Hon'ble Prafulla C. Pant, J. Shri I.P.Kohli, Advocate, present for the appellant. Shri Amar Shukla, Advocate, holding brief of Shri Gopal Narain, Advocate, present for the claimants/respondents. Shri Naresh Pant, Advocate, present for the respondent No.3. This is Money Withdrawal Application No. 590 of 2013 moved by the appellant for release of the amount deposited before this…”"
+  },
+  {
+   "id": 160574,
+   "side": "bad",
+   "q": "(\"withdraw\" AND \"readi\") OR (\"withdraw\" AND \"claimant\") OR (\"withdraw\" AND \"monei\") OR (\"withdraw\" AND \"deposit\") OR (\"readi\" AND \"claimant\") OR (\"readi\" AND \"monei\") OR (\"readi\" AND \"deposit\") OR (\"claimant\" AND \"monei\") OR (\"claimant\" AND \"deposit\") OR (\"monei\" AND \"deposit\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/350/2008 of NATIONAL INSURANCE CO. LTD. Vs SMT. SABIRA KHATOON AND OTHERS",
+   "cite": "AO/350/2008 · 28.05.2018",
+   "why": "Is case ke orders ke khaas shabd (withdraw, readi, claimant, monei, deposit) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Mr. S.K. Chaudhary, Advocate for respondent nos.1 to 4. Instant miscellaneous application has been moved by the respondent nos.1 to 4 to remit the balance amount deposited by the appellant pursuant to order dated 22.08.2008 before this Court to the Tribunal concerned. By order dated 22.08.2008, this Court had directed the appellant to deposit the entire awarded amount before this Court, and the same was directed to b…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
