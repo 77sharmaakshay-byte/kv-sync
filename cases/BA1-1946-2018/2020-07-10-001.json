@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1946/2018:2020-07-10-001",
+ "title": "ARUN KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ARUN KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1946/2018",
+ "case_type": "BA1",
+ "decision_date": "2020-07-10",
+ "cnr": "UKHC010176522018",
+ "doc_kind": "order",
+ "order_type": "BA1/1946/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGLxEDoHl%2FyXyHdCBnM244WrfWn0LdyYWR8VAhRhXEPOjK&caseno=BA1/1946/2018&cCode=1&cino=UKHC010176522018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fab4ba8735b04f6e25a44d4d053ccfc5f11ba5db927c12d95114b3f35e3e3945",
+ "fetched_at": "2026-12-11T13:57:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

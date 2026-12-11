@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/222/2020:2020-06-10-004",
+ "title": "RAKESH BHATIA versus STATE OF UTTARAKHAND",
+ "petitioner": "RAKESH BHATIA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/222/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-10",
+ "cnr": "UKHC010016122020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/222/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMuv8dXDmtFxzeyHYhaAoEDC7RQVgGDccaiNqXYYBHtU&caseno=BA1/222/2020&cCode=1&cino=UKHC010016122020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c0987e8f21b70ba409f1454a49af84e0f9b724ec837037dcc28914db93abbe1d",
+ "fetched_at": "2026-12-11T13:57:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

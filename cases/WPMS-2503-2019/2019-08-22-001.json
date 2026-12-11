@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2503/2019:2019-08-22-001",
+ "title": "RAMKALA versus PURAN",
+ "petitioner": "RAMKALA",
+ "respondent": "PURAN",
+ "case_no": "WPMS/2503/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-08-22",
+ "cnr": "UKHC010132842019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2503/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF26WiIUyLzO8WdR1tMgiRbrnkfqC0QT6ldaJ12KIt0JV&caseno=WPMS/2503/2019&cCode=1&cino=UKHC010132842019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "677ff125ae2cec4b1d31ba8b9a849448a30fcc57663f1fa88bb683b12115908a",
+ "fetched_at": "2026-12-11T14:14:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

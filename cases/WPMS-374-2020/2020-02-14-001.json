@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/374/2020:2020-02-14-001",
+ "title": "RATAN SINGH versus DATA RAM",
+ "petitioner": "RATAN SINGH",
+ "respondent": "DATA RAM",
+ "case_no": "WPMS/374/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-02-14",
+ "cnr": "UKHC010022032020",
+ "doc_kind": "order",
+ "order_type": "WPMS/374/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIEs2kRm09VK%2B3D9jVW0pZM9mySuuUwcJrw5hEVu%2B1Ko&caseno=WPMS/374/2020&cCode=1&cino=UKHC010022032020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7110fd74b34273cfe8a8ceb63615840c7db96b544e6872089ea2599a1634da56",
+ "fetched_at": "2026-12-11T14:13:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

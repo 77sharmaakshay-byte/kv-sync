@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1152/2026:2026-05-05-001",
+ "title": "SHAH MOHAMMAD versus PREMLATA",
+ "petitioner": "SHAH MOHAMMAD",
+ "respondent": "PREMLATA",
+ "case_no": "WPMS/1152/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-05-05",
+ "cnr": "UKHC010068582026",
+ "doc_kind": "order",
+ "order_type": "WPMS/1152/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhxpxz9WO%2BjIZppttT5kdEUa9t3eevHPIAZWXC94lrmI&caseno=WPMS/1152/2026&cCode=1&cino=UKHC010068582026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "499419112931f4f20c9d0ab61ce7a927a0362b63b1a82e619a39af55e715212e",
+ "fetched_at": "2026-12-11T14:11:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1470/2021:2021-07-30-001",
+ "title": "KUNWAR SINGH versus PINKI DEVI",
+ "petitioner": "KUNWAR SINGH",
+ "respondent": "PINKI DEVI",
+ "case_no": "WPMS/1470/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-07-30",
+ "cnr": "UKHC010087682021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1470/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkFVVPKMMJtmFPlqeOJiqeoKS3RrcvS5lREIxRIRDaSVr&caseno=WPMS/1470/2021&cCode=1&cino=UKHC010087682021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "67915a88a8285ca50068917057fba92339c02a70b2056fc76e69dc56224c1369",
+ "fetched_at": "2026-12-11T14:15:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

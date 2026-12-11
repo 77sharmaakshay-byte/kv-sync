@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1080/2020:2020-07-24-002",
+ "title": "MOHAMMAD ASIK versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHAMMAD ASIK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1080/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-24",
+ "cnr": "UKHC010058952020",
+ "doc_kind": "order",
+ "order_type": "BA1/1080/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjI2TFDIoAfQBUm46FDP3qH0aVh8V6Qywu%2BQPTbbBlEQH&caseno=BA1/1080/2020&cCode=1&cino=UKHC010058952020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "00af66d20d424020173c10c695d2558ab4461c34838188951b7afe9ba9ec81fd",
+ "fetched_at": "2026-12-11T13:57:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

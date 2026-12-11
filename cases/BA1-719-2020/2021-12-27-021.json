@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/719/2020:2021-12-27-021",
+ "title": "AMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/719/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-12-27",
+ "cnr": "UKHC010045522020",
+ "doc_kind": "order",
+ "order_type": "BA1/719/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPxDJMJoZ%2F1B6stljgcaplJ0soBEYCOepQrTwtqaifwX&caseno=BA1/719/2020&cCode=1&cino=UKHC010045522020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "63d68155a03676eeab4547173eead3b8aad69b5c4202ede6c26712cf614c8f0d",
+ "fetched_at": "2026-12-11T13:57:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

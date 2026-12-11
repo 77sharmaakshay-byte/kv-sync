@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/207/2025:2025-05-07-001",
+ "title": "M/S SADBHAV NAINITAL HIGHWAY LIMITED versus UNION OF INDIA",
+ "petitioner": "M/S SADBHAV NAINITAL HIGHWAY LIMITED",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPMB/207/2025",
+ "case_type": "WPMB",
+ "decision_date": "2025-05-07",
+ "cnr": "UKHC010061382025",
+ "doc_kind": "order",
+ "order_type": "WPMB/207/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzyxMQXuVTEXiyePQi66RdXcNkdNYT6LAtrvpJt6rTwH&caseno=WPMB/207/2025&cCode=1&cino=UKHC010061382025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b72238583f7eb89f032768a6e38bd05faf90f6234a4eae194bd18e485c61e49c",
+ "fetched_at": "2026-12-11T14:13:40+00:00",
+ "fetched_by": "fetch_live.py"
+}
