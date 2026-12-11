@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:HABC/9/2019:2019-05-07-002",
+ "title": "REKHA versus STATE OF UTTARAKHAND",
+ "petitioner": "REKHA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "HABC/9/2019",
+ "case_type": "HABC",
+ "decision_date": "2019-05-07",
+ "cnr": "UKHC010061412019",
+ "doc_kind": "order",
+ "order_type": "HABC/9/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFzkJjkNs0PXKhqqUNUQXzgp0gvtjDcp2r6fa9GzJyxas&caseno=HABC/9/2019&cCode=1&cino=UKHC010061412019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "adb5439afd139ceeedf8daf0fd0772721303811df6dce588c113ed0dee29bc40",
+ "fetched_at": "2026-12-11T21:21:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C482/1337/2021:2022-08-22-004",
+ "title": "AJAY KORI versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY KORI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "C482/1337/2021",
+ "case_type": "C482",
+ "decision_date": "2022-08-22",
+ "cnr": "UKHC010119742021",
+ "doc_kind": "order",
+ "order_type": "C482/1337/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEFg2kQZdl9xzJPpOw4ihygz8YNr4KtuEcM9TwtkHWof&caseno=C482/1337/2021&cCode=1&cino=UKHC010119742021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "31db98f85f6ac7db4283d96e97d31e8ccd0fa31ff98c8954ec6247705367ffff",
+ "fetched_at": "2026-12-11T21:29:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C482/1337/2021:2021-10-23-002",
+ "title": "AJAY KORI versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY KORI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "C482/1337/2021",
+ "case_type": "C482",
+ "decision_date": "2021-10-23",
+ "cnr": "UKHC010119742021",
+ "doc_kind": "order",
+ "order_type": "C482/1337/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEFg2kQZdl9xzJPpOw4ihyhRieDWPG7EY7EFXx7AsSoB&caseno=C482/1337/2021&cCode=1&cino=UKHC010119742021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b1e3cf0c750b7a66ab07ba516c55f998faafc9a1e49e88540d7f1837f4f9a167",
+ "fetched_at": "2026-12-11T21:29:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

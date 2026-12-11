@@ -1,0 +1,80 @@
+{
+ "cnr_number": "UKHC010043452020",
+ "case_type": "BAST",
+ "filing_number": "BAST /2369/2020",
+ "filing_date": "2020-04-23",
+ "registration_number": "BAST /6/2020",
+ "registration_date": "2020-04-23",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2020-05-04",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Kumar Verma",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "MOHD HANEEF",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "406"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2020-04-24",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-05-04",
+   "purpose": "Disposed",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-05-04",
+   "business_date": "2020-04-24",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2020-04-24",
+   "order_type": "BAST/6/2020",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjE7kL9AXg29Mp6%2B4%2FISTddpl3f8gi44MYIdlv0NKB9FN&caseno=BAST/6/2020&cCode=1&cino=UKHC010043452020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-05-04",
+   "order_type": "BAST/6/2020",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjE7kL9AXg29Mp6%2B4%2FISTddow9zeVQtiNFMy%2BsGwRywgh&caseno=BAST/6/2020&cCode=1&cino=UKHC010043452020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

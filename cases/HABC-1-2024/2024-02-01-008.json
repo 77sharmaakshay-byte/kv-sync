@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:HABC/1/2024:2024-02-01-008",
+ "title": "AMARJEET versus STATE OF UTTARAKHAND",
+ "petitioner": "AMARJEET",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "HABC/1/2024",
+ "case_type": "HABC",
+ "decision_date": "2024-02-01",
+ "cnr": "UKHC010000372024",
+ "doc_kind": "order",
+ "order_type": "HABC/1/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcMZY8PGveI%2F0VRi%2FoVmVGrSsPNiDv8TOUdqtQF1kSMCh&caseno=HABC/1/2024&cCode=1&cino=UKHC010000372024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "01fb7f5f2cb0994dda5ff74895de1c06c4eaedc086744e57b477675756eeff4d",
+ "fetched_at": "2026-12-11T21:21:44+00:00",
+ "fetched_by": "fetch_live.py"
+}
