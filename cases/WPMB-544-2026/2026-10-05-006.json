@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/544/2026:2026-10-05-006",
+ "title": "MS SPARK ELECTROTECH versus STATE OF UTTARAKHAND",
+ "petitioner": "MS SPARK ELECTROTECH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMB/544/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-10-05",
+ "cnr": "UKHC010107722026",
+ "doc_kind": "order",
+ "order_type": "WPMB/544/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQj8YKjR4xo9YyeL8oOBNknbuWd214KETRn1SfyRNKbZR&caseno=WPMB/544/2026&cCode=1&cino=UKHC010107722026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dd40fced8f492a9cc6c1e4b6b6e199913b1cbb6eb85caa02bc7acc50660c6384",
+ "fetched_at": "2026-12-11T06:52:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

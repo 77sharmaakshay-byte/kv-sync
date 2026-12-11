@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/579/2026:2026-10-05-005",
+ "title": "M/S TRUE BLUE INDUSTRIES versus STATE OF UTTARAKHAND",
+ "petitioner": "M/S TRUE BLUE INDUSTRIES",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMB/579/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-10-05",
+ "cnr": "UKHC010122912026",
+ "doc_kind": "order",
+ "order_type": "WPMB/579/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqcH2f0fonAn2U%2Bo5ZgaaG8BXH9KSHJJSNRDVRQm36oG&caseno=WPMB/579/2026&cCode=1&cino=UKHC010122912026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dd40fced8f492a9cc6c1e4b6b6e199913b1cbb6eb85caa02bc7acc50660c6384",
+ "fetched_at": "2026-12-11T06:52:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

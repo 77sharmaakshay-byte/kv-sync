@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/470/2019:2021-08-16-004",
+ "title": "CHANDRA SINGH versus STATE OF UTTARAKHAND THROUGH SECRETARY, REVENUE",
+ "petitioner": "CHANDRA SINGH",
+ "respondent": "STATE OF UTTARAKHAND THROUGH SECRETARY, REVENUE",
+ "case_no": "SPA/470/2019",
+ "case_type": "SPA",
+ "decision_date": "2021-08-16",
+ "cnr": "UKHC010064822019",
+ "doc_kind": "order",
+ "order_type": "SPA/470/2019",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFzbJrL6qGux%2BLUsj2pMPK3VkHoFidH8daIySTIcB9zxi&caseno=SPA/470/2019&cCode=1&cino=UKHC010064822019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b2394c27724f54f1df1e295c26668da1bf7df80029efd421ca167aff4dd0e96c",
+ "fetched_at": "2026-12-11T06:50:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

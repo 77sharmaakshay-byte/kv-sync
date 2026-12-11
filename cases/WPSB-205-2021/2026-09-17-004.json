@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/205/2021:2026-09-17-004",
+ "title": "GUDI ANSARI versus STATE OF UTTARAKHAND",
+ "petitioner": "GUDI ANSARI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/205/2021",
+ "case_type": "WPSB",
+ "decision_date": "2026-09-17",
+ "cnr": "UKHC010064072021",
+ "doc_kind": "order",
+ "order_type": "WPSB/205/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkCgLLQCU9UmLQRcrY4S2efHc1ZebhwUmLOL0yMInEDvU&caseno=WPSB/205/2021&cCode=1&cino=UKHC010064072021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6ebe73b70e7ae9587f4b73f413d7c425f5a759cda9207e20111131ec6472d2ae",
+ "fetched_at": "2026-12-11T06:51:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

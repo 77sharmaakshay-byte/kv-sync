@@ -6,7 +6,7 @@
  "registration_number": "SPA /94/2019",
  "registration_date": "2019-02-11",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-04",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
  "case_stage": "JUST AFTER FRESH MATTERS -252",
  "status": "",
@@ -44,6 +44,20 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-08",
+   "purpose": "JUST AFTER FRESH MATTERS -252",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-08",
+   "business_date": "2026-12-04",
+   "purpose": "JUST AFTER FRESH MATTERS -252",
+   "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -459,6 +473,15 @@
    "order_type": "SPA/94/2019",
    "judge": "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF9JW43z8310a6iptph4Wauf9fD1YA1sGVjN2UXchGEI%2F&caseno=SPA/94/2019&cCode=1&cino=UKHC010017272019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-04",
+   "order_type": "SPA/94/2019",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF9JW43z8310a6iptph4WaueQHSbH%2BGw2l34fp7I%2F1hQb&caseno=SPA/94/2019&cCode=1&cino=UKHC010017272019&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

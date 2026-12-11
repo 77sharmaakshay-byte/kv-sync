@@ -6,9 +6,9 @@
  "registration_number": "SPA /367/2023",
  "registration_date": "2023-11-10",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-17",
+ "next_hearing_date": "2026-12-14",
  "decision_date": null,
- "case_stage": "ORDERS ON APPLICATIONS -22",
+ "case_stage": "ORDER MATTERS -99",
  "status": "",
  "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Subhash Upadhyay",
  "bench_type": "Division Bench",
@@ -28,7 +28,7 @@
    "advocate": "SANDEEP KOTHARI"
   },
   {
-   "name": "COMMISSIONER GARHWAL REGION PAURI",
+   "name": "DEVELOPMENT AUTHORITY PAURI GARHWAL",
    "advocate": "RAHUL CONSUL"
   },
   {
@@ -44,17 +44,38 @@
  ],
  "history": [
   {
-   "hearing_date": "2025-04-25",
-   "business_date": null,
-   "purpose": "AFTER FRESH MATTERS -128",
-   "judge": "",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": "2023-11-30",
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-04-25",
+   "business_date": null,
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-12-08",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-08",
+   "business_date": "2026-11-25",
+   "purpose": "JUST AFTER FRESH MATTERS -252",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-25",
+   "business_date": "2026-11-17",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -247,16 +268,16 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2025-04-25",
+   "hearing_date": null,
    "business_date": "2025-04-16",
-   "purpose": "Restored",
+   "purpose": "Disposed",
    "judge": "",
    "cause_list_type": ""
   },
   {
-   "hearing_date": null,
+   "hearing_date": "2025-04-25",
    "business_date": "2025-04-16",
-   "purpose": "Disposed",
+   "purpose": "Restored",
    "judge": "",
    "cause_list_type": ""
   },
@@ -269,14 +290,14 @@
   },
   {
    "hearing_date": null,
-   "business_date": "2024-07-10",
+   "business_date": null,
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
-   "business_date": null,
+   "business_date": "2024-07-10",
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -607,6 +628,33 @@
    "order_type": "IA/12/2026",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY48nEaZyb5dj3oa6ztgw2HyAp%2BvnHFgOaH7OO2Eme8FX&caseno=SPA/367/2023&cCode=1&cino=UKHC010184782023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-17",
+   "order_type": "SPA/367/2023",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY48nEaZyb5dj3oa6ztgw2Hz5EGiCDQPXbYSCyhCwWkVp&caseno=SPA/367/2023&cCode=1&cino=UKHC010184782023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-25",
+   "order_type": "SPA/367/2023",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY48nEaZyb5dj3oa6ztgw2HzZ4aznfW%2FPR20mu7WO3GGG&caseno=SPA/367/2023&cCode=1&cino=UKHC010184782023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-08",
+   "order_type": "SPA/367/2023",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY48nEaZyb5dj3oa6ztgw2HxkoxI7ibw%2Bgmzgi%2FGRQovH&caseno=SPA/367/2023&cCode=1&cino=UKHC010184782023&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

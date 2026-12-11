@@ -1,109 +1,24 @@
 {
  "cnr_number": "UKHC010007532020",
- "case_type": "SPA",
- "filing_number": "SPA /387/2020",
- "filing_date": "2020-01-10",
- "registration_number": "SPA /35/2020",
- "registration_date": "2020-01-10",
+ "case_type": "",
+ "filing_number": "",
+ "filing_date": null,
+ "registration_number": "",
+ "registration_date": null,
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-01",
+ "next_hearing_date": null,
  "decision_date": null,
- "case_stage": "JUST AFTER FRESH MATTERS -252",
+ "case_stage": "",
  "status": "",
- "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Pankaj Purohit",
- "bench_type": "Division Bench",
+ "coram": "",
+ "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "UTTARAKHAND",
- "district": "Haridwar",
- "petitioners": [
-  {
-   "name": "STATE OF UTTARAKHAND",
-   "advocate": "C.S.C."
-  },
-  {
-   "name": "DIRECTOR STATE COUNCIL EDUCATION FOR RESEARCH AND TRAINING (SCERT)",
-   "advocate": ""
-  }
- ],
- "respondents": [
-  {
-   "name": "MANGAL JYOTI SANSTHAN",
-   "advocate": "B D PANDE"
-  },
-  {
-   "name": "NATIONAL COUNCIL FOR TEACHER EDUCATION NORTH REGIONAL COMMITTEE",
-   "advocate": "YOGESH KUMAR PACHOLIA"
-  }
- ],
- "acts": [
-  {
-   "act": "OTHER",
-   "sections": "8"
-  }
- ],
- "history": [
-  {
-   "hearing_date": "2020-02-10",
-   "business_date": null,
-   "purpose": "FRESH CASES AS DEFECTIVE -236",
-   "judge": "Registrar (Judicial)",
-   "cause_list_type": "DAILY CAUSE LIST"
-  },
-  {
-   "hearing_date": "2026-12-01",
-   "business_date": "2026-11-23",
-   "purpose": "JUST AFTER FRESH MATTERS -252",
-   "judge": "",
-   "cause_list_type": "DAILY CAUSE LIST"
-  },
-  {
-   "hearing_date": "2020-04-07",
-   "business_date": "2020-03-12",
-   "purpose": "Time Barred (Fresh Cases) -247",
-   "judge": "",
-   "cause_list_type": "DAILY CAUSE LIST"
-  },
-  {
-   "hearing_date": null,
-   "business_date": "2020-03-04",
-   "purpose": "FRESH CASES AS DEFECTIVE -236",
-   "judge": "Registrar (Judicial)",
-   "cause_list_type": "DAILY CAUSE LIST"
-  },
-  {
-   "hearing_date": null,
-   "business_date": "2020-02-20",
-   "purpose": "FRESH CASES AS DEFECTIVE -236",
-   "judge": "Registrar (Judicial)",
-   "cause_list_type": "DAILY CAUSE LIST"
-  },
-  {
-   "hearing_date": null,
-   "business_date": "2020-02-10",
-   "purpose": "FRESH CASES AS DEFECTIVE -236",
-   "judge": "Registrar (Judicial)",
-   "cause_list_type": "DAILY CAUSE LIST"
-  }
- ],
- "orders": [
-  {
-   "order_date": "2020-03-12",
-   "order_type": "SPA/35/2020",
-   "judge": "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Sudhanshu Dhulia",
-   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMzB5O2MArjK5Zn%2BR09mbPtVAKGu%2Bo%2B%2BENTNiV%2Fii0Wk&caseno=SPA/35/2020&cCode=1&cino=UKHC010007532020&state_code=15&court_code=1&&appFlag=",
-   "pdf_bytes": null,
-   "order_text": "",
-   "neutral_citation": ""
-  },
-  {
-   "order_date": "2026-11-23",
-   "order_type": "SPA/35/2020",
-   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
-   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMzB5O2MArjK5Zn%2BR09mbPvY%2BoKJ31EQ%2BULgG1Nyu8xM&caseno=SPA/35/2020&cCode=1&cino=UKHC010007532020&state_code=15&court_code=1&&appFlag=",
-   "pdf_bytes": null,
-   "order_text": "",
-   "neutral_citation": ""
-  }
- ]
+ "state": "",
+ "district": "",
+ "petitioners": [],
+ "respondents": [],
+ "acts": [],
+ "history": [],
+ "orders": []
 }

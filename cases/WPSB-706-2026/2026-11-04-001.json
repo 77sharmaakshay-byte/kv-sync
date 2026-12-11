@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/706/2026:2026-11-04-001",
+ "title": "BIMALA BISHT versus STATE OF UTTARAKHAND",
+ "petitioner": "BIMALA BISHT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/706/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-11-04",
+ "cnr": "UKHC010197902026",
+ "doc_kind": "order",
+ "order_type": "WPSB/706/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQreuT%2Fx4tWBBdp4a6E6688aDpFlkjts6vEHIxUSDd5bd&caseno=WPSB/706/2026&cCode=1&cino=UKHC010197902026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "62b3fbe34f8a2bfcd18fcadf7344bf80f419a6ad09e807411a083039c14e2083",
+ "fetched_at": "2026-12-11T06:52:29+00:00",
+ "fetched_by": "fetch_live.py"
+}
