@@ -66,18 +66,22 @@ jobs:
           PY
           fi
           cat names.tsv
+          D="$WORK/live/uk/_diary"; mkdir -p "$WORK/_done"; idx=0
           while IFS="$(printf '\t')" read -r N S; do
             [ -n "$N" ] || continue
             for i in 1 2 3; do   # court ka ERROR_VAL kabhi-kabhi aata hai; dobara
               python scripts/fetch_live.py --data "$WORK" uk-advocate --name "$N" --status "$S" --show 10 && break
               sleep 20
             done
+            # "M C PANT" aur "M.C. PANT" ki file ka naam ek jaisa ban jaata hai — har naam ki file alag rakho
+            idx=$((idx + 1))
+            for f in "$D"/advocate-*.json; do [ -f "$f" ] && mv "$f" "$WORK/_done/advocate-$idx-$(basename "$f" | cut -c10-)"; done
           done < names.tsv
       - name: List data branch mein
         run: |
           python - <<'PY'
           import datetime as dt, json, os, pathlib, re
-          src = pathlib.Path(os.environ["WORK"]) / "live" / "uk" / "_diary"
+          src = pathlib.Path(os.environ["WORK"]) / "_done"
           out = pathlib.Path("databranch/advocates")
           out.mkdir(parents=True, exist_ok=True)
           today = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date().isoformat()
@@ -101,6 +105,13 @@ jobs:
                   doc["cases"].append({"case": no, "cnr": c.get("cnr_number"), "petitioner": c.get("petitioner"),
                                        "respondent": c.get("respondent"), "naam": d["query"]})
           for slug, doc in docs.items():
+              old = out / f"{slug}.json"
+              if old.exists():   # pehle ki list (doosri spelling) ke case bhi rakho, agar status wahi
+                  o = json.loads(old.read_text(encoding="utf-8"))
+                  if o.get("status") == doc["status"]:
+                      seen = {c["case"] for c in doc["cases"]}
+                      doc["cases"] += [c for c in o.get("cases", []) if c["case"] not in seen]
+                      doc["spellings"] = list(dict.fromkeys(doc["spellings"] + (o.get("spellings") or [o.get("query")])))
               (out / f"{slug}.json").write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
               print(f"{' / '.join(doc['spellings'])}: {len(doc['cases'])} {doc['status']} cases")
           PY
