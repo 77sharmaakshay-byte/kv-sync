@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/173/2020:2020-09-21-003",
+ "title": "SURESH CHANDRA TAMTA versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "SURESH CHANDRA TAMTA",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/173/2020",
+ "case_type": "WPSB",
+ "decision_date": "2020-09-21",
+ "cnr": "UKHC010067032020",
+ "doc_kind": "order",
+ "order_type": "WPSB/173/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGFQboI0QZfLYMkKneqOIDBu4NFkaBQvN%2FKSr%2BCQgHVE&caseno=WPSB/173/2020&cCode=1&cino=UKHC010067032020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "53107a251ad3a0c70f153754fef2ff03dd30a4f16d9905cdcdb829961264ca30",
+ "fetched_at": "2026-12-11T13:02:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

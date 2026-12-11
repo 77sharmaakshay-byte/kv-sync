@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/9/2020:2020-02-12-002",
+ "title": "CHANDRA SHEKHAR BHATT versus ACCOUNTANT GENERAL ACCOUNTS AND ENTITLEMENT",
+ "petitioner": "CHANDRA SHEKHAR BHATT",
+ "respondent": "ACCOUNTANT GENERAL ACCOUNTS AND ENTITLEMENT",
+ "case_no": "WPSB/9/2020",
+ "case_type": "WPSB",
+ "decision_date": "2020-02-12",
+ "cnr": "UKHC010003312020",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/9/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjFvnEwjy%2FiQoKdWdQVeYcozPcKVgoVk93IDg0Cs9LRas&caseno=WPSB/9/2020&cCode=1&cino=UKHC010003312020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2c977f89c7d27e6bb6507516a7c454e34e1fb8201d6c624865c3242fd77f4901",
+ "fetched_at": "2026-12-11T13:02:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

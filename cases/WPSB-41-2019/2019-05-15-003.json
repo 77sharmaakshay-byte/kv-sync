@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/41/2019:2019-05-15-003",
+ "title": "DR. JANKISH CHANDRA SHANKHDHAR versus STATE OF UTTARAKHAND",
+ "petitioner": "DR. JANKISH CHANDRA SHANKHDHAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/41/2019",
+ "case_type": "WPSB",
+ "decision_date": "2019-05-15",
+ "cnr": "UKHC010011832019",
+ "doc_kind": "order",
+ "order_type": "WPSB/41/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF3vn282bIhvKy2nRrHsfz8%2BEmZdegmfIENIpXZD8Y1nd&caseno=WPSB/41/2019&cCode=1&cino=UKHC010011832019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8c6083db06e09bed55799f1133df6ddfb7ac31e6d889b538f5f667124479a429",
+ "fetched_at": "2026-12-11T13:07:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

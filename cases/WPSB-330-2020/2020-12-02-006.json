@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/330/2020:2020-12-02-006",
+ "title": "GOVIND BALLABH versus STATE OF UTTARAKHAND",
+ "petitioner": "GOVIND BALLABH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/330/2020",
+ "case_type": "WPSB",
+ "decision_date": "2020-12-02",
+ "cnr": "UKHC010107382020",
+ "doc_kind": "order",
+ "order_type": "WPSB/330/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGmqiIwsG4%2BguiJ%2FTOwFBPVlTO7LA5wiR0%2FlGix7ql%2Fm&caseno=WPSB/330/2020&cCode=1&cino=UKHC010107382020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "449f8d1f489ec48ee2e5062ce3b821d527c15a0d8d1374a6cb8896899dfccc7a",
+ "fetched_at": "2026-12-11T13:06:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

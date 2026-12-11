@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/240/2021:2026-02-18-005",
+ "title": "ANIL NEGI versus STATE OF UTTARAKHAND",
+ "petitioner": "ANIL NEGI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/240/2021",
+ "case_type": "WPSB",
+ "decision_date": "2026-02-18",
+ "cnr": "UKHC010077762021",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/240/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkLxvbyOfEW2eC7%2Bb0c94iWeejvCAbhttdpzMKpghtUyL&caseno=WPSB/240/2021&cCode=1&cino=UKHC010077762021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b57e757be0a42dbb6f2c0c9de37fab6fc80d8c5fb35b9d7a09191fe168b3aa53",
+ "fetched_at": "2026-12-11T13:07:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

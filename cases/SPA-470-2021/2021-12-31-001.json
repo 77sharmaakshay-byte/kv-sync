@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/470/2021:2021-12-31-001",
+ "title": "YOGESH CHANDRA TIWARI versus STATE OF UTTARAKHAND",
+ "petitioner": "YOGESH CHANDRA TIWARI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/470/2021",
+ "case_type": "SPA",
+ "decision_date": "2021-12-31",
+ "cnr": "UKHC010168702021",
+ "doc_kind": "judgment",
+ "order_type": "SPA/470/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGqTnagpCBTzc%2B5%2FE5aqZ8u9II8WBkntkpj2SjosKPvA&caseno=SPA/470/2021&cCode=1&cino=UKHC010168702021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7ff4a1ae1e065685b6e1e77e885e33a05372be20248d18e41ca6c5ff11e4b5a2",
+ "fetched_at": "2026-12-11T13:28:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

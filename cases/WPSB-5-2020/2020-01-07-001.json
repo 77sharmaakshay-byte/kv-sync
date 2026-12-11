@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/5/2020:2020-01-07-001",
+ "title": "LALIT MOHAN ARYA versus STATE OF UTTARAKHAND",
+ "petitioner": "LALIT MOHAN ARYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/5/2020",
+ "case_type": "WPSB",
+ "decision_date": "2020-01-07",
+ "cnr": "UKHC010001162020",
+ "doc_kind": "order",
+ "order_type": "WPSB/5/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAtlblMFsDj7AWezH8ifjAuQ7CO8rBSpSGcv1a2wSO7R&caseno=WPSB/5/2020&cCode=1&cino=UKHC010001162020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0f493b0cf1cde1cc0fdfb53da58828fc2e07fe7d8ca916aac0ebf0caa3b64e3b",
+ "fetched_at": "2026-12-11T13:07:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

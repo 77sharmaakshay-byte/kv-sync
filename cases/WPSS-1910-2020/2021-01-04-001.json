@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/1910/2020:2021-01-04-001",
+ "title": "HUKUM SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "HUKUM SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSS/1910/2020",
+ "case_type": "WPSS",
+ "decision_date": "2021-01-04",
+ "cnr": "UKHC010140642020",
+ "doc_kind": "judgment",
+ "order_type": "WPSS/1910/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNRZWpkqwsBL29R3y8sBGQADYs87VmhlOQY1y%2Bq2yHgF&caseno=WPSS/1910/2020&cCode=1&cino=UKHC010140642020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "10c254354ebdb0d7fc8c14078cdf72fcf82ad7bb748ab505aed0b15df26f9475",
+ "fetched_at": "2026-12-11T13:15:42+00:00",
+ "fetched_by": "fetch_live.py"
+}
