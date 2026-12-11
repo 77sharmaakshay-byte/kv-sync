@@ -55,6 +55,49 @@ def advocate(seg, side):
     return ""
 
 
+FOR_SIDE = {k: re.compile(rf"\bfor\s+{v}") for k, v in SIDE.items()}
+ANY_FOR = re.compile(r"\bfor\s+(?:the\s+)?(?:writ\s+)?(?:petitioners?|appellants?|applicants?|respondents?|State|Union|"
+                     r"Corporation|University|opposite|caveator|complainant|intervener|informant)", re.I)
+NAME_T = re.compile(rf"{T}\s*{NAME}")
+CUT = re.compile(r"(?:\b\d{1,2}\.\s|\(Oral\)|\bJ\.\s|Hon.ble|Present\s*:|\bHeard\b|ORDERS\b)")
+
+
+def advocates_all(text, case_no=""):
+    """Har taraf ke SAARE vakil (saathi, 'assisted by', 'with'; 'holding brief' wala nahi — jiska brief hai woh).
+    Lautata hai (pet_list, res_list)."""
+    t = re.sub(r"\s+", " ", text[:60000])
+    seg = t[:4000]
+    m = re.search(r"/(\d+)/(\d{4})", case_no or "")
+    heads = list(HEAD.finditer(t[:40000]))
+    if m and len({(h.group(1), h.group(2)) for h in heads}) > 1:
+        for i, h in enumerate(heads):
+            if (h.group(1), h.group(2)) == (m.group(1), m.group(2)):
+                end = heads[i + 1].start() if i + 1 < len(heads) else h.start() + 1500
+                seg = t[h.start():min(end, h.start() + 1500)]
+                break
+    out = {}
+    for side, pat in FOR_SIDE.items():
+        names = []
+        for fm in pat.finditer(seg):
+            lo = max(0, fm.start() - 350)
+            win = seg[lo:fm.start()]
+            prev = list(ANY_FOR.finditer(win))
+            if prev:
+                win = win[prev[-1].end():]
+            cuts = list(CUT.finditer(win))
+            if cuts:
+                win = win[cuts[-1].end():]
+            hb = re.search(r"holding\s+brief\s+(?:of|for|on\s+behalf\s+of)\s+", win, re.I)
+            if hb:
+                win = win[hb.end():]
+            for nm in NAME_T.finditer(win):
+                n = clean(nm.group(1))
+                if n and len(n) > 3 and n not in names:
+                    names.append(n)
+        out[side] = names
+    return out["pet"], out["res"]
+
+
 def advocates(text, case_no=""):
     """(petitioner ka vakil, respondent ka vakil). Bunch faisle mein usi case number wale hisse se."""
     t = re.sub(r"\s+", " ", text[:60000])

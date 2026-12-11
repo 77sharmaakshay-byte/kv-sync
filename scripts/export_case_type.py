@@ -27,15 +27,15 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from export_vishay import advocates, judges  # noqa: E402
+from export_vishay import advocates, advocates_all, judges  # noqa: E402
 
 MAANG = re.compile(r"[^.]{0,200}\b(?:seek(?:s|ing)?|pray(?:s|ing|er)|challeng\w*|assail\w*|impugn\w*|aggriev\w*|"
                    r"claim\w*|quash\w*|direct(?:ion)? to the respondents?|grievance)\b[^.]{0,350}", re.I)
 COLS = ["case_type", "case_no", "date", "title", "petitioner", "respondent", "judges", "disposal", "nateeja", "nateeja_kahan",
-        "shreni", "vishay", "vishay_kahan", "mudda", "vakil_pet", "vakil_res", "matter", "aakhri_hissa", "cnr",
+        "shreni", "vishay", "vishay_kahan", "mudda", "vakil_pet", "vakil_res", "vakil_pet_sab", "vakil_res_sab", "matter", "aakhri_hissa", "cnr",
         "judgment_id"]
 CASE_COLS = ["case_type", "case_no", "saal", "petitioner", "respondent", "orders", "pehla_order", "aakhri_order", "judges",
-             "disposal", "nateeja", "nateeja_kahan", "shreni", "vishay", "vishay_kahan", "vakil_pet", "vakil_res",
+             "disposal", "nateeja", "nateeja_kahan", "shreni", "vishay", "vishay_kahan", "vakil_pet", "vakil_res", "vakil_pet_sab", "vakil_res_sab",
              "matter", "aakhri_hissa", "cnr"]
 
 
@@ -105,10 +105,12 @@ def main():
         if not nat and m.get("nateeja"):
             nat, nk = m["nateeja"], "model"
         pv, rv = advocates(text, no or "") if text else ("", "")
+        pa, ra = advocates_all(text, no or "") if text else ([], [])
         rows.append(dict(case_type=(no or "").split("/")[0], case_no=no or "", date=date or "", title=(title or "")[:200], petitioner=(pet or "")[:150],
                          respondent=(res or "")[:150], judges=judges(jud), disposal=disp or "", nateeja=nat,
                          nateeja_kahan=nk, shreni=cat or m.get("shreni", ""), vishay="; ".join(ups), vishay_kahan=vk,
                          mudda=m.get("mudda", ""), vakil_pet=pv, vakil_res=rv,
+                         vakil_pet_sab="; ".join(pa), vakil_res_sab="; ".join(ra),
                          matter=matter_of(text) if text else "(text nahi — scan PDF)",
                          aakhri_hissa=text[-700:] if text else "", cnr=cnr or "", judgment_id=jid))
         if len(rows) % 5000 == 0:
@@ -131,7 +133,10 @@ def main():
                           aakhri_order=last["date"], judges=last["judges"], disposal=pick("disposal"),
                           nateeja=nrow.get("nateeja", ""), nateeja_kahan=nrow.get("nateeja_kahan", ""),
                           shreni=pick("shreni"), vishay=vrow.get("vishay", ""), vishay_kahan=vrow.get("vishay_kahan", ""),
-                          vakil_pet=pick("vakil_pet"), vakil_res=pick("vakil_res"), matter=next(
+                          vakil_pet=pick("vakil_pet"), vakil_res=pick("vakil_res"),
+                          vakil_pet_sab="; ".join(dict.fromkeys(n for x in rs for n in x["vakil_pet_sab"].split("; ") if n)),
+                          vakil_res_sab="; ".join(dict.fromkeys(n for x in rs for n in x["vakil_res_sab"].split("; ") if n)),
+                          matter=next(
                               (x["matter"] for x in rs if x["matter"] and not x["matter"].startswith("(")), rs[0]["matter"]),
                           aakhri_hissa=last["aakhri_hissa"], cnr=pick("cnr")))
 
