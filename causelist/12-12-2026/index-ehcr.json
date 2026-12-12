@@ -1,9 +1,10 @@
 {
  "date": "12-12-2026",
- "fetched": "11-12-2026",
+ "fetched": "12-12-2026",
  "source": "ehcr",
  "uploads": [
-  "DAILY CAUSELIST|11.12.2026 04:36 PM"
+  "DAILY CAUSELIST|11.12.2026 04:36 PM",
+  "SUPPLEMENTARY 1|12.12.2026 02:16 PM"
  ],
  "benches": [
   {
@@ -14,6 +15,15 @@
    "source_pdf": "20261212_1001_0.pdf",
    "uploaded": "11.12.2026 04:36 PM",
    "chars": 40904
+  },
+  {
+   "kind": "Supplementary",
+   "bench": "SUPPLEMENTARY 1",
+   "type": "SUPPLEMENTARY 1",
+   "file": "ehcr-20261212_1003_1001-01.pdf",
+   "source_pdf": "20261212_1003_1001.pdf",
+   "uploaded": "12.12.2026 02:16 PM",
+   "chars": 7241
   }
  ]
 }
