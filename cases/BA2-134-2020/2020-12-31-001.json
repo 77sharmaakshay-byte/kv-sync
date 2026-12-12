@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/134/2020:2020-12-31-001",
+ "title": "NADEEM versus STATE OF UTTARAKHAND",
+ "petitioner": "NADEEM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/134/2020",
+ "case_type": "BA2",
+ "decision_date": "2020-12-31",
+ "cnr": "UKHC010117402020",
+ "doc_kind": "order",
+ "order_type": "BA2/134/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMQ1VsBAz4NntgKkrFrG1njdHqJ1c1VQBp5yPpiiKrwo&caseno=BA2/134/2020&cCode=1&cino=UKHC010117402020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7319b54f3e5b7daed0de1cede37c6519f8109a14b20a548e697b6d19cb9d546e",
+ "fetched_at": "2026-12-12T04:03:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

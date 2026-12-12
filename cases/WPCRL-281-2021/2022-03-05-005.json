@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/281/2021:2022-03-05-005",
+ "title": "SUNITA versus STATE OF UTTARKAHAND",
+ "petitioner": "SUNITA",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "WPCRL/281/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-03-05",
+ "cnr": "UKHC010019252021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/281/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIb2lUaKVwSRld%2BCPvtANPX6qnrMHPmAooL0m8iInu51&caseno=WPCRL/281/2021&cCode=1&cino=UKHC010019252021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "30dde6137f254ce93523396911e053c145c86c4a12ace549ccc3d808e479ae21",
+ "fetched_at": "2026-12-12T04:20:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1375/2020:2020-09-02-001",
+ "title": "AJAY versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1375/2020",
+ "case_type": "WPCRL",
+ "decision_date": "2020-09-02",
+ "cnr": "UKHC010082592020",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1375/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjLKxpTPQrXRG3W0%2FUmDLiBSmovMBCZc8jyDn8HEEy15l&caseno=WPCRL/1375/2020&cCode=1&cino=UKHC010082592020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5c8480f325d7a39017ee5ea4b8d825def8ac57d7692991017356391e821f669e",
+ "fetched_at": "2026-12-12T04:21:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

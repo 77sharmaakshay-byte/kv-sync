@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1138/2022:2022-06-15-002",
+ "title": "SONIYA versus STATE OF UTTARAKHAND",
+ "petitioner": "SONIYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1138/2022",
+ "case_type": "WPCRL",
+ "decision_date": "2022-06-15",
+ "cnr": "UKHC010078502022",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1138/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0x4sXTPxEG6q7lmaEtlo0Byn9T%2BhwUcMvmnq%2Bw4fqgPx&caseno=WPCRL/1138/2022&cCode=1&cino=UKHC010078502022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ce4b26646d85d5c5c8d330de19f18190c0c697c59f9eeec5bd41d7d41c23be33",
+ "fetched_at": "2026-12-12T04:13:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

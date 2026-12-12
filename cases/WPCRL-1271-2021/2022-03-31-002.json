@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1271/2021:2022-03-31-002",
+ "title": "MOHAMMAD ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHAMMAD ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1271/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-03-31",
+ "cnr": "UKHC010085762021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/1271/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkKfc46XHHwuFD3mDuzEGJRPvtYzzMyJ2XXKkSl4eeEO8&caseno=WPCRL/1271/2021&cCode=1&cino=UKHC010085762021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9eb4ce3f4525c89910e18b199df8410c822007c28498074bb22a03eab05397d1",
+ "fetched_at": "2026-12-12T04:18:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

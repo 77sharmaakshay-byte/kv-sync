@@ -6,11 +6,11 @@
  "registration_number": "WPCRL /2312/2026",
  "registration_date": "2026-11-16",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-28",
+ "next_hearing_date": "2027-03-02",
  "decision_date": null,
- "case_stage": "ADMISSION MATTERS (TOP) -97",
+ "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
- "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -55,6 +55,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2027-03-02",
+   "business_date": "2026-11-30",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST III"
+  },
+  {
+   "hearing_date": "2026-11-30",
+   "business_date": "2026-11-28",
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-11-28",
    "business_date": "2026-11-27",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -84,6 +98,24 @@
    "order_type": "WPCRL/2312/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQjLsMaVbJVLCgHoKvzPAFPTsZ9rLOws9QjVE5AFVi2%2B0&caseno=WPCRL/2312/2026&cCode=1&cino=UKHC010203722026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-28",
+   "order_type": "WPCRL/2312/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQjLsMaVbJVLCgHoKvzPAFPRPDxOjQBReCnB3nkxzFVJ6&caseno=WPCRL/2312/2026&cCode=1&cino=UKHC010203722026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-30",
+   "order_type": "WPCRL/2312/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQjLsMaVbJVLCgHoKvzPAFPQpMeaOu7SvclJ04iCMiGUt&caseno=WPCRL/2312/2026&cCode=1&cino=UKHC010203722026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

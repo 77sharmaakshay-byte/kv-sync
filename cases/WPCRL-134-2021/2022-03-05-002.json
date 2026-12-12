@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/134/2021:2022-03-05-002",
+ "title": "KUSHI KUMARI versus SENIOR SUPERINTENDENT OF POLICE",
+ "petitioner": "KUSHI KUMARI",
+ "respondent": "SENIOR SUPERINTENDENT OF POLICE",
+ "case_no": "WPCRL/134/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-03-05",
+ "cnr": "UKHC010009812021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/134/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPV03TTok2KDxSiytWB7jhkg5nCLIXR%2BtvQ7KduFWACu&caseno=WPCRL/134/2021&cCode=1&cino=UKHC010009812021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dea8c8fb1994e6f9240c450e75a62213620bdf6f8efddd3ad7f6c0fa4e43a605",
+ "fetched_at": "2026-12-12T04:21:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

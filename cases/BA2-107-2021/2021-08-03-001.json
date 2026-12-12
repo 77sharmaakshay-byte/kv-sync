@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/107/2021:2021-08-03-001",
+ "title": "VEERU versus STATE OF UTTARAKHAND",
+ "petitioner": "VEERU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/107/2021",
+ "case_type": "BA2",
+ "decision_date": "2021-08-03",
+ "cnr": "UKHC010090022021",
+ "doc_kind": "order",
+ "order_type": "BA2/107/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHHPf6c1TnypDkeTfHzQOr4kSmHsYLwCjmeETtSpvQaR&caseno=BA2/107/2021&cCode=1&cino=UKHC010090022021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9b4fad7b179d591ec64765801d213ff2e067d81f9bd8f137050ed8d7f27113bf",
+ "fetched_at": "2026-12-12T04:02:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

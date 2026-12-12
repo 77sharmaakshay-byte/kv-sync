@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/2047/2021:2022-04-07-002",
+ "title": "SABBO versus STATE OF UTTARAKHAND",
+ "petitioner": "SABBO",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/2047/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-04-07",
+ "cnr": "UKHC010138612021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/2047/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHjTbVxV2CTwxMgwNLvMQXPy%2FjSlBII6Y3mFcD03N384&caseno=WPCRL/2047/2021&cCode=1&cino=UKHC010138612021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "39a393c1f991b436099ffa9ab3b4e58bb3c43519a4d3d38349fc0e6f0e809f2f",
+ "fetched_at": "2026-12-12T04:15:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA3/52/2025:2025-09-04-001",
+ "title": "TALIB versus STATE OF UTTARAKHAND",
+ "petitioner": "TALIB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA3/52/2025",
+ "case_type": "BA3",
+ "decision_date": "2025-09-04",
+ "cnr": "UKHC010131592025",
+ "doc_kind": "order",
+ "order_type": "BA3/52/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmz1NU3pDWN8yE9mbWBgZeDsPFGdjW4YZemIvzWRp732V&caseno=BA3/52/2025&cCode=1&cino=UKHC010131592025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "04c0e9da4399a3afc4b66b11555846c039114e7ef62924b234a74f379f58e32f",
+ "fetched_at": "2026-12-12T04:03:51+00:00",
+ "fetched_by": "fetch_live.py"
+}
