@@ -1,5 +1,5 @@
 {
- "kab": "2026-12-13T06:30+00:00",
+ "kab": "2026-12-13T13:57+00:00",
  "courts": {
   "SC": {
    "faisle": 57374,
@@ -336,31 +336,31 @@
    ]
   },
   "UKHC": {
-   "faisle": 245671,
-   "vishay_mila": 140499,
+   "faisle": 246186,
+   "vishay_mila": 140813,
    "shreni": {
-    "Criminal": 112741,
-    "Service": 52361,
-    "Writ": 39627,
-    "Civil": 15953,
-    "Contempt": 7628,
+    "Criminal": 113034,
+    "Service": 52438,
+    "Writ": 39697,
+    "Civil": 15985,
+    "Contempt": 7658,
     "Special Appeal": 4832,
-    "Tax": 3353,
-    "PIL": 2267,
+    "Tax": 3355,
+    "PIL": 2277,
     "Constitutional": 1955,
-    "Land": 1696,
+    "Land": 1697,
     "Commercial": 1351,
     "Labour": 913,
     "null": 794,
     "Family": 200
    },
    "nateeja": {
-    "Khilaf": 69825,
+    "Khilaf": 69853,
     "Nipataara": 64122,
-    "Paksh mein": 59984,
+    "Paksh mein": 60026,
     "Wapas / bekaar": 27591,
-    "Nirdesh: vibhag vichaar kare": 12297,
-    "null": 7028,
+    "Nirdesh: vibhag vichaar kare": 12304,
+    "null": 7466,
     "Default mein khaarij": 4199,
     "Aanshik paksh mein": 625
    },
@@ -368,27 +368,32 @@
     [
      "Criminal",
      "Regular bail",
-     43033
+     43160
     ],
     [
      "Criminal",
      "FIR quashing / arrest stay (writ)",
-     26649
+     26726
     ],
     [
      "Criminal",
      "Quashing (482 CrPC / 528 BNSS)",
-     25365
+     25406
     ],
     [
      "Criminal",
      "Cheating / fraud (420)",
-     7381
+     7383
     ],
     [
      "Criminal",
      "Dowry / 498A",
-     5225
+     5227
+    ],
+    [
+     "Criminal",
+     "Anticipatory bail",
+     4948
     ],
     [
      "Criminal",
@@ -397,28 +402,23 @@
     ],
     [
      "Criminal",
-     "Anticipatory bail",
-     4915
-    ],
-    [
-     "Criminal",
      "NDPS",
-     4736
+     4743
     ],
     [
      "Service",
      "Regularisation",
-     4079
+     4081
     ],
     [
      "Criminal",
      "POCSO",
-     3839
+     3845
     ],
     [
      "Service",
      "Daily wage / contractual",
-     3723
+     3724
     ],
     [
      "Service",
@@ -428,17 +428,17 @@
     [
      "Service",
      "Termination / dismissal",
-     3292
+     3294
     ],
     [
      "Service",
      "Gratuity / leave encashment",
-     2621
+     2623
     ],
     [
      "Criminal",
      "Cheque bounce (138 NI)",
-     2111
+     2112
     ],
     [
      "Criminal",
@@ -448,7 +448,7 @@
     [
      "Service",
      "Pay scale / equal pay",
-     1900
+     1901
     ],
     [
      "Tax",
@@ -473,17 +473,17 @@
     [
      "Service",
      "Pension",
-     1557
+     1559
     ],
     [
      "Commercial",
      "Arbitration",
-     1422
+     1425
     ],
     [
      "Land",
      "Mutation / revenue entries",
-     1377
+     1380
     ],
     [
      "Criminal",
@@ -493,7 +493,7 @@
     [
      "Land",
      "Zamindari / bhumidhari",
-     1196
+     1197
     ],
     [
      "Criminal",
@@ -503,22 +503,27 @@
     [
      "Civil",
      "Motor accident claim (MACT)",
-     1137
+     1144
     ],
     [
      "Tax",
      "GST / VAT",
-     1093
+     1096
     ],
     [
      "Service",
      "Selection / merit list",
-     1091
+     1092
     ],
     [
      "Family",
      "Maintenance (125 CrPC / 144 BNSS)",
-     1085
+     1086
+    ],
+    [
+     "Service",
+     "Suspension",
+     1033
     ],
     [
      "Civil",
@@ -527,13 +532,8 @@
     ],
     [
      "Service",
-     "Suspension",
-     1032
-    ],
-    [
-     "Service",
      "Promotion",
-     1022
+     1023
     ],
     [
      "Commercial",
@@ -558,17 +558,17 @@
     [
      "Criminal",
      "Cancellation of bail",
-     664
-    ],
-    [
-     "Service",
-     "Recovery of excess payment",
-     653
+     666
     ],
     [
      "Criminal",
      "Habeas corpus",
-     648
+     655
+    ],
+    [
+     "Service",
+     "Recovery of excess payment",
+     654
     ],
     [
      "Family",
