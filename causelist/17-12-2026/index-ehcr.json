@@ -1,9 +1,11 @@
 {
  "date": "17-12-2026",
- "fetched": "16-12-2026",
+ "fetched": "17-12-2026",
  "source": "ehcr",
  "uploads": [
-  "DAILY CAUSE LIST (ADVANCE)|15.12.2026 07:00 PM"
+  "DAILY CAUSE LIST (ADVANCE)|15.12.2026 07:00 PM",
+  "DAILY CAUSELIST|16.12.2026 06:08 PM",
+  "DAILY LIST REGISTRAR JUDICIAL|16.12.2026 06:08 PM"
  ],
  "benches": [
   {
@@ -14,6 +16,51 @@
    "source_pdf": "20261217_990_0.pdf",
    "uploaded": "15.12.2026 07:00 PM",
    "chars": 15103
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 02",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261217_1001_0-01-court-02.pdf",
+   "source_pdf": "20261217_1001_0.pdf",
+   "uploaded": "16.12.2026 06:08 PM",
+   "chars": 2931
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 03",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261217_1001_0-02-court-03.pdf",
+   "source_pdf": "20261217_1001_0.pdf",
+   "uploaded": "16.12.2026 06:08 PM",
+   "chars": 53972
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 04",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261217_1001_0-03-court-04.pdf",
+   "source_pdf": "20261217_1001_0.pdf",
+   "uploaded": "16.12.2026 06:08 PM",
+   "chars": 12602
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 05",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261217_1001_0-04-court-05.pdf",
+   "source_pdf": "20261217_1001_0.pdf",
+   "uploaded": "16.12.2026 06:08 PM",
+   "chars": 18119
+  },
+  {
+   "kind": "Daily",
+   "bench": "DAILY LIST REGISTRAR JUDICIAL",
+   "type": "DAILY LIST REGISTRAR JUDICIAL",
+   "file": "ehcr-20261217_1013_0-01.pdf",
+   "source_pdf": "20261217_1013_0.pdf",
+   "uploaded": "16.12.2026 06:08 PM",
+   "chars": 9727
   }
  ]
 }
