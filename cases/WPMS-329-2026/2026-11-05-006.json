@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/329/2026:2026-11-05-006",
+ "title": "JYOTI RAM versus AKBAR",
+ "petitioner": "JYOTI RAM",
+ "respondent": "AKBAR",
+ "case_no": "WPMS/329/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-11-05",
+ "cnr": "UKHC010020492026",
+ "doc_kind": "order",
+ "order_type": "WPMS/329/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhSuPTvA9FIcaKSlvHaYSeq1GW5cNtrm%2B63%2FPR549liG&caseno=WPMS/329/2026&cCode=1&cino=UKHC010020492026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b803b5ba6cafd219cf631a1dd0ca52fbca61603a29d3b8158fed7fff58a34c78",
+ "fetched_at": "2026-12-17T03:06:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

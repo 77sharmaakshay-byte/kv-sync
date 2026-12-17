@@ -6,7 +6,7 @@
  "registration_number": "AO /425/2026",
  "registration_date": "2026-11-04",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-01",
+ "next_hearing_date": "2026-12-17",
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
@@ -23,7 +23,7 @@
   },
   {
    "name": "RAM DULAR PATHAK",
-   "advocate": ""
+   "advocate": "AKSHAY PRADHAN"
   }
  ],
  "respondents": [
@@ -71,6 +71,34 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-17",
+   "business_date": "2026-12-15",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-12-09",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-09",
+   "business_date": "2026-12-04",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-01",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-12-01",
    "business_date": "2026-11-25",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -85,5 +113,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-01",
+   "order_type": "AO/425/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQiZbEIZSMUa%2BO7UWLa8qTN0RRsGljY7VysrjieSz6TQ7&caseno=AO/425/2026&cCode=1&cino=UKHC010201462026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

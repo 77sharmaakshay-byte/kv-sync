@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/749/2026:2026-11-30-003",
+ "title": "M/S PRINCE CONSTRUCTION COMPANY versus STATE OF UTTARAKHAND",
+ "petitioner": "M/S PRINCE CONSTRUCTION COMPANY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMB/749/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-11-30",
+ "cnr": "UKHC010161102026",
+ "doc_kind": "order",
+ "order_type": "WPMB/749/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmdQ%2FgZ%2FrU0JTxTB6i6IqU2nuoZtodJg3AFV96sULt9M&caseno=WPMB/749/2026&cCode=1&cino=UKHC010161102026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2f7acfa0a26d369157d5dd16bc9c1c6375e2ea6162e9704d7a4079fa45d60352",
+ "fetched_at": "2026-12-17T02:57:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

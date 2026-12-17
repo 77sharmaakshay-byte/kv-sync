@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/43/2020:2020-02-17-001",
+ "title": "HANU MOTEL PVT. LTD. versus UTTAR PRADESH FINANCIAL CORPORATION",
+ "petitioner": "HANU MOTEL PVT. LTD.",
+ "respondent": "UTTAR PRADESH FINANCIAL CORPORATION",
+ "case_no": "SPA/43/2020",
+ "case_type": "SPA",
+ "decision_date": "2020-02-17",
+ "cnr": "UKHC010018852020",
+ "doc_kind": "order",
+ "order_type": "SPA/43/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPgddT%2BHVV5kp0qb6P%2FrYJThxWc2LTDkPz1RcKcCg1%2BT&caseno=SPA/43/2020&cCode=1&cino=UKHC010018852020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "46e5c84281bbb1ab0c1068711c611561d1b8eeac06b1531bcb7010d998c3f755",
+ "fetched_at": "2026-12-17T02:55:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

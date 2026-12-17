@@ -6,7 +6,7 @@
  "registration_number": "C482 /632/2015",
  "registration_date": "2015-05-29",
  "first_hearing_date": "2015-07-22",
- "next_hearing_date": "2026-11-06",
+ "next_hearing_date": "2026-12-17",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
@@ -154,6 +154,13 @@
  ],
  "acts": [],
  "history": [
+  {
+   "hearing_date": "2026-12-17",
+   "business_date": "2026-11-06",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-11-06",
    "business_date": "2026-09-18",
@@ -400,15 +407,15 @@
    "cause_list_type": "WEEKLY CAUSE LIST"
   },
   {
-   "hearing_date": "2022-09-30",
-   "business_date": "2022-08-02",
+   "hearing_date": "2022-08-30",
+   "business_date": null,
    "purpose": "OLD MATTERS -253",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "cause_list_type": "WEEKLY CAUSE LIST"
   },
   {
-   "hearing_date": "2022-08-30",
-   "business_date": null,
+   "hearing_date": "2022-09-30",
+   "business_date": "2022-08-02",
    "purpose": "OLD MATTERS -253",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "cause_list_type": "WEEKLY CAUSE LIST"
