@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2236/2023:2023-10-12-001",
+ "title": "FAEEM versus STATE OF UTTARAKHAND",
+ "petitioner": "FAEEM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2236/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-10-12",
+ "cnr": "UKHC010165752023",
+ "doc_kind": "order",
+ "order_type": "BA1/2236/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzh2Hk2hslCh7QZ7lthF7TF4QMG7mzl30XtHQBOLQLwJ&caseno=BA1/2236/2023&cCode=1&cino=UKHC010165752023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4069cc06bfdf44e7ddbf3b89057682a94211e7b88f544981f24db1d61c451706",
+ "fetched_at": "2026-12-17T21:26:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

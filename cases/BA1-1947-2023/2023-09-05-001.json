@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1947/2023:2023-09-05-001",
+ "title": "MUKEEM versus STATE OF UTTARAKHAND",
+ "petitioner": "MUKEEM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1947/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-09-05",
+ "cnr": "UKHC010141972023",
+ "doc_kind": "order",
+ "order_type": "BA1/1947/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzHDlPzeRgi3KqMoFLeSjSG7Wl8V16m5WGfOl84lm8lF&caseno=BA1/1947/2023&cCode=1&cino=UKHC010141972023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "08e106a638a120b52012cebbd0f74e48c8fd6fc30f549b91cb8692546454dedf",
+ "fetched_at": "2026-12-17T21:25:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

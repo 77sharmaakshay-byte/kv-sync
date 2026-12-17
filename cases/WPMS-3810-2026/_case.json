@@ -6,7 +6,7 @@
  "registration_number": "WPMS /3810/2026",
  "registration_date": "2026-12-09",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-11",
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
@@ -25,23 +25,19 @@
  "respondents": [
   {
    "name": "UNION OF INDIA",
-   "advocate": "DEPUTY  S.G."
+   "advocate": "DEPUTY  S.G.,"
   },
   {
-   "name": "RURAL INSTITUTE OF OPEN SCHOOLING",
-   "advocate": "DEPUTY  S.G."
+   "name": "RURAL  INSTITUTE OF OPEN SCHOOLING (RIOS)THROUGH  ITS  CHAIRMAN /SECRETARY  /AUTHORIZED SIGNATORY",
+   "advocate": ""
   },
   {
-   "name": "UNION OF INDIA",
-   "advocate": "DEPUTY  S.G."
+   "name": "STATE OF UTTARKHAND THROUGH  THE  SECRETARY,",
+   "advocate": ""
   },
   {
-   "name": "STATE OF UTTARAKHAND",
-   "advocate": "C.S.C."
-  },
-  {
-   "name": "BOARD OF SCHOOL EDUCATION",
-   "advocate": "VIRENDRA SINGH RAWAT"
+   "name": "BOARD OF  SCHOOL EDUCATION, UTTARKHAND(UBSE)",
+   "advocate": ""
   }
  ],
  "acts": [
@@ -57,7 +53,40 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-16",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-16",
+   "business_date": "2026-12-11",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-11",
+   "order_type": "WPMS/3810/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsWQUuyh5qMLfOTAj9OWQlahqplviZWoxjdsqdK8QFiz&caseno=WPMS/3810/2026&cCode=1&cino=UKHC010220132026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-16",
+   "order_type": "WPMS/3810/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsWQUuyh5qMLfOTAj9OWQlYY2m2p1yLWxaHwIAcgRYF7&caseno=WPMS/3810/2026&cCode=1&cino=UKHC010220132026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

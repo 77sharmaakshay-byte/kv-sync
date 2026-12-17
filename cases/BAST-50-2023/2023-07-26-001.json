@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BAST/50/2023:2023-07-26-001",
+ "title": "TEJ BAHAL versus STATE OF UTTARAKHAND",
+ "petitioner": "TEJ BAHAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BAST/50/2023",
+ "case_type": "BAST",
+ "decision_date": "2023-07-26",
+ "cnr": "UKHC010118252023",
+ "doc_kind": "judgment",
+ "order_type": "BAST/50/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2FRth0EOM7qnjB%2FGWdX65zCG2OoK5DjILfN5MYtYcxAs&caseno=BAST/50/2023&cCode=1&cino=UKHC010118252023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "42bdbfeb1c253c6c7beb43a64d9f4c9d3cf81f7b4089492a97c2b1574f676039",
+ "fetched_at": "2026-12-17T21:25:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

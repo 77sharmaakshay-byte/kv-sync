@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/148/2023:2023-07-17-002",
+ "title": "AIJAJ AHMED versus NAGAR NIGAM ROORKEE",
+ "petitioner": "AIJAJ AHMED",
+ "respondent": "NAGAR NIGAM ROORKEE",
+ "case_no": "WPMB/148/2023",
+ "case_type": "WPMB",
+ "decision_date": "2023-07-17",
+ "cnr": "UKHC010103162023",
+ "doc_kind": "judgment",
+ "order_type": "WPMB/148/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY0wf2miBrGvXwELlz8dX%2B%2FiYaHwnWwmoEYMq8EcXrNbB&caseno=WPMB/148/2023&cCode=1&cino=UKHC010103162023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "61548a59b7027950b6e2bb212b255853b6220527e58dceabee268b9560684729",
+ "fetched_at": "2026-12-17T21:20:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

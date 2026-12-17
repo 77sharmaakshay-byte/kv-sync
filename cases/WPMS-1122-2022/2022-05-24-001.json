@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1122/2022:2022-05-24-001",
+ "title": "PINKY DEVI versus KUNWAR SINGH",
+ "petitioner": "PINKY DEVI",
+ "respondent": "KUNWAR SINGH",
+ "case_no": "WPMS/1122/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-05-24",
+ "cnr": "UKHC010067502022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1122/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT00%2BXvoDk4LxIwlUdbCDRJCkqIyge7WZ6GDH%2FdAvHAIa4&caseno=WPMS/1122/2022&cCode=1&cino=UKHC010067502022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "46de95315ad149429320eaeab8b1e24d3851787cc3201c3f5f18a4541d2121cf",
+ "fetched_at": "2026-12-17T21:32:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

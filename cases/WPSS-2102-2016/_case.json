@@ -6,11 +6,11 @@
  "registration_number": "WPSS /2102/2016",
  "registration_date": "2016-10-24",
  "first_hearing_date": "2018-08-30",
- "next_hearing_date": "2026-12-11",
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
- "coram": "Hon'ble Mr. Justice Subhash Upadhyay",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
@@ -47,6 +47,13 @@
  "acts": [],
  "history": [
   {
+   "hearing_date": "2020-10-19",
+   "business_date": null,
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
    "hearing_date": "2022-01-10",
    "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
@@ -54,11 +61,11 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2020-10-19",
-   "business_date": null,
-   "purpose": "ADMISSION MATTERS -25",
-   "judge": "",
-   "cause_list_type": ""
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-11",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-12-11",
@@ -215,9 +222,16 @@
    "cause_list_type": ""
   },
   {
+   "hearing_date": "2018-08-30",
+   "business_date": "2018-08-30",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
    "hearing_date": null,
    "business_date": "2018-08-30",
-   "purpose": "Disposed",
+   "purpose": "Restored",
    "judge": "Hon'ble Mr. Justice Rajiv Sharma",
    "cause_list_type": ""
   },
@@ -229,16 +243,9 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2018-08-30",
-   "business_date": "2018-08-30",
-   "purpose": "ORDERS ON APPLICATIONS -22",
-   "judge": "",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": null,
    "business_date": "2018-08-30",
-   "purpose": "Restored",
+   "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Rajiv Sharma",
    "cause_list_type": ""
   },
@@ -358,6 +365,15 @@
    "order_type": "WPSS/2102/2016",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBblkKrdwFZQs9567MwirrQLrqQERf%2FN3p54fOeFs69IT&caseno=WPSS/2102/2016&cCode=1&cino=UKHC010111472016&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-11",
+   "order_type": "WPSS/2102/2016",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBblkKrdwFZQs9567MwirrQI3Mtni03lE0guiWugDO25J&caseno=WPSS/2102/2016&cCode=1&cino=UKHC010111472016&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
