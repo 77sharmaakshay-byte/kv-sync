@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/675/2026:2026-08-24-003",
+ "title": "M/S ARORA TRADING COMPANY versus FOOD CORPORATION OF INDIA",
+ "petitioner": "M/S ARORA TRADING COMPANY",
+ "respondent": "FOOD CORPORATION OF INDIA",
+ "case_no": "WPMB/675/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-08-24",
+ "cnr": "UKHC010145352026",
+ "doc_kind": "order",
+ "order_type": "WPMB/675/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQubWSzlr3c8rTGeNK3bDZmuaPlqYBQte7Ul94i4kM9hq&caseno=WPMB/675/2026&cCode=1&cino=UKHC010145352026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6bbefd1558c12bc2e1d724c18151b7810b1d95f77f96856c8959ba3a3309c763",
+ "fetched_at": "2026-12-17T04:41:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

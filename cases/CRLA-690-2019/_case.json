@@ -6,11 +6,11 @@
  "registration_number": "CRLA /690/2019",
  "registration_date": "2019-12-17",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-16",
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
- "coram": "Hon'ble Mr. Justice Ravindra Maithani , Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Subhash Upadhyay",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "NEETU",
-   "advocate": "SANDEEP KOTHARI,ADITYA PANDEY,ADITYA PANDEY, ,PRITISH ARYA,SHASHWAT SIDHANT,MANISHA BHANDARI,ALOK KUMAR,CHETNA LATWAL,ADITYA PANDEY"
+   "advocate": "SANDEEP KOTHARI,ADITYA PANDEY,ADITYA PANDEY, ,SUKHBIR SINGH,ABHISHEK JOSHI,PRITISH ARYA,SHASHWAT SIDHANT,MANISHA BHANDARI,ALOK KUMAR,CHETNA LATWAL,ADITYA PANDEY"
   },
   {
    "name": "BABLU",
@@ -44,6 +44,20 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-07",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-11-16",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+   "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -610,6 +624,15 @@
    "order_type": "CRLA/690/2019",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF4oy%2F9ERN6NBT1jDAvRDgqqFQpbDDfA1bN%2Fwdz9m8eqT&caseno=CRLA/690/2019&cCode=1&cino=UKHC010204942019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-07",
+   "order_type": "CRLA/690/2019",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF4oy%2F9ERN6NBT1jDAvRDgqpp2rVGyiRkNR4nQvPGSJmL&caseno=CRLA/690/2019&cCode=1&cino=UKHC010204942019&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

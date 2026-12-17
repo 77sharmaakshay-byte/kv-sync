@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/195/2022:2023-06-21-008",
+ "title": "PRANAV OBRAI versus STATE OF UTTARAKHAND",
+ "petitioner": "PRANAV OBRAI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/195/2022",
+ "case_type": "ABA",
+ "decision_date": "2023-06-21",
+ "cnr": "UKHC010114722022",
+ "doc_kind": "order",
+ "order_type": "ABA/195/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT01N%2ByajnKdvTrBiqEzf1u8cMg7u9gAo4nPgn4eK1Pkhh&caseno=ABA/195/2022&cCode=1&cino=UKHC010114722022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "124002d07f5d77b60535f42d80fd02da842af7cfed65f22a2c337b522dba2b44",
+ "fetched_at": "2026-12-17T04:46:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

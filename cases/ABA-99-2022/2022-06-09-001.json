@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/99/2022:2022-06-09-001",
+ "title": "NARESH versus STATE OF UTTARAKHAND",
+ "petitioner": "NARESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/99/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-06-09",
+ "cnr": "UKHC010072022022",
+ "doc_kind": "judgment",
+ "order_type": "ABA/99/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT06wjU%2FkxYtIUxFg6Ij9sBwduOt1n2fgL4qGaHkbNUcCO&caseno=ABA/99/2022&cCode=1&cino=UKHC010072022022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2b349b33154e9cd4d276abcb472dd5fc58ac0f3743796d87b6b1c4229dd355f9",
+ "fetched_at": "2026-12-17T04:51:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/213/2025:2025-03-05-002",
+ "title": "VIVEK KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VIVEK KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/213/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-03-05",
+ "cnr": "UKHC010025282025",
+ "doc_kind": "order",
+ "order_type": "ABA/213/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm1bvlXjO9eocuiAowukWLMuCeyFHraq9I0450PuVtE4q&caseno=ABA/213/2025&cCode=1&cino=UKHC010025282025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "208d8ebd91447733906cd1908f1eefd43c1c2c23276698ef0e00e91b410a5e41",
+ "fetched_at": "2026-12-17T04:47:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

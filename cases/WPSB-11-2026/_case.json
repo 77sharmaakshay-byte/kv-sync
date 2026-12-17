@@ -6,11 +6,11 @@
  "registration_number": "WPSB /11/2026",
  "registration_date": "2026-01-05",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-30",
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
- "case_stage": "AFTER FRESH MATTERS -128",
+ "case_stage": "ORDER MATTERS -99",
  "status": "",
- "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Pankaj Purohit",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Subhash Upadhyay",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -67,6 +67,20 @@
    "hearing_date": "2026-01-07",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-03",
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-03",
+   "business_date": "2026-11-30",
+   "purpose": "AFTER FRESH MATTERS -128",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -151,6 +165,24 @@
    "order_type": "WPSB/11/2026",
    "judge": "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnxKKoDLs%2F5GsZN57s1Ab0uvXAaJ5gKpA%2BTHRuE02LPi&caseno=WPSB/11/2026&cCode=1&cino=UKHC010002042026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-30",
+   "order_type": "WPSB/11/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnxKKoDLs%2F5GsZN57s1Ab0ueGoAXfB0Xh5tnUQVcixQi&caseno=WPSB/11/2026&cCode=1&cino=UKHC010002042026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-03",
+   "order_type": "WPSB/11/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnxKKoDLs%2F5GsZN57s1Ab0v5yxLyi0p%2B%2BUViBBHdJAVr&caseno=WPSB/11/2026&cCode=1&cino=UKHC010002042026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

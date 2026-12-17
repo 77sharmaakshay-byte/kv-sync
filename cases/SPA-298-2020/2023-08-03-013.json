@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/298/2020:2023-08-03-013",
+ "title": "SHAHANSHAH versus UNION OF INDIA",
+ "petitioner": "SHAHANSHAH",
+ "respondent": "UNION OF INDIA",
+ "case_no": "SPA/298/2020",
+ "case_type": "SPA",
+ "decision_date": "2023-08-03",
+ "cnr": "UKHC010124322020",
+ "doc_kind": "order",
+ "order_type": "SPA/298/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGQgU0M4EIJuA8b%2B5nq%2Fm2Qv97UboGInvadgJ6z4TXg9&caseno=SPA/298/2020&cCode=1&cino=UKHC010124322020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "be22f4e14d1bf48a610b024bdc50d81b861c773ceb6a1db2b71175872579faaf",
+ "fetched_at": "2026-12-17T04:39:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

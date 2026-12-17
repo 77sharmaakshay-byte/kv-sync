@@ -6,7 +6,7 @@
  "registration_number": "BA2 /147/2026",
  "registration_date": "2026-09-07",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-20",
+ "next_hearing_date": "2026-12-17",
  "decision_date": null,
  "case_stage": "BAIL MATTERS -98",
  "status": "",
@@ -43,8 +43,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-11-26",
-   "business_date": "2026-11-06",
+   "hearing_date": null,
+   "business_date": "2026-11-27",
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-27",
+   "business_date": "2026-11-20",
    "purpose": "BAIL MATTERS -98",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -52,6 +59,13 @@
   {
    "hearing_date": "2026-11-20",
    "business_date": null,
+   "purpose": "BAIL MATTERS -98",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-26",
+   "business_date": "2026-11-06",
    "purpose": "BAIL MATTERS -98",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -84,6 +98,15 @@
    "order_type": "BA2/147/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQitlD%2FNzschxdMz5VDZGFKJ2VCgNei8lSze6R9fF6IQO&caseno=BA2/147/2026&cCode=1&cino=UKHC010158022026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-20",
+   "order_type": "BA2/147/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQitlD%2FNzschxdMz5VDZGFKIzoQMRyZm%2Fz9wQzYGJfI3G&caseno=BA2/147/2026&cCode=1&cino=UKHC010158022026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

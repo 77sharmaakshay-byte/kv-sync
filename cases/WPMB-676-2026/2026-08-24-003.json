@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/676/2026:2026-08-24-003",
+ "title": "SHAMSHUL HAQU versus FOOD CORPORATION OF INDIA",
+ "petitioner": "SHAMSHUL HAQU",
+ "respondent": "FOOD CORPORATION OF INDIA",
+ "case_no": "WPMB/676/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-08-24",
+ "cnr": "UKHC010145372026",
+ "doc_kind": "order",
+ "order_type": "WPMB/676/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhAnQw9gKf2FPSTCTsFlokf%2FjRVcfO1plnNWeZSLGKM3&caseno=WPMB/676/2026&cCode=1&cino=UKHC010145372026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b9f497a6504835beb3afba12f29598cd90db65ba7e32362b022609b1f06ab39e",
+ "fetched_at": "2026-12-17T04:40:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -6,9 +6,9 @@
  "registration_number": "WPMS /3275/2026",
  "registration_date": "2026-10-15",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-26",
+ "next_hearing_date": "2026-12-17",
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
@@ -33,15 +33,15 @@
   },
   {
    "name": "HARIKISHAN BIJALWAAN",
-   "advocate": ""
+   "advocate": "ATUL BAHUGUNA"
   },
   {
    "name": "CHAVI GHIDIYAL",
-   "advocate": ""
+   "advocate": "ATUL BAHUGUNA"
   },
   {
    "name": "GIRISH CHANDRA UNIYAL",
-   "advocate": ""
+   "advocate": "ATUL BAHUGUNA,HIMANSHU JOSHI"
   }
  ],
  "acts": [
@@ -57,7 +57,24 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-26",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-10-26",
+   "order_type": "WPMS/3275/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoyCWguUB1ZCYllps92Ufh2pQyZo7Id1tqz%2BWtjA2xYF&caseno=WPMS/3275/2026&cCode=1&cino=UKHC010188212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

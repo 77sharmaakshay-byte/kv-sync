@@ -6,7 +6,7 @@
  "registration_number": "C528 /2126/2026",
  "registration_date": "2026-09-29",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-02",
+ "next_hearing_date": "2026-12-17",
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
@@ -19,11 +19,11 @@
  "petitioners": [
   {
    "name": "MAHANT ROHIT GIRI",
-   "advocate": "SAGAR KOTHARI,SUNAYNA KOHLI KOTHARI,SUNAYNA KOHLI KOTHARI, ,SUNAYNA KOHLI KOTHARI"
+   "advocate": "SAGAR KOTHARI,SUNAYNA KOHLI KOTHARI,SUNAYNA KOHLI KOTHARI, ,ADITYA SINGH,SUNAYNA KOHLI KOTHARI"
   },
   {
    "name": "ADITYA CHAUHAN",
-   "advocate": ""
+   "advocate": "ADITYA SINGH"
   }
  ],
  "respondents": [
@@ -48,6 +48,27 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-17",
+   "business_date": "2026-12-16",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-16",
+   "business_date": "2026-12-07",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-07",
+   "business_date": "2026-12-02",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -103,6 +124,24 @@
    "order_type": "C528/2126/2026",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQkoeNHcyMtF3gqz83Gw30kT0rqew6vQYD%2BoLVQuMUxAe&caseno=C528/2126/2026&cCode=1&cino=UKHC010174562026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-02",
+   "order_type": "C528/2126/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQkoeNHcyMtF3gqz83Gw30kTt5UTrhlOTCb%2FHL%2BvdDit7&caseno=C528/2126/2026&cCode=1&cino=UKHC010174562026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-07",
+   "order_type": "C528/2126/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQkoeNHcyMtF3gqz83Gw30kRUxieSc2qsAEPoOEckfn5s&caseno=C528/2126/2026&cCode=1&cino=UKHC010174562026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

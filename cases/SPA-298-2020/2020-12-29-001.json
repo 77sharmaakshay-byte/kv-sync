@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/298/2020:2020-12-29-001",
+ "title": "SHAHANSHAH versus UNION OF INDIA",
+ "petitioner": "SHAHANSHAH",
+ "respondent": "UNION OF INDIA",
+ "case_no": "SPA/298/2020",
+ "case_type": "SPA",
+ "decision_date": "2020-12-29",
+ "cnr": "UKHC010124322020",
+ "doc_kind": "order",
+ "order_type": "SPA/298/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGQgU0M4EIJuA8b%2B5nq%2Fm2TDW0t0YDNDU1cLjY2HhYWe&caseno=SPA/298/2020&cCode=1&cino=UKHC010124322020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "18e18d311237c41d108e107030d787650bb2fa3d1dd110981bdc2bc34fa07954",
+ "fetched_at": "2026-12-17T04:39:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/674/2026:2026-08-24-003",
+ "title": "M/S KOHLI ENTERPRISES versus FOOD CORPORATION OF INDIA",
+ "petitioner": "M/S KOHLI ENTERPRISES",
+ "respondent": "FOOD CORPORATION OF INDIA",
+ "case_no": "WPMB/674/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-08-24",
+ "cnr": "UKHC010145332026",
+ "doc_kind": "order",
+ "order_type": "WPMB/674/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlSNPdqFEene5Iap68vlCkYreI7%2BHSulmGslzL7ghOOK&caseno=WPMB/674/2026&cCode=1&cino=UKHC010145332026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d4b78908e26fc2ca3a335b3436aa521996f8f1b0abaec413a67f439c5a51e5b8",
+ "fetched_at": "2026-12-17T04:44:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

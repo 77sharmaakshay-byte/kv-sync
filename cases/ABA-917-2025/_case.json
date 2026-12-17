@@ -1,0 +1,71 @@
+{
+ "cnr_number": "UKHC010123822025",
+ "case_type": "ABA",
+ "filing_number": "ABA /6314/2025",
+ "filing_date": "2025-08-08",
+ "registration_number": "ABA /917/2025",
+ "registration_date": "2025-08-08",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2025-08-14",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Kumar Verma",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "SHAMSHAD ALI",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "420,467,468,471,506,120B"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2025-08-12",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-08-14",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-08-12",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2025-08-14",
+   "order_type": "ABA/917/2025",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm8vyhPmcOD8Y%2FzekwV3%2Fhp4KOVuE7kTiwVCmR%2FAsd4Ss&caseno=ABA/917/2025&cCode=1&cino=UKHC010123822025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

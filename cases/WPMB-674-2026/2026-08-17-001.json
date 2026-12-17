@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/674/2026:2026-08-17-001",
+ "title": "M/S KOHLI ENTERPRISES versus FOOD CORPORATION OF INDIA",
+ "petitioner": "M/S KOHLI ENTERPRISES",
+ "respondent": "FOOD CORPORATION OF INDIA",
+ "case_no": "WPMB/674/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-08-17",
+ "cnr": "UKHC010145332026",
+ "doc_kind": "order",
+ "order_type": "WPMB/674/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlSNPdqFEene5Iap68vlCkatU%2BSKpFGDQTR7rbS%2FB1AB&caseno=WPMB/674/2026&cCode=1&cino=UKHC010145332026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3d705ab3c5640a2b4023c9d12b459b98cf361504c2eab59a6c1216771509863f",
+ "fetched_at": "2026-12-17T04:44:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

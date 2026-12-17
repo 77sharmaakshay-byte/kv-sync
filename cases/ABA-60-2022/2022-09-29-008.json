@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/60/2022:2022-09-29-008",
+ "title": "RAHUL versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/60/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-09-29",
+ "cnr": "UKHC010042502022",
+ "doc_kind": "order",
+ "order_type": "ABA/60/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0xjqRL0nAAiLmMTgZMLCGLcLqFjdOKAKVM5mULnkYkv%2B&caseno=ABA/60/2022&cCode=1&cino=UKHC010042502022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "294e3a5a7cf9e9fc68a9e89e42b758d1bdeeccbe6d2816d9d46eb3299ee9fa47",
+ "fetched_at": "2026-12-17T04:47:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

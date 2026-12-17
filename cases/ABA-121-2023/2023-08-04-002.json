@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/121/2023:2023-08-04-002",
+ "title": "SONU KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SONU KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/121/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-08-04",
+ "cnr": "UKHC010034262023",
+ "doc_kind": "order",
+ "order_type": "ABA/121/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY0mAjt8O54qXKCj3L5rgH1G5Mnirfr7wUntVdlNaUA0C&caseno=ABA/121/2023&cCode=1&cino=UKHC010034262023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "965076d59a378eb94dac0510a4d2b1fcfbfe8feaf5bfee8393e3375314120dda",
+ "fetched_at": "2026-12-17T04:51:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

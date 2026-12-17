@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1001/2026:2026-11-02-004",
+ "title": "TINKU versus STATE OF UTTARAKHAND",
+ "petitioner": "TINKU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1001/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-11-02",
+ "cnr": "UKHC010097582026",
+ "doc_kind": "order",
+ "order_type": "BA1/1001/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "BAIL MATTERS -98",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlV3ocgv7JBe9rKoIUWT273nNwY%2BPyK8Zk2w5TRyvF%2FL&caseno=BA1/1001/2026&cCode=1&cino=UKHC010097582026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d55af27a7918a11f52e3947ecdb09d378e70b751443873ac7a4e0b13350bfdbc",
+ "fetched_at": "2026-12-17T04:32:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

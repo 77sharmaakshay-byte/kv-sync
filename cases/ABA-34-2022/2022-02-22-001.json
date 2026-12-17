@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/34/2022:2022-02-22-001",
+ "title": "RAHUL SURI versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHUL SURI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/34/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-02-22",
+ "cnr": "UKHC010021072022",
+ "doc_kind": "order",
+ "order_type": "ABA/34/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04NJyE2fWNGBx36a5Nz%2FYMXbkHGodj1tbBogPvbrxNTW&caseno=ABA/34/2022&cCode=1&cino=UKHC010021072022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "22736d8ff0a5b82a12492dd84a660273d6dde60d59a785644a85649f6ec34391",
+ "fetched_at": "2026-12-17T04:46:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

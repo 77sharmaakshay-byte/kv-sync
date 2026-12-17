@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/298/2020:2021-01-08-011",
+ "title": "SHAHANSHAH versus UNION OF INDIA",
+ "petitioner": "SHAHANSHAH",
+ "respondent": "UNION OF INDIA",
+ "case_no": "SPA/298/2020",
+ "case_type": "SPA",
+ "decision_date": "2021-01-08",
+ "cnr": "UKHC010124322020",
+ "doc_kind": "order",
+ "order_type": "SPA/298/2020",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGQgU0M4EIJuA8b%2B5nq%2Fm2S5SxzfeFqBXOYkKblzffFc&caseno=SPA/298/2020&cCode=1&cino=UKHC010124322020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ea99c845a002efe13369ac2060ab3eb6ab75904d2b3aed6f7e797c8bf465ec74",
+ "fetched_at": "2026-12-17T04:39:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

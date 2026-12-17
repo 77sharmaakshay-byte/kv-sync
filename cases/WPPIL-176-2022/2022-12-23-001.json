@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/176/2022:2022-12-23-001",
+ "title": "PIYUSH JOSHI versus STATE OF UTTARAKHAND",
+ "petitioner": "PIYUSH JOSHI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/176/2022",
+ "case_type": "WPPIL",
+ "decision_date": "2022-12-23",
+ "cnr": "UKHC010191362022",
+ "doc_kind": "order",
+ "order_type": "WPPIL/176/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT09l1jQBpoiY5aFKDTIvva2R2KSrmDvM51x%2FNH5wWj5AL&caseno=WPPIL/176/2022&cCode=1&cino=UKHC010191362022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cee56ade5c965f2f22c49323ee3aef871804eab56dff23da81badfb9cd4a10f2",
+ "fetched_at": "2026-12-17T04:40:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

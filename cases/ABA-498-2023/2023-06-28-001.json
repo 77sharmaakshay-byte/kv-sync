@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/498/2023:2023-06-28-001",
+ "title": "SUNITA versus STATE OF UTTARAKHAND",
+ "petitioner": "SUNITA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/498/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-06-28",
+ "cnr": "UKHC010100532023",
+ "doc_kind": "order",
+ "order_type": "ABA/498/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY2qMvHZGPQ7nIhPxNlk0JU9rQcM1v4aOCHWEEen9oh2%2B&caseno=ABA/498/2023&cCode=1&cino=UKHC010100532023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "83fea9cef8c9c68a8b6b43e7f1ba93e3da4f0bb121dd4dfcb0597ee8c9a230cd",
+ "fetched_at": "2026-12-17T04:46:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

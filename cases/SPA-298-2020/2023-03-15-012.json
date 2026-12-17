@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/298/2020:2023-03-15-012",
+ "title": "SHAHANSHAH versus UNION OF INDIA",
+ "petitioner": "SHAHANSHAH",
+ "respondent": "UNION OF INDIA",
+ "case_no": "SPA/298/2020",
+ "case_type": "SPA",
+ "decision_date": "2023-03-15",
+ "cnr": "UKHC010124322020",
+ "doc_kind": "order",
+ "order_type": "SPA/298/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGQgU0M4EIJuA8b%2B5nq%2Fm2RSegT7LZBfPtftwJbT16XU&caseno=SPA/298/2020&cCode=1&cino=UKHC010124322020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "056aeb7323db171b4a6817fae6028f31054b083f124f2693d1ae2ce8569733e1",
+ "fetched_at": "2026-12-17T04:39:15+00:00",
+ "fetched_by": "fetch_live.py"
+}
