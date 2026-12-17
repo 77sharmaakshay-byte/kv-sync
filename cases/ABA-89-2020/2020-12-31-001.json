@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/89/2020:2020-12-31-001",
+ "title": "NASEEM JAHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "NASEEM JAHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/89/2020",
+ "case_type": "ABA",
+ "decision_date": "2020-12-31",
+ "cnr": "UKHC010139902020",
+ "doc_kind": "order",
+ "order_type": "ABA/89/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIR3ahw7zjld%2FNU8gDABHdGo3BCLIMJe7RDxFDhl9tyU&caseno=ABA/89/2020&cCode=1&cino=UKHC010139902020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1110b5bf5d38a9d10dbad6df0397b7b06e9db26dc41d264134a1d264bd5c2576",
+ "fetched_at": "2026-12-17T08:55:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

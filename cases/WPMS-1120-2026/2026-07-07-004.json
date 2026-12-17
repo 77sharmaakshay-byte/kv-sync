@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1120/2026:2026-07-07-004",
+ "title": "KAMAN SINGH AND OTHERS versus SATYAM AUTO COMPONENTS PVT LTD",
+ "petitioner": "KAMAN SINGH AND OTHERS",
+ "respondent": "SATYAM AUTO COMPONENTS PVT LTD",
+ "case_no": "WPMS/1120/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-07-07",
+ "cnr": "UKHC010066792026",
+ "doc_kind": "order",
+ "order_type": "WPMS/1120/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqwYYRk6HQSQNqkb14CB6Cq%2B4LtV0ORc0QsCMO%2Fd3a0C&caseno=WPMS/1120/2026&cCode=1&cino=UKHC010066792026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b47d3b4284aa6c71ab29f159790a30ffdd9b2fbdf88e98dce5a2aa8c4089e21b",
+ "fetched_at": "2026-12-17T08:38:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

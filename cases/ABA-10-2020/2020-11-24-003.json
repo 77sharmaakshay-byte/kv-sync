@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/10/2020:2020-11-24-003",
+ "title": "SAHABAZ ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "SAHABAZ ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/10/2020",
+ "case_type": "ABA",
+ "decision_date": "2020-11-24",
+ "cnr": "UKHC010088952020",
+ "doc_kind": "judgment",
+ "order_type": "ABA/10/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBtwGWZsX5ROnOMhwxmPyPLfLXEd5BR%2B%2FOP55Nwhypyy&caseno=ABA/10/2020&cCode=1&cino=UKHC010088952020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2163c05195f77d46facb1ba0e91451a408dd8e6fc5a87f8ffb916e0c2b7e524a",
+ "fetched_at": "2026-12-17T08:55:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/193/2021:2022-01-06-002",
+ "title": "UMED SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "UMED SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/193/2021",
+ "case_type": "ABA",
+ "decision_date": "2022-01-06",
+ "cnr": "UKHC010111142021",
+ "doc_kind": "judgment",
+ "order_type": "ABA/193/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBJMOcD7zTpPlbSN38dvUvl0FPCrf6tnfwOkrILRDF%2Fh&caseno=ABA/193/2021&cCode=1&cino=UKHC010111142021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ea2bf6d58a66143ef69a66be47b5fc35f367b5dd3ef643cf493532f00b1ba5a6",
+ "fetched_at": "2026-12-17T08:55:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

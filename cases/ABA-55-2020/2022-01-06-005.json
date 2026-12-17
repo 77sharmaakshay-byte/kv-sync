@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/55/2020:2022-01-06-005",
+ "title": "MOHD ARSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD ARSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/55/2020",
+ "case_type": "ABA",
+ "decision_date": "2022-01-06",
+ "cnr": "UKHC010128912020",
+ "doc_kind": "order",
+ "order_type": "ABA/55/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIcueLQR0ElJeAaORk5rrAvGb4R9tApx8H09ViU8Lld3&caseno=ABA/55/2020&cCode=1&cino=UKHC010128912020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a54c1afe0f3fdcae241a1fd947abdbf328ce67b4427f9df76f2c9c51b9e4bd04",
+ "fetched_at": "2026-12-17T08:55:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

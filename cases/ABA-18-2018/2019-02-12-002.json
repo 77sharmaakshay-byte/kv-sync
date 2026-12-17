@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/18/2018:2019-02-12-002",
+ "title": "DABBU versus STATE OF UTTARAKHAND",
+ "petitioner": "DABBU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/18/2018",
+ "case_type": "ABA",
+ "decision_date": "2019-02-12",
+ "cnr": "UKHC010194252018",
+ "doc_kind": "order",
+ "order_type": "ABA/18/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGLyZCbY3pV2%2FI5NpHVpryLdVD%2FtlLYtw0fPW0nS70e6WS&caseno=ABA/18/2018&cCode=1&cino=UKHC010194252018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7430cdbc79a44579ede4173da0e47c8b8c06d51ded491ffc7a4ff13e3b2fed87",
+ "fetched_at": "2026-12-17T08:55:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

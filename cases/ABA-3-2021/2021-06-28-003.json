@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/3/2021:2021-06-28-003",
+ "title": "IMTIYAZ versus STATE OF UTTARKAHAND",
+ "petitioner": "IMTIYAZ",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "ABA/3/2021",
+ "case_type": "ABA",
+ "decision_date": "2021-06-28",
+ "cnr": "UKHC010006312021",
+ "doc_kind": "order",
+ "order_type": "ABA/3/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNURCojAC4Hz%2F%2Fs9q23Szv3ZJFaysJigt3Z%2FK9UeO8Jd&caseno=ABA/3/2021&cCode=1&cino=UKHC010006312021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "883f1c00058a1b75a20132a2585c7114fba59add7f6c884e594a33a0fa657d37",
+ "fetched_at": "2026-12-17T08:54:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

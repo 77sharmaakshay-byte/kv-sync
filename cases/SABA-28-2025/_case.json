@@ -1,0 +1,80 @@
+{
+ "cnr_number": "UKHC010111152025",
+ "case_type": "SABA",
+ "filing_number": "SABA /5616/2025",
+ "filing_date": "2025-07-18",
+ "registration_number": "SABA /28/2025",
+ "registration_date": "2025-07-18",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2025-07-31",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Kumar Verma",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "RONAK ALI",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "420,467,468,471,120B"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2025-07-22",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-07-31",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2025-07-31",
+   "business_date": "2025-07-22",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2025-07-22",
+   "order_type": "SABA/28/2025",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5kVW3V9bMmsuFHZVyBMcpoL0RS%2F9uf3SSnehdxmtNor&caseno=SABA/28/2025&cCode=1&cino=UKHC010111152025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-07-31",
+   "order_type": "SABA/28/2025",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5kVW3V9bMmsuFHZVyBMcpqBW%2Fm6ZHwouLbbP0fIFvaJ&caseno=SABA/28/2025&cCode=1&cino=UKHC010111152025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

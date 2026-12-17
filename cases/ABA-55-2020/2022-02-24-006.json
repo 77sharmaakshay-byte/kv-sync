@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/55/2020:2022-02-24-006",
+ "title": "MOHD ARSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD ARSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/55/2020",
+ "case_type": "ABA",
+ "decision_date": "2022-02-24",
+ "cnr": "UKHC010128912020",
+ "doc_kind": "judgment",
+ "order_type": "ABA/55/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIcueLQR0ElJeAaORk5rrAszBm68hqmGwfQny%2F8hLhhS&caseno=ABA/55/2020&cCode=1&cino=UKHC010128912020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e0f720802d897ab5288b78fe3801ea1c103d728c9714edbfa23f707197cb3273",
+ "fetched_at": "2026-12-17T08:55:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

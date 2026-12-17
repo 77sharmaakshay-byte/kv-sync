@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/193/2021:2021-09-15-001",
+ "title": "UMED SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "UMED SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/193/2021",
+ "case_type": "ABA",
+ "decision_date": "2021-09-15",
+ "cnr": "UKHC010111142021",
+ "doc_kind": "order",
+ "order_type": "ABA/193/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBJMOcD7zTpPlbSN38dvUvkh6enx6pX5TuP5fFM3EUGK&caseno=ABA/193/2021&cCode=1&cino=UKHC010111142021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3af34bfcb98921be52cc7e8f792a211938f0a34211a18e5f9163d9edcc4bac0b",
+ "fetched_at": "2026-12-17T08:55:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

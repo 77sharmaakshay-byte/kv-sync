@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/10/2020:2020-09-16-002",
+ "title": "SAHABAZ ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "SAHABAZ ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/10/2020",
+ "case_type": "ABA",
+ "decision_date": "2020-09-16",
+ "cnr": "UKHC010088952020",
+ "doc_kind": "order",
+ "order_type": "ABA/10/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBtwGWZsX5ROnOMhwxmPyPL7MVWxSRMVEcGCRsI%2BghSH&caseno=ABA/10/2020&cCode=1&cino=UKHC010088952020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5c4aeb79431faa1771ea671de92b8137a5d6df95f197ccea19fe2e5cfad0e0d4",
+ "fetched_at": "2026-12-17T08:55:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

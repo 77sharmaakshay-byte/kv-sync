@@ -6,11 +6,11 @@
  "registration_number": "SPA /89/2026",
  "registration_date": "2026-03-27",
  "first_hearing_date": null,
- "next_hearing_date": null,
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
- "case_stage": "FRESH CASES AS DEFECTIVE -236",
+ "case_stage": "ADMISSION MATTERS -25",
  "status": "",
- "coram": "",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal , Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -59,6 +59,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-04",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": null,
    "business_date": "2026-10-16",
    "purpose": "FRESH CASES AS DEFECTIVE -236",
@@ -94,5 +101,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-04",
+   "order_type": "SPA/89/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal,Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQs92RP7%2F75CAuV7rU3HdZgDYo%2FFU%2BTNQ60tKg7FvjaMO&caseno=SPA/89/2026&cCode=1&cino=UKHC010049042026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

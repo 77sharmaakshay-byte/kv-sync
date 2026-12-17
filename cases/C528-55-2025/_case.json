@@ -6,9 +6,9 @@
  "registration_number": "C528 /55/2025",
  "registration_date": "2025-01-09",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-04",
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal , Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
@@ -43,6 +43,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-04",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": null,
    "business_date": "2026-09-22",
@@ -233,15 +240,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2025-06-12",
-   "business_date": null,
+   "hearing_date": "2025-06-09",
+   "business_date": "2025-06-05",
    "purpose": "PERSONAL APPEARANCE -4",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2025-06-09",
-   "business_date": "2025-06-05",
+   "hearing_date": "2025-06-12",
+   "business_date": null,
    "purpose": "PERSONAL APPEARANCE -4",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -478,6 +485,15 @@
    "order_type": "C528/55/2025",
    "judge": "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5QWkV%2B3sHwPprfftWhfPkRTNPgHM6mWODQLXD%2F8jmjO&caseno=C528/55/2025&cCode=1&cino=UKHC010006032025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-04",
+   "order_type": "C528/55/2025",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal,Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5QWkV%2B3sHwPprfftWhfPkQpi7DZ400Iry8JFeCegoJV&caseno=C528/55/2025&cCode=1&cino=UKHC010006032025&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BAST2/2/2020:2020-09-04-001",
+ "title": "AMIT KUMAR PARLEY versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT KUMAR PARLEY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BAST2/2/2020",
+ "case_type": "BAST2",
+ "decision_date": "2020-09-04",
+ "cnr": "UKHC010079102020",
+ "doc_kind": "order",
+ "order_type": "BAST 2/2/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJraki81m004nJa9oMqP%2BaBHpz%2FnY8IBn2AoUTknpgya&caseno=BAST 2/2/2020&cCode=1&cino=UKHC010079102020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "16456f089c7a89047cb46064bd4132987aeaf3467a32d2a62f2a76bc47efa071",
+ "fetched_at": "2026-12-17T08:55:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

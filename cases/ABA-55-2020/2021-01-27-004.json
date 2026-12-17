@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/55/2020:2021-01-27-004",
+ "title": "MOHD ARSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD ARSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/55/2020",
+ "case_type": "ABA",
+ "decision_date": "2021-01-27",
+ "cnr": "UKHC010128912020",
+ "doc_kind": "order",
+ "order_type": "ABA/55/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIcueLQR0ElJeAaORk5rrAuidoftuYVLV5j5SouH5PBl&caseno=ABA/55/2020&cCode=1&cino=UKHC010128912020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "43409fbad1cf60de68b32a3ccced6d2126b3c43fdae4ebe7a70751b1d2644477",
+ "fetched_at": "2026-12-17T08:55:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

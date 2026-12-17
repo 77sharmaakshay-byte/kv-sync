@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/435/2026:2026-12-04-002",
+ "title": "RAHUL JHINGRAN versus NAGAR NIGAM HALDWANI",
+ "petitioner": "RAHUL JHINGRAN",
+ "respondent": "NAGAR NIGAM HALDWANI",
+ "case_no": "SPA/435/2026",
+ "case_type": "SPA",
+ "decision_date": "2026-12-04",
+ "cnr": "UKHC010181182026",
+ "doc_kind": "order",
+ "order_type": "SPA/435/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Time Barred (Fresh Cases) -247",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsFmHNWThYelIX5%2BfGM0dBjhjhu%2Ftw9n4zf2ODDPZhy9&caseno=SPA/435/2026&cCode=1&cino=UKHC010181182026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d23f5dd89146d0667fd935132292afab19db1be76965c00f79671817543f46b3",
+ "fetched_at": "2026-12-17T08:45:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

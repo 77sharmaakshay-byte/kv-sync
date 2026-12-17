@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1907/2019:2019-07-03-001",
+ "title": "AVNISH SHARMA versus PUJAB NATIONAL BANK",
+ "petitioner": "AVNISH SHARMA",
+ "respondent": "PUJAB NATIONAL BANK",
+ "case_no": "WPMS/1907/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-07-03",
+ "cnr": "UKHC010099172019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1907/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF2%2FB%2Byt5A1drCT2j37SAE9Sism%2BWH%2BodSthHL7VZAQDe&caseno=WPMS/1907/2019&cCode=1&cino=UKHC010099172019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "876b2a89b26c316204abc282dbde3dc4f41447b2137360254f909f06072845bc",
+ "fetched_at": "2026-12-17T09:09:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

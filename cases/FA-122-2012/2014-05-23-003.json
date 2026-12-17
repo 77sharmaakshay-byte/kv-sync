@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:FA/122/2012:2014-05-23-003",
+ "title": "PANKAJ KUMAR versus MEGHA",
+ "petitioner": "PANKAJ KUMAR",
+ "respondent": "MEGHA",
+ "case_no": "FA/122/2012",
+ "case_type": "FA",
+ "decision_date": "2014-05-23",
+ "cnr": "UKHC010117802012",
+ "doc_kind": "order",
+ "order_type": "FA/122/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrALMZEc27CKyzUx3T1vBmekRMZ4ry6CX8tgBpTECmpEe&caseno=FA/122/2012&cCode=1&cino=UKHC010117802012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "29731c3bb3bcc93762cf2795d58877a2809e569d5dcc2bce24bf2426ce8e2d85",
+ "fetched_at": "2026-12-17T09:04:55+00:00",
+ "fetched_by": "fetch_live.py"
+}
