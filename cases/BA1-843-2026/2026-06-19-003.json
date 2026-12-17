@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/843/2026:2026-06-19-003",
+ "title": "ARVIND versus STATE OF UTTARAKHAND",
+ "petitioner": "ARVIND",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/843/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-06-19",
+ "cnr": "UKHC010084412026",
+ "doc_kind": "order",
+ "order_type": "BA1/843/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "BAIL MATTERS -98",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQs3emRC1mX5Z8mlX0IfbCED8L7RssnR1UUFkceWMTHP0&caseno=BA1/843/2026&cCode=1&cino=UKHC010084412026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b0db71c00ae15a026647ce0238aa8527ffc35d361bef617a69abc1fb14ceb952",
+ "fetched_at": "2026-12-17T17:49:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

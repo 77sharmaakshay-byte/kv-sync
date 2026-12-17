@@ -6,9 +6,9 @@
  "registration_number": "WPSS /3042/2026",
  "registration_date": "2026-11-25",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-30",
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "AFTER FRESH MATTERS -128",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -59,6 +59,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-09",
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-09",
+   "business_date": "2026-11-30",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-11-30",
    "business_date": "2026-11-27",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -66,5 +80,24 @@
    "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-11-27",
+   "order_type": "WPSS/3042/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQl%2BMD5tAFsPO8WcdP%2FVeK6gNZV7Fk18Iiy0ffdSGP9OD&caseno=WPSS/3042/2026&cCode=1&cino=UKHC010209952026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-30",
+   "order_type": "WPSS/3042/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQl%2BMD5tAFsPO8WcdP%2FVeK6iEuHAoYMjetYXo0YiOfxSZ&caseno=WPSS/3042/2026&cCode=1&cino=UKHC010209952026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

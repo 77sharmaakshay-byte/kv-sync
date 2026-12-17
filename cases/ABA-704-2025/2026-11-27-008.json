@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/704/2025:2026-11-27-008",
+ "title": "JANKI SAH versus STATE OF UTTARAKHAND",
+ "petitioner": "JANKI SAH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/704/2025",
+ "case_type": "ABA",
+ "decision_date": "2026-11-27",
+ "cnr": "UKHC010094592025",
+ "doc_kind": "order",
+ "order_type": "ABA/704/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm6JHclY3ryXaRZ5nrOmngc5jNSerP65E%2Bcdytmwe01Gh&caseno=ABA/704/2025&cCode=1&cino=UKHC010094592025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "75ee34902312c3a22846dc192b40d64dcdea30732a72852f2bd21afde810e70d",
+ "fetched_at": "2026-12-17T17:38:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

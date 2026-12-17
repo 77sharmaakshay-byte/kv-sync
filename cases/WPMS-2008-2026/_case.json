@@ -6,7 +6,7 @@
  "registration_number": "WPMS /2008/2026",
  "registration_date": "2026-07-02",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-28",
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
  "case_stage": "FRESH CASES AS DEFECTIVE -236",
  "status": "",
@@ -59,6 +59,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-09",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-09",
+   "business_date": "2026-11-28",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-11-28",
    "business_date": "2026-11-27",
    "purpose": "FRESH CASES AS DEFECTIVE -236",
@@ -101,5 +115,24 @@
    "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-11-28",
+   "order_type": "WPMS/2008/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlErq2a1nO8RGxiJcrvGQLwJUcsYNy%2BXJHwgkz3Um%2BOJ&caseno=WPMS/2008/2026&cCode=1&cino=UKHC010113752026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-09",
+   "order_type": "WPMS/2008/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlErq2a1nO8RGxiJcrvGQLy1G1vwtSorRZEtsmJUBNZl&caseno=WPMS/2008/2026&cCode=1&cino=UKHC010113752026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

@@ -6,9 +6,9 @@
  "registration_number": "CLR /21/2026",
  "registration_date": "2026-02-27",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-16",
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
- "case_stage": "ADMISSION MATTERS -25",
+ "case_stage": "AFTER FRESH MATTERS -128",
  "status": "",
  "coram": "Hon'ble Mr. Justice Subhash Upadhyay",
  "bench_type": "Single Bench",
@@ -39,6 +39,20 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-05",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-16",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-10-16",
    "business_date": "2026-10-09",

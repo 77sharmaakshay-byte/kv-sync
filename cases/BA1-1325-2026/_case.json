@@ -6,9 +6,9 @@
  "registration_number": "BA1 /1325/2026",
  "registration_date": "2026-07-29",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-03",
+ "next_hearing_date": "2026-12-18",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+ "case_stage": "BAIL MATTERS -98",
  "status": "",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "GOVIND SINGH ALIAS GOLDI",
-   "advocate": "D N SHARMA,MANJU BAHUGUNA,MANJU BAHUGUNA, ,J P PANDEY,MANJU BAHUGUNA"
+   "advocate": "SUNNY KUMAR, ,SHEETAL SELWAL,,"
   }
  ],
  "respondents": [
@@ -40,6 +40,13 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-26",
+   "business_date": "2026-11-03",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -77,6 +84,15 @@
    "order_type": "BA1/1325/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQtwWrIiUYEZW7dyz2lVaLS5c8YtRz9o%2BFTm0awMr29QM&caseno=BA1/1325/2026&cCode=1&cino=UKHC010134082026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-03",
+   "order_type": "BA1/1325/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQtwWrIiUYEZW7dyz2lVaLS4L5r2nhOzXlb3chNO5c5ug&caseno=BA1/1325/2026&cCode=1&cino=UKHC010134082026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

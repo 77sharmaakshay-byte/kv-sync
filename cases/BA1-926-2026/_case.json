@@ -6,10 +6,10 @@
  "registration_number": "BA1 /926/2026",
  "registration_date": "2026-05-26",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-26",
- "decision_date": null,
- "case_stage": "BAIL MATTERS -98",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-10-26",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -41,6 +41,20 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Ashish Naithani",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-28",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-26",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
   },
   {
    "hearing_date": "2026-10-26",
@@ -237,6 +251,33 @@
    "order_type": "BA1/926/2026",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrFhSvoYWPqE%2Bf4XN1wYlnIITcnd%2BB43ybbF3BSed6Q&caseno=BA1/926/2026&cCode=1&cino=UKHC010090972026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-26",
+   "order_type": "BA1/926/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrFhSvoYWPqE%2Bf4XN1wYlkP99w5%2FmcsE03%2BD9Rq2Gli&caseno=BA1/926/2026&cCode=1&cino=UKHC010090972026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-28",
+   "order_type": "BA1/926/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrFhSvoYWPqE%2Bf4XN1wYlk3Xv7%2B1%2Bv94QiFe5LtIdu7&caseno=BA1/926/2026&cCode=1&cino=UKHC010090972026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-28",
+   "order_type": "BA1/926/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrFhSvoYWPqE%2Bf4XN1wYlnxtZKd6qaZdcQcD01yAck7&caseno=BA1/926/2026&cCode=1&cino=UKHC010090972026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

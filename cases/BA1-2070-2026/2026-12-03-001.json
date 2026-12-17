@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2070/2026:2026-12-03-001",
+ "title": "SRICHAND versus STATE OF UTTARAKHAND",
+ "petitioner": "SRICHAND",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2070/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-12-03",
+ "cnr": "UKHC010212082026",
+ "doc_kind": "order",
+ "order_type": "BA1/2070/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "BAIL MATTERS -98",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQjbESQzFII2ZbVlLI1wMtRTuRowJlVwtprAA0fa6GLON&caseno=BA1/2070/2026&cCode=1&cino=UKHC010212082026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4e454abd95c066208e73a3061a1e8b77610413473d6cf9f830f8e2cb7959fdc9",
+ "fetched_at": "2026-12-17T17:51:08+00:00",
+ "fetched_by": "fetch_live.py"
+}
