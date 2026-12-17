@@ -6,9 +6,9 @@
  "registration_number": "WPMS /3208/2016",
  "registration_date": "2016-11-30",
  "first_hearing_date": "2016-12-05",
- "next_hearing_date": "2026-12-01",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
- "case_stage": "FOR FINAL HEARING (AFTER FRESH) -45",
+ "case_stage": "FOR FINAL HEARING -40",
  "status": "",
  "coram": "Hon'ble Mr. Justice Ravindra Maithani",
  "bench_type": "Single Bench",
@@ -71,6 +71,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-14",
+   "business_date": "2026-12-01",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-12-01",
    "business_date": "2026-11-23",
@@ -457,15 +464,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2019-12-11",
-   "business_date": "2019-11-26",
+   "hearing_date": "2019-12-17",
+   "business_date": null,
    "purpose": "ADMISSION MATTERS -25",
    "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2019-12-17",
-   "business_date": null,
+   "hearing_date": "2019-12-11",
+   "business_date": "2019-11-26",
    "purpose": "ADMISSION MATTERS -25",
    "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -1114,6 +1121,15 @@
    "order_type": "WPMS/3208/2016",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBeKBwU844ex7VkCn7sqlnkroQIeAEW1fkv8ouxdsbf55&caseno=WPMS/3208/2016&cCode=1&cino=UKHC010037562016&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-01",
+   "order_type": "WPMS/3208/2016",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBeKBwU844ex7VkCn7sqlnkqFSKtkyBXAsE5500HsmLWb&caseno=WPMS/3208/2016&cCode=1&cino=UKHC010037562016&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

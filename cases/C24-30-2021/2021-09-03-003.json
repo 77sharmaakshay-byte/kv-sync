@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C24/30/2021:2021-09-03-003",
+ "title": "SANTOSHI versus SUMIT RANA",
+ "petitioner": "SANTOSHI",
+ "respondent": "SUMIT RANA",
+ "case_no": "C24/30/2021",
+ "case_type": "C24",
+ "decision_date": "2021-09-03",
+ "cnr": "UKHC010049942021",
+ "doc_kind": "order",
+ "order_type": "C24/30/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIwGIFPT3cYJm1pVG3a9h4x4OSHx6vM3FSh%2BAz2Om0k%2B&caseno=C24/30/2021&cCode=1&cino=UKHC010049942021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "abb5829e29d63e9f7de13821b16da298514cf3940120a0799374b889a22470bd",
+ "fetched_at": "2026-12-17T18:10:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

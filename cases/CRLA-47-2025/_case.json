@@ -6,11 +6,11 @@
  "registration_number": "CRLA /47/2025",
  "registration_date": "2025-02-03",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-03",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
- "case_stage": "FOR FINAL HEARING -40",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
- "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Subhash Upadhyay",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani , Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "NARENDRA SINGH ALIAS NARI BORA",
-   "advocate": "BIRENDRA SINGH ADHIKARI,SIDDHARTH SINGH NEGI,SIDDHARTH SINGH NEGI, reeta sexena,PRANAV SAXENA,SIDDHARTH SINGH NEGI"
+   "advocate": "BIRENDRA SINGH ADHIKARI,SIDDHARTH SINGH NEGI,SIDDHARTH SINGH NEGI, ,NARENDRA SINGH,reeta sexena,PRANAV SAXENA,SIDDHARTH SINGH NEGI"
   }
  ],
  "respondents": [
@@ -45,6 +45,20 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-03-16",
+   "business_date": "2026-12-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-25",
+   "business_date": "2026-11-03",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST II"
   },
   {
    "hearing_date": "2026-11-03",
