@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/230/2022:2022-01-28-001",
+ "title": "SANT LAL versus GRAM SABHA CENTRAL HOPE TOWN",
+ "petitioner": "SANT LAL",
+ "respondent": "GRAM SABHA CENTRAL HOPE TOWN",
+ "case_no": "WPMS/230/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-01-28",
+ "cnr": "UKHC010014022022",
+ "doc_kind": "order",
+ "order_type": "WPMS/230/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "URGENCY APPLICATIONS -140",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0wSXPO70ty%2FNFed7UTZWOqev6G9va4ra7F5Rrti3qhlg&caseno=WPMS/230/2022&cCode=1&cino=UKHC010014022022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e0af67e797fc95fcbb966ce961246a73b2ee8e9779820cb7264a039cac8c4929",
+ "fetched_at": "2026-12-18T10:47:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

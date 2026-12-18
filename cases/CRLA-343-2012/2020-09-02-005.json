@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/343/2012:2020-09-02-005",
+ "title": "SUDHIR versus STATE OF UTTARAKHAND",
+ "petitioner": "SUDHIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLA/343/2012",
+ "case_type": "CRLA",
+ "decision_date": "2020-09-02",
+ "cnr": "UKHC010121262012",
+ "doc_kind": "order",
+ "order_type": "CRLA/343/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrFdqMVQAzJrWWazLg%2BwEP4x9Rrt7uios3qDYaeJmmyzw&caseno=CRLA/343/2012&cCode=1&cino=UKHC010121262012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "80d20253a5cfe5e2ce03517f4c539571cea23f72e917184e318e12cb4ab4fe15",
+ "fetched_at": "2026-12-18T11:17:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

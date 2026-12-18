@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/282/2011:2013-10-01-005",
+ "title": "Dr. Anil Kumar Dhiman versus Vice Chancellor Gurukul Kangri University and Anr",
+ "petitioner": "Dr. Anil Kumar Dhiman",
+ "respondent": "Vice Chancellor Gurukul Kangri University and Anr",
+ "case_no": "WPSB/282/2011",
+ "case_type": "WPSB",
+ "decision_date": "2013-10-01",
+ "cnr": "UKHC010006502011",
+ "doc_kind": "order",
+ "order_type": "WPSB/282/2011",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoQxEhFB%2FakJZZpO05CiTCGe7dBpYqzbuVxiwMnJJl3AX&caseno=WPSB/282/2011&cCode=1&cino=UKHC010006502011&state_code=15&court_code=1&&appFlag=",
+ "sha256": "94fda23b5badaea2b9228131ef69945b67bd9e2ab204eb28b15a3260f409fcbe",
+ "fetched_at": "2026-12-18T10:52:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

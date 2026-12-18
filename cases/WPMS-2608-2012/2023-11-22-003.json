@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2608/2012:2023-11-22-003",
+ "title": "CHANDRA SHEKHAR TAMTA versus SRI TARA DUTT",
+ "petitioner": "CHANDRA SHEKHAR TAMTA",
+ "respondent": "SRI TARA DUTT",
+ "case_no": "WPMS/2608/2012",
+ "case_type": "WPMS",
+ "decision_date": "2023-11-22",
+ "cnr": "UKHC010017302012",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2608/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrOraMoxPmzcdN7fc%2B6QXx9XTibEavnfphz%2BfZHyoDDkR&caseno=WPMS/2608/2012&cCode=1&cino=UKHC010017302012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d199bde55f64c614edf3877078a292a1e1bc8099767c973e913b55387cc00a1d",
+ "fetched_at": "2026-12-18T11:00:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

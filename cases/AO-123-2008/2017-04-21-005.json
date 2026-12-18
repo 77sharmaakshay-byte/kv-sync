@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:AO/123/2008:2017-04-21-005",
+ "title": "GOPAL SINGH RAWAT versus BHARAT SANCHAR NIGAM LTD.",
+ "petitioner": "GOPAL SINGH RAWAT",
+ "respondent": "BHARAT SANCHAR NIGAM LTD.",
+ "case_no": "AO/123/2008",
+ "case_type": "AO",
+ "decision_date": "2017-04-21",
+ "cnr": "UKHC010091492008",
+ "doc_kind": "order",
+ "order_type": "AO/123/2008",
+ "judges": [
+  "Hon'ble Mr. Justice V. K. Bist,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Servesh Kumar Gupta,Hon'ble Mr. Justice U. C. Dhyani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGHZWaB1xeGS%2BaxJHheFonXRBSZQRfLUWafICEQheAp8&caseno=AO/123/2008&cCode=1&cino=UKHC010091492008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f7a3b7fc0004250071879d47131ed7a7414883d9a5b9c73a109e350383db0f9f",
+ "fetched_at": "2026-12-18T10:48:25+00:00",
+ "fetched_by": "fetch_live.py"
+}
