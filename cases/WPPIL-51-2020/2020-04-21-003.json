@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/51/2020:2020-04-21-003",
+ "title": "RAJENDRA ARYA versus UNION OF INDIA",
+ "petitioner": "RAJENDRA ARYA",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPPIL/51/2020",
+ "case_type": "WPPIL",
+ "decision_date": "2020-04-21",
+ "cnr": "UKHC010043292020",
+ "doc_kind": "order",
+ "order_type": "WPPIL/51/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGMVhuf527u5EVOwjTZiKAyV7Tu6jqMMT5z0XSUiQgaV&caseno=WPPIL/51/2020&cCode=1&cino=UKHC010043292020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a8acae728016ae69b7001aa25b7a9ca2ce6de65fe844189bb41c5776aa369a17",
+ "fetched_at": "2026-12-18T08:46:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

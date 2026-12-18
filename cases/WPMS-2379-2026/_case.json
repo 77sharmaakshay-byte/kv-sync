@@ -6,11 +6,11 @@
  "registration_number": "WPMS /2379/2026",
  "registration_date": "2026-08-03",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-02",
- "decision_date": null,
- "case_stage": "ADMISSION MATTERS -25",
- "status": "",
- "coram": "Hon'ble Mr. Justice Siddhartha Sah",
+ "next_hearing_date": null,
+ "decision_date": "2026-11-05",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -57,6 +57,20 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-05",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-11-05",
+   "business_date": "2026-11-02",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST II"
   },
   {
    "hearing_date": null,
@@ -125,6 +139,33 @@
    "order_type": "WPMS/2379/2026",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrJqFgUrXxNRhw0gi0vVo4slApwZvrSZluARtqGV0GR&caseno=WPMS/2379/2026&cCode=1&cino=UKHC010137932026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-02",
+   "order_type": "WPMS/2379/2026",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrJqFgUrXxNRhw0gi0vVo4fyKU3SM0GN08%2FKyvQA99q&caseno=WPMS/2379/2026&cCode=1&cino=UKHC010137932026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-05",
+   "order_type": "WPMS/2379/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrJqFgUrXxNRhw0gi0vVo7NnoUWgjm6mvhIJVlqbOIL&caseno=WPMS/2379/2026&cCode=1&cino=UKHC010137932026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-05",
+   "order_type": "WPMS/2379/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrJqFgUrXxNRhw0gi0vVo5%2BTnztAf4sZ%2B1lAlUCYpIh&caseno=WPMS/2379/2026&cCode=1&cino=UKHC010137932026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

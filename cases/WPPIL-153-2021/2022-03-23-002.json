@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/153/2021:2022-03-23-002",
+ "title": "RAJIV BUTALIA versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJIV BUTALIA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/153/2021",
+ "case_type": "WPPIL",
+ "decision_date": "2022-03-23",
+ "cnr": "UKHC010108082021",
+ "doc_kind": "order",
+ "order_type": "WPPIL/153/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGZbp6ujM0mq85Rx5V1QyiNE7MFqZnFc8JYC2wwnVP70&caseno=WPPIL/153/2021&cCode=1&cino=UKHC010108082021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1b9e08bf5eb9e06de49c31dcbfce08092ba0398e682da94e67d84cc4bdaf3ce8",
+ "fetched_at": "2026-12-18T08:45:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

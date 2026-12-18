@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/99/2021:2021-07-28-002",
+ "title": "RAFIK AHAMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "RAFIK AHAMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/99/2021",
+ "case_type": "WPPIL",
+ "decision_date": "2021-07-28",
+ "cnr": "UKHC010072042021",
+ "doc_kind": "order",
+ "order_type": "WPPIL/99/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkKOLeKO5Dmu7Jdf45VSo86uWPFK6YyBzMa%2BRninGAF7R&caseno=WPPIL/99/2021&cCode=1&cino=UKHC010072042021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "077482c7d9d9bf9457088f2618dab5c43c8d2e81e51a48680598c8f06b35ff2d",
+ "fetched_at": "2026-12-18T08:46:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

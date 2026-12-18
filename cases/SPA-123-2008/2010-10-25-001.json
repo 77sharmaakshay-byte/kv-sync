@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/123/2008:2010-10-25-001",
+ "title": "UNION OF INDIA versus DINESH SINGH",
+ "petitioner": "UNION OF INDIA",
+ "respondent": "DINESH SINGH",
+ "case_no": "SPA/123/2008",
+ "case_type": "SPA",
+ "decision_date": "2010-10-25",
+ "cnr": "UKHC010017272008",
+ "doc_kind": "judgment",
+ "order_type": "SPA/123/2008",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFE1O5BcqVIkcg%2FEWqeyoMtQTs4DlC56XUW9xx3yb0OsL&caseno=SPA/123/2008&cCode=1&cino=UKHC010017272008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "909cec21a4950a2ae60afa60a8bf1ac87319ebec8374c017edfe5d9250a006f6",
+ "fetched_at": "2026-12-18T09:17:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

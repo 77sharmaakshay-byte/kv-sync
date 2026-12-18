@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/223/2008:2013-06-10-002",
+ "title": "UNION OF INDIA AND OTHERS versus PREM RAM",
+ "petitioner": "UNION OF INDIA AND OTHERS",
+ "respondent": "PREM RAM",
+ "case_no": "SPA/223/2008",
+ "case_type": "SPA",
+ "decision_date": "2013-06-10",
+ "cnr": "UKHC010083302008",
+ "doc_kind": "order",
+ "order_type": "SPA/223/2008",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFMuoypCXwaWBKyG0L36Ecs7atV3%2ByM52cp4yhSwtWr00&caseno=SPA/223/2008&cCode=1&cino=UKHC010083302008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b5f5bbf47e3d473d0a8948f4cfde58eaaab0af44277f51c7b062809dadc1d11b",
+ "fetched_at": "2026-12-18T09:21:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

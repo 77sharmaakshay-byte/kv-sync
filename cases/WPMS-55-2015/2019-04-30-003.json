@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/55/2015:2019-04-30-003",
+ "title": "RAM SINGH versus GRAM SABHA SETHPUR",
+ "petitioner": "RAM SINGH",
+ "respondent": "GRAM SABHA SETHPUR",
+ "case_no": "WPMS/55/2015",
+ "case_type": "WPMS",
+ "decision_date": "2019-04-30",
+ "cnr": "UKHC010013052015",
+ "doc_kind": "order",
+ "order_type": "WPMS/55/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWXUP1wxIL0SL3EWzIYZvBHazXPt2Ahg1mtTLE6tyvPoF&caseno=WPMS/55/2015&cCode=1&cino=UKHC010013052015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8c6ff20781bbe2ca917cd1e0924d5dc4273283813f73084669dfedb89756c591",
+ "fetched_at": "2026-12-18T09:05:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

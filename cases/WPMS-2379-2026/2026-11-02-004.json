@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2379/2026:2026-11-02-004",
+ "title": "ASFAQ DECEASED(Legal Heir) versus GRAM SABHA",
+ "petitioner": "ASFAQ DECEASED(Legal Heir)",
+ "respondent": "GRAM SABHA",
+ "case_no": "WPMS/2379/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-11-02",
+ "cnr": "UKHC010137932026",
+ "doc_kind": "order",
+ "order_type": "WPMS/2379/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrJqFgUrXxNRhw0gi0vVo4fyKU3SM0GN08%2FKyvQA99q&caseno=WPMS/2379/2026&cCode=1&cino=UKHC010137932026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3df2954907e85dc852968972d287ea34f7f541fe9757ecc52a10dfaf8fe1acc8",
+ "fetched_at": "2026-12-18T09:13:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

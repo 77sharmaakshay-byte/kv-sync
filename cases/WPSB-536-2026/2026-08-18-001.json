@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/536/2026:2026-08-18-001",
+ "title": "AJAY JOSHI versus UNIVERSITY GRANT COMMISSION",
+ "petitioner": "AJAY JOSHI",
+ "respondent": "UNIVERSITY GRANT COMMISSION",
+ "case_no": "WPSB/536/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-08-18",
+ "cnr": "UKHC010144502026",
+ "doc_kind": "order",
+ "order_type": "WPSB/536/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmL3Ln7c2kJWumukhAVHk3GFOsRRHAvEODOE4NWZQWU2&caseno=WPSB/536/2026&cCode=1&cino=UKHC010144502026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b397be4fd6d5e517307adcd18bff6b2deda3aa16361e38e9b0e12270a4e676da",
+ "fetched_at": "2026-12-18T09:18:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

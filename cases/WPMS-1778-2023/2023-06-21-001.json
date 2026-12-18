@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1778/2023:2023-06-21-001",
+ "title": "SWARAJ SINGH versus UNIVERSITY GRANTS COMMISSION",
+ "petitioner": "SWARAJ SINGH",
+ "respondent": "UNIVERSITY GRANTS COMMISSION",
+ "case_no": "WPMS/1778/2023",
+ "case_type": "WPMS",
+ "decision_date": "2023-06-21",
+ "cnr": "UKHC010095122023",
+ "doc_kind": "order",
+ "order_type": "WPMS/1778/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYyqo%2BvvxPMSaKJCFyUVuCmWBBMWVIj2XypKZa9ETzePE&caseno=WPMS/1778/2023&cCode=1&cino=UKHC010095122023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9ae15694f977bf9a7a6318024c29992806f6ae90ae2722240b3fa8b473160473",
+ "fetched_at": "2026-12-18T09:22:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/67/2023:2023-05-03-002",
+ "title": "ABHAY JOSHI versus CHANCELLOR KUMAUN UNIVERSITY NAINITAL",
+ "petitioner": "ABHAY JOSHI",
+ "respondent": "CHANCELLOR KUMAUN UNIVERSITY NAINITAL",
+ "case_no": "WPPIL/67/2023",
+ "case_type": "WPPIL",
+ "decision_date": "2023-05-03",
+ "cnr": "UKHC010066162023",
+ "doc_kind": "order",
+ "order_type": "WPPIL/67/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY5CUKNVhmH38ljHWpNUmLTj3S0d8ZVNnz20PRdI2LaUP&caseno=WPPIL/67/2023&cCode=1&cino=UKHC010066162023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e830eb52d28b93dfc7b5b91a01ed013b599d335a01ca0f70af7e291ecf1dfffa",
+ "fetched_at": "2026-12-18T08:45:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

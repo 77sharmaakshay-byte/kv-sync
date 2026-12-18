@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/103/2024:2024-07-10-001",
+ "title": "VEERMADHO SINGH BHANDARI versus UNIVERSITY GRANTS COMMISSION",
+ "petitioner": "VEERMADHO SINGH BHANDARI",
+ "respondent": "UNIVERSITY GRANTS COMMISSION",
+ "case_no": "WPMB/103/2024",
+ "case_type": "WPMB",
+ "decision_date": "2024-07-10",
+ "cnr": "UKHC010045442024",
+ "doc_kind": "order",
+ "order_type": "WPMB/103/2024",
+ "judges": [
+  "Hon'ble Ms. Justice Ritu Bahri,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKY8%2B2VPD1bGjU6yS%2Bw75qj%2FcMy%2Bm2RQLOvJSmN31MjW&caseno=WPMB/103/2024&cCode=1&cino=UKHC010045442024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "eab5121c625020fc8fe8431dc6624dee0a457ab591797434f28acc38ee1d4c31",
+ "fetched_at": "2026-12-18T09:23:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

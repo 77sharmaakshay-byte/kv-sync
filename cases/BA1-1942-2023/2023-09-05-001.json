@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1942/2023:2023-09-05-001",
+ "title": "AMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "AMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1942/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-09-05",
+ "cnr": "UKHC010141862023",
+ "doc_kind": "order",
+ "order_type": "BA1/1942/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY6z5AX8t9QFsetMO4%2FdB88%2BxRYATQmzjE5fjlPXqDJxk&caseno=BA1/1942/2023&cCode=1&cino=UKHC010141862023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "76c6a8878208264eb41c24323c599db64c313f1024d43e17b66822de3cdd8ded",
+ "fetched_at": "2026-12-18T08:48:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

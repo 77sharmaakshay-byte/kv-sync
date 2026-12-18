@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2379/2026:2026-11-05-005",
+ "title": "ASFAQ DECEASED(Legal Heir) versus GRAM SABHA",
+ "petitioner": "ASFAQ DECEASED(Legal Heir)",
+ "respondent": "GRAM SABHA",
+ "case_no": "WPMS/2379/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-11-05",
+ "cnr": "UKHC010137932026",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2379/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhrJqFgUrXxNRhw0gi0vVo7NnoUWgjm6mvhIJVlqbOIL&caseno=WPMS/2379/2026&cCode=1&cino=UKHC010137932026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4639dfa7da43ac239fbc82e610a88818145f7b05c497e3adebfb056f2cd14207",
+ "fetched_at": "2026-12-18T09:13:59+00:00",
+ "fetched_by": "fetch_live.py"
+}
