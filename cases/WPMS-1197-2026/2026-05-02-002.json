@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1197/2026:2026-05-02-002",
+ "title": "DILSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "DILSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1197/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-05-02",
+ "cnr": "UKHC010070832026",
+ "doc_kind": "order",
+ "order_type": "WPMS/1197/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQq3JOX%2BQQ0miZvB4gsq1E%2BREjqLvzWu%2BRrfXfABHMf68&caseno=WPMS/1197/2026&cCode=1&cino=UKHC010070832026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f4473f50a5e7ac794e5d3a527f39a2de02fc62df423090dfd27293cfdabf8143",
+ "fetched_at": "2026-12-18T06:17:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

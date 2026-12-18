@@ -6,11 +6,11 @@
  "registration_number": "WPMS /3300/2026",
  "registration_date": "2026-10-16",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-01",
+ "next_hearing_date": "2027-02-09",
  "decision_date": null,
- "case_stage": "ADMISSION MATTERS -25",
+ "case_stage": "AFTER FRESH MATTERS -128",
  "status": "",
- "coram": "Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "KANCHAN RAUTELA",
-   "advocate": "B S KATHAYAT,VINAY KUMAR,VINAY KUMAR, ,VINAY KUMAR"
+   "advocate": "B S KATHAYAT,VINAY KUMAR,VINAY KUMAR, ,KUNWAR NRIPENDRA SINGH RAUTELA,VINAY KUMAR"
   }
  ],
  "respondents": [
@@ -53,6 +53,20 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-09",
+   "business_date": "2026-12-09",
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-09",
+   "business_date": "2026-12-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST II"
   },
   {
    "hearing_date": "2026-12-01",
@@ -100,6 +114,15 @@
    "order_type": "WPMS/3300/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsgOsYPGhwJabtGOAeDp70ikBI87aYnh9leN%2BgzT3ePv&caseno=WPMS/3300/2026&cCode=1&cino=UKHC010188672026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-09",
+   "order_type": "WPMS/3300/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsgOsYPGhwJabtGOAeDp70iV6W8JlTL6l3AJanWre96z&caseno=WPMS/3300/2026&cCode=1&cino=UKHC010188672026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

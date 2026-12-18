@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2277/2026:2026-07-29-001",
+ "title": "TEJPAL versus MANGE RAM",
+ "petitioner": "TEJPAL",
+ "respondent": "MANGE RAM",
+ "case_no": "WPMS/2277/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-07-29",
+ "cnr": "UKHC010132622026",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2277/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQt0XCyRf6mX%2FBp8SJ1UwkSNviVg9wxRcPL0sVcBtmuIO&caseno=WPMS/2277/2026&cCode=1&cino=UKHC010132622026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0d20cb9b4f03ae44e15f00e94fd90896296090f308193d4073c7c2b6e75d7c2b",
+ "fetched_at": "2026-12-18T06:14:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

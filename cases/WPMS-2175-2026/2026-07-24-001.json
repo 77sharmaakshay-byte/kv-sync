@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2175/2026:2026-07-24-001",
+ "title": "Rohit Shah versus Union of India",
+ "petitioner": "Rohit Shah",
+ "respondent": "Union of India",
+ "case_no": "WPMS/2175/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-07-24",
+ "cnr": "UKHC010125592026",
+ "doc_kind": "order",
+ "order_type": "WPMS/2175/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQph9%2FfZ9jTa4FnT%2Fz8jthhy2tv8tq5hjE6QzyHtCKJVt&caseno=WPMS/2175/2026&cCode=1&cino=UKHC010125592026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5a80c6e2080393af697c2044dd880d00a4c58c64d0ac7e4401cbd0d3e9cc2fc1",
+ "fetched_at": "2026-12-18T06:14:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

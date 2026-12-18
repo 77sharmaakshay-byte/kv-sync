@@ -6,10 +6,10 @@
  "registration_number": "WPMS /2784/2026",
  "registration_date": "2026-09-11",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-04",
- "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-11-05",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -91,6 +91,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": null,
+   "business_date": "2026-11-05",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-11-05",
+   "business_date": "2026-11-04",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-11-04",
    "business_date": "2026-10-29",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -143,6 +157,24 @@
    "order_type": "WPMS/2784/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQk5%2FsOtRCKr4goDOg1rkJvaiEkwJ4ZkRkFL4sfs1mW30&caseno=WPMS/2784/2026&cCode=1&cino=UKHC010162492026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-04",
+   "order_type": "WPMS/2784/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQk5%2FsOtRCKr4goDOg1rkJvZr0jzSeqdfck3LTt0D%2BHmV&caseno=WPMS/2784/2026&cCode=1&cino=UKHC010162492026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-05",
+   "order_type": "WPMS/2784/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQk5%2FsOtRCKr4goDOg1rkJvZyKC0If2bsJc2i1HkVIpw2&caseno=WPMS/2784/2026&cCode=1&cino=UKHC010162492026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

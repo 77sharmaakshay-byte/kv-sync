@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/97/2023:2023-03-15-001",
+ "title": "ROOP KISHOR SHASTRI versus UNIVERSITY GRANTS COMMISSION",
+ "petitioner": "ROOP KISHOR SHASTRI",
+ "respondent": "UNIVERSITY GRANTS COMMISSION",
+ "case_no": "WPSB/97/2023",
+ "case_type": "WPSB",
+ "decision_date": "2023-03-15",
+ "cnr": "UKHC010036762023",
+ "doc_kind": "order",
+ "order_type": "WPSB/97/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzmSAzdlR%2FstiPUbR9JfsCbOvQ7dLvFscm6ssX%2BIXvJh&caseno=WPSB/97/2023&cCode=1&cino=UKHC010036762023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6c2fd35294fd7dba3b3b2b854935f3428172cf74ee50bcae32ed67b5195d0f00",
+ "fetched_at": "2026-12-18T06:08:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

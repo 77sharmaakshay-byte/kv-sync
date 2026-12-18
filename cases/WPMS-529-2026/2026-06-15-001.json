@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/529/2026:2026-06-15-001",
+ "title": "VICKY versus STATE OF UTTARAKHAND",
+ "petitioner": "VICKY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/529/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-06-15",
+ "cnr": "UKHC010032352026",
+ "doc_kind": "order",
+ "order_type": "WPMS/529/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "FRESH CASES AS DEFECTIVE -236",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQjaVk8Tb%2BxYn609vw5ZXFsDe3FkEVtCKQIRfDki5ejKH&caseno=WPMS/529/2026&cCode=1&cino=UKHC010032352026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b528c6bb501850781baae3bc8a2d04af6e64199c6b0fc12ec6663dbc548cbaab",
+ "fetched_at": "2026-12-18T06:16:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

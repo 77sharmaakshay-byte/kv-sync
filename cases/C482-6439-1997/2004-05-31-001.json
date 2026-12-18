@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C482/6439/1997:2004-05-31-001",
+ "title": "JIWANAND versus STATE",
+ "petitioner": "JIWANAND",
+ "respondent": "STATE",
+ "case_no": "C482/6439/1997",
+ "case_type": "C482",
+ "decision_date": "2004-05-31",
+ "cnr": "UKHC010149652004",
+ "doc_kind": "judgment",
+ "order_type": "C482/6439/1997",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=uW%2Bn37LFVnslSkp6Wc1vIIvt%2FOVHJlHsF0FgAkTj1nlwy28KPrtnwrugeAJK9BwN&caseno=C482/6439/1997&cCode=1&cino=UKHC010149652004&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b3ba896871d18a26018378b168ee0eaf16cce665b8972cd5e20998edb7fccd15",
+ "fetched_at": "2026-12-18T05:59:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

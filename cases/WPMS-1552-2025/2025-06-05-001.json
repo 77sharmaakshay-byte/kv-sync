@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1552/2025:2025-06-05-001",
+ "title": "KHEM SINGH AND OTHERS versus SURENDRA",
+ "petitioner": "KHEM SINGH AND OTHERS",
+ "respondent": "SURENDRA",
+ "case_no": "WPMS/1552/2025",
+ "case_type": "WPMS",
+ "decision_date": "2025-06-05",
+ "cnr": "UKHC010077102025",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1552/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm31GZTLNDSlFmGlhRSr2K9JaMEn1NZoISQ94fiCYHF4P&caseno=WPMS/1552/2025&cCode=1&cino=UKHC010077102025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0cf576edfbb1b6b84ab786a943dd9bb239b0a85bb681678695c63a97030e7315",
+ "fetched_at": "2026-12-18T06:25:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

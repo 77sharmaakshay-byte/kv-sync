@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/334/2015:2015-02-04-001",
+ "title": "Nand Ram versus Gram Sabha Sikandarpur Bhainswala",
+ "petitioner": "Nand Ram",
+ "respondent": "Gram Sabha Sikandarpur Bhainswala",
+ "case_no": "WPMS/334/2015",
+ "case_type": "WPMS",
+ "decision_date": "2015-02-04",
+ "cnr": "UKHC010015472015",
+ "doc_kind": "order",
+ "order_type": "WPMS/334/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQAw%2FfEvAL3hfM5ElCQNIVQvl9GIIlkYPbNAY963XjWn&caseno=WPMS/334/2015&cCode=1&cino=UKHC010015472015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7f3816007b00ec28dfc04d2d5ae26b8e12419c0582dc4fcc0aa8461145d7f09c",
+ "fetched_at": "2026-12-18T06:09:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

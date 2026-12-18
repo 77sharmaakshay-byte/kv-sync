@@ -6,7 +6,7 @@
  "registration_number": "WPMS /39/2026",
  "registration_date": "2026-01-03",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-20",
+ "next_hearing_date": "2027-03-04",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -51,6 +51,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2027-03-04",
+   "business_date": "2026-11-20",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": null,
    "business_date": "2026-05-15",
    "purpose": "ADMISSION MATTERS -25",
@@ -85,6 +92,15 @@
    "order_type": "WPMS/39/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlMqzOFSQZVKC%2BfwdQohSEqohMab3TZxRXQZh8yCCq32&caseno=WPMS/39/2026&cCode=1&cino=UKHC010001612026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-20",
+   "order_type": "WPMS/39/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlMqzOFSQZVKC%2BfwdQohSEpORNcFyz0F0uV%2BMGo%2B%2Byto&caseno=WPMS/39/2026&cCode=1&cino=UKHC010001612026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -6,7 +6,7 @@
  "registration_number": "WPMS /2820/2026",
  "registration_date": "2026-09-16",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-16",
+ "next_hearing_date": "2027-02-19",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -25,7 +25,7 @@
  "respondents": [
   {
    "name": "SATPAL @ SATYAPAL",
-   "advocate": ""
+   "advocate": "DEEPAK BHATT"
   },
   {
    "name": "HARVANSH LAL",
@@ -67,6 +67,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2027-02-19",
+   "business_date": "2026-11-16",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-11-16",
    "business_date": "2026-09-23",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -103,6 +110,15 @@
    "order_type": "WPMS/2820/2026",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQquLmaHgY2U3C6MXXZEwf57xxaWvkJxqcS2tv86j80Nh&caseno=WPMS/2820/2026&cCode=1&cino=UKHC010164762026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-16",
+   "order_type": "WPMS/2820/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQquLmaHgY2U3C6MXXZEwf56H1V9V4HyG5Z2lH21F2s1p&caseno=WPMS/2820/2026&cCode=1&cino=UKHC010164762026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
