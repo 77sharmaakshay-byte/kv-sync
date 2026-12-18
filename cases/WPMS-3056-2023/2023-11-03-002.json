@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3056/2023:2023-11-03-002",
+ "title": "SUBDEI versus GULAB SINGH",
+ "petitioner": "SUBDEI",
+ "respondent": "GULAB SINGH",
+ "case_no": "WPMS/3056/2023",
+ "case_type": "WPMS",
+ "decision_date": "2023-11-03",
+ "cnr": "UKHC010176202023",
+ "doc_kind": "order",
+ "order_type": "WPMS/3056/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BIA5NTXzX2TPLXpPdSMxW5Lq5YmvKwgNnqZix7hH0IH&caseno=WPMS/3056/2023&cCode=1&cino=UKHC010176202023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e9d4c45ecc7f3f49e0dbe65011de1a7cc581f56eee3d1ee91645cc0e7f912100",
+ "fetched_at": "2026-12-18T06:38:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

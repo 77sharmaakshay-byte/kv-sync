@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2472/2022:2023-07-27-004",
+ "title": "PINGLA DEVI versus PYAR SINGH",
+ "petitioner": "PINGLA DEVI",
+ "respondent": "PYAR SINGH",
+ "case_no": "WPMS/2472/2022",
+ "case_type": "WPMS",
+ "decision_date": "2023-07-27",
+ "cnr": "UKHC010146372022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2472/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT06LXof02MLlEeuyj9hUpj1i629497yuDuhgv2V8suHWE&caseno=WPMS/2472/2022&cCode=1&cino=UKHC010146372022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2ff38f4dac7f33307f38c73ec81956877f7be35c50efcc635b4626b5ae9261f8",
+ "fetched_at": "2026-12-18T06:39:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

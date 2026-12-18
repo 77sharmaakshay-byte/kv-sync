@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2025/2020:2020-10-29-001",
+ "title": "SATISH KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SATISH KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2025/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-10-29",
+ "cnr": "UKHC010109152020",
+ "doc_kind": "order",
+ "order_type": "WPMS/2025/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMU930KKppL0qhh0%2FhWGQqjQi0wI8emcmqTtQChLBLne&caseno=WPMS/2025/2020&cCode=1&cino=UKHC010109152020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5de17936c529b002969d566904789b5cd69dd7917cf59516169be29272e4f17e",
+ "fetched_at": "2026-12-18T06:42:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

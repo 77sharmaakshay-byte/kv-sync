@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/115/2018:2021-10-28-006",
+ "title": "DR. RAKESH GIRI versus GURUKUL KANGRI UNIVERSITY",
+ "petitioner": "DR. RAKESH GIRI",
+ "respondent": "GURUKUL KANGRI UNIVERSITY",
+ "case_no": "WPSB/115/2018",
+ "case_type": "WPSB",
+ "decision_date": "2021-10-28",
+ "cnr": "UKHC010081322018",
+ "doc_kind": "order",
+ "order_type": "WPSB/115/2018",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL27aMYvdby0kxFY1YGpSlhc8UcmvUO9Ga0Huy%2BLDZXmL&caseno=WPSB/115/2018&cCode=1&cino=UKHC010081322018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "08138369c94344cde6f532209eca1af8b9b98379e9ee5030c7dcc9124ab3790a",
+ "fetched_at": "2026-12-18T06:56:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

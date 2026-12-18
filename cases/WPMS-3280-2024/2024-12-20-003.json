@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3280/2024:2024-12-20-003",
+ "title": "NITIN versus STATE OF UTTARAKHAND",
+ "petitioner": "NITIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/3280/2024",
+ "case_type": "WPMS",
+ "decision_date": "2024-12-20",
+ "cnr": "UKHC010188772024",
+ "doc_kind": "order",
+ "order_type": "WPMS/3280/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS (AFTER FRESH) -30",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcFbEf7prSmmplikOmNDqD8U2Avj%2BgGu8259yscjKKsN1&caseno=WPMS/3280/2024&cCode=1&cino=UKHC010188772024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1123a6540324c9d74db30ea8418bb12e9db663512ac8fb90f5f8c155c72b3d53",
+ "fetched_at": "2026-12-18T06:32:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

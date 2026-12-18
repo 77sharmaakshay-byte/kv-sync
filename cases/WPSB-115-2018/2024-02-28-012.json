@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/115/2018:2024-02-28-012",
+ "title": "DR. RAKESH GIRI versus GURUKUL KANGRI UNIVERSITY",
+ "petitioner": "DR. RAKESH GIRI",
+ "respondent": "GURUKUL KANGRI UNIVERSITY",
+ "case_no": "WPSB/115/2018",
+ "case_type": "WPSB",
+ "decision_date": "2024-02-28",
+ "cnr": "UKHC010081322018",
+ "doc_kind": "order",
+ "order_type": "WPSB/115/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL27aMYvdby0kxFY1YGpSlhdg9ppiU3RUwXbUegA2jPKs&caseno=WPSB/115/2018&cCode=1&cino=UKHC010081322018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6f3d253c10914d3ea36dcff77623ae11423d8178cfbe81d00c79699160f37276",
+ "fetched_at": "2026-12-18T06:57:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

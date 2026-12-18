@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1840/2019:2020-11-27-003",
+ "title": "BRAHMANAND versus STATE OF UTTARAKHAND",
+ "petitioner": "BRAHMANAND",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1840/2019",
+ "case_type": "WPMS",
+ "decision_date": "2020-11-27",
+ "cnr": "UKHC010094762019",
+ "doc_kind": "order",
+ "order_type": "WPMS/1840/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF88ycjUMT%2BLWiqkmfGrxlregK7p28lMq1emrbmTq6%2Frq&caseno=WPMS/1840/2019&cCode=1&cino=UKHC010094762019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ff39d129b483745ef4df10e60776e28014a56d8aaf227479f70854fdbf9178fb",
+ "fetched_at": "2026-12-18T06:45:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

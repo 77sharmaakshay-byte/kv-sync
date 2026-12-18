@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/152/2020:2020-09-02-002",
+ "title": "M/S SOURABH INDUSTRIES versus BHARAT SANCHAR NIGAM LIMITED",
+ "petitioner": "M/S SOURABH INDUSTRIES",
+ "respondent": "BHARAT SANCHAR NIGAM LIMITED",
+ "case_no": "SPA/152/2020",
+ "case_type": "SPA",
+ "decision_date": "2020-09-02",
+ "cnr": "UKHC010077272020",
+ "doc_kind": "order",
+ "order_type": "SPA/152/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjCLlK4Ecxpz%2B4AqbPmXlwcqxAL6mDQLYc%2BaN%2B0KdG5ta&caseno=SPA/152/2020&cCode=1&cino=UKHC010077272020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0d075a02d43295b195d673299c87675cff5fa9fa5886266d649926ce7218f670",
+ "fetched_at": "2026-12-18T06:59:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

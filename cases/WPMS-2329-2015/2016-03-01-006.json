@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2329/2015:2016-03-01-006",
+ "title": "SALEKH CHANDRA versus SUKARAMPAL",
+ "petitioner": "SALEKH CHANDRA",
+ "respondent": "SUKARAMPAL",
+ "case_no": "WPMS/2329/2015",
+ "case_type": "WPMS",
+ "decision_date": "2016-03-01",
+ "cnr": "UKHC010002892015",
+ "doc_kind": "order",
+ "order_type": "WPMS/2329/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWTZgonOgAVX7NzPH6IyQSXJEBY5E%2FLFTNN%2BHF4sQMaXB&caseno=WPMS/2329/2015&cCode=1&cino=UKHC010002892015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f8d638f9d67e75250a49be8909408c03042f113f3cadf552e15a8a7143ace9bd",
+ "fetched_at": "2026-12-18T06:49:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

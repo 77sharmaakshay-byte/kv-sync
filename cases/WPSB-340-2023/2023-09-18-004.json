@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/340/2023:2023-09-18-004",
+ "title": "DR PRAMOD KUMAR OMRE versus STATE OF UTTARAKHAND",
+ "petitioner": "DR PRAMOD KUMAR OMRE",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/340/2023",
+ "case_type": "WPSB",
+ "decision_date": "2023-09-18",
+ "cnr": "UKHC010117012023",
+ "doc_kind": "order",
+ "order_type": "WPSB/340/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY40FpRLFwRq%2FBY0Cm1P2JbY0b6NQ68C0SbIqmYukAI7R&caseno=WPSB/340/2023&cCode=1&cino=UKHC010117012023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b7036e82ec32d1c97d076d5b92ee0049d4dc6a92f3b053d58f703b9730d482cf",
+ "fetched_at": "2026-12-18T06:56:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

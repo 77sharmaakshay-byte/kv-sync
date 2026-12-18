@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/3/2025:2025-02-10-002",
+ "title": "NITIN versus STATE OF UTTARAKHAND",
+ "petitioner": "NITIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/3/2025",
+ "case_type": "SPA",
+ "decision_date": "2025-02-10",
+ "cnr": "UKHC010002902025",
+ "doc_kind": "order",
+ "order_type": "SPA/3/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm9blOo9j0z%2Bhkbdq6UtOOuxRGWg1AvCs3DcJA3FBPWZ1&caseno=SPA/3/2025&cCode=1&cino=UKHC010002902025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7c0a24eff4350b57fb2cbbefa6d6cf93d4b076568504d1cdc8d414da156fd231",
+ "fetched_at": "2026-12-18T07:00:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

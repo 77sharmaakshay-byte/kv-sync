@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/198/2012:2025-07-01-018",
+ "title": "DR. GEETIKA MEHROTRA versus UNION OF INDIA",
+ "petitioner": "DR. GEETIKA MEHROTRA",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSB/198/2012",
+ "case_type": "WPSB",
+ "decision_date": "2025-07-01",
+ "cnr": "UKHC010006212012",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/198/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrNZC4oQf42X5KarV0LxLYsw%2FEzbmAXQPKqlRRQwLezP3&caseno=WPSB/198/2012&cCode=1&cino=UKHC010006212012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dad02cb4a91f61fe05c67be21b082a936215a0d17ad9eea23205853ba896ac59",
+ "fetched_at": "2026-12-18T06:58:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

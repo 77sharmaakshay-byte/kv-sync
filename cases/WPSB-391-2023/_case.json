@@ -6,7 +6,7 @@
  "registration_number": "WPSB /391/2023",
  "registration_date": "2023-08-21",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-28",
+ "next_hearing_date": "2027-02-08",
  "decision_date": null,
  "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
  "status": "",
@@ -64,6 +64,13 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-08",
+   "business_date": "2026-11-28",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -137,5 +144,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-11-28",
+   "order_type": "WPSB/391/2023",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8uEmSMuIZ1yERZv7oM00hCsuFFkNBG%2BVws3E11vSyID&caseno=WPSB/391/2023&cCode=1&cino=UKHC010134442023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

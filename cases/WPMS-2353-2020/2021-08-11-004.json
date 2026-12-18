@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2353/2020:2021-08-11-004",
+ "title": "RAJKUMAR(Legal Heir) versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJKUMAR(Legal Heir)",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2353/2020",
+ "case_type": "WPMS",
+ "decision_date": "2021-08-11",
+ "cnr": "UKHC010127862020",
+ "doc_kind": "order",
+ "order_type": "WPMS/2353/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjK%2BVxNsr%2FfJlGmqPOC8XAe3Ynq3%2BQzTsG95gTmlYJrT4&caseno=WPMS/2353/2020&cCode=1&cino=UKHC010127862020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c322bce388ea8bc872749efbdfb6f3fbde0567380f5fe1d48ec2d00eac0fddb4",
+ "fetched_at": "2026-12-18T06:41:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

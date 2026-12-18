@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/120/2022:2023-01-13-002",
+ "title": "KHURSHEED versus ZAHID",
+ "petitioner": "KHURSHEED",
+ "respondent": "ZAHID",
+ "case_no": "SA/120/2022",
+ "case_type": "SA",
+ "decision_date": "2023-01-13",
+ "cnr": "UKHC010141992022",
+ "doc_kind": "order",
+ "order_type": "SA/120/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT02ylZh3PAwSm6LI47rvqBBJAMbFHP%2BGjJ92aeG95En4v&caseno=SA/120/2022&cCode=1&cino=UKHC010141992022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a68e28c9f2802a6ad75105a17a055cc678a4e4425a35b6501961cef3537f2c54",
+ "fetched_at": "2026-12-18T06:51:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

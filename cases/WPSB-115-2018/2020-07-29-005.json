@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/115/2018:2020-07-29-005",
+ "title": "DR. RAKESH GIRI versus GURUKUL KANGRI UNIVERSITY",
+ "petitioner": "DR. RAKESH GIRI",
+ "respondent": "GURUKUL KANGRI UNIVERSITY",
+ "case_no": "WPSB/115/2018",
+ "case_type": "WPSB",
+ "decision_date": "2020-07-29",
+ "cnr": "UKHC010081322018",
+ "doc_kind": "order",
+ "order_type": "WPSB/115/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL27aMYvdby0kxFY1YGpSlhfQKHHfm44IKMMEDxJGcFKX&caseno=WPSB/115/2018&cCode=1&cino=UKHC010081322018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4a233fb25b7f7027e85ccc8ffae437adb16d3f5a79ad7ae95a65517c1a984dc5",
+ "fetched_at": "2026-12-18T06:56:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

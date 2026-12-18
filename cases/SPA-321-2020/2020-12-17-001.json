@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/321/2020:2020-12-17-001",
+ "title": "M/S BALRAM SINGH versus BHARAT SANCHAR NIGAM LIMITED",
+ "petitioner": "M/S BALRAM SINGH",
+ "respondent": "BHARAT SANCHAR NIGAM LIMITED",
+ "case_no": "SPA/321/2020",
+ "case_type": "SPA",
+ "decision_date": "2020-12-17",
+ "cnr": "UKHC010129212020",
+ "doc_kind": "order",
+ "order_type": "SPA/321/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAxMZ%2FpeXpBrKkY%2FyYiwp3JEvjHBlLPI1wOdXfzaJXTY&caseno=SPA/321/2020&cCode=1&cino=UKHC010129212020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e288a8a143f01ec5eeca73238562b98fc2dde8ea24ae5573555b8b15f86e73b4",
+ "fetched_at": "2026-12-18T07:00:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

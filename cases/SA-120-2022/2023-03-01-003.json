@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/120/2022:2023-03-01-003",
+ "title": "KHURSHEED versus ZAHID",
+ "petitioner": "KHURSHEED",
+ "respondent": "ZAHID",
+ "case_no": "SA/120/2022",
+ "case_type": "SA",
+ "decision_date": "2023-03-01",
+ "cnr": "UKHC010141992022",
+ "doc_kind": "judgment",
+ "order_type": "SA/120/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT02ylZh3PAwSm6LI47rvqBBJ8X1JAwsoPTuuHdgLQFX96&caseno=SA/120/2022&cCode=1&cino=UKHC010141992022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1cf707c4c791f1fb40b90e91f0f6ffe4ac4336d287656d4b5f45cfa7fe4e2272",
+ "fetched_at": "2026-12-18T06:51:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

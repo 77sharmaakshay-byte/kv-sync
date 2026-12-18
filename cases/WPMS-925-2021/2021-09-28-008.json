@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/925/2021:2021-09-28-008",
+ "title": "VISHWAS versus STATE OF UTTARAKHAND",
+ "petitioner": "VISHWAS",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/925/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-09-28",
+ "cnr": "UKHC010051012021",
+ "doc_kind": "order",
+ "order_type": "WPMS/925/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIEEEv5m4r3nNCGQlfd4SLu2edSCkjcR75e72REeDIYg&caseno=WPMS/925/2021&cCode=1&cino=UKHC010051012021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "18402a4a8fa58c87dd6f6b8d3ba2cf552e423ba3540e04c83645674d65421df6",
+ "fetched_at": "2026-12-18T06:41:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

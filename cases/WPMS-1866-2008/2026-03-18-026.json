@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1866/2008:2026-03-18-026",
+ "title": "TRILOK GIR versus VIJAYPAL",
+ "petitioner": "TRILOK GIR",
+ "respondent": "VIJAYPAL",
+ "case_no": "WPMS/1866/2008",
+ "case_type": "WPMS",
+ "decision_date": "2026-03-18",
+ "cnr": "UKHC010004862008",
+ "doc_kind": "order",
+ "order_type": "WPMS/1866/2008",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFOGuvoMemkrAy3QcNFnPzz9Mqhyjd4k4jmfYSOCp7GPH&caseno=WPMS/1866/2008&cCode=1&cino=UKHC010004862008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c25d7dd2b2e5edc73f327c5ba650fc3783c97912b42c1ed2af5d8c44741f6b76",
+ "fetched_at": "2026-12-18T06:49:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

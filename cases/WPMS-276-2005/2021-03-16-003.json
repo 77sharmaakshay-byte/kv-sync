@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/276/2005:2021-03-16-003",
+ "title": "DILE RAM versus D.M and ORS",
+ "petitioner": "DILE RAM",
+ "respondent": "D.M and ORS",
+ "case_no": "WPMS/276/2005",
+ "case_type": "WPMS",
+ "decision_date": "2021-03-16",
+ "cnr": "UKHC010102772005",
+ "doc_kind": "order",
+ "order_type": "WPMS/276/2005",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55uMblccr9gvE7Jy4yMbECboPh%2BQ7AlzC%2FK4CEafNbCDJ&caseno=WPMS/276/2005&cCode=1&cino=UKHC010102772005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c575b646a4fd7cea577c32ee0fc58c118abe1791be39ee2e3cac183346129535",
+ "fetched_at": "2026-12-18T06:50:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1919/2020:2020-10-20-001",
+ "title": "SACHIN WADHWA versus STATE OF UTTARAKHAND",
+ "petitioner": "SACHIN WADHWA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1919/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-10-20",
+ "cnr": "UKHC010105472020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1919/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIRbjC0Qi2sAgNe3nYV47mZSXJbnu1zYSkf7TAVo5o8A&caseno=WPMS/1919/2020&cCode=1&cino=UKHC010105472020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fdb0651d066d658737674b90e8d8032b3af3f58360d3f7727f7ffbaa3ca33fb4",
+ "fetched_at": "2026-12-18T06:43:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

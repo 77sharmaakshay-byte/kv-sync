@@ -1,0 +1,91 @@
+{
+ "cnr_number": "UKHC010170792026",
+ "case_type": "ARBAP",
+ "filing_number": "ARBAP /8866/2026",
+ "filing_date": "2026-09-23",
+ "registration_number": "ARBAP /44/2026",
+ "registration_date": "2026-09-23",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2026-10-31",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "M/S MANVI TRADERS",
+   "advocate": "SAURABH KUMAR PANDEY"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "BHARAT SANCHAR NIGAM LIMITED BSNL",
+   "advocate": "ANJALI BHARGAVA"
+  },
+  {
+   "name": "GENERAL MANAGER CORE NETWORK",
+   "advocate": "ANJALI BHARGAVA"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Arbitration and Conciliation Act, 1996 (Act No. 26 of 1996)",
+   "sections": "11(6)"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2026-09-24",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-31",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-09-25",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Shri Justice Manoj Kumar Gupta",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-09-24",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2026-09-25",
+   "order_type": "ARBAP/44/2026",
+   "judge": "Hon'ble Shri Justice Manoj Kumar Gupta",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQh%2B0M5I9vOVDoXy5WLfqilpzKFdC5YMYb3%2FtXG404Nze&caseno=ARBAP/44/2026&cCode=1&cino=UKHC010170792026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-31",
+   "order_type": "ARBAP/44/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQh%2B0M5I9vOVDoXy5WLfqilr8wqrBDL7rUdoRfA8cGDuz&caseno=ARBAP/44/2026&cCode=1&cino=UKHC010170792026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

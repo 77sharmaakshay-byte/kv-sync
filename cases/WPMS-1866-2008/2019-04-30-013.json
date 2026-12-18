@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1866/2008:2019-04-30-013",
+ "title": "TRILOK GIR versus VIJAYPAL",
+ "petitioner": "TRILOK GIR",
+ "respondent": "VIJAYPAL",
+ "case_no": "WPMS/1866/2008",
+ "case_type": "WPMS",
+ "decision_date": "2019-04-30",
+ "cnr": "UKHC010004862008",
+ "doc_kind": "order",
+ "order_type": "IA/5431/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFOGuvoMemkrAy3QcNFnPzz%2BE9fZ2GqG1rBj0edoHPrR6&caseno=WPMS/1866/2008&cCode=1&cino=UKHC010004862008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8360d98cca2d0793308607ce9db4f445d8479e268dbde59a394620def783232b",
+ "fetched_at": "2026-12-18T06:49:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

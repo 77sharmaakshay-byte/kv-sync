@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2472/2022:2022-10-01-001",
+ "title": "PINGLA DEVI versus PYAR SINGH",
+ "petitioner": "PINGLA DEVI",
+ "respondent": "PYAR SINGH",
+ "case_no": "WPMS/2472/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-10-01",
+ "cnr": "UKHC010146372022",
+ "doc_kind": "order",
+ "order_type": "WPMS/2472/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT06LXof02MLlEeuyj9hUpj1jh1MVkrJ3kHmkTL6GTvm6K&caseno=WPMS/2472/2022&cCode=1&cino=UKHC010146372022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c6753f88d9f6ec957e7bbda7a9c27a8841c3fe0da669b8c3fbd13c93e6c56112",
+ "fetched_at": "2026-12-18T06:39:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

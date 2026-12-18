@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2329/2015:2026-02-09-013",
+ "title": "SALEKH CHANDRA versus SUKARAMPAL",
+ "petitioner": "SALEKH CHANDRA",
+ "respondent": "SUKARAMPAL",
+ "case_no": "WPMS/2329/2015",
+ "case_type": "WPMS",
+ "decision_date": "2026-02-09",
+ "cnr": "UKHC010002892015",
+ "doc_kind": "order",
+ "order_type": "WPMS/2329/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWTZgonOgAVX7NzPH6IyQSXK9pbvRfhmeCgqSKm2yiCok&caseno=WPMS/2329/2015&cCode=1&cino=UKHC010002892015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b46ace3b0d71c2147ec9215b1527584301db88b949402d6b2a580f3d114a9ee3",
+ "fetched_at": "2026-12-18T06:49:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

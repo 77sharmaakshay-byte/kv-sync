@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/198/2012:2019-12-04-012",
+ "title": "DR. GEETIKA MEHROTRA versus UNION OF INDIA",
+ "petitioner": "DR. GEETIKA MEHROTRA",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSB/198/2012",
+ "case_type": "WPSB",
+ "decision_date": "2019-12-04",
+ "cnr": "UKHC010006212012",
+ "doc_kind": "order",
+ "order_type": "WPSB/198/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrNZC4oQf42X5KarV0LxLYsziUFrv9uDMroNQV4V7XjB2&caseno=WPSB/198/2012&cCode=1&cino=UKHC010006212012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "82279657f46ad9a46e65e09516afc38696a4e2b2b50153bd18a40abcf69d9155",
+ "fetched_at": "2026-12-18T06:58:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

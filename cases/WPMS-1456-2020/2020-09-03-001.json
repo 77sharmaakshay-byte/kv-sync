@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1456/2020:2020-09-03-001",
+ "title": "CHANDRA KIRAN versus UTTARAKHAND POWER TRANSMISSION CORPORATION LTD.",
+ "petitioner": "CHANDRA KIRAN",
+ "respondent": "UTTARAKHAND POWER TRANSMISSION CORPORATION LTD.",
+ "case_no": "WPMS/1456/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-09-03",
+ "cnr": "UKHC010083152020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1456/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGJNE0vT05CcpuZFRdfpHXf8Mjz%2FXd0aC1L2XPm6J7Zo&caseno=WPMS/1456/2020&cCode=1&cino=UKHC010083152020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1607bd0f6344ebb81e6139b22cd6293c8ad0e34baa2828d0d104df144d1d7f1e",
+ "fetched_at": "2026-12-18T06:44:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

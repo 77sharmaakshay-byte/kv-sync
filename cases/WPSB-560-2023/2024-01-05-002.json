@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/560/2023:2024-01-05-002",
+ "title": "ROOP KISHOR SHASTRI versus UNION OF INDIA",
+ "petitioner": "ROOP KISHOR SHASTRI",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSB/560/2023",
+ "case_type": "WPSB",
+ "decision_date": "2024-01-05",
+ "cnr": "UKHC010205462023",
+ "doc_kind": "order",
+ "order_type": "WPSB/560/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzL3aX0Dy6hvwnIO63ieuYZbFvA4Zjec%2FKKv2EeJYDAu&caseno=WPSB/560/2023&cCode=1&cino=UKHC010205462023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "21a6823f5af2eecea49a973ce5d04735d3d13c146de0fc9090b0df421c288ffa",
+ "fetched_at": "2026-12-18T06:57:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

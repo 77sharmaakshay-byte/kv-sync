@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/43/2022:2023-12-11-007",
+ "title": "PITAMBAR versus JADO",
+ "petitioner": "PITAMBAR",
+ "respondent": "JADO",
+ "case_no": "SA/43/2022",
+ "case_type": "SA",
+ "decision_date": "2023-12-11",
+ "cnr": "UKHC010034272022",
+ "doc_kind": "order",
+ "order_type": "SA/43/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "ADMISSION MATTERS -35",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04Do9TONumhzsGyq5MITrvyrpYMc86yWrImN4nCLNrhg&caseno=SA/43/2022&cCode=1&cino=UKHC010034272022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9d66a0759bd42334d2fdeae0716a8648addbb2b06a92eb7bb8cd9e9b4390c09a",
+ "fetched_at": "2026-12-18T06:51:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

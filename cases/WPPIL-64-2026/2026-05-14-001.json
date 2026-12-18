@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/64/2026:2026-05-14-001",
+ "title": "VIJAY PAL versus STATE OF UTTARAKHAND",
+ "petitioner": "VIJAY PAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/64/2026",
+ "case_type": "WPPIL",
+ "decision_date": "2026-05-14",
+ "cnr": "UKHC010076822026",
+ "doc_kind": "judgment",
+ "order_type": "WPPIL/64/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoTsjUOBLA4%2BBmUupti6CvyUQ1AlX%2Fd9QlLMp%2FhDrmGv&caseno=WPPIL/64/2026&cCode=1&cino=UKHC010076822026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d5a2da7eb1d44a5583bffda7fe5bef04eeca91270fbcbb5e7857d040f3e8954c",
+ "fetched_at": "2026-12-18T07:01:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1936/2020:2020-10-21-001",
+ "title": "LEKHRAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "LEKHRAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1936/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-10-21",
+ "cnr": "UKHC010105962020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1936/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjOEZUXe7Yp%2BQ%2FiopMJ%2F1EFkphedOvQm7bihSUitnRKqg&caseno=WPMS/1936/2020&cCode=1&cino=UKHC010105962020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "15fac88adf6d48d371d37fd13ed06a798e3d5bc92d2da6bb5dfa70d37d7b1d61",
+ "fetched_at": "2026-12-18T06:44:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

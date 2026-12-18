@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1508/2021:2021-08-23-004",
+ "title": "KRISHNA PRAKASH versus UNION OF INDIA",
+ "petitioner": "KRISHNA PRAKASH",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPMS/1508/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-08-23",
+ "cnr": "UKHC010089672021",
+ "doc_kind": "order",
+ "order_type": "WPMS/1508/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBZrCMPOqGflOqEPl4mLkrfSgrMN5ctHzF6pLaWSvW50&caseno=WPMS/1508/2021&cCode=1&cino=UKHC010089672021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f67353d2972b2cce614e4e20f5e63828897c123612217a8cf978adcff1c8fe7a",
+ "fetched_at": "2026-12-18T06:40:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

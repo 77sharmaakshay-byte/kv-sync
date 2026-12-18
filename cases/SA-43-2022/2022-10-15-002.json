@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/43/2022:2022-10-15-002",
+ "title": "PITAMBAR versus JADO",
+ "petitioner": "PITAMBAR",
+ "respondent": "JADO",
+ "case_no": "SA/43/2022",
+ "case_type": "SA",
+ "decision_date": "2022-10-15",
+ "cnr": "UKHC010034272022",
+ "doc_kind": "order",
+ "order_type": "SA/43/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS -35",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04Do9TONumhzsGyq5MITrvw%2BfMxRAPNpUboU4KJysvU3&caseno=SA/43/2022&cCode=1&cino=UKHC010034272022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1cd56d7e89a00c074f7b77472029bc94203843ecf5aad127d4be1cc379103750",
+ "fetched_at": "2026-12-18T06:51:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

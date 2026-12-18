@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2444/2019:2019-09-02-005",
+ "title": "PRADEEP KUMAR versus KAMAL KANT",
+ "petitioner": "PRADEEP KUMAR",
+ "respondent": "KAMAL KANT",
+ "case_no": "WPMS/2444/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-09-02",
+ "cnr": "UKHC010129602019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2444/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwqkPM8j67nYy28%2FzRFxXAWTLppfcJ47O3IJRUcXJMcP&caseno=WPMS/2444/2019&cCode=1&cino=UKHC010129602019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f1229b9607265e4bf754ff5b36ca7e696727177913f73363ca879956e3271c18",
+ "fetched_at": "2026-12-18T06:45:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

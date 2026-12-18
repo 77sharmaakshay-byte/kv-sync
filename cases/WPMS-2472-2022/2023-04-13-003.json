@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2472/2022:2023-04-13-003",
+ "title": "PINGLA DEVI versus PYAR SINGH",
+ "petitioner": "PINGLA DEVI",
+ "respondent": "PYAR SINGH",
+ "case_no": "WPMS/2472/2022",
+ "case_type": "WPMS",
+ "decision_date": "2023-04-13",
+ "cnr": "UKHC010146372022",
+ "doc_kind": "order",
+ "order_type": "WPMS/2472/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT06LXof02MLlEeuyj9hUpj1gKp4H25zF8EcfzjnszgEow&caseno=WPMS/2472/2022&cCode=1&cino=UKHC010146372022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8ce0455ea283187e0c51e3e5d257838ad938fbe170a968ef75257a9c62364160",
+ "fetched_at": "2026-12-18T06:39:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

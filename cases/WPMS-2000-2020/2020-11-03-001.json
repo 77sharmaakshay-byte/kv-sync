@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2000/2020:2020-11-03-001",
+ "title": "ATUL KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ATUL KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2000/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-11-03",
+ "cnr": "UKHC010108142020",
+ "doc_kind": "order",
+ "order_type": "WPMS/2000/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDzvzA7Ux9HT7BsmsWMXlgOfRJ3xfp1tWftwtT19Ug43&caseno=WPMS/2000/2020&cCode=1&cino=UKHC010108142020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4a7a9d93391c3222448ef66952a38300cf127c849a69e51385ce91d1c4038cf2",
+ "fetched_at": "2026-12-18T06:42:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

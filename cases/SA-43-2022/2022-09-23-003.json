@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/43/2022:2022-09-23-003",
+ "title": "PITAMBAR versus JADO",
+ "petitioner": "PITAMBAR",
+ "respondent": "JADO",
+ "case_no": "SA/43/2022",
+ "case_type": "SA",
+ "decision_date": "2022-09-23",
+ "cnr": "UKHC010034272022",
+ "doc_kind": "order",
+ "order_type": "SA/43/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -35",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04Do9TONumhzsGyq5MITrvw0sjGwf9O7AXZuyjyh%2BrFQ&caseno=SA/43/2022&cCode=1&cino=UKHC010034272022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "396b30777c7904526f665cb08fc49f974d3789c7beac0977a56250dcb33522e2",
+ "fetched_at": "2026-12-18T06:51:35+00:00",
+ "fetched_by": "fetch_live.py"
+}
