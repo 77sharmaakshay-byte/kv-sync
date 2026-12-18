@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/57/2001:2011-05-02-001",
+ "title": "ANUPAM versus STATE",
+ "petitioner": "ANUPAM",
+ "respondent": "STATE",
+ "case_no": "CRLA/57/2001",
+ "case_type": "CRLA",
+ "decision_date": "2011-05-02",
+ "cnr": "UKHC010076472004",
+ "doc_kind": "judgment",
+ "order_type": "CRLA/57/2001",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=uW%2Bn37LFVnslSkp6Wc1vIDM0dbcmybbe9O4FW6DVRxSeLrJHOXOQP9g4ViDIw9Gy&caseno=CRLA/57/2001&cCode=1&cino=UKHC010076472004&state_code=15&court_code=1&&appFlag=",
+ "sha256": "55b84ab44e3aaf0b36343b147aefd806693359e09d32d37390db7c0e1415f4c1",
+ "fetched_at": "2026-12-18T17:17:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

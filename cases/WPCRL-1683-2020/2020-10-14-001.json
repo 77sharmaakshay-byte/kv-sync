@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1683/2020:2020-10-14-001",
+ "title": "JAKIR HUSSAIN versus STATE OF UTTARKAHAND",
+ "petitioner": "JAKIR HUSSAIN",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "WPCRL/1683/2020",
+ "case_type": "WPCRL",
+ "decision_date": "2020-10-14",
+ "cnr": "UKHC010101612020",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1683/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIzlHLMh7Ty%2BSgW5SsWD%2Bj7e6aUGHpPWjZuOFgGmprq4&caseno=WPCRL/1683/2020&cCode=1&cino=UKHC010101612020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6a8e2978177285a61d724475ca6c66e219d1976ffd9ce96abe8c14db2308825d",
+ "fetched_at": "2026-12-18T16:45:05+00:00",
+ "fetched_by": "fetch_live.py"
+}
