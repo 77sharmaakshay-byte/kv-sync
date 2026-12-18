@@ -1,0 +1,190 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Service",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "done, lieu, compens, road",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "done",
+  "lieu",
+  "compens",
+  "road",
+  "construct"
+ ],
+ "similar": [
+  {
+   "id": 36698,
+   "side": "good",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "KUKREJA CONSTRUCTION COMPANY & OTHERS versus STATE OF MAHARASHTRA & OTHERS",
+   "cite": "2024 INSC 692 · 13.09.2024",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“Kukreja Construction Company & Others v. State of Maharashtra & Others on the surrendered land for amenities constructed on the basis of the Circular issued by the Municipal Commissioner. Also, the Circular cannot override the provisions of the Regulations. It was further observed that the expressions \"against the area of the land surrendered free of cost\" and \"against the development or construction of amenity on th…”"
+  },
+  {
+   "id": 5589,
+   "side": "bad",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "G. K. KRISHNAN ETC. ETC. versus THE STATE OF TAMIL NADU & ANR. ETC.",
+   "cite": "1974 INSC 238 · 12.11.1974",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A c D E F H G. K. KRISHNAN v. TAMIL NADU (Mathew, J.) 723 the -cost of construction and maintenance of roads, but also the costs relating to the erection and maintenance of traffic control devices, safety measures, improvements to old layouts and ihe increased esrabli-ment of enforcement staff. In the Automobile Case (supra) this Court said that it would not be right to say that a tax is not compensatory because the …”"
+  },
+  {
+   "id": 28478,
+   "side": "other",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Supreme Court",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "MUNICIPAL CORPORATION OF GREATER MUMBAI AND ORS. versus KOHINOOR CTNL INFRASTRUCTURE COMPANY PRIVATE LIMITED AND ANOTHER",
+   "cite": "2013 INSC 840 · 17.12.2013",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“1166 A constructing the tenements for rehabilitation of the existing tenants. Therefore, the restriction on the height of these buildings vis-a-vis the width of the road, is required to be relaxed. B 44. Shri Rajiv Kuknur, Chief Engineer, Development (Development Plan) in his affidavit on this issue on behalf of the appellants, reiterated that the exemptions under these DCRs are for accommodating existing tenants whi…”"
+  },
+  {
+   "id": 18398,
+   "side": "bad",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "LAXMINARAYAN R. BHATTAD AND ORS. versus STATE OF MAHARASHTRA AND ANR.",
+   "cite": "2003 INSC 218 · 04.04.2003",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“426 A B c D E [2003) 3 S.C.R. additional amenities deemed to be reservations provided in accordance with these Regulations, excepting in the case of an existing or retention user or any required compulsory or recreational open space, shall be eligible for the award of Transferable Development Rights (TD Rs) in the form ofFloor Space Index (FSI) to the extent and on the conditions set out below. Such award will entitl…”"
+  },
+  {
+   "id": 294229,
+   "side": "good",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": null,
+   "cite": "",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“Page 17 of 86 this Court in Godrej & Boyce I had considered Regulation 33 also. 4.4 Considering Regulation 33 which had undergone an amendment on 17.06.2010, the High Court observed that prior to the amendment, the said Regulation did not deal with FSI or TDR in lieu of the construction of road. It dealt with only FSI or TDR against the surrender of land reserved for road. However, after amendment, when a road constr…”"
+  },
+  {
+   "id": 19831,
+   "side": "bad",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "MAHENDRA BABURAO MAHADIK AND ORS. versus SUBHASH KRISHNA KANITKAR AND ORS.",
+   "cite": "2005 INSC 148 · 16.03.2005",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“M.B. MAHADIK v. S.K. KANITKAR [SINHA, J.] 917 Sl!ch a statement has also been made in the synopsis. and list of dates A at page B of Civil Appeal No. 2733 of 2001. However, while filing the additional documents, a copy of the s~id letter dated 4th December, 1986 had been annexed which reads as under : ''By this letter it is to inform you that on the part of your land B bearing City Survey No. 3331 towards South a por…”"
+  },
+  {
+   "id": 24328,
+   "side": "good",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "GODREJ & BOYCE MANUFACTURING CO.LTD. versus STATE OF MAHARASHTRA & ORS.",
+   "cite": "2009 INSC 111 · 06.02.2009",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“1034 A decision arrived at in a meeting held on June 17, 1994 in which representatives of various bodies were present and in which after considering the various aspects such as cost of construction of amenity, category of reservation etc. a scheme was formulated for grant of additional development right in lieu B of various constructed amenities on a graded basis. The circular provides that 100% FSI (Built up area) w…”"
+  },
+  {
+   "id": 112962,
+   "side": "bad",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SPA/100/2013 of SADGURU CONSCIOUSNESS SOCIETY Vs STATE OF UTTARAKHAND and OTHERS",
+   "cite": "SPA/100/2013 · 23.07.2013",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Present: Mr. Arvind Vashisth, Advocate for the appellant. Mr. Vinay Kumar, Standing Counsel for the State of Uttarakhand/ respondent Nos. 1 to 5. JUDGMENT Coram: Hon'ble Barin Ghosh, C.J. Hon'ble Servesh Kumar Gupta, J. BARIN GHOSH, C.J. (Oral) In 1970, land was utilized for construction of the road. That land is purported to have been gifted in the year 2006. The donee is seeking land in place of compensation. It is…”"
+  },
+  {
+   "id": 184385,
+   "side": "good",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Nainital HC",
+   "tag": "Nirdesh: vibhag vichaar kare · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/3758/2019 of KALYAN SINGH RAWAT Vs STATE OF UTTARAKHAND",
+   "cite": "WPMS/3758/2019 · 20.08.2020",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Nirdesh: vibhag vichaar kare.",
+   "quote": "“WPMS No. 3758 of 2019 Hon'ble Manoj K. Tiwari, J. Mr. A.K. Sharma, Advocate for the petitioner. Mr. N.S. Pundir, Deputy Advocate General for the State of Uttarakhand. Heard learned counsel for the parties through video conferencing. Petitioner is a contractor, who is registered with Uttarakhand Public Works Department. According to the petitioner, he was awarded a contract, for hillside cutting of Jhumrada-Kwalgoan M…”"
+  },
+  {
+   "id": 92053,
+   "side": "bad",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "BA1/1192/2009 of RAJNEESH KUMAR Vs STATE OF UTTARAKHAND",
+   "cite": "BA1/1192/2009 · 18.03.2010",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“IN THE ORIGINAL JURISDICTION Dated: Nainital: the 18th day of March, 2010 Ist Bail Application No. 1192 of 2009 Order on the Bail application of accused. CRIMINAL SIDE Rajneesh Kumar .....Applicant (In jail) Versus State of Uttarakhand ...... Opposite Party ___________________________________________________________________ Arising out of Case Crime No. 16/2009, U/s 7/13(1)D read with 13(2), Prevention of Corruption …”"
+  },
+  {
+   "id": 113960,
+   "side": "other",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/2045/2013 of Jitendra Singh Vs State Of Uttarakhand AND OTHERS",
+   "cite": "WPMS/2045/2013 · 27.08.2013",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“WPMS No. 2045 of 2013 Honíble Alok Singh, J. Mr. B.V.R.C. Purushottam, learned Collector/District Magistrate, Dehradun and Mr. Alok Kumar Pandey, Chief Development Officer, Dehradun are present in person before this Court in compliance of the order dated 12.5.2014. Both of them stated before me that without following the procedure for acquisition of the land, it is true that road was constructed over the part of Khas…”"
+  },
+  {
+   "id": 79906,
+   "side": "good",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "WPSB/195/2009 of RAKESH KUMAR JOSHI Vs STATE AND ORS",
+   "cite": "WPSB/195/2009 · 12.10.2009",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2 to the poor quality of construction work being done by them on the road through their contractor and based on the said complaint, the Public Works Department by a letter of 23rd May, 2009 had written a letter to the Contractor to ensure that proper repairing of the road was done at the earliest. 4. It is alleged that the Chief Minister made a spot inspection and, on the basis of the complaint made to him with regar…”"
+  },
+  {
+   "id": 204844,
+   "side": "bad",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/2416/2022 of PANKAJ KANDPAL Vs STATE OF UTTARAKHAND",
+   "cite": "WPMS/2416/2022 · 15.10.2022",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“The petitioner has preferred the present writ petition to seek a direction to the respondents to m ake paym ent to the petitioner in lieu of work done by the petitioner of repairing and Prem ix Carpet Vijaypur Jhapti Jhakra Motor Road Km . 2 to Km . 3. 2) The petitioner was awarded the said contract in pursuance of the tender floated by the respondents. A perusal of the petition shows that the respondents have sought…”"
+  },
+  {
+   "id": 183674,
+   "side": "good",
+   "q": "(\"done\" AND \"lieu\") OR (\"done\" AND \"compens\") OR (\"done\" AND \"road\") OR (\"done\" AND \"construct\") OR (\"lieu\" AND \"compens\") OR (\"lieu\" AND \"road\") OR (\"lieu\" AND \"construct\") OR (\"compens\" AND \"road\") OR (\"compens\" AND \"construct\") OR (\"road\" AND \"construct\")",
+   "court": "Nainital HC",
+   "tag": "Nirdesh: vibhag vichaar kare · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/1372/2017 of HARISH CHANDRA PANDE Vs STATE OF UTTARAKHAND",
+   "cite": "WPMS/1372/2017 · 14.09.2020",
+   "why": "Is case ke orders ke khaas shabd (done, lieu, compens, road, construct) isi faisle ke paragraph mein. Court ka nateeja: Nirdesh: vibhag vichaar kare.",
+   "quote": "“WPMS No. 1372 of 2017 Hon'ble Manoj K. Tiwari, J. Mr. Gopal K. Verma, Advocate for the petitioners. Mr. N.S. Pundir, Deputy Advocate General for the State of Uttarakhand. Heard learned counsel for the parties through video conferencing. According to the petitioners, the road was constructed over their land, without initiating any proceedings under Land Acquisition Act. It is further their contention that no amount ha…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
