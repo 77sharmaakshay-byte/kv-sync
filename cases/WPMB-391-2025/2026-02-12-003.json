@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/391/2025:2026-02-12-003",
+ "title": "SANJAY GUPTA versus STATE OF UTTARAKHAND",
+ "petitioner": "SANJAY GUPTA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMB/391/2025",
+ "case_type": "WPMB",
+ "decision_date": "2026-02-12",
+ "cnr": "UKHC010090222025",
+ "doc_kind": "judgment",
+ "order_type": "WPMB/391/2025",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm20042t5KDQXG7fEAxWghZVGc894cpWE9%2BKhH%2Blf%2F4Kt&caseno=WPMB/391/2025&cCode=1&cino=UKHC010090222025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "901d1a2ef2e83b2641f4129a39d8a1ebf0c78f9af4a2a20974ba85ce23d309e2",
+ "fetched_at": "2026-12-18T17:39:33+00:00",
+ "fetched_by": "fetch_live.py"
+}
