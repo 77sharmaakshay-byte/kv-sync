@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/423/2026:2026-10-06-001",
+ "title": "GURUKUL KANGRI HARIDWAR versus PUNJAB NATIONAL BANK",
+ "petitioner": "GURUKUL KANGRI HARIDWAR",
+ "respondent": "PUNJAB NATIONAL BANK",
+ "case_no": "SPA/423/2026",
+ "case_type": "SPA",
+ "decision_date": "2026-10-06",
+ "cnr": "UKHC010171802026",
+ "doc_kind": "order",
+ "order_type": "SPA/423/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Time Barred (Fresh Cases) -247",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrXkMkJ0YIhwt1cAq%2BFrN3LdkA8gx6iuwuFJ9A%2BsgvGM&caseno=SPA/423/2026&cCode=1&cino=UKHC010171802026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ffe4be1829b28b593d6198412d3358be0534989b184b7a7d3f4265facaf38f13",
+ "fetched_at": "2026-12-18T21:12:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

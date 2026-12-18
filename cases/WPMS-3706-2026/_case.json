@@ -6,11 +6,11 @@
  "registration_number": "WPMS /3706/2026",
  "registration_date": "2026-12-01",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-02",
+ "next_hearing_date": "2027-02-15",
  "decision_date": null,
- "case_stage": "FRESH CASES AS DEFECTIVE -236",
+ "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
- "coram": "Registrar (Judicial)",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -73,11 +73,11 @@
   },
   {
    "name": "STATE OF UTTARAKHAND",
-   "advocate": ""
+   "advocate": "C.S.C."
   },
   {
    "name": "NAGAR NIGAM DEHRADUN",
-   "advocate": ""
+   "advocate": "ASHISH JOSHI"
   }
  ],
  "acts": [
@@ -93,7 +93,38 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-15",
+   "business_date": "2026-12-15",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-10",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-02",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-10",
+   "order_type": "WPMS/3706/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsD1spN1ich%2FJ%2B01H5nOat0PQDSfkNhlqCqLxFUh1Ijg&caseno=WPMS/3706/2026&cCode=1&cino=UKHC010214352026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

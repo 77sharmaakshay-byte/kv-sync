@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/125/2021:2021-03-15-001",
+ "title": "HANI SINGH versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "HANI SINGH",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/125/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-03-15",
+ "cnr": "UKHC010033042021",
+ "doc_kind": "order",
+ "order_type": "WPSB/125/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJK6cdMt1hMl8%2B4RRMF6j6qoC4hTuqwpPGKZ2rbFmAOh&caseno=WPSB/125/2021&cCode=1&cino=UKHC010033042021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "40e9cd242ca57049cee386b1e8531cf939222ba14d3e40ef406d0897b7297c2e",
+ "fetched_at": "2026-12-18T21:11:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

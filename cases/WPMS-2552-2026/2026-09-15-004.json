@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2552/2026:2026-09-15-004",
+ "title": "M/S MS TRADERS versus STATE BANK OF INDIA",
+ "petitioner": "M/S MS TRADERS",
+ "respondent": "STATE BANK OF INDIA",
+ "case_no": "WPMS/2552/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-09-15",
+ "cnr": "UKHC010148512026",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2552/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqTNMGZpp8StOmA4LTj4GxZ3fqtfx9bSB5zKyfrIF6o0&caseno=WPMS/2552/2026&cCode=1&cino=UKHC010148512026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d4b6a84108071c9feee46b05337f342ad168cf75f34c1ee7fd721aa6ad6292f1",
+ "fetched_at": "2026-12-18T21:32:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

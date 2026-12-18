@@ -6,7 +6,7 @@
  "registration_number": "SPA /263/2020",
  "registration_date": "2020-11-02",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-15",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
  "case_stage": "JUST AFTER FRESH MATTERS -252",
  "status": "",
@@ -67,6 +67,13 @@
    "hearing_date": "2020-11-05",
    "business_date": null,
    "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-15",
+   "purpose": "JUST AFTER FRESH MATTERS -252",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },

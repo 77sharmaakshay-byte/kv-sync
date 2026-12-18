@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/437/2022:2022-07-29-001",
+ "title": "MUSKURANA versus UTTARAKHAND PUBLIC SERVICE COMMISSION HARIDWAR",
+ "petitioner": "MUSKURANA",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION HARIDWAR",
+ "case_no": "WPSB/437/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-07-29",
+ "cnr": "UKHC010109692022",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/437/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0wFXrTM7mtKoPtJXSHvoQBI8LX7h2r9Kdn1t3fsYcGyU&caseno=WPSB/437/2022&cCode=1&cino=UKHC010109692022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a6573e4c7d3cc9c156ec188354b86a37dbdfd2beba1735fc8afc7a8b5497c296",
+ "fetched_at": "2026-12-18T21:10:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

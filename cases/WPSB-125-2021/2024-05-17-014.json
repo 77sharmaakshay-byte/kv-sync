@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/125/2021:2024-05-17-014",
+ "title": "HANI SINGH versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "HANI SINGH",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/125/2021",
+ "case_type": "WPSB",
+ "decision_date": "2024-05-17",
+ "cnr": "UKHC010033042021",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/125/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJK6cdMt1hMl8%2B4RRMF6j6pLX2cPRJ7IxYiMYhHmUNdR&caseno=WPSB/125/2021&cCode=1&cino=UKHC010033042021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "29f690337fe3ee453a60d12951fa1a032a14146a67a13f377cbf94e11f006008",
+ "fetched_at": "2026-12-18T21:11:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

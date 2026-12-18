@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3668/2025:2025-12-30-001",
+ "title": "ANITA DEVI versus CANARA BANK",
+ "petitioner": "ANITA DEVI",
+ "respondent": "CANARA BANK",
+ "case_no": "WPMS/3668/2025",
+ "case_type": "WPMS",
+ "decision_date": "2025-12-30",
+ "cnr": "UKHC010207882025",
+ "doc_kind": "order",
+ "order_type": "WPMS/3668/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm0Z9mLK4SX4x9UjHLduTWFEgIIEd%2FFqzb2zoCH%2Floi9V&caseno=WPMS/3668/2025&cCode=1&cino=UKHC010207882025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c0ff4d45dd1ef39e673d626c6bbd00af0d47e1ff6b6634104ce608fd436e0bbe",
+ "fetched_at": "2026-12-18T21:13:10+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/89/2023:2023-06-07-001",
+ "title": "SOCIETY OF THE BROTHERS OF ST. PATRICK versus STATE OF UTTARAKHAND",
+ "petitioner": "SOCIETY OF THE BROTHERS OF ST. PATRICK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMB/89/2023",
+ "case_type": "WPMB",
+ "decision_date": "2023-06-07",
+ "cnr": "UKHC010084952023",
+ "doc_kind": "order",
+ "order_type": "WPMB/89/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYwpcZCBTXZP41RxmZGuWdDYa7fBoyXGYA5godj9l8xpZ&caseno=WPMB/89/2023&cCode=1&cino=UKHC010084952023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5090bb57167dfb1350a04e7d7adf8dcb80f964b78e9ec6b401fcdac63de1a71c",
+ "fetched_at": "2026-12-18T21:30:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

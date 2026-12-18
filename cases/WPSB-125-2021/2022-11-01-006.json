@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/125/2021:2022-11-01-006",
+ "title": "HANI SINGH versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "HANI SINGH",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/125/2021",
+ "case_type": "WPSB",
+ "decision_date": "2022-11-01",
+ "cnr": "UKHC010033042021",
+ "doc_kind": "order",
+ "order_type": "WPSB/125/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJK6cdMt1hMl8%2B4RRMF6j6rQoq%2Bo2CVUje5zRNXE9VFt&caseno=WPSB/125/2021&cCode=1&cino=UKHC010033042021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6982a9c7f169b70fccf5b5ef8a2bb70aff6218f143be1ec02dc006af42c16917",
+ "fetched_at": "2026-12-18T21:11:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

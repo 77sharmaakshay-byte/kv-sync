@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/125/2021:2023-06-12-011",
+ "title": "HANI SINGH versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "HANI SINGH",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/125/2021",
+ "case_type": "WPSB",
+ "decision_date": "2023-06-12",
+ "cnr": "UKHC010033042021",
+ "doc_kind": "order",
+ "order_type": "IA/7/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJK6cdMt1hMl8%2B4RRMF6j6oWTFV6pFyDRpvUiJ1qXIvK&caseno=WPSB/125/2021&cCode=1&cino=UKHC010033042021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "18faf86e2785cf5889f98ee23aba1479b902d9565b8e2fbd3ea63871b236c6ca",
+ "fetched_at": "2026-12-18T21:11:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

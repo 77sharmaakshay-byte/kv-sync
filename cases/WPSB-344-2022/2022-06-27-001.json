@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/344/2022:2022-06-27-001",
+ "title": "NIKHIL SHARMA versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "NIKHIL SHARMA",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/344/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-06-27",
+ "cnr": "UKHC010087932022",
+ "doc_kind": "order",
+ "order_type": "WPSB/344/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT08sqD62EE1FaLJXNLceaVXiG6Lk4iFrQKSI0tmqcnL78&caseno=WPSB/344/2022&cCode=1&cino=UKHC010087932022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e624094fcb12c7fc59b6405c80a4ef26a656326d6d85a0e7547b7a15d57b3716",
+ "fetched_at": "2026-12-18T21:10:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

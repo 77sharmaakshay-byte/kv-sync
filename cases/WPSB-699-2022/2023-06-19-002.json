@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/699/2022:2023-06-19-002",
+ "title": "DAMINI BISHT versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "DAMINI BISHT",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/699/2022",
+ "case_type": "WPSB",
+ "decision_date": "2023-06-19",
+ "cnr": "UKHC010186102022",
+ "doc_kind": "order",
+ "order_type": "WPSB/699/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT01D7dJCGs0D6N7tRfK4ALVLLUIYq5ADGd%2BPTATjOmQGk&caseno=WPSB/699/2022&cCode=1&cino=UKHC010186102022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0c4de00c8100f3c7087450a6d4724e25bd232791f54df93003e2af16d8d0a2a1",
+ "fetched_at": "2026-12-18T21:15:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

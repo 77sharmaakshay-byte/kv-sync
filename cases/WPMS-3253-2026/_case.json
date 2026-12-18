@@ -6,11 +6,11 @@
  "registration_number": "WPMS /3253/2026",
  "registration_date": "2026-10-14",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-16",
- "decision_date": null,
- "case_stage": "FRESH CASES AS DEFECTIVE -236",
- "status": "",
- "coram": "Registrar (Judicial)",
+ "next_hearing_date": null,
+ "decision_date": "2026-10-27",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -33,7 +33,7 @@
   },
   {
    "name": "DISTRICT MAGISTRATE",
-   "advocate": ""
+   "advocate": "C.S.C."
   },
   {
    "name": "THE AUTHORIZED OFFICER",
@@ -53,7 +53,31 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-27",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-16",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-10-27",
+   "order_type": "WPMS/3253/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrNv5cOAINOnRPeipWd5ykFD5S0zai0HEWPEWwL4ebqo&caseno=WPMS/3253/2026&cCode=1&cino=UKHC010186812026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

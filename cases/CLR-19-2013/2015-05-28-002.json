@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLR/19/2013:2015-05-28-002",
+ "title": "SHYAMO DEVI versus GANPATI SHANKAR",
+ "petitioner": "SHYAMO DEVI",
+ "respondent": "GANPATI SHANKAR",
+ "case_no": "CLR/19/2013",
+ "case_type": "CLR",
+ "decision_date": "2015-05-28",
+ "cnr": "UKHC010103062013",
+ "doc_kind": "order",
+ "order_type": "CLR/19/2013",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIWTp5mAueh7Wb1DhalnlvzrkjyhN2Zqd4dZYm%2FIkUUyg&caseno=CLR/19/2013&cCode=1&cino=UKHC010103062013&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0647efd4a3e51ccad1dde276b9b8e04b27823a1bd47f7dcac0510af48d8d6ea1",
+ "fetched_at": "2026-12-18T21:01:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

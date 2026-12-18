@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/785/2022:2023-06-20-003",
+ "title": "PAYAL versus STATE BANK OF INDIA",
+ "petitioner": "PAYAL",
+ "respondent": "STATE BANK OF INDIA",
+ "case_no": "WPSS/785/2022",
+ "case_type": "WPSS",
+ "decision_date": "2023-06-20",
+ "cnr": "UKHC010057242022",
+ "doc_kind": "order",
+ "order_type": "WPSS/785/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04oF7Em4LLXROGEy%2FyXj8W38an72J7djvQzoxxX8xPek&caseno=WPSS/785/2022&cCode=1&cino=UKHC010057242022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3ca149f7e171262b0e864c98ea08c1df55a76ce28e942e7c1bad0cad9fe7ad5d",
+ "fetched_at": "2026-12-18T21:12:28+00:00",
+ "fetched_by": "fetch_live.py"
+}
