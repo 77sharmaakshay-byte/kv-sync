@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/175/2020:2022-04-06-008",
+ "title": "ANK SHRINIVAASAN versus STATE OF UTTARAKHAND",
+ "petitioner": "ANK SHRINIVAASAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/175/2020",
+ "case_type": "WPPIL",
+ "decision_date": "2022-04-06",
+ "cnr": "UKHC010100222020",
+ "doc_kind": "order",
+ "order_type": "WPPIL/175/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjFhXTdELHsMHkUEKyiXeYKgr2lEh7f9qB6wwbEec8bkw&caseno=WPPIL/175/2020&cCode=1&cino=UKHC010100222020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "19bc478ac5f80c2fd40393b7668253fed8119f9bc99b9e6dc00c75ab9645fad8",
+ "fetched_at": "2026-12-19T20:25:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

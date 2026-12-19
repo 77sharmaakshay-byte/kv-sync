@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/146/2023:2023-09-21-006",
+ "title": "STATE BANK OF INDIA versus MS DHANI RAJAI GADDA",
+ "petitioner": "STATE BANK OF INDIA",
+ "respondent": "MS DHANI RAJAI GADDA",
+ "case_no": "WPMB/146/2023",
+ "case_type": "WPMB",
+ "decision_date": "2023-09-21",
+ "cnr": "UKHC010101012023",
+ "doc_kind": "order",
+ "order_type": "WPMB/146/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY16rmUl8UUD0vF5bz%2B9vNqk%2F3mPwDGq3so8MagvfNbCw&caseno=WPMB/146/2023&cCode=1&cino=UKHC010101012023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3b9f2e5c2ce2f683a568939f20d7b1338cd559d2aa1251012e1d686deb68b8bc",
+ "fetched_at": "2026-12-19T20:51:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

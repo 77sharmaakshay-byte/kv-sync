@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2191/2019:2022-10-10-002",
+ "title": "U.P. COOPERATIVE FEDERATION LTD. versus M/S D.K. TRANSPORT COMPANY",
+ "petitioner": "U.P. COOPERATIVE FEDERATION LTD.",
+ "respondent": "M/S D.K. TRANSPORT COMPANY",
+ "case_no": "WPMS/2191/2019",
+ "case_type": "WPMS",
+ "decision_date": "2022-10-10",
+ "cnr": "UKHC010117412019",
+ "doc_kind": "order",
+ "order_type": "WPMS/2191/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF8HdaETEx37K0begyzrO4tOKyXa6tJGBKJHDgILPq1DI&caseno=WPMS/2191/2019&cCode=1&cino=UKHC010117412019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a48cd8861654a81657e2e0b639401f1d0247062fe4bcc9fedd87f5c37d802c15",
+ "fetched_at": "2026-12-19T20:38:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

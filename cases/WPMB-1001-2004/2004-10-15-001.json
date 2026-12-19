@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/1001/2004:2004-10-15-001",
+ "title": "U.A. TRANSPORT CORPORATION versus STATE TRANSPORT AUTHORITY  and ORS.",
+ "petitioner": "U.A. TRANSPORT CORPORATION",
+ "respondent": "STATE TRANSPORT AUTHORITY  and ORS.",
+ "case_no": "WPMB/1001/2004",
+ "case_type": "WPMB",
+ "decision_date": "2004-10-15",
+ "cnr": "UKHC010020492004",
+ "doc_kind": "judgment",
+ "order_type": "WPMB/1001/2004",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice V.S.Sirpurkar"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=uW%2Bn37LFVnslSkp6Wc1vIBpgbUHe8xhvjRhQZdGKyo4Sc1e5nMi9BUDeOYPu7J0F&caseno=WPMB/1001/2004&cCode=1&cino=UKHC010020492004&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f20481e7f721239deab74da98030ae3fadc139368e7178e86fbb4769df36dba6",
+ "fetched_at": "2026-12-19T20:33:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

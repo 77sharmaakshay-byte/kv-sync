@@ -1,0 +1,118 @@
+{
+ "cnr_number": "UKHC010046192019",
+ "case_type": "AO",
+ "filing_number": "AO /2520/2019",
+ "filing_date": "2019-03-29",
+ "registration_number": "AO /135/2019",
+ "registration_date": "2019-03-29",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2023-03-04",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Daily Lok Adalat",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "UTTARAKHAND TRANSPORT CORPORATION",
+   "advocate": "ASHISH JOSHI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "HARI SHANKER",
+   "advocate": "PRADEEP CHAMYAL,"
+  },
+  {
+   "name": "RAM DEVI",
+   "advocate": "PRADEEP CHAMYAL,ADITYA SAH"
+  },
+  {
+   "name": "JANAK BAHADUR CHANDER",
+   "advocate": "KISHORE KUMAR"
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "173"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2019-04-01",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-03-04",
+   "purpose": "Disposed",
+   "judge": "Daily Lok Adalat",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2022-11-12",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Daily Lok Adalat",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-08-20",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-04-03",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-04-01",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2019-04-03",
+   "order_type": "AO/135/2019",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF0nH9DqaO5NVJvsZCgraHISFnW9Xhwd0xQ1i1jYwqmre&caseno=AO/135/2019&cCode=1&cino=UKHC010046192019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-08-20",
+   "order_type": "AO/135/2019",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF0nH9DqaO5NVJvsZCgraHISdB8StcIkcsQdQJj%2BqvZqL&caseno=AO/135/2019&cCode=1&cino=UKHC010046192019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-08-20",
+   "order_type": "CLMA/11353/2019",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF0nH9DqaO5NVJvsZCgraHIQBkKjGhOghGbtwUMB%2FxTSs&caseno=AO/135/2019&cCode=1&cino=UKHC010046192019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}
