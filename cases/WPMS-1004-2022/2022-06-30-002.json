@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1004/2022:2022-06-30-002",
+ "title": "HEMANT SINGH BISHT versus STATE OF UTTARAKHAND",
+ "petitioner": "HEMANT SINGH BISHT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1004/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-06-30",
+ "cnr": "UKHC010060792022",
+ "doc_kind": "order",
+ "order_type": "WPMS/1004/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT08JnThkPhG6W2CgwHgBPz6DpWZgIJ4Foq2lYKlQB4%2F4%2B&caseno=WPMS/1004/2022&cCode=1&cino=UKHC010060792022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8145a326cf10ab3caccb2b6370f0374596307a2ed1843348dcc6db9eb1c681e4",
+ "fetched_at": "2026-12-19T06:05:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2130/2021:2021-12-30-001",
+ "title": "JAMILA KHATOON versus THE DISTRICT MAGISTRATE HARIDWAR",
+ "petitioner": "JAMILA KHATOON",
+ "respondent": "THE DISTRICT MAGISTRATE HARIDWAR",
+ "case_no": "WPMS/2130/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-12-30",
+ "cnr": "UKHC010124782021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2130/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkLc2qPwVt4MU%2BL410n22M72w8AuTIyydOhJwYpe4w32m&caseno=WPMS/2130/2021&cCode=1&cino=UKHC010124782021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0db49df4bf2c58fb56fe147988f631a6759e664a264213de8c1b38bec702d1e6",
+ "fetched_at": "2026-12-19T06:09:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

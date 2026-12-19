@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2309/2021:2024-06-26-003",
+ "title": "SRI PREM CHAND versus UTTARAKHAND ROAD TRANSPORT CORPORATION DEHRADUN",
+ "petitioner": "SRI PREM CHAND",
+ "respondent": "UTTARAKHAND ROAD TRANSPORT CORPORATION DEHRADUN",
+ "case_no": "WPMS/2309/2021",
+ "case_type": "WPMS",
+ "decision_date": "2024-06-26",
+ "cnr": "UKHC010134242021",
+ "doc_kind": "order",
+ "order_type": "WPMS/2309/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "URGENCY APPLICATIONS -140",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkFpuRDjjfIC3eedac4nDjCp6t0r1uMjSV5Bn9o2jcegQ&caseno=WPMS/2309/2021&cCode=1&cino=UKHC010134242021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "70aaa307aae3737813540c6af9c1ef20ec2466cf573a7c96ccf599da31e16ac6",
+ "fetched_at": "2026-12-19T06:07:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

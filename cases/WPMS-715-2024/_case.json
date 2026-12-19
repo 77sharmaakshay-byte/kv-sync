@@ -6,7 +6,7 @@
  "registration_number": "WPMS /715/2024",
  "registration_date": "2024-03-14",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-28",
+ "next_hearing_date": "2027-03-08",
  "decision_date": null,
  "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -257",
  "status": "",
@@ -53,6 +53,20 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": "2027-03-08",
+   "business_date": "2026-12-10",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-03",
+   "business_date": "2026-11-28",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
@@ -195,15 +209,15 @@
    "cause_list_type": "STAND OUT CAUSE LIST"
   },
   {
-   "hearing_date": "2024-03-28",
-   "business_date": null,
+   "hearing_date": "2024-03-20",
+   "business_date": "2024-03-15",
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "cause_list_type": "DAILY CAUSE LIST II"
   },
   {
-   "hearing_date": "2024-03-20",
-   "business_date": "2024-03-15",
+   "hearing_date": "2024-03-28",
+   "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "cause_list_type": "DAILY CAUSE LIST II"
@@ -242,6 +256,24 @@
    "order_type": "WPMS/715/2024",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKU0rmNeazU68jnPPUxD7And4%2FZalhGKOZFFUMz5ED5u&caseno=WPMS/715/2024&cCode=1&cino=UKHC010036652024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-28",
+   "order_type": "WPMS/715/2024",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKU0rmNeazU68jnPPUxD7Ank2au7QWxq8AJDbSkFyaSF&caseno=WPMS/715/2024&cCode=1&cino=UKHC010036652024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-10",
+   "order_type": "WPMS/715/2024",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKU0rmNeazU68jnPPUxD7AnL%2FPUlCXMAc6UK2bAQ9hRP&caseno=WPMS/715/2024&cCode=1&cino=UKHC010036652024&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

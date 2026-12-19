@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1801/2022:2022-10-10-003",
+ "title": "MASSA SINGH versus COLLECTOR DISTRICT MAGISTRATE DISTRICT UDHAM SINGH NAGAR",
+ "petitioner": "MASSA SINGH",
+ "respondent": "COLLECTOR DISTRICT MAGISTRATE DISTRICT UDHAM SINGH NAGAR",
+ "case_no": "WPMS/1801/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-10-10",
+ "cnr": "UKHC010109362022",
+ "doc_kind": "order",
+ "order_type": "WPMS/1801/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2Fw2W%2FcMaqSgmTPlanvhJKIjGDML%2F7Ah9kHGym1GLiXB&caseno=WPMS/1801/2022&cCode=1&cino=UKHC010109362022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f5f327e2c21943c5b1f4cb4c20302277ba213ca79799f17632081a8fbf58c5a0",
+ "fetched_at": "2026-12-19T06:04:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

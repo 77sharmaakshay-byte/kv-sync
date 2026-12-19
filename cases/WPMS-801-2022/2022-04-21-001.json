@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/801/2022:2022-04-21-001",
+ "title": "ABHID HUSSAIN versus STATE OF UTTARAKHAND",
+ "petitioner": "ABHID HUSSAIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/801/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-04-21",
+ "cnr": "UKHC010048362022",
+ "doc_kind": "order",
+ "order_type": "WPMS/801/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07OIdswmRUdCpamCvlxyQRX2j8c4629oNEfBlwHkezAR&caseno=WPMS/801/2022&cCode=1&cino=UKHC010048362022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5951563691337bbd884b370706f8e5668883bb6752b15328e80a8010d935c970",
+ "fetched_at": "2026-12-19T06:06:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

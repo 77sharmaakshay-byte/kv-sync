@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2121/2022:2023-12-01-003",
+ "title": "AMAR SINGH VERMA versus KANTI DEVI",
+ "petitioner": "AMAR SINGH VERMA",
+ "respondent": "KANTI DEVI",
+ "case_no": "WPMS/2121/2022",
+ "case_type": "WPMS",
+ "decision_date": "2023-12-01",
+ "cnr": "UKHC010127562022",
+ "doc_kind": "order",
+ "order_type": "WPMS/2121/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT054Ew2OxEGeRXx6rP0cDa0Tz0aMb8PmT6EXm51nOVES1&caseno=WPMS/2121/2022&cCode=1&cino=UKHC010127562022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5b7db7e0f1dd5a23d36b51c7fbf1b649cd09376a7d5cea7060c9ac2a64cc3bdc",
+ "fetched_at": "2026-12-19T06:02:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

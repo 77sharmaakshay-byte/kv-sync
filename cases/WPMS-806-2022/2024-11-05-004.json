@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/806/2022:2024-11-05-004",
+ "title": "ARUN KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ARUN KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/806/2022",
+ "case_type": "WPMS",
+ "decision_date": "2024-11-05",
+ "cnr": "UKHC010048372022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/806/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT072zVr7gvGPRSUzTEPadd9klJiPAprezz7nAWgRC6hSn&caseno=WPMS/806/2022&cCode=1&cino=UKHC010048372022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5b99f1f18ad223b32c500983d30f0bdb7ccaf0333d05f8fb0567db7307c84760",
+ "fetched_at": "2026-12-19T06:05:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

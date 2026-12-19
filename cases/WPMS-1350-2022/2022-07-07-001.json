@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1350/2022:2022-07-07-001",
+ "title": "PRAMILA versus DISTRICT MAGISTRATE HARIDWAR",
+ "petitioner": "PRAMILA",
+ "respondent": "DISTRICT MAGISTRATE HARIDWAR",
+ "case_no": "WPMS/1350/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-07-07",
+ "cnr": "UKHC010080492022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1350/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07U76R4winmF1jwO2TNVmhCm7miP9r4SARIva4daegpQ&caseno=WPMS/1350/2022&cCode=1&cino=UKHC010080492022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "994f1f2b511b5607dbafe345691f992c96adbb03179517d008816b423c941406",
+ "fetched_at": "2026-12-19T06:04:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

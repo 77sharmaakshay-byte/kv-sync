@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2309/2021:2022-05-07-002",
+ "title": "SRI PREM CHAND versus UTTARAKHAND ROAD TRANSPORT CORPORATION DEHRADUN",
+ "petitioner": "SRI PREM CHAND",
+ "respondent": "UTTARAKHAND ROAD TRANSPORT CORPORATION DEHRADUN",
+ "case_no": "WPMS/2309/2021",
+ "case_type": "WPMS",
+ "decision_date": "2022-05-07",
+ "cnr": "UKHC010134242021",
+ "doc_kind": "order",
+ "order_type": "WPMS/2309/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "URGENCY APPLICATIONS -140",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkFpuRDjjfIC3eedac4nDjCplXELy2Btu8prfuCjCeVM7&caseno=WPMS/2309/2021&cCode=1&cino=UKHC010134242021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d6f78417e1bd56f99a05426bfd8971d7089e0a5a9048440cf97d3d2f88804586",
+ "fetched_at": "2026-12-19T06:07:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

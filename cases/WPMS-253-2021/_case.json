@@ -1,0 +1,88 @@
+{
+ "cnr_number": "UKHC010013812021",
+ "case_type": "WPMS",
+ "filing_number": "WPSS /700/2021",
+ "filing_date": "2021-02-01",
+ "registration_number": "WPMS /253/2021",
+ "registration_date": "2021-02-01",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2021-03-10",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "UMESH CHANDRA",
+   "advocate": "PREM KAUSHAL"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "DISTRICT MAGISTRATE NAINITAL",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "TEHSILDAR KOSHYAKUTOLI NAINITAL",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "STATE BANK OF INDIA",
+   "advocate": "ASHISH JOSHI"
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2021-02-02",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2021-03-10",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2021-03-10",
+   "business_date": "2021-02-02",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2021-02-02",
+   "order_type": "WPMS/253/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDM3TViarSYNSdIQvMPlm7%2Fg1jAJUd631tZ%2BLQXGpXd%2F&caseno=WPMS/253/2021&cCode=1&cino=UKHC010013812021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-03-10",
+   "order_type": "WPMS/253/2021",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDM3TViarSYNSdIQvMPlm79TlXwDbSge25zUhbPCyPnN&caseno=WPMS/253/2021&cCode=1&cino=UKHC010013812021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

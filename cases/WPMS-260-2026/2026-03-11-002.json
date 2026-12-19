@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/260/2026:2026-03-11-002",
+ "title": "VARSHA versus STATE INFORMATION COMMISSIONER",
+ "petitioner": "VARSHA",
+ "respondent": "STATE INFORMATION COMMISSIONER",
+ "case_no": "WPMS/260/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-03-11",
+ "cnr": "UKHC010014212026",
+ "doc_kind": "order",
+ "order_type": "WPMS/260/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQkApXd6z2%2FAp5qikbhISxM3gMDwYQJx%2BaRk0lGgrIBb8&caseno=WPMS/260/2026&cCode=1&cino=UKHC010014212026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cb48cecac3b73db7d576a4fb2f9872273c1f9cdcd83318fcc3b32841eb01b316",
+ "fetched_at": "2026-12-19T05:45:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

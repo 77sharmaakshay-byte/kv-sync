@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2147/2021:2022-01-11-001",
+ "title": "M/S C R S INFRA PROJECTS LTD. versus STATE OF UTTARAKHAND",
+ "petitioner": "M/S C R S INFRA PROJECTS LTD.",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2147/2021",
+ "case_type": "WPMS",
+ "decision_date": "2022-01-11",
+ "cnr": "UKHC010125122021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2147/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkN2dOH6aM0ny88BMtumD%2FvUaQYOgFOBRE4GlN8nmZE7C&caseno=WPMS/2147/2021&cCode=1&cino=UKHC010125122021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d704542ff7a957860a6ff0ecb5590fad0929766fa80e1d98034d274b8312e8f0",
+ "fetched_at": "2026-12-19T06:06:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

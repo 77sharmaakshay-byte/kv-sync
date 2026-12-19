@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1651/2022:2022-09-07-003",
+ "title": "MOHD ARIF versus DISTRICT MAGISTRATE HARIDWAR",
+ "petitioner": "MOHD ARIF",
+ "respondent": "DISTRICT MAGISTRATE HARIDWAR",
+ "case_no": "WPMS/1651/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-09-07",
+ "cnr": "UKHC010100072022",
+ "doc_kind": "order",
+ "order_type": "WPMS/1651/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07WiauZH%2BFV8YYehsmUNAqfEncZMrbnQcyiLu7nrRPaU&caseno=WPMS/1651/2022&cCode=1&cino=UKHC010100072022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fe0ba423e1c7db70e8e940066fb0218f4afdfb0fc560b28c859893144549d4b5",
+ "fetched_at": "2026-12-19T06:04:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

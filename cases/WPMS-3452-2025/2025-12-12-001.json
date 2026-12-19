@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3452/2025:2025-12-12-001",
+ "title": "PUSHPA versus ARCADIA TEA ESTATE",
+ "petitioner": "PUSHPA",
+ "respondent": "ARCADIA TEA ESTATE",
+ "case_no": "WPMS/3452/2025",
+ "case_type": "WPMS",
+ "decision_date": "2025-12-12",
+ "cnr": "UKHC010198002025",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/3452/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm8TfUi8HEwJD7ffpkAVl%2B16MbMXqXYO6W306aQ2KC%2BbT&caseno=WPMS/3452/2025&cCode=1&cino=UKHC010198002025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2c7822b1c14aa4f69025170ec1a8f591da9ab3c048dc83ffb9232567dd34c49e",
+ "fetched_at": "2026-12-19T05:45:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

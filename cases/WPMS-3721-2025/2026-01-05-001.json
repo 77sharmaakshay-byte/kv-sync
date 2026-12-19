@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3721/2025:2026-01-05-001",
+ "title": "SBFC FINANCE LTD versus DISTRICT MAGISTRATE DEHRADUN",
+ "petitioner": "SBFC FINANCE LTD",
+ "respondent": "DISTRICT MAGISTRATE DEHRADUN",
+ "case_no": "WPMS/3721/2025",
+ "case_type": "WPMS",
+ "decision_date": "2026-01-05",
+ "cnr": "UKHC010210712025",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/3721/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzehsJzm2P6xAo8X0V5yMJqjJf9IucLeRQGDnbXEnO5%2B&caseno=WPMS/3721/2025&cCode=1&cino=UKHC010210712025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "82498bb6dc770bf33333100772b0d1ea0f324cfa09e5e4fb1a1a2e0cd4355455",
+ "fetched_at": "2026-12-19T05:45:37+00:00",
+ "fetched_by": "fetch_live.py"
+}
