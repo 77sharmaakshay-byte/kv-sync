@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/36/2021:2021-04-08-002",
+ "title": "AJAY NARAIN SHARMA versus DISTRICT MAGISTRATE DEHRADUN",
+ "petitioner": "AJAY NARAIN SHARMA",
+ "respondent": "DISTRICT MAGISTRATE DEHRADUN",
+ "case_no": "WPPIL/36/2021",
+ "case_type": "WPPIL",
+ "decision_date": "2021-04-08",
+ "cnr": "UKHC010032242021",
+ "doc_kind": "order",
+ "order_type": "WPPIL/36/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGkx8P9%2FgPDQZcMJPjQZ7Itf0qKisfgQb%2FvnBqJCtRE6&caseno=WPPIL/36/2021&cCode=1&cino=UKHC010032242021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dfeab07cb8061000836a3bce795d77fd6fc789570c82b4869575e8705e730930",
+ "fetched_at": "2026-12-19T19:53:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

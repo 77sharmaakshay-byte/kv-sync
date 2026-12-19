@@ -6,7 +6,7 @@
  "registration_number": "WPPIL /15/2022",
  "registration_date": "2022-02-15",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-05",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
@@ -72,6 +72,13 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-05",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -166,15 +173,15 @@
    "cause_list_type": "STAND OUT CAUSE LIST"
   },
   {
-   "hearing_date": "2025-10-10",
-   "business_date": null,
+   "hearing_date": "2025-09-26",
+   "business_date": "2025-09-12",
    "purpose": "FOR FINAL HEARING -40",
    "judge": "",
    "cause_list_type": "STAND OUT CAUSE LIST"
   },
   {
-   "hearing_date": "2025-09-26",
-   "business_date": "2025-09-12",
+   "hearing_date": "2025-10-10",
+   "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
    "judge": "",
    "cause_list_type": "STAND OUT CAUSE LIST"
@@ -195,14 +202,14 @@
   },
   {
    "hearing_date": "2025-06-23",
-   "business_date": "2025-06-18",
+   "business_date": null,
    "purpose": "ADMISSION MATTERS -25",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2025-06-23",
-   "business_date": null,
+   "business_date": "2025-06-18",
    "purpose": "ADMISSION MATTERS -25",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -377,14 +384,14 @@
   },
   {
    "hearing_date": "2024-06-25",
-   "business_date": "2024-04-04",
+   "business_date": null,
    "purpose": "ADMISSION MATTERS -35",
    "judge": "",
    "cause_list_type": "WEEKLY CAUSE LIST"
   },
   {
    "hearing_date": "2024-06-25",
-   "business_date": null,
+   "business_date": "2024-04-04",
    "purpose": "ADMISSION MATTERS -35",
    "judge": "",
    "cause_list_type": "WEEKLY CAUSE LIST"
@@ -915,6 +922,15 @@
    "order_type": "WPPIL/15/2022",
    "judge": "Hon'ble Mr. Justice Alok Mahra,Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT02HA%2BEvnREWXkVlj7qAZzO%2B5m23KbqXPlcZvQ6HioeUk&caseno=WPPIL/15/2022&cCode=1&cino=UKHC010018822022&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-05",
+   "order_type": "WPPIL/15/2022",
+   "judge": "Hon'ble Mr. Justice Alok Mahra,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT02HA%2BEvnREWXkVlj7qAZzO%2BgG5fA6JnnMHN82KMPNxke&caseno=WPPIL/15/2022&cCode=1&cino=UKHC010018822022&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

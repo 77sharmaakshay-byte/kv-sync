@@ -32,6 +32,13 @@
  "history": [
   {
    "hearing_date": null,
+   "business_date": "2026-12-05",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
    "business_date": "2026-11-21",
    "purpose": "Disposed",
    "judge": "",
@@ -248,17 +255,17 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": null,
-   "business_date": "2017-03-28",
-   "purpose": "Disposed",
-   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": "2017-03-28",
    "business_date": "2017-03-28",
    "purpose": "PRONOUNCEMENT OF JUDGMENT -2",
    "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2017-03-28",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
    "cause_list_type": ""
   },
   {

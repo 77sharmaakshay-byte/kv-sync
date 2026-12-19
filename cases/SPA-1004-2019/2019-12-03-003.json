@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/1004/2019:2019-12-03-003",
+ "title": "MOHD. NASEEM AHMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD. NASEEM AHMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/1004/2019",
+ "case_type": "SPA",
+ "decision_date": "2019-12-03",
+ "cnr": "UKHC010191582019",
+ "doc_kind": "order",
+ "order_type": "CLMA/15882/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFyXhty2GHqPBgG92FMzMTeHtmmR8FH8oGz%2BLhN6Ewi4r&caseno=SPA/1004/2019&cCode=1&cino=UKHC010191582019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1c72bbd90fbfe0876992ad748c5aeaa76eb0953a793689877b85418969662550",
+ "fetched_at": "2026-12-19T20:20:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

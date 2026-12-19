@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/1004/2019:2025-07-15-013",
+ "title": "MOHD. NASEEM AHMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD. NASEEM AHMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/1004/2019",
+ "case_type": "SPA",
+ "decision_date": "2025-07-15",
+ "cnr": "UKHC010191582019",
+ "doc_kind": "order",
+ "order_type": "SPA/1004/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFyXhty2GHqPBgG92FMzMTeEmHGPq1UCaBcZdP2%2BKzmNb&caseno=SPA/1004/2019&cCode=1&cino=UKHC010191582019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0e2631e557325970e03349676c14687b1c78077614e29b4ef66298a8bc51ec7b",
+ "fetched_at": "2026-12-19T20:20:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

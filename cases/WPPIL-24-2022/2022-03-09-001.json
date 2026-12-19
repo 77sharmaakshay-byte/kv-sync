@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/24/2022:2022-03-09-001",
+ "title": "VINITA NEGI versus STATE OF UTTARAKHAND",
+ "petitioner": "VINITA NEGI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/24/2022",
+ "case_type": "WPPIL",
+ "decision_date": "2022-03-09",
+ "cnr": "UKHC010028762022",
+ "doc_kind": "judgment",
+ "order_type": "WPPIL/24/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0zRXCNIllLBGDt6NnqSe5%2B32Bg7nLbHgktzqVzzKCQvH&caseno=WPPIL/24/2022&cCode=1&cino=UKHC010028762022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bf262d2df85f27659e5c1eac552c54c850b5fdbe68d7ef3cf138cd9f89ce63e1",
+ "fetched_at": "2026-12-19T19:51:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

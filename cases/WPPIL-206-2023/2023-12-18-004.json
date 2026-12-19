@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/206/2023:2023-12-18-004",
+ "title": "CHANDRA SHEKHAR JOSHI versus STATE OF UTTARAKHAND",
+ "petitioner": "CHANDRA SHEKHAR JOSHI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/206/2023",
+ "case_type": "WPPIL",
+ "decision_date": "2023-12-18",
+ "cnr": "UKHC010184232023",
+ "doc_kind": "order",
+ "order_type": "WPPIL/206/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY5YocVfWamdy7rEGf4kYAtbm9UFSsfBj57A64LQwY1M4&caseno=WPPIL/206/2023&cCode=1&cino=UKHC010184232023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "66f7600c1625cb50e737e5ab3339e354c5a240e25fd2ca43dd3db1af092519de",
+ "fetched_at": "2026-12-19T19:51:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

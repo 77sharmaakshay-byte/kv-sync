@@ -6,10 +6,10 @@
  "registration_number": "WPCRL /920/2026",
  "registration_date": "2026-05-18",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-26",
- "decision_date": null,
- "case_stage": "FOR FINAL HEARING -40",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-10-30",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Ravindra Maithani , Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
@@ -51,6 +51,34 @@
    "hearing_date": "2026-05-20",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-18",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-17",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-30",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-10-30",
+   "business_date": "2026-10-26",
+   "purpose": "FOR FINAL HEARING -40",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -233,6 +261,42 @@
    "order_type": "WPCRL/920/2026",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQls4l%2B%2BY%2FyY7UxSlGI2%2FgBAkhAf6mFtrgScvRgiqbmtt&caseno=WPCRL/920/2026&cCode=1&cino=UKHC010084392026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-26",
+   "order_type": "WPCRL/920/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQls4l%2B%2BY%2FyY7UxSlGI2%2FgBDNvTb%2FF6VPyIs56493BiSi&caseno=WPCRL/920/2026&cCode=1&cino=UKHC010084392026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-30",
+   "order_type": "WPCRL/920/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQls4l%2B%2BY%2FyY7UxSlGI2%2FgBCDm%2BH8TF3xie9ZZ1ewArDt&caseno=WPCRL/920/2026&cCode=1&cino=UKHC010084392026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-17",
+   "order_type": "WPCRL/920/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQls4l%2B%2BY%2FyY7UxSlGI2%2FgBAuXTkLq%2BVvHhbE2OtDE1L1&caseno=WPCRL/920/2026&cCode=1&cino=UKHC010084392026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-18",
+   "order_type": "WPCRL/920/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQls4l%2B%2BY%2FyY7UxSlGI2%2FgBB%2FZIpHPAan41YiQpsEbXcC&caseno=WPCRL/920/2026&cCode=1&cino=UKHC010084392026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

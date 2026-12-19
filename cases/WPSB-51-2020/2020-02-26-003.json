@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/51/2020:2020-02-26-003",
+ "title": "GOVIND NATH versus STATE OF UTTARAKHAND",
+ "petitioner": "GOVIND NATH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/51/2020",
+ "case_type": "WPSB",
+ "decision_date": "2020-02-26",
+ "cnr": "UKHC010024692020",
+ "doc_kind": "order",
+ "order_type": "WPSB/51/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjI2UoMLN5zho7cvkD8RFUaJ8j1c%2BDaGqUUlpVd4CuZBq&caseno=WPSB/51/2020&cCode=1&cino=UKHC010024692020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5c1e3c712349b557413d0e0a4b4f08ae93b79498ac5d0087de37c4d5414a17e4",
+ "fetched_at": "2026-12-19T20:13:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

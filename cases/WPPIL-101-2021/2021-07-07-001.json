@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/101/2021:2021-07-07-001",
+ "title": "DEEP CHANDRA PANDEY versus STATE OF UTTARAKHAND",
+ "petitioner": "DEEP CHANDRA PANDEY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/101/2021",
+ "case_type": "WPPIL",
+ "decision_date": "2021-07-07",
+ "cnr": "UKHC010075562021",
+ "doc_kind": "order",
+ "order_type": "WPPIL/101/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS -35",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkOAcYOC2JWpfRPUS5dFjZ48HZ5BOStMrIE6yTDbFzM8A&caseno=WPPIL/101/2021&cCode=1&cino=UKHC010075562021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a82db8966247a3e77b7d33a96e309d88865983abdc349264b8de8e3f8a694542",
+ "fetched_at": "2026-12-19T19:51:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/110/2020:2020-07-01-001",
+ "title": "UMESH KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "UMESH KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/110/2020",
+ "case_type": "WPPIL",
+ "decision_date": "2020-07-01",
+ "cnr": "UKHC010057272020",
+ "doc_kind": "judgment",
+ "order_type": "WPPIL/110/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKfQIyivdt97U14cNJQey0bLKFuRrJNfjSI9P7ohrKMq&caseno=WPPIL/110/2020&cCode=1&cino=UKHC010057272020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dc20400b774d9edaa294dadeee85f37647577e9702e89702a1b34f907ab63d61",
+ "fetched_at": "2026-12-19T19:54:28+00:00",
+ "fetched_by": "fetch_live.py"
+}
