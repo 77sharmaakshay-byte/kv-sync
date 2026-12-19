@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/19/2026:2026-02-24-001",
+ "title": "ABHISHEK ARORA versus STATE BANK OF INDIA",
+ "petitioner": "ABHISHEK ARORA",
+ "respondent": "STATE BANK OF INDIA",
+ "case_no": "SPA/19/2026",
+ "case_type": "SPA",
+ "decision_date": "2026-02-24",
+ "cnr": "UKHC010004542026",
+ "doc_kind": "judgment",
+ "order_type": "SPA/19/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQov4jFubLpxg1%2Bc0rFgdygshBMRDxUpFVUILXEBy%2FedW&caseno=SPA/19/2026&cCode=1&cino=UKHC010004542026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "93d6fb31bfce50cda01acfc324be211c3e57e631d0cbad2da81cd6dcb0578941",
+ "fetched_at": "2026-12-19T10:47:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/1234/2022:2022-07-05-001",
+ "title": "RADHEY SHYAM GIRI versus UTTARAKHAND STATE ROAD TRANSPORT CORPORATION",
+ "petitioner": "RADHEY SHYAM GIRI",
+ "respondent": "UTTARAKHAND STATE ROAD TRANSPORT CORPORATION",
+ "case_no": "WPSS/1234/2022",
+ "case_type": "WPSS",
+ "decision_date": "2022-07-05",
+ "cnr": "UKHC010093672022",
+ "doc_kind": "order",
+ "order_type": "WPSS/1234/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0zkv4EDDow%2FuOrUJbWvtkIG%2F3XOk%2BiNH2ZqcSX5kd6qN&caseno=WPSS/1234/2022&cCode=1&cino=UKHC010093672022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "413b819b7f319c9424caa91449cb56cb6cfad54edc7cf6becc9b61d2220390c3",
+ "fetched_at": "2026-12-19T10:28:40+00:00",
+ "fetched_by": "fetch_live.py"
+}
