@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/591/2026:2026-09-10-001",
+ "title": "JAYESTH KUMAR SHARMA versus UTTARAKHAND TRANSPORT CORPORATION",
+ "petitioner": "JAYESTH KUMAR SHARMA",
+ "respondent": "UTTARAKHAND TRANSPORT CORPORATION",
+ "case_no": "WPSB/591/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-09-10",
+ "cnr": "UKHC010159322026",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/591/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoL9DgWd3g3BfksBSstFoUBjKhE4F1qki27co4in3ePg&caseno=WPSB/591/2026&cCode=1&cino=UKHC010159322026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9b1bc215f35730a5bf14fdb5b3e691d704737e2b52a635314b4159d19789861f",
+ "fetched_at": "2026-12-19T06:25:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,88 @@
+{
+ "cnr_number": "UKHC010083122020",
+ "case_type": "WPMS",
+ "filing_number": "WPMS /3765/2020",
+ "filing_date": "2020-09-02",
+ "registration_number": "WPMS /1452/2020",
+ "registration_date": "2020-09-02",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2020-09-25",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "M/S AL MADINA BANGLE STORE",
+   "advocate": "GAURAV SINGH"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "CANARA BANK",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "CANARA BANK THROUGH ITS BRANCH MANAGER BRANCH BALAWALI ROAD LAKSAR DISTT HARIDWAR",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "CIRCLE HEAD OFFICER CANARA BANK CIRCLE OFFICE CIRCULAR ROAD DALANWALA DEHRADUN",
+   "advocate": "ASHISH JOSHI"
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2020-09-03",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-09-25",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-09-25",
+   "business_date": "2020-09-03",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2020-09-03",
+   "order_type": "WPMS/1452/2020",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDpIjXJdI6iP7shipV5o297ZbLjmeY7adrdhUk%2FYrKNV&caseno=WPMS/1452/2020&cCode=1&cino=UKHC010083122020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-09-25",
+   "order_type": "WPMS/1452/2020",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDpIjXJdI6iP7shipV5o295dZDudmVRybRt8fP4YJ8c%2B&caseno=WPMS/1452/2020&cCode=1&cino=UKHC010083122020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

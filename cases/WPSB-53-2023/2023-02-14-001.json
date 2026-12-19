@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/53/2023:2023-02-14-001",
+ "title": "ALIYA versus STATE OF UTTARAKHAND",
+ "petitioner": "ALIYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/53/2023",
+ "case_type": "WPSB",
+ "decision_date": "2023-02-14",
+ "cnr": "UKHC010019332023",
+ "doc_kind": "order",
+ "order_type": "WPSB/53/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BBiAhPZKBlcPI5X9hRZIrS8vvjGSCtCeQ6J8LLrQEpO&caseno=WPSB/53/2023&cCode=1&cino=UKHC010019332023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "838776ff122527ad14427da95b28852e24546f6b1833b26cec5bcc46149c3c23",
+ "fetched_at": "2026-12-19T06:41:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

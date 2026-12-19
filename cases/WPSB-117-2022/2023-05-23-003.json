@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/117/2022:2023-05-23-003",
+ "title": "HARISH CHANDRA BHATT versus STATE OF UTTARAKHAND",
+ "petitioner": "HARISH CHANDRA BHATT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/117/2022",
+ "case_type": "WPSB",
+ "decision_date": "2023-05-23",
+ "cnr": "UKHC010026982022",
+ "doc_kind": "order",
+ "order_type": "WPSB/117/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0y2ojRLkMYz%2BImtzI9%2F1cQR16oWOtVCwU9iaLZyzz6UH&caseno=WPSB/117/2022&cCode=1&cino=UKHC010026982022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "85e9ed51f6876f9ad73fab7c12257a469be7440c71680aa5cff332676f9712d6",
+ "fetched_at": "2026-12-19T06:43:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

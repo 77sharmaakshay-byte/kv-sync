@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/101/2022:2024-03-14-008",
+ "title": "BHARTI NAUTIYAL versus STATE OF UTTARAKHAND",
+ "petitioner": "BHARTI NAUTIYAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/101/2022",
+ "case_type": "WPSB",
+ "decision_date": "2024-03-14",
+ "cnr": "UKHC010022002022",
+ "doc_kind": "order",
+ "order_type": "WPSB/101/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT00jEQAzU7Aa9t5ToyaMnwL9kvODv8zmYmHxlimQaANSw&caseno=WPSB/101/2022&cCode=1&cino=UKHC010022002022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5ef2c808ee5a8cff31d7f34bcd2740cbcfaef1c310f3da802efe5ae7a4da2f9c",
+ "fetched_at": "2026-12-19T06:44:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

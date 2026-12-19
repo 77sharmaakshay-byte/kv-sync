@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/602/2022:2022-11-04-001",
+ "title": "SURENDRA SINGH CHAUHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SURENDRA SINGH CHAUHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/602/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-11-04",
+ "cnr": "UKHC010152192022",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/602/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04%2BcI0HmkKT%2F%2B0SV9NmpnKcKxoQvYDM3HMqgS7II4oTa&caseno=WPSB/602/2022&cCode=1&cino=UKHC010152192022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "67b9ec06ab5cc86b7f24036b655291986b947b8e51ec406d6d18a8367c83e804",
+ "fetched_at": "2026-12-19T06:40:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

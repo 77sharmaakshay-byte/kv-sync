@@ -1,0 +1,84 @@
+{
+ "cnr_number": "UKHC010001662020",
+ "case_type": "WPMS",
+ "filing_number": "WPMS /80/2020",
+ "filing_date": "2020-01-03",
+ "registration_number": "WPMS /26/2020",
+ "registration_date": "2020-01-03",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2020-01-07",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "PACIFIC DEVELOPMENT CORPORATION LIMITED",
+   "advocate": "RAMJI SHRIVASTAVA,ADITYA SINGH,ADITYA SINGH, ,ADITYA SINGH"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "NAGAR NIGAM DEHRADUN",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "NAGAR AYUKTA NAGAR NIGAM DEHRADUN",
+   "advocate": "ASHISH JOSHI"
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "227"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2020-01-06",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-01-07",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-01-07",
+   "business_date": "2020-01-06",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2020-01-06",
+   "order_type": "WPMS/26/2020",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGRZsNT2XskF2Ylnufm%2Fp04mQNDG9a5LxRBZ6iKLB6R9&caseno=WPMS/26/2020&cCode=1&cino=UKHC010001662020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-01-06",
+   "order_type": "WPMS/26/2020",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGRZsNT2XskF2Ylnufm%2Fp05iOOv0NlH1CnPN%2FSx%2BuVdI&caseno=WPMS/26/2020&cCode=1&cino=UKHC010001662020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

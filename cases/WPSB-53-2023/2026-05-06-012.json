@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/53/2023:2026-05-06-012",
+ "title": "ALIYA versus STATE OF UTTARAKHAND",
+ "petitioner": "ALIYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/53/2023",
+ "case_type": "WPSB",
+ "decision_date": "2026-05-06",
+ "cnr": "UKHC010019332023",
+ "doc_kind": "order",
+ "order_type": "WPSB/53/2023",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BBiAhPZKBlcPI5X9hRZIrRWUnzSsoiRVfmDBs6Xu42w&caseno=WPSB/53/2023&cCode=1&cino=UKHC010019332023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "31d4eb80c872b5066d013af3ead6e9bf90c05c18485c5688c9693c1912868c73",
+ "fetched_at": "2026-12-19T06:42:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

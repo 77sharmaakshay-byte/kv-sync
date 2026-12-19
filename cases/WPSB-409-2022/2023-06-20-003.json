@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/409/2022:2023-06-20-003",
+ "title": "OM PRAKASH JAISWAL versus STATE OF UTTARAKHAND",
+ "petitioner": "OM PRAKASH JAISWAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/409/2022",
+ "case_type": "WPSB",
+ "decision_date": "2023-06-20",
+ "cnr": "UKHC010102272022",
+ "doc_kind": "order",
+ "order_type": "WPSB/409/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2B3Uf7LLrWPJkNiqg9irSM6G0F%2BMkKelt9f1PRe45Mwo&caseno=WPSB/409/2022&cCode=1&cino=UKHC010102272022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cadbcc3f05c2db24a284c7184f76b5775eff3f28c3892f25b93050b1b008405b",
+ "fetched_at": "2026-12-19T06:43:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

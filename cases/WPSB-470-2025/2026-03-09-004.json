@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/470/2025:2026-03-09-004",
+ "title": "RAJKUMAR versus UTTARAKHAND TRANSPORT CORPORATION",
+ "petitioner": "RAJKUMAR",
+ "respondent": "UTTARAKHAND TRANSPORT CORPORATION",
+ "case_no": "WPSB/470/2025",
+ "case_type": "WPSB",
+ "decision_date": "2026-03-09",
+ "cnr": "UKHC010169722025",
+ "doc_kind": "order",
+ "order_type": "WPSB/470/2025",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzay%2BGAkwrMrmIV82V4Fhw7mRkwXuhp7kZ3KcPjnxBGZ&caseno=WPSB/470/2025&cCode=1&cino=UKHC010169722025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2da4db147af703b993f79aff034698c4b76f1ec21a47e6db8d386b4bee6629c3",
+ "fetched_at": "2026-12-19T06:28:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,84 @@
+{
+ "cnr_number": "UKHC010078272020",
+ "case_type": "WPMS",
+ "filing_number": "WPMS /3510/2020",
+ "filing_date": "2020-08-20",
+ "registration_number": "WPMS /1355/2020",
+ "registration_date": "2020-08-20",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2020-08-24",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "MANOJ KUMAR SINGH",
+   "advocate": "ASHISH JOSHI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "HINDUSTAN PETROLEUM CORPORATION LIMITED",
+   "advocate": ""
+  },
+  {
+   "name": "GAYATRI DEVI",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2020-08-21",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-08-24",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-08-24",
+   "business_date": "2020-08-21",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2020-08-21",
+   "order_type": "WPMS/1355/2020",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPsOkDbRpekLWYYOlrw6JuEL%2F9WCVjSfUndqqAa9De0F&caseno=WPMS/1355/2020&cCode=1&cino=UKHC010078272020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-08-24",
+   "order_type": "WPMS/1355/2020",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPsOkDbRpekLWYYOlrw6JuGyjbyEi%2FaUIQejdXIpPFyV&caseno=WPMS/1355/2020&cCode=1&cino=UKHC010078272020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

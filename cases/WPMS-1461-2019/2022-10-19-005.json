@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1461/2019:2022-10-19-005",
+ "title": "AJAY KUMAR GAUR versus HONBLE MAYOR NAGAR NIGAM DEHRADUN",
+ "petitioner": "AJAY KUMAR GAUR",
+ "respondent": "HONBLE MAYOR NAGAR NIGAM DEHRADUN",
+ "case_no": "WPMS/1461/2019",
+ "case_type": "WPMS",
+ "decision_date": "2022-10-19",
+ "cnr": "UKHC010076682019",
+ "doc_kind": "order",
+ "order_type": "WPMS/1461/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFziVf8zJMxPSw8a9cSc3BdSAD038aoAeYD3mrtaJ9CEU&caseno=WPMS/1461/2019&cCode=1&cino=UKHC010076682019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d2a3f6817a89f255b4e1676d09ae5b56bcee950cbdc2e23a09506b9de6d02a6a",
+ "fetched_at": "2026-12-19T06:18:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

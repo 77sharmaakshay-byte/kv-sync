@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1342/2019:2019-05-20-001",
+ "title": "POOJA versus STATE OF UTTARAKHAND",
+ "petitioner": "POOJA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1342/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-05-20",
+ "cnr": "UKHC010070572019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1342/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFzMPiLDFyufI%2BZ3yYNNpKsFgwd2SJceAfEkCG0XnToGE&caseno=WPMS/1342/2019&cCode=1&cino=UKHC010070572019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "91fd5f717b0f352e8828e8a1d3b8cea37bd60ada74c3a646b7e297c37f9ec012",
+ "fetched_at": "2026-12-19T06:19:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

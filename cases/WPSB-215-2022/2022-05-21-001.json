@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/215/2022:2022-05-21-001",
+ "title": "HEM CHANDRA versus STATE OF UTTARAKHAND",
+ "petitioner": "HEM CHANDRA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/215/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-05-21",
+ "cnr": "UKHC010054572022",
+ "doc_kind": "order",
+ "order_type": "WPSB/215/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0wcOEUJh4PwvFN1C16mYIv6OEXxkAf%2BSY3eOth2tGkdq&caseno=WPSB/215/2022&cCode=1&cino=UKHC010054572022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "061e0a6a280e0aeadf9e7e0e9ea1f2d05d0987826d3a249de437e9ffb5bff633",
+ "fetched_at": "2026-12-19T06:42:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

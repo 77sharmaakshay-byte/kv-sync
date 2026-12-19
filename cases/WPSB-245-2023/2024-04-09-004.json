@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/245/2023:2024-04-09-004",
+ "title": "APARNA TEOTIA versus STATE OF UTTARAKHAND",
+ "petitioner": "APARNA TEOTIA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/245/2023",
+ "case_type": "WPSB",
+ "decision_date": "2024-04-09",
+ "cnr": "UKHC010092172023",
+ "doc_kind": "order",
+ "order_type": "WPSB/245/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY581NDiK0VQWxR3HrEGsHDTcqk5E3sRonM4Bol7xVG2B&caseno=WPSB/245/2023&cCode=1&cino=UKHC010092172023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e23ef3719fd7d2c09981d5cfd7325ed7dbeb4456ea9d2c6769616b46eee7fdda",
+ "fetched_at": "2026-12-19T06:37:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

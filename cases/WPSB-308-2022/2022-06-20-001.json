@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/308/2022:2022-06-20-001",
+ "title": "KAMLESH KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "KAMLESH KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/308/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-06-20",
+ "cnr": "UKHC010080232022",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/308/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0xFqJT4lXzwqJ07UdKNv%2B5dvh07sfMMCinP%2FzJkv660V&caseno=WPSB/308/2022&cCode=1&cino=UKHC010080232022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "543e3ec1ebba8da3e386c1d78d98d64f5d5261e8e10c9242f29a820e69735868",
+ "fetched_at": "2026-12-19T06:42:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

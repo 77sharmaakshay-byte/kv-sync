@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/137/2025:2026-08-17-003",
+ "title": "SUSHIL KUMAR SHARMA versus STATE OF UTTARAKHAND",
+ "petitioner": "SUSHIL KUMAR SHARMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/137/2025",
+ "case_type": "WPSB",
+ "decision_date": "2026-08-17",
+ "cnr": "UKHC010062742025",
+ "doc_kind": "order",
+ "order_type": "WPSB/137/2025",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzi%2BlRb5NURagApQ%2FlKO34ayDbXaCnVQdPmaoHJf53Yp&caseno=WPSB/137/2025&cCode=1&cino=UKHC010062742025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "763d5d5e64a8bc35732824a85be01817721828c32732e905ae4c166a6bcda3b8",
+ "fetched_at": "2026-12-19T06:26:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

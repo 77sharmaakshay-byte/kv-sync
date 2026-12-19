@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/85/2023:2023-02-28-005",
+ "title": "KSHITIJ SINGH RAWAT versus STATE OF UTTARAKHAND",
+ "petitioner": "KSHITIJ SINGH RAWAT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/85/2023",
+ "case_type": "WPSB",
+ "decision_date": "2023-02-28",
+ "cnr": "UKHC010030202023",
+ "doc_kind": "order",
+ "order_type": "WPSB/85/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY4gzm4f3nAIRmOXaHIDeF9T2QIVB6C0Y0AoO7NTu0zY%2B&caseno=WPSB/85/2023&cCode=1&cino=UKHC010030202023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b3bf9bfe2a18ad282f65100633dbd04970c91e1107d57ed54d5ed8b036feaa6a",
+ "fetched_at": "2026-12-19T06:38:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

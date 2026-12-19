@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/53/2023:2025-11-03-011",
+ "title": "ALIYA versus STATE OF UTTARAKHAND",
+ "petitioner": "ALIYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/53/2023",
+ "case_type": "WPSB",
+ "decision_date": "2025-11-03",
+ "cnr": "UKHC010019332023",
+ "doc_kind": "order",
+ "order_type": "WPSB/53/2023",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BBiAhPZKBlcPI5X9hRZIrRwvD1Q%2FC6FOtnGfyqQj7AG&caseno=WPSB/53/2023&cCode=1&cino=UKHC010019332023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2ddc7d642bfc99087ffddab4a10298119e5c315748bdcef0be141e6cf339fbee",
+ "fetched_at": "2026-12-19T06:41:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

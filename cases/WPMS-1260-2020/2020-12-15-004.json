@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1260/2020:2020-12-15-004",
+ "title": "M/S NARENDRA ELECTRIC COMPANY versus STATE OF UTTARAKHAND",
+ "petitioner": "M/S NARENDRA ELECTRIC COMPANY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1260/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-12-15",
+ "cnr": "UKHC010073682020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1260/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjG0Jlubkk53EijGcDU%2FCL82mpvjbLTvjD7wwkkEhb0up&caseno=WPMS/1260/2020&cCode=1&cino=UKHC010073682020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "605fcafc2905372d2c861d824961d5336b065133184bcf0ea3186abb4a64c71c",
+ "fetched_at": "2026-12-19T06:15:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

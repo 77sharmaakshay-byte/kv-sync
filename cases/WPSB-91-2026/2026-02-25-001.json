@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/91/2026:2026-02-25-001",
+ "title": "DR SANJEEV KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "DR SANJEEV KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/91/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-02-25",
+ "cnr": "UKHC010027682026",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/91/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvKBEhvQImxDx1hjvQJmRiCBjuAmPRe9ckA4k1GGIW0h&caseno=WPSB/91/2026&cCode=1&cino=UKHC010027682026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a9eebc5bd0c4a885811543f9287c6d612939d84c2d857aecad02c6e32a861d65",
+ "fetched_at": "2026-12-19T06:27:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/416/2023:2023-09-13-001",
+ "title": "SONIA KASHYAP versus STATE OF UTTARAKHAND",
+ "petitioner": "SONIA KASHYAP",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/416/2023",
+ "case_type": "WPSB",
+ "decision_date": "2023-09-13",
+ "cnr": "UKHC010146922023",
+ "doc_kind": "order",
+ "order_type": "WPSB/416/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY3Bw8AU6X%2BYP2NnS7hGM3xeiHJNQgUzCuv0d7aO39LhW&caseno=WPSB/416/2023&cCode=1&cino=UKHC010146922023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fa72b1bdea032b3b9addba29df5b2f1422e008122a913c8d2c9729fa62a77e7e",
+ "fetched_at": "2026-12-19T06:38:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

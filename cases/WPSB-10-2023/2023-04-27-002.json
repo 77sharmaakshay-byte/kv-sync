@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/10/2023:2023-04-27-002",
+ "title": "RAJBILOCHAN NAITHANI versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJBILOCHAN NAITHANI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/10/2023",
+ "case_type": "WPSB",
+ "decision_date": "2023-04-27",
+ "cnr": "UKHC010004572023",
+ "doc_kind": "order",
+ "order_type": "WPSB/10/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY3e5X77v4MTlWvbbinC8Z5MgzKtjJaKGzQr%2B0iOACrp%2F&caseno=WPSB/10/2023&cCode=1&cino=UKHC010004572023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5000475fdd8e7a7e42608a1f17d73364c74928a209211cde2a0f380404616cf1",
+ "fetched_at": "2026-12-19T06:42:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

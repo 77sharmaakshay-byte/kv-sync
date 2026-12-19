@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/117/2022:2023-12-27-004",
+ "title": "HARISH CHANDRA BHATT versus STATE OF UTTARAKHAND",
+ "petitioner": "HARISH CHANDRA BHATT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/117/2022",
+ "case_type": "WPSB",
+ "decision_date": "2023-12-27",
+ "cnr": "UKHC010026982022",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/117/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0y2ojRLkMYz%2BImtzI9%2F1cQQLP8CryA5rOEL%2BrkK1Z7tE&caseno=WPSB/117/2022&cCode=1&cino=UKHC010026982022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "350201c8d48b986b4cc801a010665b2f94693402af93a0e1b54eb754addb95d4",
+ "fetched_at": "2026-12-19T06:43:18+00:00",
+ "fetched_by": "fetch_live.py"
+}
