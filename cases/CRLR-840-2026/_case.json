@@ -6,11 +6,11 @@
  "registration_number": "CRLR /840/2026",
  "registration_date": "2026-10-30",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-14",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
- "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "coram": "Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -39,6 +39,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-12-14",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
   {
    "hearing_date": "2026-12-14",
    "business_date": "2026-11-02",

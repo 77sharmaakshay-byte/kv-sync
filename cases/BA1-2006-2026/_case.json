@@ -6,11 +6,11 @@
  "registration_number": "BA1 /2006/2026",
  "registration_date": "2026-11-19",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-30",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "BAIL MATTERS -98",
  "status": "",
- "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -43,6 +43,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": null,
+   "business_date": "2026-12-02",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-02",
+   "business_date": "2026-11-30",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
    "hearing_date": "2026-11-30",
    "business_date": "2026-11-21",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -56,6 +70,24 @@
    "order_type": "BA1/2006/2026",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQveoKfE2siQs7%2BY6aqpZSgbPwk4uM2t06%2F2X3FLmH6uh&caseno=BA1/2006/2026&cCode=1&cino=UKHC010206832026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-30",
+   "order_type": "BA1/2006/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQveoKfE2siQs7%2BY6aqpZSgbxhLEokd2tI2rQkQn9zvlF&caseno=BA1/2006/2026&cCode=1&cino=UKHC010206832026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-02",
+   "order_type": "BA1/2006/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQveoKfE2siQs7%2BY6aqpZSgYBcOw1y01Tp2uzcZ6VvyNl&caseno=BA1/2006/2026&cCode=1&cino=UKHC010206832026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

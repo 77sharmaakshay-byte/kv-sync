@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/295/2026:2026-06-15-002",
+ "title": "BHEESHM SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "BHEESHM SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/295/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-06-15",
+ "cnr": "UKHC010088672026",
+ "doc_kind": "order",
+ "order_type": "WPSB/295/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "AFTER FRESH MATTERS -128",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQl0FA6LlMEowrwgSg5NW4zikaJi53I8BM2sXvKxHAkv6&caseno=WPSB/295/2026&cCode=1&cino=UKHC010088672026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ebc482a6d6a37281b66ddee559f1030cdc42c200fe9d8d5a629ad45a302c1302",
+ "fetched_at": "2026-12-19T17:20:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

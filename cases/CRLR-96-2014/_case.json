@@ -6,9 +6,9 @@
  "registration_number": "CRLR /96/2014",
  "registration_date": "2014-05-12",
  "first_hearing_date": "2014-05-16",
- "next_hearing_date": "2026-10-13",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+ "case_stage": "FOR FINAL HEARING -40",
  "status": "",
  "coram": "Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Single Bench",
@@ -19,15 +19,15 @@
  "petitioners": [
   {
    "name": "Raja Ram Mishra",
-   "advocate": "PIYUSH GARG"
+   "advocate": "RAGHAV SINGHAL,KUSH GOSWAMI,KUSH GOSWAMI, ,KUSH GOSWAMI"
   },
   {
    "name": "SMT. SUHASANI MISHRA",
-   "advocate": ""
+   "advocate": "RAGHAV SINGHAL,KUSH GOSWAMI"
   },
   {
    "name": "SMT. BABITA DUBE",
-   "advocate": ""
+   "advocate": "RAGHAV SINGHAL,KUSH GOSWAMI"
   }
  ],
  "respondents": [
@@ -48,15 +48,22 @@
  ],
  "history": [
   {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-10-13",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": null,
-   "business_date": null,
+   "business_date": "2026-02-26",
    "purpose": "FOR REFERRAL TO THE SPECIAL MEDIATION DRIVE-MEDIATION FOR NATION -256",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
-   "business_date": "2026-02-26",
+   "business_date": null,
    "purpose": "FOR REFERRAL TO THE SPECIAL MEDIATION DRIVE-MEDIATION FOR NATION -256",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -345,6 +352,15 @@
    "order_type": "CRLR/96/2014",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobOf6Kj6GoRTVE8MCABoIVQ1bHmzqVtV293B9ZUbWcMF7&caseno=CRLR/96/2014&cCode=1&cino=UKHC010013392014&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-13",
+   "order_type": "CRLR/96/2014",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobOf6Kj6GoRTVE8MCABoIVQ0L3bdHjaFlOM%2FUgUHvCY9t&caseno=CRLR/96/2014&cCode=1&cino=UKHC010013392014&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

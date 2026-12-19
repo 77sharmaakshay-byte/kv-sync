@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/81/2015:2015-06-01-003",
+ "title": "VINOD KUMAR versus SHYAM LAL KANNAUJIA",
+ "petitioner": "VINOD KUMAR",
+ "respondent": "SHYAM LAL KANNAUJIA",
+ "case_no": "SA/81/2015",
+ "case_type": "SA",
+ "decision_date": "2015-06-01",
+ "cnr": "UKHC010027902015",
+ "doc_kind": "order",
+ "order_type": "SA/81/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ORDERS ON APPLICATIONS -22",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQAo4CsXWvrj9rba9s8p3C4goxjU774JGTqwwstHbZWl&caseno=SA/81/2015&cCode=1&cino=UKHC010027902015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "70914969b9bf82a14147ccb177f70c95ef1edf391154fca2e43c1c7f756e58ab",
+ "fetched_at": "2026-12-19T16:45:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

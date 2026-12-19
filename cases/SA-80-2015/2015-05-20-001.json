@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/80/2015:2015-05-20-001",
+ "title": "VIMALA DEVI versus SHYAM LAL KANNAUJIYA (DECEASED)",
+ "petitioner": "VIMALA DEVI",
+ "respondent": "SHYAM LAL KANNAUJIYA (DECEASED)",
+ "case_no": "SA/80/2015",
+ "case_type": "SA",
+ "decision_date": "2015-05-20",
+ "cnr": "UKHC010032842015",
+ "doc_kind": "order",
+ "order_type": "SA/80/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ORDERS ON APPLICATIONS -22",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWfrEY6BHO2EVhvNYiiVnbgs22HfMqhNzbPG33GLTyCFg&caseno=SA/80/2015&cCode=1&cino=UKHC010032842015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d251ee68640ed3cbfb1a2132b00e75b86dedae8456428aaacefa3c6fe03c3c16",
+ "fetched_at": "2026-12-19T16:46:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

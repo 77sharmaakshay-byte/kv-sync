@@ -6,7 +6,7 @@
  "registration_number": "CRLR /743/2025",
  "registration_date": "2025-11-01",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-13",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -47,6 +47,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-10-13",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": null,
    "business_date": "2026-05-26",
    "purpose": "ORDER MATTERS -17",
@@ -74,6 +81,15 @@
    "order_type": "CRLR/743/2025",
    "judge": "Hon'ble Mr. Justice Ashish Naithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzsrx3EyKv8SUYrGSY6WrmDWWtuj6bbu2KxxvM4uoqUn&caseno=CRLR/743/2025&cCode=1&cino=UKHC010173132025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-13",
+   "order_type": "CRLR/743/2025",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzsrx3EyKv8SUYrGSY6WrmD1wvYS1ucx833Gd6b1MA%2Bp&caseno=CRLR/743/2025&cCode=1&cino=UKHC010173132025&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

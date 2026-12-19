@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/321/2021:2021-09-08-002",
+ "title": "BIJENDRA KUMAR versus SUSHIL KUMAR",
+ "petitioner": "BIJENDRA KUMAR",
+ "respondent": "SUSHIL KUMAR",
+ "case_no": "CLCON/321/2021",
+ "case_type": "CLCON",
+ "decision_date": "2021-09-08",
+ "cnr": "UKHC010088382021",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/321/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEnbqn7oFKNe99FwlOFIGDt84UHIaEnHgzOlDFHlKpDh&caseno=CLCON/321/2021&cCode=1&cino=UKHC010088382021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e5344f53e90bc56b6cff8101b1d7185da17534d47d8ff0789441fd757d796aa6",
+ "fetched_at": "2026-12-19T17:23:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

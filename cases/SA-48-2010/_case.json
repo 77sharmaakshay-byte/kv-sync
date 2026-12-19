@@ -6,7 +6,7 @@
  "registration_number": "SA /48/2010",
  "registration_date": "2010-10-26",
  "first_hearing_date": "2013-07-25",
- "next_hearing_date": "2026-11-06",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
@@ -63,6 +63,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-11-06",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-11-06",
    "business_date": "2026-10-09",
@@ -793,14 +800,14 @@
   },
   {
    "hearing_date": "2019-12-10",
-   "business_date": "2019-12-03",
+   "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2019-12-10",
-   "business_date": null,
+   "business_date": "2019-12-03",
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -967,15 +974,15 @@
    "cause_list_type": "WEEKLY CAUSE LIST"
   },
   {
-   "hearing_date": "2018-10-09",
-   "business_date": null,
+   "hearing_date": "2018-09-27",
+   "business_date": "2018-09-07",
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice V. K. Bist",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2018-09-27",
-   "business_date": "2018-09-07",
+   "hearing_date": "2018-10-09",
+   "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice V. K. Bist",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -2314,6 +2321,15 @@
    "order_type": "SA/48/2010",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdBLDPz7x5NnzDXr%2FDTuP%2BGAMt2482bPq5N74KIFbtLEZ&caseno=SA/48/2010&cCode=1&cino=UKHC010000502010&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-06",
+   "order_type": "SA/48/2010",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdBLDPz7x5NnzDXr%2FDTuP%2BGCfXBXGr9n%2F6oQZgg3%2FbrLC&caseno=SA/48/2010&cCode=1&cino=UKHC010000502010&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
