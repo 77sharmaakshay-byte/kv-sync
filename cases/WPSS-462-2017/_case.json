@@ -6,7 +6,7 @@
  "registration_number": "WPSS /462/2017",
  "registration_date": "2017-03-24",
  "first_hearing_date": "2017-06-16",
- "next_hearing_date": "2026-12-03",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
  "case_stage": "PENSION MATTERS -258",
  "status": "",
@@ -60,32 +60,39 @@
  ],
  "history": [
   {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-12-03",
+   "purpose": "PENSION MATTERS -258",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2018-09-24",
    "business_date": "2018-05-21",
    "purpose": "ADMISSION MATTERS -25",
    "judge": "",
-   "cause_list_type": ""
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2018-05-21",
    "business_date": "2017-07-14",
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "",
-   "cause_list_type": ""
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2017-07-14",
    "business_date": "2017-06-16",
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "",
-   "cause_list_type": ""
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2017-06-16",
    "business_date": "2017-03-27",
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "",
-   "cause_list_type": ""
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
  "orders": [

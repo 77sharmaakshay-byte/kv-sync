@@ -6,7 +6,7 @@
  "registration_number": "WPSS /1168/2017",
  "registration_date": "2017-05-17",
  "first_hearing_date": "2017-08-17",
- "next_hearing_date": "2026-12-03",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
  "case_stage": "PENSION MATTERS -258",
  "status": "",
@@ -52,11 +52,18 @@
  ],
  "history": [
   {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-12-03",
+   "purpose": "PENSION MATTERS -258",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2018-07-27",
    "business_date": "2018-07-27",
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "",
-   "cause_list_type": ""
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
@@ -73,17 +80,17 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": null,
-   "business_date": "2018-06-25",
-   "purpose": "Disposed",
-   "judge": "Hon'ble Mr. Justice Alok Singh",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": "2018-07-27",
    "business_date": "2018-06-25",
    "purpose": "ADMISSION MATTERS -25",
    "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2018-06-25",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
    "cause_list_type": ""
   },
   {

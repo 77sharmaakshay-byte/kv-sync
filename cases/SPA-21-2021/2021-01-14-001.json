@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/21/2021:2021-01-14-001",
+ "title": "SACHIN KARNWAL versus STATE OF UTTARAKHAND",
+ "petitioner": "SACHIN KARNWAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/21/2021",
+ "case_type": "SPA",
+ "decision_date": "2021-01-14",
+ "cnr": "UKHC010005302021",
+ "doc_kind": "order",
+ "order_type": "SPA/21/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkKsZdi5AwyrAzlwGHGMq76xotwbBe658QKvxVwFM3NjR&caseno=SPA/21/2021&cCode=1&cino=UKHC010005302021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "74a7cda174566899e2366909b5029e418c6d3e13b50607a5d18e57d78b01d74f",
+ "fetched_at": "2026-12-19T16:32:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -6,9 +6,9 @@
  "registration_number": "BA1 /969/2026",
  "registration_date": "2026-05-30",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-05",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+ "case_stage": "BAIL MATTERS -98",
  "status": "",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "JUBAIR",
-   "advocate": "SHARIQ KHURSHID"
+   "advocate": "DHARMENDRA BARTHWAL"
   }
  ],
  "respondents": [
@@ -48,6 +48,13 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-02",
+   "business_date": "2026-11-05",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -99,6 +106,15 @@
    "order_type": "BA1/969/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrmdKbCp0x%2F2ITzkCQSas%2B1y884jsLP6RbCH0RXVL%2FSA&caseno=BA1/969/2026&cCode=1&cino=UKHC010094102026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-05",
+   "order_type": "BA1/969/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrmdKbCp0x%2F2ITzkCQSas%2B3kNRaoDLlol6RF90W2r0DT&caseno=BA1/969/2026&cCode=1&cino=UKHC010094102026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

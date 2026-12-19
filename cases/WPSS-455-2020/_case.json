@@ -6,9 +6,9 @@
  "registration_number": "WPSS /455/2020",
  "registration_date": "2020-03-16",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-02",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
- "case_stage": "ADMISSION MATTERS (TOP) -97",
+ "case_stage": "TOP OF THE BOARD CASES -117",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -51,6 +51,34 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-12-15",
+   "purpose": "TOP OF THE BOARD CASES -117",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-12-09",
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": null,
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-09",
+   "business_date": "2026-12-02",
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-12-02",
    "business_date": "2026-11-26",
    "purpose": "ADMISSION MATTERS (TOP) -97",
@@ -59,14 +87,14 @@
   },
   {
    "hearing_date": "2026-11-26",
-   "business_date": null,
+   "business_date": "2026-11-23",
    "purpose": "ADMISSION MATTERS (TOP) -97",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-11-26",
-   "business_date": "2026-11-23",
+   "business_date": null,
    "purpose": "ADMISSION MATTERS (TOP) -97",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -782,6 +810,24 @@
    "order_type": "WPSS/455/2020",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDMkwbElE1vNcRPs8VND%2BQ7tEiJELuks7yadBb%2Fd%2ByEg&caseno=WPSS/455/2020&cCode=1&cino=UKHC010039532020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-02",
+   "order_type": "WPSS/455/2020",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDMkwbElE1vNcRPs8VND%2BQ4B1lbtwM%2BoJQKvew2OfUAI&caseno=WPSS/455/2020&cCode=1&cino=UKHC010039532020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-09",
+   "order_type": "WPSS/455/2020",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDMkwbElE1vNcRPs8VND%2BQ65tH0kxd1%2BUMsZX9n3oH0z&caseno=WPSS/455/2020&cCode=1&cino=UKHC010039532020&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

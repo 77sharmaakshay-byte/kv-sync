@@ -6,9 +6,9 @@
  "registration_number": "WPMS /193/2017",
  "registration_date": "2017-01-24",
  "first_hearing_date": "2017-06-19",
- "next_hearing_date": "2026-10-14",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
- "case_stage": "FOR FINAL HEARING -40",
+ "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -257",
  "status": "",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
@@ -63,6 +63,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-11-19",
+   "business_date": "2026-10-14",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-10-14",
    "business_date": "2026-09-09",
@@ -248,6 +255,15 @@
    "order_type": "WPMS/193/2017",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh4ZJAfrgnOYAhbsGGNvxcl9eTMj32LRT0gPOENR6yXNK&caseno=WPMS/193/2017&cCode=1&cino=UKHC010053242017&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-14",
+   "order_type": "WPMS/193/2017",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh4ZJAfrgnOYAhbsGGNvxcl%2FIdazk%2B%2F6CUPzzdWAbD4Zi&caseno=WPMS/193/2017&cCode=1&cino=UKHC010053242017&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

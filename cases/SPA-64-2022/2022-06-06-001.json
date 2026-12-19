@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/64/2022:2022-06-06-001",
+ "title": "ANIL KUMAR MITTAL versus BRANCH MANAGER STATE BANK OF INDIA",
+ "petitioner": "ANIL KUMAR MITTAL",
+ "respondent": "BRANCH MANAGER STATE BANK OF INDIA",
+ "case_no": "SPA/64/2022",
+ "case_type": "SPA",
+ "decision_date": "2022-06-06",
+ "cnr": "UKHC010044822022",
+ "doc_kind": "judgment",
+ "order_type": "SPA/64/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT02IKIkH4NBgSfqNM6rOLd5XgqEoROK%2FsgpyzjPg2SEfd&caseno=SPA/64/2022&cCode=1&cino=UKHC010044822022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4ea081174a444df076ae78497752270a86dd8a12c971db1f35d064d2ac9be622",
+ "fetched_at": "2026-12-19T16:31:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

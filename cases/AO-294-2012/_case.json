@@ -6,7 +6,7 @@
  "registration_number": "AO /294/2012",
  "registration_date": "2012-06-27",
  "first_hearing_date": "2013-12-17",
- "next_hearing_date": "2026-12-15",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
  "case_stage": "AFTER FRESH MATTERS -128",
  "status": "",
@@ -35,6 +35,34 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-12-18",
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": "2026-12-18",
+   "business_date": "2026-12-17",
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": "2026-12-17",
+   "business_date": "2026-12-16",
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": "2026-12-16",
+   "business_date": "2026-12-15",
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-12-15",
    "business_date": "2026-12-10",
@@ -243,14 +271,14 @@
    "business_date": "2025-09-19",
    "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
-   "cause_list_type": "DAILY CAUSE LIST"
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
   },
   {
    "hearing_date": "2025-10-30",
    "business_date": "2025-09-19",
    "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
-   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2025-09-17",
@@ -1066,6 +1094,42 @@
    "order_type": "AO/294/2012",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrCF5eUaI3REhltZsS8YR0T5meqhEf6p7xqWJgdp7hWzv&caseno=AO/294/2012&cCode=1&cino=UKHC010010692012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-15",
+   "order_type": "AO/294/2012",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrCF5eUaI3REhltZsS8YR0T4LlkFqBiYqWiVGWhWrjuor&caseno=AO/294/2012&cCode=1&cino=UKHC010010692012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-16",
+   "order_type": "AO/294/2012",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrCF5eUaI3REhltZsS8YR0T5s02NqN6f%2Br%2BJT3BiKjj7J&caseno=AO/294/2012&cCode=1&cino=UKHC010010692012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-18",
+   "order_type": "AO/294/2012",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrCF5eUaI3REhltZsS8YR0T7Mrou%2Bd06JmlqjGV9A%2B7eT&caseno=AO/294/2012&cCode=1&cino=UKHC010010692012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-08",
+   "order_type": "AO/294/2012",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrCF5eUaI3REhltZsS8YR0T74LdZEAajJVGJA3OgF%2FW7V&caseno=AO/294/2012&cCode=1&cino=UKHC010010692012&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

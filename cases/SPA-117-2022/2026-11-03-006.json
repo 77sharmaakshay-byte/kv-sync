@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/117/2022:2026-11-03-006",
+ "title": "HUKUM SINGH RAWAT versus STATE OF UTTARAKHAND",
+ "petitioner": "HUKUM SINGH RAWAT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/117/2022",
+ "case_type": "SPA",
+ "decision_date": "2026-11-03",
+ "cnr": "UKHC010072002022",
+ "doc_kind": "order",
+ "order_type": "SPA/117/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "JUST AFTER FRESH MATTERS -252",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2FkG1dqmcBQw36GKCu23JyB6eIl4aPbXib%2B6rPhmUzye&caseno=SPA/117/2022&cCode=1&cino=UKHC010072002022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5316a8bcb2b8384d13fb60b7fd616ca50b2a4f3f31323b4c58e626df2592e190",
+ "fetched_at": "2026-12-19T16:31:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

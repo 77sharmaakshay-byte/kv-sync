@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1047/2025:2025-09-22-002",
+ "title": "GOVIND versus STATE OF UTTARAKHAND",
+ "petitioner": "GOVIND",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1047/2025",
+ "case_type": "WPCRL",
+ "decision_date": "2025-09-22",
+ "cnr": "UKHC010143422025",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1047/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm415KfKSPwAFhGlBG9FXt1qNxgDqnjUe4RctVTlF9uZ4&caseno=WPCRL/1047/2025&cCode=1&cino=UKHC010143422025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c04d1eef502ac2a7a64094766b69c57e51fdcd4b8357641485237995c9cacf61",
+ "fetched_at": "2026-12-19T16:20:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

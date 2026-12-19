@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/21/2021:2021-03-25-003",
+ "title": "SACHIN KARNWAL versus STATE OF UTTARAKHAND",
+ "petitioner": "SACHIN KARNWAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/21/2021",
+ "case_type": "SPA",
+ "decision_date": "2021-03-25",
+ "cnr": "UKHC010005302021",
+ "doc_kind": "judgment",
+ "order_type": "SPA/21/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkKsZdi5AwyrAzlwGHGMq76y1daSSGJHfIiUhU11d3nOi&caseno=SPA/21/2021&cCode=1&cino=UKHC010005302021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5bd4234ff1651c38781ad6b1778c6c5dcb12077704202fbfe349448021c720ee",
+ "fetched_at": "2026-12-19T16:32:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

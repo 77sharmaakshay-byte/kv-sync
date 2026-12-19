@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1806/2024:2024-09-30-001",
+ "title": "AMISH GUPTA versus PERFETTI VAN MELLE INDIA PVT LTD",
+ "petitioner": "AMISH GUPTA",
+ "respondent": "PERFETTI VAN MELLE INDIA PVT LTD",
+ "case_no": "WPMS/1806/2024",
+ "case_type": "WPMS",
+ "decision_date": "2024-09-30",
+ "cnr": "UKHC010101252024",
+ "doc_kind": "order",
+ "order_type": "WPMS/1806/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcGYcQnubFeesX7Y7U0eJnnP7OGWQyYP4anMahx6h3%2Fjx&caseno=WPMS/1806/2024&cCode=1&cino=UKHC010101252024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "adb8121761bfe22db988f8206d2dd134a4975f79a94ae5f5638f67dee18246d1",
+ "fetched_at": "2026-12-19T16:21:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

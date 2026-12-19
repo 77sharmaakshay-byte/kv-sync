@@ -6,9 +6,9 @@
  "registration_number": "CLCON /637/2025",
  "registration_date": "2025-12-09",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-05",
+ "next_hearing_date": "2026-12-21",
  "decision_date": null,
- "case_stage": "PART HEARD MATTERS -132",
+ "case_stage": "TOP OF THE BOARD CASES -117",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -44,6 +44,34 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-12-10",
+   "purpose": "PART HEARD MATTERS -132",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-10",
+   "business_date": "2026-12-04",
+   "purpose": "PART HEARD MATTERS -132",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-04",
+   "business_date": "2026-11-26",
+   "purpose": "PART HEARD MATTERS -132",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-26",
+   "business_date": "2026-11-05",
+   "purpose": "PART HEARD MATTERS -132",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -145,15 +173,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-05-04",
-   "business_date": "2026-04-20",
+   "hearing_date": "2026-05-08",
+   "business_date": null,
    "purpose": "PERSONAL APPEARANCE -4",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST II"
   },
   {
-   "hearing_date": "2026-05-08",
-   "business_date": null,
+   "hearing_date": "2026-05-04",
+   "business_date": "2026-04-20",
    "purpose": "PERSONAL APPEARANCE -4",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST II"
@@ -340,6 +368,33 @@
    "order_type": "CLCON/637/2025",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5AHDN%2BFYuKNsx8dOXl0hVkUS3PMVD7bnzhFuaNtia9z&caseno=CLCON/637/2025&cCode=1&cino=UKHC010196552025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-05",
+   "order_type": "CLCON/637/2025",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5AHDN%2BFYuKNsx8dOXl0hVl%2B4eYasDY%2BUo2AF%2Bhud3FE&caseno=CLCON/637/2025&cCode=1&cino=UKHC010196552025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-26",
+   "order_type": "CLCON/637/2025",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5AHDN%2BFYuKNsx8dOXl0hVmCL9cmT9mZQwyMaaa6eXKv&caseno=CLCON/637/2025&cCode=1&cino=UKHC010196552025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-10",
+   "order_type": "CLCON/637/2025",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5AHDN%2BFYuKNsx8dOXl0hVmSLszxY0n7x4lSQOilbUlx&caseno=CLCON/637/2025&cCode=1&cino=UKHC010196552025&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
