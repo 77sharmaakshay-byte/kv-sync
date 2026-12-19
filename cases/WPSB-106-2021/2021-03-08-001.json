@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/106/2021:2021-03-08-001",
+ "title": "SHATAKSHI POONIA versus STATE OF UTTARAKHAND",
+ "petitioner": "SHATAKSHI POONIA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/106/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-03-08",
+ "cnr": "UKHC010030392021",
+ "doc_kind": "order",
+ "order_type": "WPSB/106/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkAEDk0hrEEuOPH8N2B72v8aJDhtUC20k3MuSpuz%2FuQ4t&caseno=WPSB/106/2021&cCode=1&cino=UKHC010030392021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "adaf25e4dd9dca1b4a44ccdb9c4ae084f5d9486355a37de43fff06bdd97c7673",
+ "fetched_at": "2026-12-19T08:33:10+00:00",
+ "fetched_by": "fetch_live.py"
+}

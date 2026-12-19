@@ -6,7 +6,7 @@
  "registration_number": "WPSS /3016/2026",
  "registration_date": "2026-11-20",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-01",
+ "next_hearing_date": null,
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -35",
  "status": "",
@@ -39,6 +39,20 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-15",
+   "purpose": "ADMISSION MATTERS -35",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-12-01",
+   "purpose": "ADMISSION MATTERS -35",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-12-01",
    "business_date": "2026-11-23",

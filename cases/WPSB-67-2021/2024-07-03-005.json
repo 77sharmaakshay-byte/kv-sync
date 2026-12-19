@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/67/2021:2024-07-03-005",
+ "title": "HARISH CHANDRA TIWARI versus UNION OF INDIA",
+ "petitioner": "HARISH CHANDRA TIWARI",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSB/67/2021",
+ "case_type": "WPSB",
+ "decision_date": "2024-07-03",
+ "cnr": "UKHC010016962021",
+ "doc_kind": "order",
+ "order_type": "WPSB/67/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJu5kS%2Fqdv5TzZZT0o39wl8vINhjmqlIDsnOwwapsHCS&caseno=WPSB/67/2021&cCode=1&cino=UKHC010016962021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "22786c79c1d4915f4ac6b5ce84f56de6c34b9ff573f1d2599279c71432057325",
+ "fetched_at": "2026-12-19T08:33:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

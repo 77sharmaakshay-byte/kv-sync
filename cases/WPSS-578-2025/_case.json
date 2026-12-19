@@ -6,9 +6,9 @@
  "registration_number": "WPSS /578/2025",
  "registration_date": "2025-04-17",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-16",
+ "next_hearing_date": null,
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+ "case_stage": "ADMISSION MATTERS -35",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -52,6 +52,20 @@
   },
   {
    "hearing_date": null,
+   "business_date": "2026-11-26",
+   "purpose": "ADMISSION MATTERS -35",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-26",
+   "business_date": "2026-10-16",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
    "business_date": "2025-04-30",
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
@@ -71,6 +85,15 @@
    "order_type": "WPSS/578/2025",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm28Yb9K2Ddkre%2FXaMjNlGW0ihglyltCtKU6WIMmk01cJ&caseno=WPSS/578/2025&cCode=1&cino=UKHC010052302025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-16",
+   "order_type": "WPSS/578/2025",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm28Yb9K2Ddkre%2FXaMjNlGW0%2BzyqdF%2FDG47SPPSVeInTV&caseno=WPSS/578/2025&cCode=1&cino=UKHC010052302025&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

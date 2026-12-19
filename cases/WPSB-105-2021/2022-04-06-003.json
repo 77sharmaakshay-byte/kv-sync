@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/105/2021:2022-04-06-003",
+ "title": "RAJAT KAPIL versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJAT KAPIL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/105/2021",
+ "case_type": "WPSB",
+ "decision_date": "2022-04-06",
+ "cnr": "UKHC010029902021",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/105/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkLgmeWVURM7dqs4dSDqAK5SrUzfOZOrU%2B6JQvn%2BsWNr4&caseno=WPSB/105/2021&cCode=1&cino=UKHC010029902021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "49c39a6eace29025587a7e4f3117eb6de9c9d2bd1fe0523dba14108be3a401b7",
+ "fetched_at": "2026-12-19T08:33:27+00:00",
+ "fetched_by": "fetch_live.py"
+}
