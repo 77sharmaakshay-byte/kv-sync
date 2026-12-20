@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/62/2021:2021-07-05-001",
+ "title": "HEM RAJ versus VIJAY SINGH",
+ "petitioner": "HEM RAJ",
+ "respondent": "VIJAY SINGH",
+ "case_no": "SA/62/2021",
+ "case_type": "SA",
+ "decision_date": "2021-07-05",
+ "cnr": "UKHC010074512021",
+ "doc_kind": "order",
+ "order_type": "SA/62/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "FRESH CASES FOR ADMISSION -3",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkF5Z7o2cUIwksxpoLT6GtZhKQNABTQBNfRuganDvO8SY&caseno=SA/62/2021&cCode=1&cino=UKHC010074512021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6b9ebf205286478307961cb49ed7815cc6aff77c2655e28f600f2f31b54dcded",
+ "fetched_at": "2026-12-20T20:15:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

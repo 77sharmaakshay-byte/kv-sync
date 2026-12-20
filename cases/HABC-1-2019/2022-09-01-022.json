@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:HABC/1/2019:2022-09-01-022",
+ "title": "JANKI DEVI versus UNION OF INDIA",
+ "petitioner": "JANKI DEVI",
+ "respondent": "UNION OF INDIA",
+ "case_no": "HABC/1/2019",
+ "case_type": "HABC",
+ "decision_date": "2022-09-01",
+ "cnr": "UKHC010005162019",
+ "doc_kind": "order",
+ "order_type": "HABC/1/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwzut3h1Hl15uM5Zcfhfp5PUOqNZ5qqxfRKp6lAbphDr&caseno=HABC/1/2019&cCode=1&cino=UKHC010005162019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "77d945347f6c3d02ce4c718d1d2b0087cf10dfc51501528700d296cc8c210e1a",
+ "fetched_at": "2026-12-20T20:24:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

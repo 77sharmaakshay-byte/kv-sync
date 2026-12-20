@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/18/2022:2022-04-18-005",
+ "title": "BINDER KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "BINDER KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/18/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-04-18",
+ "cnr": "UKHC010013042022",
+ "doc_kind": "order",
+ "order_type": "ABA/18/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT017y4p51YGBcSEP6chm9t0LcWSlunsrqTH7hCxp4vhtc&caseno=ABA/18/2022&cCode=1&cino=UKHC010013042022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fd0d94d9b513279b7ce55413556c71a981847f333fcc5fd712c6a4521e37f72d",
+ "fetched_at": "2026-12-20T20:09:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

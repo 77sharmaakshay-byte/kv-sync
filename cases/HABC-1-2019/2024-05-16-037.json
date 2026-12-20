@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:HABC/1/2019:2024-05-16-037",
+ "title": "JANKI DEVI versus UNION OF INDIA",
+ "petitioner": "JANKI DEVI",
+ "respondent": "UNION OF INDIA",
+ "case_no": "HABC/1/2019",
+ "case_type": "HABC",
+ "decision_date": "2024-05-16",
+ "cnr": "UKHC010005162019",
+ "doc_kind": "order",
+ "order_type": "HABC/1/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwzut3h1Hl15uM5Zcfhfp5OudOcUOhBjAukgcilAE%2F8V&caseno=HABC/1/2019&cCode=1&cino=UKHC010005162019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d8bde8014d747315838742403ceaec3f670c38b0ab7d62277a2881c3c3f9fb18",
+ "fetched_at": "2026-12-20T20:24:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

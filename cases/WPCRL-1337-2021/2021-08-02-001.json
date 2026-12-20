@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1337/2021:2021-08-02-001",
+ "title": "RAKESH TYAGI versus STATE OF UTTARAKHAND",
+ "petitioner": "RAKESH TYAGI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1337/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2021-08-02",
+ "cnr": "UKHC010089082021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/1337/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkCMxnUW1MsnFrF%2BjOzGcEsz107z7Y6cvZMT8%2FtH4xCG4&caseno=WPCRL/1337/2021&cCode=1&cino=UKHC010089082021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e97b395ef070a62866208722dfaded079c6febf03b20daa80c1976e38fd8d007",
+ "fetched_at": "2026-12-20T20:02:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/25/2022:2023-06-12-002",
+ "title": "SAJIYA versus STATE OF UTTARAKHAND",
+ "petitioner": "SAJIYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/25/2022",
+ "case_type": "ABA",
+ "decision_date": "2023-06-12",
+ "cnr": "UKHC010017262022",
+ "doc_kind": "order",
+ "order_type": "ABA/25/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT09n8AawXoskZtr%2Fak%2FffmVIZ8RF82zX4vXcx%2F7dEmvfz&caseno=ABA/25/2022&cCode=1&cino=UKHC010017262022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e6b9364be490f04df19f622d8ecbd0146377bdad841d4c129199db845f4eb84f",
+ "fetched_at": "2026-12-20T20:07:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:HABC/1/2019:2020-09-08-012",
+ "title": "JANKI DEVI versus UNION OF INDIA",
+ "petitioner": "JANKI DEVI",
+ "respondent": "UNION OF INDIA",
+ "case_no": "HABC/1/2019",
+ "case_type": "HABC",
+ "decision_date": "2020-09-08",
+ "cnr": "UKHC010005162019",
+ "doc_kind": "order",
+ "order_type": "HABC/1/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwzut3h1Hl15uM5Zcfhfp5MwVrAOuC%2FabdDYCnx9iRQs&caseno=HABC/1/2019&cCode=1&cino=UKHC010005162019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "45484dad76cb3b8f8bb698ac7bb8a4134a773bf448d5b3033b34146bd790ec4f",
+ "fetched_at": "2026-12-20T20:24:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

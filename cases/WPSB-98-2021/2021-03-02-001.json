@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/98/2021:2021-03-02-001",
+ "title": "TAPAN BAHUGUNA versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "TAPAN BAHUGUNA",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/98/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-03-02",
+ "cnr": "UKHC010027192021",
+ "doc_kind": "order",
+ "order_type": "WPSB/98/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGaqZ%2BophavEm9CdeXLNIWE2%2F1xng3f7BWWGw%2F0UnIQ0&caseno=WPSB/98/2021&cCode=1&cino=UKHC010027192021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a3732549d7fa8d232ca424194fe029e48a633b9751937ca127030d61d835d817",
+ "fetched_at": "2026-12-20T20:11:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

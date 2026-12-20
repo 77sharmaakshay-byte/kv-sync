@@ -6,7 +6,7 @@
  "registration_number": "WPSS /1570/2026",
  "registration_date": "2026-06-12",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-14",
+ "next_hearing_date": null,
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
@@ -41,7 +41,7 @@
   },
   {
    "name": "MEMBER SECRETARY",
-   "advocate": ""
+   "advocate": "B.M. Pingal"
   }
  ],
  "acts": [
@@ -56,6 +56,13 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-14",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {

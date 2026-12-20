@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/80/2026:2026-02-27-001",
+ "title": "RAJKUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJKUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/80/2026",
+ "case_type": "ABA",
+ "decision_date": "2026-02-27",
+ "cnr": "UKHC010032862026",
+ "doc_kind": "order",
+ "order_type": "ABA/80/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQv3KI4Mo49kg%2Fxxc824ep3i3LrTT7XoZvZxVwqAD1ZSQ&caseno=ABA/80/2026&cCode=1&cino=UKHC010032862026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "774a12f5334b89f157cb78d692858311e0264707076ca2543ec503f010f2fc11",
+ "fetched_at": "2026-12-20T20:05:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/18/2022:2022-01-27-001",
+ "title": "BINDER KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "BINDER KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/18/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-01-27",
+ "cnr": "UKHC010013042022",
+ "doc_kind": "order",
+ "order_type": "ABA/18/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT017y4p51YGBcSEP6chm9t0L3nm0ePOLNIwCRbD3cYT1A&caseno=ABA/18/2022&cCode=1&cino=UKHC010013042022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "59a749cd6cecdd3656f544f6513fd4880b77e0b903f4737b5f2c533d8aa9bad2",
+ "fetched_at": "2026-12-20T20:09:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/18/2022:2022-02-07-002",
+ "title": "BINDER KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "BINDER KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/18/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-02-07",
+ "cnr": "UKHC010013042022",
+ "doc_kind": "order",
+ "order_type": "ABA/18/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT017y4p51YGBcSEP6chm9t0JoacKlXeaSZSQWXV3tk%2BOn&caseno=ABA/18/2022&cCode=1&cino=UKHC010013042022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e9fbf2f9efb083ccfa48e21b73b93951a89d062a99b4f8b26f26ff54c3c4aa8a",
+ "fetched_at": "2026-12-20T20:09:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

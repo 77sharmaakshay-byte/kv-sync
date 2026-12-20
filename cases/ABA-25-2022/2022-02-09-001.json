@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/25/2022:2022-02-09-001",
+ "title": "SAJIYA versus STATE OF UTTARAKHAND",
+ "petitioner": "SAJIYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/25/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-02-09",
+ "cnr": "UKHC010017262022",
+ "doc_kind": "order",
+ "order_type": "ABA/25/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT09n8AawXoskZtr%2Fak%2FffmVJDQpPbEBb%2FLFQ5rn0WciYx&caseno=ABA/25/2022&cCode=1&cino=UKHC010017262022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "95d85464e4c02ccb455152d02101ed07f7274c3503daa28a887410384f43f305",
+ "fetched_at": "2026-12-20T20:07:05+00:00",
+ "fetched_by": "fetch_live.py"
+}
