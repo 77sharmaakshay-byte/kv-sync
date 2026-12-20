@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/700/2005:2005-10-06-001",
+ "title": "GAFFAR versus STATE",
+ "petitioner": "GAFFAR",
+ "respondent": "STATE",
+ "case_no": "BA1/700/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-10-06",
+ "cnr": "UKHC010053972005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/700/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55iZacD6o1mj2ScEgsQ40rHZ6e4SWOv3FU7TwHrpXe8mO&caseno=BA1/700/2005&cCode=1&cino=UKHC010053972005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "40a7b29ff14822339f40827aeed2db333ea9a28359752d0ae27407d285c0657c",
+ "fetched_at": "2026-12-20T20:53:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

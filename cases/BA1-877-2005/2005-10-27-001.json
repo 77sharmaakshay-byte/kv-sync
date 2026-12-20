@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/877/2005:2005-10-27-001",
+ "title": "JAMSHED ALI versus STATE",
+ "petitioner": "JAMSHED ALI",
+ "respondent": "STATE",
+ "case_no": "BA1/877/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-10-27",
+ "cnr": "UKHC010054772005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/877/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55reIEUiEVWUx4hpXryppAX5abpvNwp1ZSReQqe%2Fvnuxl&caseno=BA1/877/2005&cCode=1&cino=UKHC010054772005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e9e672aefcbc9f99c022bd334ff51140272e483aaa9ca12fa26f9979439f93ab",
+ "fetched_at": "2026-12-20T20:58:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

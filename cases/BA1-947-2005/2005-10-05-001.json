@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/947/2005:2005-10-05-001",
+ "title": "NAUSHAD versus STATE",
+ "petitioner": "NAUSHAD",
+ "respondent": "STATE",
+ "case_no": "BA1/947/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-10-05",
+ "cnr": "UKHC010055292005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/947/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55vQtAhWsvvIRVGkmuljvXD2IJzYOeNTNCs8OajpIkbAB&caseno=BA1/947/2005&cCode=1&cino=UKHC010055292005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8c25c59996677397876919302f0c8734c3462e712f55e55a2e3837582eeceb7f",
+ "fetched_at": "2026-12-20T20:59:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

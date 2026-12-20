@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/226/2005:2005-04-20-001",
+ "title": "RIZWAN versus STATE",
+ "petitioner": "RIZWAN",
+ "respondent": "STATE",
+ "case_no": "BA1/226/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-04-20",
+ "cnr": "UKHC010052842005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/226/2005",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55o67SatXd9UNPpf0omeBIRVw8G0uYI5Qotj5ErP8SeDF&caseno=BA1/226/2005&cCode=1&cino=UKHC010052842005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a16a09500f402099c27c1ce5a07014722f70be89882d38a75d2a4e056423497b",
+ "fetched_at": "2026-12-20T20:59:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/152/2005:2010-04-08-001",
+ "title": "KOSHAL versus STATE",
+ "petitioner": "KOSHAL",
+ "respondent": "STATE",
+ "case_no": "CRLA/152/2005",
+ "case_type": "CRLA",
+ "decision_date": "2010-04-08",
+ "cnr": "UKHC010056622005",
+ "doc_kind": "judgment",
+ "order_type": "CRLA/152/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal,Hon'ble Mr. Justice Nirmal Yadav"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55sVh%2BsZjQB6q8pbY3ZRz5ry8nan9mtQeoZM29BSl1QgA&caseno=CRLA/152/2005&cCode=1&cino=UKHC010056622005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a430afb2353061aedf01565d93d8a7dfa2ce3190bb3a0dddf2a3bb2e7cabad67",
+ "fetched_at": "2026-12-20T21:01:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

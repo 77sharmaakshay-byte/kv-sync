@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/457/2005:2005-05-25-001",
+ "title": "VIKRAM versus STATE",
+ "petitioner": "VIKRAM",
+ "respondent": "STATE",
+ "case_no": "BA1/457/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-05-25",
+ "cnr": "UKHC010067182005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/457/2005",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55ku5PJNARMoaIke1ypy9VAHjPKikLuaYQMyGfio3rQ8Z&caseno=BA1/457/2005&cCode=1&cino=UKHC010067182005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6e299ee5278a40c5f46bfb6a5d8f29ce43b236c03e4f714d63ce4f27fb9aa73e",
+ "fetched_at": "2026-12-20T21:00:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

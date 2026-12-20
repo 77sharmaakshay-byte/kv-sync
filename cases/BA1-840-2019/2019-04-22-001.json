@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/840/2019:2019-04-22-001",
+ "title": "HAZARA versus STATE OF UTTARAKHAND",
+ "petitioner": "HAZARA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/840/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-04-22",
+ "cnr": "UKHC010055802019",
+ "doc_kind": "order",
+ "order_type": "BA1/840/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF4sc%2FvJ9aGm8t2Efqa9hdOD0AM53Aj3VAYkNmKRsfD0V&caseno=BA1/840/2019&cCode=1&cino=UKHC010055802019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "753180844b7076b4f149a3378d5a363b882cdc3406f37b5c9572bb8669ba6b16",
+ "fetched_at": "2026-12-20T20:29:21+00:00",
+ "fetched_by": "fetch_live.py"
+}
