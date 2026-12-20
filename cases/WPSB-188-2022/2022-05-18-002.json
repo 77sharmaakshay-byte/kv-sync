@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/188/2022:2022-05-18-002",
+ "title": "PINKY versus STATE OF UTTARAKHAND",
+ "petitioner": "PINKY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/188/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-05-18",
+ "cnr": "UKHC010046062022",
+ "doc_kind": "order",
+ "order_type": "WPSB/188/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2Fgu5nnUZoFUlJLW3mf4PsB50yi554TzGRbN87JZErPT&caseno=WPSB/188/2022&cCode=1&cino=UKHC010046062022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7043e38be3170c85eaa4c4a88a09bfce83ba11bcf3106b68b16c62f85c73a41e",
+ "fetched_at": "2026-12-20T16:21:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

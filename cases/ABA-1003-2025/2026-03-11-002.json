@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1003/2025:2026-03-11-002",
+ "title": "HEMA DEVI versus STATE OF UTTARAKHAND",
+ "petitioner": "HEMA DEVI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1003/2025",
+ "case_type": "ABA",
+ "decision_date": "2026-03-11",
+ "cnr": "UKHC010136372025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1003/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5ysuGJDrp52iraxYBuGP86P%2FXsgtcPOub%2BbiFTjHdLl&caseno=ABA/1003/2025&cCode=1&cino=UKHC010136372025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d954f4b5c059d04050cc6c38c9bb81dddc9beee546bb7716018458386ccb2cec",
+ "fetched_at": "2026-12-20T16:17:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

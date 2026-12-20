@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/537/2024:2026-03-12-008",
+ "title": "RITA PANT versus DISTRICT MAGISTRATE NAINITAL",
+ "petitioner": "RITA PANT",
+ "respondent": "DISTRICT MAGISTRATE NAINITAL",
+ "case_no": "WPMB/537/2024",
+ "case_type": "WPMB",
+ "decision_date": "2026-03-12",
+ "cnr": "UKHC010181342024",
+ "doc_kind": "order",
+ "order_type": "WPMB/537/2024",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcNBRKOXbx8vIaAa93uWaAN5a7zRuVmKu0c1QIzf5A%2FU6&caseno=WPMB/537/2024&cCode=1&cino=UKHC010181342024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0d9f099d87031235f15d34b6462c3ec78b894dc2c5713c533db1691826685424",
+ "fetched_at": "2026-12-20T16:04:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

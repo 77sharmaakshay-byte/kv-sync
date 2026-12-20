@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2029/2022:2023-10-31-004",
+ "title": "MOHD SARAFRAZ versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD SARAFRAZ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2029/2022",
+ "case_type": "WPMS",
+ "decision_date": "2023-10-31",
+ "cnr": "UKHC010123722022",
+ "doc_kind": "order",
+ "order_type": "WPMS/2029/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT03tF9Qe5rXXHZ7nSGdDdVupMhXjSrLS7jgQqNWu5Udzn&caseno=WPMS/2029/2022&cCode=1&cino=UKHC010123722022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "aa6e1ce08aa26d9c3cb63c2750c79bfbe759788466f173545f656429ef548513",
+ "fetched_at": "2026-12-20T16:04:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

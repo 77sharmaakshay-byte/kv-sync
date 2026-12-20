@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/333/2015:2021-08-12-007",
+ "title": "Mohan Chandra Singh versus Dilip Kumar",
+ "petitioner": "Mohan Chandra Singh",
+ "respondent": "Dilip Kumar",
+ "case_no": "CLCON/333/2015",
+ "case_type": "CLCON",
+ "decision_date": "2021-08-12",
+ "cnr": "UKHC010020792015",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/333/2015",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQ80f0T%2BUMEUJL1qLXnSlxeuf1HSRI0tDgIjp%2FnWsRmA&caseno=CLCON/333/2015&cCode=1&cino=UKHC010020792015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ac08a9ccc023f74a2b47c43849475a0ceaf5f61f8d8850805fb4d6bd1e120fc2",
+ "fetched_at": "2026-12-20T16:15:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

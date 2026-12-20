@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/460/2020:2020-12-10-001",
+ "title": "V K SHARMA versus RENUKA P",
+ "petitioner": "V K SHARMA",
+ "respondent": "RENUKA P",
+ "case_no": "CLCON/460/2020",
+ "case_type": "CLCON",
+ "decision_date": "2020-12-10",
+ "cnr": "UKHC010127162020",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/460/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjCcBbzY3tiIhJcjVLcBBg5he5yfCwH72AYRxnBQjhmVL&caseno=CLCON/460/2020&cCode=1&cino=UKHC010127162020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b9f1d7f9176826e63e7eed47241b0f9a57f7ed860419029ceebd86725a04218e",
+ "fetched_at": "2026-12-20T16:12:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/64/2022:2022-03-14-002",
+ "title": "ARUN RATURI versus STATE OF UTTARAKHAND",
+ "petitioner": "ARUN RATURI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/64/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-03-14",
+ "cnr": "UKHC010011522022",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/64/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2BBQp3tgL4Xqiycf%2BduvrU0c0cPKTHVIyTmPRGaRI6hr&caseno=WPSB/64/2022&cCode=1&cino=UKHC010011522022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2ea3d750d8c91c005d107474f77d506861a71921a993abaa86a496450fc06117",
+ "fetched_at": "2026-12-20T16:21:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

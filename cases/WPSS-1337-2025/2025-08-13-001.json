@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/1337/2025:2025-08-13-001",
+ "title": "BUSHRA KHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "BUSHRA KHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSS/1337/2025",
+ "case_type": "WPSS",
+ "decision_date": "2025-08-13",
+ "cnr": "UKHC010123982025",
+ "doc_kind": "order",
+ "order_type": "WPSS/1337/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5hhRPy9LtRsmCpSTH%2FwKtLJn%2FCm01c7KfbQGqmUwuzY&caseno=WPSS/1337/2025&cCode=1&cino=UKHC010123982025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e0d0e95d07bdac872f0b4e0a9338b262d0f76ac4f236a6ff2cde46f7ae901e7b",
+ "fetched_at": "2026-12-20T16:22:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

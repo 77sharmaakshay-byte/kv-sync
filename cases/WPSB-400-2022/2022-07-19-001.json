@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/400/2022:2022-07-19-001",
+ "title": "REENA versus STATE OF UTTARAKHAND",
+ "petitioner": "REENA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/400/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-07-19",
+ "cnr": "UKHC010101522022",
+ "doc_kind": "order",
+ "order_type": "WPSB/400/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT015kOq4sImqjmQ%2BTuoj%2FWyh2m8bCS1Db5ZYZNUdFklsh&caseno=WPSB/400/2022&cCode=1&cino=UKHC010101522022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ea483b97b19cac720af92424f593f5a7f53e56290819c8af0028e121f0a0160a",
+ "fetched_at": "2026-12-20T16:20:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

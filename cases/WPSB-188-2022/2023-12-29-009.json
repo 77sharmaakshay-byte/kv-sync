@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/188/2022:2023-12-29-009",
+ "title": "PINKY versus STATE OF UTTARAKHAND",
+ "petitioner": "PINKY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/188/2022",
+ "case_type": "WPSB",
+ "decision_date": "2023-12-29",
+ "cnr": "UKHC010046062022",
+ "doc_kind": "order",
+ "order_type": "WPSB/188/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2Fgu5nnUZoFUlJLW3mf4PsB2RYUqiRK3%2F9DP05EoSD5n&caseno=WPSB/188/2022&cCode=1&cino=UKHC010046062022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1bebe357c9a5de1e777a5a9c7832c0ca039b4b6f91f060b378a3d47024049ce8",
+ "fetched_at": "2026-12-20T16:21:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

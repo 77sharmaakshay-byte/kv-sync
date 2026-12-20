@@ -6,7 +6,7 @@
  "registration_number": "WPMS /1/2026",
  "registration_date": "2026-01-02",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-02",
+ "next_hearing_date": "2027-02-03",
  "decision_date": null,
  "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -257",
  "status": "",
@@ -56,6 +56,13 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-03",
+   "business_date": "2026-12-02",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -118,6 +125,15 @@
    "order_type": "WPMS/1/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmqXcYVBpOPm8n9UaE9SIsITw%2BBR7p%2FyxzKam0nB5CRy&caseno=WPMS/1/2026&cCode=1&cino=UKHC010000012026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-02",
+   "order_type": "WPMS/1/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmqXcYVBpOPm8n9UaE9SIsJcg8UpeUT%2BfX8LNgw0Eo8T&caseno=WPMS/1/2026&cCode=1&cino=UKHC010000012026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

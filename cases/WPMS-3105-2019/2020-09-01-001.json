@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3105/2019:2020-09-01-001",
+ "title": "SATISH KUMAR versus UNION OF INDIA",
+ "petitioner": "SATISH KUMAR",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPMS/3105/2019",
+ "case_type": "WPMS",
+ "decision_date": "2020-09-01",
+ "cnr": "UKHC010162902019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/3105/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFzK4cK6%2FfiKF82jHg8y8lOqpCxpkw2Kz%2F%2BICZq6aOgzG&caseno=WPMS/3105/2019&cCode=1&cino=UKHC010162902019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "00b135a0be5018acf7d515f544601d462d3008e61eaa5cdff597efebf9772947",
+ "fetched_at": "2026-12-20T16:16:23+00:00",
+ "fetched_by": "fetch_live.py"
+}
