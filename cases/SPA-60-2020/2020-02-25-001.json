@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/60/2020:2020-02-25-001",
+ "title": "M/S NEW SETHI FURNITURE AND INTERIOR DECORATOR versus STATE BANK OF INDIA",
+ "petitioner": "M/S NEW SETHI FURNITURE AND INTERIOR DECORATOR",
+ "respondent": "STATE BANK OF INDIA",
+ "case_no": "SPA/60/2020",
+ "case_type": "SPA",
+ "decision_date": "2020-02-25",
+ "cnr": "UKHC010027002020",
+ "doc_kind": "judgment",
+ "order_type": "SPA/60/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGJMx%2FSaPoGoKXiozfcFSp%2B3rOYMfHiUxpnQrh9zM%2FMA&caseno=SPA/60/2020&cCode=1&cino=UKHC010027002020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "368e4de4f1683e47c79a8b35402405ff4083896d6c276ef56bcabf46acadc87c",
+ "fetched_at": "2026-12-20T10:36:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

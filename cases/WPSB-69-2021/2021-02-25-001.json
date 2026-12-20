@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/69/2021:2021-02-25-001",
+ "title": "AKHILESH KUMAR versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "AKHILESH KUMAR",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/69/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-02-25",
+ "cnr": "UKHC010017672021",
+ "doc_kind": "order",
+ "order_type": "WPSB/69/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkMDXLYhentBeBp8twmi53rwfIKq4dimzd8Jy6LnahNPZ&caseno=WPSB/69/2021&cCode=1&cino=UKHC010017672021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cf41c0d70298ef072dfe4132142592120c2fb0ab08248ce5001f9bd23bbc4f4a",
+ "fetched_at": "2026-12-20T10:30:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -6,10 +6,10 @@
  "registration_number": "SPA /316/2018",
  "registration_date": "2018-05-09",
  "first_hearing_date": "2018-05-21",
- "next_hearing_date": "2026-11-03",
- "decision_date": null,
- "case_stage": "JUST AFTER FRESH MATTERS -252",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-11-03",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Subhash Upadhyay",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
@@ -47,6 +47,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-03",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
   {
    "hearing_date": "2025-10-30",
    "business_date": "2025-09-15",
@@ -226,6 +233,15 @@
    "order_type": "SPA/316/2018",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL2ji2cYmIMTh53EWj%2BdjDVfUJc9Yv1R3Sze%2BGqNN1O7Q&caseno=SPA/316/2018&cCode=1&cino=UKHC010059492018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-03",
+   "order_type": "SPA/316/2018",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL2ji2cYmIMTh53EWj%2BdjDVfrMt8H5UelKTPf40LTbFZH&caseno=SPA/316/2018&cCode=1&cino=UKHC010059492018&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

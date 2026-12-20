@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/123/2007:2007-06-15-001",
+ "title": "DR. SANDEEP KAUR versus STATE AND ORS.",
+ "petitioner": "DR. SANDEEP KAUR",
+ "respondent": "STATE AND ORS.",
+ "case_no": "WPSB/123/2007",
+ "case_type": "WPSB",
+ "decision_date": "2007-06-15",
+ "cnr": "UKHC010013792007",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/123/2007",
+ "judges": [
+  "Hon'ble Mr. Justice Rajeev Gupta,Hon'ble Mr. Justice J. C. S. Rawat"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJrAh1HxiTMqzLhPKpHciiygo2mUSfdYWI7vnjlpvXwV&caseno=WPSB/123/2007&cCode=1&cino=UKHC010013792007&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5fb44bb9cba74155fbea3791e0836960ab7723b8ba9f8f388941779afdb51dca",
+ "fetched_at": "2026-12-20T10:27:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

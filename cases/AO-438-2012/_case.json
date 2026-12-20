@@ -6,10 +6,10 @@
  "registration_number": "AO /438/2012",
  "registration_date": "2012-08-31",
  "first_hearing_date": "2014-09-10",
- "next_hearing_date": "2026-10-13",
- "decision_date": null,
- "case_stage": "PRONOUNCEMENT OF JUDGMENT -2",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-10-13",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
@@ -63,6 +63,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-13",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": ""
+  },
   {
    "hearing_date": null,
    "business_date": "2026-09-29",
@@ -174,6 +181,15 @@
    "order_type": "AO/438/2012",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrPi7Ss8LwBCqXRAyIbcO8bhk5MITZX%2F4w%2B%2F3tgmZeHbY&caseno=AO/438/2012&cCode=1&cino=UKHC010015092012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-09-29",
+   "order_type": "AO/438/2012",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrPi7Ss8LwBCqXRAyIbcO8biPbHj1gsjfapuiTKI7dS8E&caseno=AO/438/2012&cCode=1&cino=UKHC010015092012&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

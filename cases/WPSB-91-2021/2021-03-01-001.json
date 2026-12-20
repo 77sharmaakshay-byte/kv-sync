@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/91/2021:2021-03-01-001",
+ "title": "KARAMVEER versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "KARAMVEER",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/91/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-03-01",
+ "cnr": "UKHC010025712021",
+ "doc_kind": "order",
+ "order_type": "WPSB/91/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNjoXhF5G6Xu%2FDHaFy6Vd%2B2CBrcigr2rMKp1q298v2To&caseno=WPSB/91/2021&cCode=1&cino=UKHC010025712021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0cb3913890e57a1a8ab782fe9263ab3309b485b6fe4f1b79eb0990f1c5361aa4",
+ "fetched_at": "2026-12-20T10:30:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

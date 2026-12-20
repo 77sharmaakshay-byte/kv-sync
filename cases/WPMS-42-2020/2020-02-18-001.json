@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/42/2020:2020-02-18-001",
+ "title": "DEHRADUN WASTE MANAGEMENT PVT LTD versus NAGAR NIGAM DEHRADUN",
+ "petitioner": "DEHRADUN WASTE MANAGEMENT PVT LTD",
+ "respondent": "NAGAR NIGAM DEHRADUN",
+ "case_no": "WPMS/42/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-02-18",
+ "cnr": "UKHC010002032020",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/42/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPLOqrNG0wv9i8Fn%2FFN1ZWJWD6T5tH4Ra5cqUX1GXCz0&caseno=WPMS/42/2020&cCode=1&cino=UKHC010002032020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "80c3e1b2866c7646f24008763e80177e5aee07d54a2f82b13c3867cf612d592e",
+ "fetched_at": "2026-12-20T10:38:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

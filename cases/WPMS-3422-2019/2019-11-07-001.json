@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3422/2019:2019-11-07-001",
+ "title": "SANJAY MEHTA versus CANARA BANK",
+ "petitioner": "SANJAY MEHTA",
+ "respondent": "CANARA BANK",
+ "case_no": "WPMS/3422/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-11-07",
+ "cnr": "UKHC010180422019",
+ "doc_kind": "order",
+ "order_type": "WPMS/3422/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF43ZGFmDZj5JfjL5vYpKw6TRQU1kJHnSlc6dCqcEoDsy&caseno=WPMS/3422/2019&cCode=1&cino=UKHC010180422019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b859f2dcd389eb5886a1570bef42db4870e9ebd417b4297e1b02c1b719a97ab8",
+ "fetched_at": "2026-12-20T10:36:27+00:00",
+ "fetched_by": "fetch_live.py"
+}
