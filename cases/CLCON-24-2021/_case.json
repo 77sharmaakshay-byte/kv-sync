@@ -1,0 +1,91 @@
+{
+ "cnr_number": "UKHC010004522021",
+ "case_type": "CLCON",
+ "filing_number": "CLCON /267/2021",
+ "filing_date": "2021-01-12",
+ "registration_number": "CLCON /24/2021",
+ "registration_date": "2021-01-12",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2021-03-23",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "SHYAM LAL",
+   "advocate": "HARENDRA BELWAL"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "MASOOM ALI SARWAR",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "IRA UPRETI",
+   "advocate": "SUBHASH UPADHYAY"
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "12"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2021-01-13",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2021-03-23",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2021-01-15",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-01-15",
+   "business_date": "2021-01-13",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2021-01-15",
+   "order_type": "CLCON/24/2021",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBfSQE1a6zfJSiZfdSyTqCIi9xtL4JSVCucjRsSLc73K&caseno=CLCON/24/2021&cCode=1&cino=UKHC010004522021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-03-23",
+   "order_type": "CLCON/24/2021",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBfSQE1a6zfJSiZfdSyTqCIUpq54HtKsRnj%2FqhjNdLDo&caseno=CLCON/24/2021&cCode=1&cino=UKHC010004522021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/233/2021:2023-07-25-006",
+ "title": "SHABNAM versus UTTARAKHAND PUBLIC SERVICE COMMISSION HARIDWAR",
+ "petitioner": "SHABNAM",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION HARIDWAR",
+ "case_no": "WPSB/233/2021",
+ "case_type": "WPSB",
+ "decision_date": "2023-07-25",
+ "cnr": "UKHC010074302021",
+ "doc_kind": "order",
+ "order_type": "WPSB/233/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkMQT7PjikpTuqKjbbTp%2FF1m9eApWt0gyxgI%2Fs6UvkR56&caseno=WPSB/233/2021&cCode=1&cino=UKHC010074302021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1f783615ea4bbabae6e570e3b309ca4f69fa0d2b2da48ce82cbc6c6ff3901a34",
+ "fetched_at": "2026-12-20T08:45:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

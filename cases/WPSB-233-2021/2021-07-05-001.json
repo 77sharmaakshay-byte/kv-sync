@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/233/2021:2021-07-05-001",
+ "title": "SHABNAM versus UTTARAKHAND PUBLIC SERVICE COMMISSION HARIDWAR",
+ "petitioner": "SHABNAM",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION HARIDWAR",
+ "case_no": "WPSB/233/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-07-05",
+ "cnr": "UKHC010074302021",
+ "doc_kind": "order",
+ "order_type": "WPSB/233/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkMQT7PjikpTuqKjbbTp%2FF1n1mP0kWqtQHeZ7g4NAbI0T&caseno=WPSB/233/2021&cCode=1&cino=UKHC010074302021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "85d56bcbe33462057ed5d7cdf039802b73cf8040102f253edad4c636c23a377d",
+ "fetched_at": "2026-12-20T08:45:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

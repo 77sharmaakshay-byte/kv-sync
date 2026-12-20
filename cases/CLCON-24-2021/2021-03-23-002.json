@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/24/2021:2021-03-23-002",
+ "title": "SHYAM LAL versus MASOOM ALI SARWAR",
+ "petitioner": "SHYAM LAL",
+ "respondent": "MASOOM ALI SARWAR",
+ "case_no": "CLCON/24/2021",
+ "case_type": "CLCON",
+ "decision_date": "2021-03-23",
+ "cnr": "UKHC010004522021",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/24/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBfSQE1a6zfJSiZfdSyTqCIUpq54HtKsRnj%2FqhjNdLDo&caseno=CLCON/24/2021&cCode=1&cino=UKHC010004522021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "503c4d879e24e63594e3ac8a38ef572ca652b9fe241407d7a5f870aa870b6430",
+ "fetched_at": "2026-12-20T08:44:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

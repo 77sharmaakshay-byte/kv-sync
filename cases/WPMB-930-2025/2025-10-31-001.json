@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/930/2025:2025-10-31-001",
+ "title": "KULVINDER SINGH versus PUNJAB NATIONAL BANK LTD",
+ "petitioner": "KULVINDER SINGH",
+ "respondent": "PUNJAB NATIONAL BANK LTD",
+ "case_no": "WPMB/930/2025",
+ "case_type": "WPMB",
+ "decision_date": "2025-10-31",
+ "cnr": "UKHC010171282025",
+ "doc_kind": "order",
+ "order_type": "WPMB/930/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS (AFTER FRESH) -30",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm101nirs58JwQKjoJKH9ffpWcN0eFv%2FicQwzGRi1M588&caseno=WPMB/930/2025&cCode=1&cino=UKHC010171282025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3b475fba2847f13296b7a448446a12df6481cc0382e269cea6206dcd0a3610ca",
+ "fetched_at": "2026-12-20T08:53:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

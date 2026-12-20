@@ -1,0 +1,91 @@
+{
+ "cnr_number": "UKHC010114322021",
+ "case_type": "CLCON",
+ "filing_number": "CLCON /4859/2021",
+ "filing_date": "2021-09-18",
+ "registration_number": "CLCON /413/2021",
+ "registration_date": "2021-09-18",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": null,
+ "case_stage": "ADMISSION MATTERS -25",
+ "status": "",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "RAKESH KUMAR SHARMA",
+   "advocate": "HARENDRA BELWAL"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "MASOOM ALI SARWAR",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "MANGLA PRASAD TRIPATHI",
+   "advocate": "SUBHASH UPADHYAY"
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "12"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2021-09-20",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-11-29",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-11-29",
+   "business_date": "2023-08-29",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2021-09-20",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2021-09-20",
+   "order_type": "CLCON/413/2021",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkAIr1K6LOMsNlCj06EG4SJodB7kqFerEICEu7%2B2JUpeb&caseno=CLCON/413/2021&cCode=1&cino=UKHC010114322021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-08-29",
+   "order_type": "CLCON/413/2021",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkAIr1K6LOMsNlCj06EG4SJpb7W028YqzeL1MkVUOoUlh&caseno=CLCON/413/2021&cCode=1&cino=UKHC010114322021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

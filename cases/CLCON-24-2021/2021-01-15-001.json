@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/24/2021:2021-01-15-001",
+ "title": "SHYAM LAL versus MASOOM ALI SARWAR",
+ "petitioner": "SHYAM LAL",
+ "respondent": "MASOOM ALI SARWAR",
+ "case_no": "CLCON/24/2021",
+ "case_type": "CLCON",
+ "decision_date": "2021-01-15",
+ "cnr": "UKHC010004522021",
+ "doc_kind": "order",
+ "order_type": "CLCON/24/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBfSQE1a6zfJSiZfdSyTqCIi9xtL4JSVCucjRsSLc73K&caseno=CLCON/24/2021&cCode=1&cino=UKHC010004522021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9ae15eaca46346e92b90bc42ad28989beef71a015a3ea8ffa18ccbba7ed74216",
+ "fetched_at": "2026-12-20T08:44:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

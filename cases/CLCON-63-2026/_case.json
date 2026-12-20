@@ -1,0 +1,87 @@
+{
+ "cnr_number": "UKHC010033532026",
+ "case_type": "CLCON",
+ "filing_number": "CLCON /1785/2026",
+ "filing_date": "2026-02-27",
+ "registration_number": "CLCON /63/2026",
+ "registration_date": "2026-02-27",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": null,
+ "case_stage": "ADMISSION MATTERS -25",
+ "status": "",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Pithoragarh",
+ "petitioners": [
+  {
+   "name": "HEERA LAL",
+   "advocate": "I D PALIWAL,ROHIT KUMAR,ROHIT KUMAR, ,ROHIT KUMAR"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "REENA JOSHI",
+   "advocate": "ASHISH JOSHI"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Contempt of Courts Act, 1971 (Act No. 70 of 1971)",
+   "sections": "12"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2026-03-10",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ashish Naithani",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-05-18",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST III"
+  },
+  {
+   "hearing_date": "2026-05-18",
+   "business_date": "2026-05-04",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": "2026-05-04",
+   "business_date": "2026-03-10",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ashish Naithani",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2026-03-10",
+   "order_type": "CLCON/63/2026",
+   "judge": "Hon'ble Mr. Justice Ashish Naithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqIgOp1eQn77gO0oUmtY0Con0K2K54FsOeqQ1%2BwHlITF&caseno=CLCON/63/2026&cCode=1&cino=UKHC010033532026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-05-04",
+   "order_type": "CLCON/63/2026",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqIgOp1eQn77gO0oUmtY0CoeWilr8OKbzqIzi%2BFc6RN%2F&caseno=CLCON/63/2026&cCode=1&cino=UKHC010033532026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

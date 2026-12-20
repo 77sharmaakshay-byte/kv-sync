@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/513/2020:2020-12-23-001",
+ "title": "KAILASH CHANDRA JOSHI versus MASSOM ALI SARWAR",
+ "petitioner": "KAILASH CHANDRA JOSHI",
+ "respondent": "MASSOM ALI SARWAR",
+ "case_no": "CLCON/513/2020",
+ "case_type": "CLCON",
+ "decision_date": "2020-12-23",
+ "cnr": "UKHC010135042020",
+ "doc_kind": "order",
+ "order_type": "CLCON/513/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjK02ShwcrDTkFy1CnSX2qbo3IwYHtT7o4xywfZL4hGBU&caseno=CLCON/513/2020&cCode=1&cino=UKHC010135042020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1d51fcf3c0a1a95eb083721f3896963b373b7f02b610474117c72f9387ba9ddc",
+ "fetched_at": "2026-12-20T08:45:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

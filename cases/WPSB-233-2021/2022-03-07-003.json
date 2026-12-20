@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/233/2021:2022-03-07-003",
+ "title": "SHABNAM versus UTTARAKHAND PUBLIC SERVICE COMMISSION HARIDWAR",
+ "petitioner": "SHABNAM",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION HARIDWAR",
+ "case_no": "WPSB/233/2021",
+ "case_type": "WPSB",
+ "decision_date": "2022-03-07",
+ "cnr": "UKHC010074302021",
+ "doc_kind": "order",
+ "order_type": "WPSB/233/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkMQT7PjikpTuqKjbbTp%2FF1kAMOphsSfyGS8ENP2tYBYe&caseno=WPSB/233/2021&cCode=1&cino=UKHC010074302021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a8c0d267c86f337b4724a9446a3205360ec4a687d0e4e1d717a988c778b4401c",
+ "fetched_at": "2026-12-20T08:45:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

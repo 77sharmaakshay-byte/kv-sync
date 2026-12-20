@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/14/2004:2004-10-05-001",
+ "title": "S.K. AGARWAL versus ORIENTAL BANK OF COMMERCE",
+ "petitioner": "S.K. AGARWAL",
+ "respondent": "ORIENTAL BANK OF COMMERCE",
+ "case_no": "WPMB/14/2004",
+ "case_type": "WPMB",
+ "decision_date": "2004-10-05",
+ "cnr": "UKHC010017612004",
+ "doc_kind": "judgment",
+ "order_type": "WPMB/14/2004",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice J. C. S. Rawat"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=uW%2Bn37LFVnslSkp6Wc1vIE4vGUbwKQbneB7sUsYnNaKl6Grn7cc3wUyVd89OCb4f&caseno=WPMB/14/2004&cCode=1&cino=UKHC010017612004&state_code=15&court_code=1&&appFlag=",
+ "sha256": "414e85bbd11ad9c33bb21e2acb81a0419ed0400ad02cc6d7dc0220bd3e149457",
+ "fetched_at": "2026-12-20T08:57:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

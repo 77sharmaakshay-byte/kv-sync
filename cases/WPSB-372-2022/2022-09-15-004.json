@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/372/2022:2022-09-15-004",
+ "title": "NEHA BUTOLA versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "NEHA BUTOLA",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/372/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-09-15",
+ "cnr": "UKHC010095752022",
+ "doc_kind": "order",
+ "order_type": "WPSB/372/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0yqsVBIodLOVMhHHXS7nZ%2BrndKk93gWRmNjHczmfWJKP&caseno=WPSB/372/2022&cCode=1&cino=UKHC010095752022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "975a536b0dec9bfb6ede89f3a48792fb62e9229d4eabb23d45456b5cf4d583df",
+ "fetched_at": "2026-12-20T09:13:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

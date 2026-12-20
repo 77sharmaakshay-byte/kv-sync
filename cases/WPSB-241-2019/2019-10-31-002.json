@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/241/2019:2019-10-31-002",
+ "title": "J. K. PATHAK versus UTTARAKHAND TRANSPORT CORPORATION",
+ "petitioner": "J. K. PATHAK",
+ "respondent": "UTTARAKHAND TRANSPORT CORPORATION",
+ "case_no": "WPSB/241/2019",
+ "case_type": "WPSB",
+ "decision_date": "2019-10-31",
+ "cnr": "UKHC010090782019",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/241/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwU1AZTqvTvVTToELuGTUWuPX70jlLzmR5AdB9cf2kNI&caseno=WPSB/241/2019&cCode=1&cino=UKHC010090782019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "18d10e6b6caf0cae52d3c9ca9dcfeced866ff4219c2f3c5b48927d5f615a091d",
+ "fetched_at": "2026-12-20T09:03:00+00:00",
+ "fetched_by": "fetch_live.py"
+}
