@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/401/2022:2022-11-03-005",
+ "title": "SAHBAZ HUSSAIN KHAN versus UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "petitioner": "SAHBAZ HUSSAIN KHAN",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+ "case_no": "WPSB/401/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-11-03",
+ "cnr": "UKHC010101742022",
+ "doc_kind": "order",
+ "order_type": "WPSB/401/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0z6PzUu9u3CQLKLtPwC0yCMU2AYHe76SX5K2W%2FLwTHwf&caseno=WPSB/401/2022&cCode=1&cino=UKHC010101742022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9c5a1ec5b825e731c730be9329c76dcc293ea4ff01fbe169868a3819ff39b89d",
+ "fetched_at": "2026-12-20T05:59:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

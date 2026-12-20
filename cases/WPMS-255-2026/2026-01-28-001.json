@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/255/2026:2026-01-28-001",
+ "title": "ASHOK SINGH versus CANARA BANK",
+ "petitioner": "ASHOK SINGH",
+ "respondent": "CANARA BANK",
+ "case_no": "WPMS/255/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-01-28",
+ "cnr": "UKHC010013702026",
+ "doc_kind": "order",
+ "order_type": "WPMS/255/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQjao4TT%2BKrm3UqmcBFOb7rLF9Laza3DzBrvTywExbVAW&caseno=WPMS/255/2026&cCode=1&cino=UKHC010013702026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0e7e84b9199ea230b5e03882b1247536b6fc9944b9ffb6ba308240c51aa4ca11",
+ "fetched_at": "2026-12-20T06:06:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/14/2026:2026-02-11-001",
+ "title": "ASHOK SINGH versus CANARA BANK",
+ "petitioner": "ASHOK SINGH",
+ "respondent": "CANARA BANK",
+ "case_no": "SPA/14/2026",
+ "case_type": "SPA",
+ "decision_date": "2026-02-11",
+ "cnr": "UKHC010004052026",
+ "doc_kind": "judgment",
+ "order_type": "SPA/14/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQtUXQCKSxFrfBdUhlOkJK3%2Bh%2BwPHzEwcO%2FRmPw4kXWG7&caseno=SPA/14/2026&cCode=1&cino=UKHC010004052026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "144c8ee0c661476e4b54b38b652639623d20c40c2ada43ac898efa18b0cef45e",
+ "fetched_at": "2026-12-20T06:07:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

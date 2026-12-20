@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/935/2018:2020-09-29-005",
+ "title": "HUKUM SINGH versus POOJA KAIHRA",
+ "petitioner": "HUKUM SINGH",
+ "respondent": "POOJA KAIHRA",
+ "case_no": "CLCON/935/2018",
+ "case_type": "CLCON",
+ "decision_date": "2020-09-29",
+ "cnr": "UKHC010195622018",
+ "doc_kind": "order",
+ "order_type": "CLCON/935/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGLy6XMy97ut%2Bdds46KwUMtDmCDxMQjKsi%2Bs4SEo6BkT7q&caseno=CLCON/935/2018&cCode=1&cino=UKHC010195622018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bc2e7f0e74349effe28b1672e675ef84974c44b12bc6294c9316064b1167e1e1",
+ "fetched_at": "2026-12-20T06:01:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

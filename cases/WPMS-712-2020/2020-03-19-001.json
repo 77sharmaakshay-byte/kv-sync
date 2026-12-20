@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/712/2020:2020-03-19-001",
+ "title": "RAHUL GAUTAM versus ORIENTAL BANK OF COMMERCE",
+ "petitioner": "RAHUL GAUTAM",
+ "respondent": "ORIENTAL BANK OF COMMERCE",
+ "case_no": "WPMS/712/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-03-19",
+ "cnr": "UKHC010041512020",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/712/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjEesKqKk2InnQMQcoa%2BgCzlkWsv1Lbsw5n8jcsjMNiHg&caseno=WPMS/712/2020&cCode=1&cino=UKHC010041512020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ca85b555d81a4941ec1f68a291a5dec6358a284bc5b6ffc8eb979d2c9b2aa57d",
+ "fetched_at": "2026-12-20T05:59:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/443/2022:2022-03-08-001",
+ "title": "ANIL KUMAR versus PUNJAB NATIONAL BANK BRANCH B S M CHOWK ROORKEE",
+ "petitioner": "ANIL KUMAR",
+ "respondent": "PUNJAB NATIONAL BANK BRANCH B S M CHOWK ROORKEE",
+ "case_no": "WPMS/443/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-03-08",
+ "cnr": "UKHC010027742022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/443/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05T8nau09%2F6wzceLzXrwpOSUCdmr0x8soywSwvodZxoC&caseno=WPMS/443/2022&cCode=1&cino=UKHC010027742022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9221bf1d30fee0d39170d857df7638108747d156cfe24519da0c0146872101e8",
+ "fetched_at": "2026-12-20T06:00:30+00:00",
+ "fetched_by": "fetch_live.py"
+}
