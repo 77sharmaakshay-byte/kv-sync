@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1995/2019:2019-10-15-002",
+ "title": "MANPREET versus STATE OF UTTARAKHAND",
+ "petitioner": "MANPREET",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1995/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-10-15",
+ "cnr": "UKHC010150012019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1995/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF3ByHI%2BJ5IJ7USkCuXZS2VpxGLpAuSxIfZd6S0RLqFLV&caseno=BA1/1995/2019&cCode=1&cino=UKHC010150012019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "325ce5f0e467e5470b5a8e535c4cdc4747bcb622cd90b7ce15af58c3dbde0420",
+ "fetched_at": "2026-12-20T17:05:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

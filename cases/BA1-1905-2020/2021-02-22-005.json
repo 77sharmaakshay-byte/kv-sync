@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1905/2020:2021-02-22-005",
+ "title": "PINKI versus STATE OF UTTARAKHAND",
+ "petitioner": "PINKI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1905/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-02-22",
+ "cnr": "UKHC010097602020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1905/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAXQi2Li09nX%2Blp8D%2BZ3Rob%2B26HXrBZjiPjftm%2FulxFI&caseno=BA1/1905/2020&cCode=1&cino=UKHC010097602020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5021d28d65152a607ddb8e66766ab2cff3a52b8a3e56fe8995af8364f1b8792b",
+ "fetched_at": "2026-12-20T17:04:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

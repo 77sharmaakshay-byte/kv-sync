@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/690/2025:2025-04-24-001",
+ "title": "AZAD versus STATE OF UTTARAKHAND",
+ "petitioner": "AZAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/690/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-04-24",
+ "cnr": "UKHC010054932025",
+ "doc_kind": "order",
+ "order_type": "BA1/690/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm0pcbNu9%2FbdVbq6zdjmfWWcUJpACRU3X6ni0NNB9KaTd&caseno=BA1/690/2025&cCode=1&cino=UKHC010054932025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6f64f1a33871e77c465d686e7a2943b7f6a82f2f743b12a12566ad7403ff4ede",
+ "fetched_at": "2026-12-20T16:55:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

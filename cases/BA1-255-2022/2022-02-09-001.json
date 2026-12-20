@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/255/2022:2022-02-09-001",
+ "title": "PARVEZ ANSARI versus STATE OF UTTARKAHAND",
+ "petitioner": "PARVEZ ANSARI",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "BA1/255/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-02-09",
+ "cnr": "UKHC010017562022",
+ "doc_kind": "order",
+ "order_type": "BA1/255/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04VIwDa2Kw4sFvNo77Ls2Jeaw575TQ%2BP3ANGJfGlYFm2&caseno=BA1/255/2022&cCode=1&cino=UKHC010017562022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4f53c9ef4e5ab35a445219215f87188bd9b3c2c3298a31d532f2688ab0285870",
+ "fetched_at": "2026-12-20T17:00:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

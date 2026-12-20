@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/49/2021:2026-04-02-020",
+ "title": "AJAY KUMAR PANDEY versus UNION OF INDIA",
+ "petitioner": "AJAY KUMAR PANDEY",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSB/49/2021",
+ "case_type": "WPSB",
+ "decision_date": "2026-04-02",
+ "cnr": "UKHC010011082021",
+ "doc_kind": "order",
+ "order_type": "WPSB/49/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkKeT1hz8oeBME3OzLEWOrkAQbWuy3SjWcwgvBWshiIN2&caseno=WPSB/49/2021&cCode=1&cino=UKHC010011082021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d73732dd67dec6884d9e77b10c21c33c88846d5effef6f77871ea15ab9ba2de3",
+ "fetched_at": "2026-12-20T16:54:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

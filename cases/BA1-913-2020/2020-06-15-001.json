@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/913/2020:2020-06-15-001",
+ "title": "HARISH CHANDRA versus STATE OF UTTARAKHAND",
+ "petitioner": "HARISH CHANDRA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/913/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-15",
+ "cnr": "UKHC010051312020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/913/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBpE4%2FnYWBD13G8ujqTZIPHE6XXhGCYsTLnIkqF22EWw&caseno=BA1/913/2020&cCode=1&cino=UKHC010051312020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1473a13fa2c55447722d094ffba1738db58ca14c19232ff1beebcb3f252d47c3",
+ "fetched_at": "2026-12-20T17:04:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

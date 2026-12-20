@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/547/2023:2023-03-03-001",
+ "title": "ARUN KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ARUN KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/547/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-03-03",
+ "cnr": "UKHC010034402023",
+ "doc_kind": "order",
+ "order_type": "BA1/547/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY1tOQslDbBlO7sFwUnrtcxx6Evac8mR4GM6Et72l5FdY&caseno=BA1/547/2023&cCode=1&cino=UKHC010034402023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b29cd6824562164685f304d225586dc150b971e2eb5197c5a34374465b704622",
+ "fetched_at": "2026-12-20T16:57:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

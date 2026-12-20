@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/3361/2021:2021-12-31-001",
+ "title": "ABID versus STATE OF UTTARAKHAND",
+ "petitioner": "ABID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/3361/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-12-31",
+ "cnr": "UKHC010167942021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/3361/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkFzMoBJxZsPepOGDZ3PM%2FpC%2BXOjMSerrOzMzWopE276G&caseno=BA1/3361/2021&cCode=1&cino=UKHC010167942021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "907bb4336b45028203b61d1a2de6e604f666b594f30e2fc57e08740dac35c6d7",
+ "fetched_at": "2026-12-20T17:00:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

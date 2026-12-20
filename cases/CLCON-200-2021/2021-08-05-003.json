@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/200/2021:2021-08-05-003",
+ "title": "ASHOK RANA versus OMPRAKASH",
+ "petitioner": "ASHOK RANA",
+ "respondent": "OMPRAKASH",
+ "case_no": "CLCON/200/2021",
+ "case_type": "CLCON",
+ "decision_date": "2021-08-05",
+ "cnr": "UKHC010060602021",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/200/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBnBd6S0v2lcpDqCK0dcRBNkugh2HQ%2FNhNm33EgfElux&caseno=CLCON/200/2021&cCode=1&cino=UKHC010060602021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a388e3a91235876443cc30cef259d5a917be8c41f03b08d6765d1d2116ec916f",
+ "fetched_at": "2026-12-20T16:52:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

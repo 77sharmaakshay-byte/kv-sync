@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/160/2021:2021-05-03-001",
+ "title": "SONU versus STATE OF UTTARAKHAND",
+ "petitioner": "SONU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLA/160/2021",
+ "case_type": "CRLA",
+ "decision_date": "2021-05-03",
+ "cnr": "UKHC010052662021",
+ "doc_kind": "order",
+ "order_type": "CRLA/160/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIeyXELZEXUbjTt1I7NT1mqUXxR7WSIzeX1i8kWA5uBC&caseno=CRLA/160/2021&cCode=1&cino=UKHC010052662021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c634b5ceba47cad70ce5e442d2157af5cc06210ad16b5c8417fbbdfc6743d504",
+ "fetched_at": "2026-12-20T17:09:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

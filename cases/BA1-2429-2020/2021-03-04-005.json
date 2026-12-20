@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2429/2020:2021-03-04-005",
+ "title": "NAIN SINGH versus STATE OF UTTARKAHAND",
+ "petitioner": "NAIN SINGH",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "BA1/2429/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-03-04",
+ "cnr": "UKHC010127562020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2429/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjASvv8GpG86WneGtfQn24GWAQGK%2BuiQK2fx8ywplP%2FvZ&caseno=BA1/2429/2020&cCode=1&cino=UKHC010127562020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "34f99d599a1ac84925911745534615e855c962b2a01bb99c6a5bdfbdf5a779b2",
+ "fetched_at": "2026-12-20T17:03:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/160/2021:2022-06-16-006",
+ "title": "SONU versus STATE OF UTTARAKHAND",
+ "petitioner": "SONU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLA/160/2021",
+ "case_type": "CRLA",
+ "decision_date": "2022-06-16",
+ "cnr": "UKHC010052662021",
+ "doc_kind": "order",
+ "order_type": "CRLA/160/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIeyXELZEXUbjTt1I7NT1moeh8qLaqpBV4Q58U8yeS3v&caseno=CRLA/160/2021&cCode=1&cino=UKHC010052662021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "685fecd2e99c1d0056dfb5185dfc6d4c816247987b61bb23205e43700692b7ac",
+ "fetched_at": "2026-12-20T17:09:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

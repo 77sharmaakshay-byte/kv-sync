@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/123/2021:2021-08-23-005",
+ "title": "MOHIT KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHIT KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLR/123/2021",
+ "case_type": "CRLR",
+ "decision_date": "2021-08-23",
+ "cnr": "UKHC010053622021",
+ "doc_kind": "order",
+ "order_type": "CRLR/123/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkCQ%2BKWxDQ8ilux0w1mqu3cYYxEVEa0XGGv7qVUjW06V0&caseno=CRLR/123/2021&cCode=1&cino=UKHC010053622021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "45f916969172292a165cd317afc0b8e20863056761cdbb278ccea8b8a020d621",
+ "fetched_at": "2026-12-20T17:13:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

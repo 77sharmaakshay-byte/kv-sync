@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2498/2021:2022-01-13-005",
+ "title": "ANIL KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ANIL KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2498/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-01-13",
+ "cnr": "UKHC010119412021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2498/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNg657j%2FCqfDbiChph1IFBs4jryK2SFC2Dkzuh9A8TTV&caseno=BA1/2498/2021&cCode=1&cino=UKHC010119412021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1fd4b73f590c16123da8560e27ee58a318175a365a28886e9559f40db1fc1228",
+ "fetched_at": "2026-12-20T17:00:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

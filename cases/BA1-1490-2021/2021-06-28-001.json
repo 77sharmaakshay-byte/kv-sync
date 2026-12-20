@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1490/2021:2021-06-28-001",
+ "title": "AAMIR versus STATE OF UTTARAKHAND",
+ "petitioner": "AAMIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1490/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-06-28",
+ "cnr": "UKHC010071082021",
+ "doc_kind": "order",
+ "order_type": "BA1/1490/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEe1ZWeo43VOlAfGuXpnqNcxfl1FOm2SPtYRp2BdgsNn&caseno=BA1/1490/2021&cCode=1&cino=UKHC010071082021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c8ea4ba5c874d4d7652a44a0d4280442205eabab2ea6ecc6e45b9927e8979fe8",
+ "fetched_at": "2026-12-20T17:02:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

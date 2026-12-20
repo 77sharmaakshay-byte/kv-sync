@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1677/2021:2021-08-09-005",
+ "title": "ARVIND versus STATE OF UTTARAKHAND",
+ "petitioner": "ARVIND",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1677/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-09",
+ "cnr": "UKHC010077582021",
+ "doc_kind": "order",
+ "order_type": "BA1/1677/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEuiFijTsM%2FFrIFbNwZV5S3El80aY5fYP5BKHREWFakU&caseno=BA1/1677/2021&cCode=1&cino=UKHC010077582021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e920c16d203e45a0a7619a39725bec66325ce587a9bde2068c34a4a503f4d9af",
+ "fetched_at": "2026-12-20T17:01:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

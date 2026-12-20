@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1905/2020:2021-01-29-003",
+ "title": "PINKI versus STATE OF UTTARAKHAND",
+ "petitioner": "PINKI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1905/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-01-29",
+ "cnr": "UKHC010097602020",
+ "doc_kind": "order",
+ "order_type": "BA1/1905/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAXQi2Li09nX%2Blp8D%2BZ3Roazs8uzKIP59pwLwuFb1OL%2F&caseno=BA1/1905/2020&cCode=1&cino=UKHC010097602020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a2c7f95fd26a4f41348b6adcf587624347b20d806c0d55d0c2a78018a38920e9",
+ "fetched_at": "2026-12-20T17:04:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

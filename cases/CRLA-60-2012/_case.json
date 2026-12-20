@@ -1,0 +1,79 @@
+{
+ "cnr_number": "UKHC010019112012",
+ "case_type": "CRLA",
+ "filing_number": "CRLA /1004793/2012",
+ "filing_date": "2012-03-12",
+ "registration_number": "CRLA /60/2012",
+ "registration_date": "2012-03-12",
+ "first_hearing_date": "2017-11-28",
+ "next_hearing_date": null,
+ "decision_date": "2024-09-14",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Daily Lok Adalat",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "KRISHAN MURARI AGGARWAL",
+   "advocate": "B M PINGAL"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND AND ANOTHER",
+   "advocate": "G.A."
+  },
+  {
+   "name": "SACHIN",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "138 NI ACT"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2024-09-14",
+   "purpose": "Disposed",
+   "judge": "Daily Lok Adalat",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-05-11",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Daily Lok Adalat",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-09-08",
+   "business_date": "2018-08-07",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-08-07",
+   "business_date": "2017-11-28",
+   "purpose": "FOR ORDER -120",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-11-28",
+   "business_date": "2012-06-26",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": []
+}

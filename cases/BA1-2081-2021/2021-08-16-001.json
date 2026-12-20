@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2081/2021:2021-08-16-001",
+ "title": "TEK CHANDRA versus STATE OF UTTARAKHAND",
+ "petitioner": "TEK CHANDRA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2081/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-16",
+ "cnr": "UKHC010096902021",
+ "doc_kind": "order",
+ "order_type": "BA1/2081/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGpM1D0Xe6ebaqQ7Y%2B7tNGNF57D4%2F9N5jOOpeXSJlBi6&caseno=BA1/2081/2021&cCode=1&cino=UKHC010096902021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0e1e363825eb07d361f1281089cdd3a58b5dd288c86eb1ab00631e4f1817ea29",
+ "fetched_at": "2026-12-20T17:02:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

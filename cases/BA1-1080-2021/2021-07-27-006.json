@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1080/2021:2021-07-27-006",
+ "title": "ASIF versus STATE OF UTTARAKHAND",
+ "petitioner": "ASIF",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1080/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-07-27",
+ "cnr": "UKHC010057592021",
+ "doc_kind": "order",
+ "order_type": "BA1/1080/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEiyMcHrws2cwTvsKqYwh9XikGzXN8kfJK%2BHWsrcDaox&caseno=BA1/1080/2021&cCode=1&cino=UKHC010057592021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "03183ce5a20c74c3c80dcfe3d8a081c8afd524849cfb8b33f4f6e4d3c456c848",
+ "fetched_at": "2026-12-20T17:02:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1905/2020:2021-02-15-004",
+ "title": "PINKI versus STATE OF UTTARAKHAND",
+ "petitioner": "PINKI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1905/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-02-15",
+ "cnr": "UKHC010097602020",
+ "doc_kind": "order",
+ "order_type": "BA1/1905/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAXQi2Li09nX%2Blp8D%2BZ3RoZWM9Fw2uM7kWK4TL%2FMFguF&caseno=BA1/1905/2020&cCode=1&cino=UKHC010097602020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "db040d619dab5978335f428a996474efb95805285c0027b110ca3923d40323f1",
+ "fetched_at": "2026-12-20T17:04:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

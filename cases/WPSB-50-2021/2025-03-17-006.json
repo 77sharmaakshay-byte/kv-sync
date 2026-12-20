@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/50/2021:2025-03-17-006",
+ "title": "VIJAY KUMAR DOHAREY versus UNION OF INDIA",
+ "petitioner": "VIJAY KUMAR DOHAREY",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSB/50/2021",
+ "case_type": "WPSB",
+ "decision_date": "2025-03-17",
+ "cnr": "UKHC010011092021",
+ "doc_kind": "order",
+ "order_type": "WPSB/50/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkG6x4Gjdxp8P%2FGYoWH1uqsTmtgmePi%2BB2PGAfZvfdHPK&caseno=WPSB/50/2021&cCode=1&cino=UKHC010011092021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b78781e7c94be81edb0633ca430d54facc91b41d68f0803c4a6c258ad74fff89",
+ "fetched_at": "2026-12-20T16:53:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

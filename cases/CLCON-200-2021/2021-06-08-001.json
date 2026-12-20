@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/200/2021:2021-06-08-001",
+ "title": "ASHOK RANA versus OMPRAKASH",
+ "petitioner": "ASHOK RANA",
+ "respondent": "OMPRAKASH",
+ "case_no": "CLCON/200/2021",
+ "case_type": "CLCON",
+ "decision_date": "2021-06-08",
+ "cnr": "UKHC010060602021",
+ "doc_kind": "order",
+ "order_type": "CLCON/200/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBnBd6S0v2lcpDqCK0dcRBNH3OVci7OtXiydZ1yv68pq&caseno=CLCON/200/2021&cCode=1&cino=UKHC010060602021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d7450ebdf667a6d394fed62d431fc1f9328c4ed2821dbd3933fea31eee27378c",
+ "fetched_at": "2026-12-20T16:52:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

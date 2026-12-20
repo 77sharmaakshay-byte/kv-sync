@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2302/2021:2021-10-05-002",
+ "title": "ASIF ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "ASIF ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2302/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-10-05",
+ "cnr": "UKHC010107852021",
+ "doc_kind": "order",
+ "order_type": "BA1/2302/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDIdcm1WumW6nPz1GXBBPj4WRDXVyWQGzqbWeITUvnIM&caseno=BA1/2302/2021&cCode=1&cino=UKHC010107852021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5c6f4d08996a4f7933b92ddddd5d26e02b1af2b4f887a563c2a2419129fbbb29",
+ "fetched_at": "2026-12-20T17:01:26+00:00",
+ "fetched_by": "fetch_live.py"
+}
