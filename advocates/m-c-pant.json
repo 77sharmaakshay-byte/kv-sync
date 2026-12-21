@@ -6,7 +6,7 @@
  ],
  "echo": "",
  "status": "Both",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-21",
  "cases": [
   {
    "case": "WPMS/1323/2013",
@@ -4286,6 +4286,13 @@
    "naam": "M C PANT"
   },
   {
+   "case": "WPPIL/177/2026",
+   "cnr": "UKHC010091942025",
+   "petitioner": "RAMESH CHANDRA LAKHERA",
+   "respondent": "",
+   "naam": "M C PANT"
+  },
+  {
    "case": "WPPIL/40/2025",
    "cnr": "UKHC010034112025",
    "petitioner": "SAURABH JAIN, DIRECTOR, M/S ARKS UNIVERSAL PVT LTD",
@@ -4408,13 +4415,6 @@
    "case": "WPCRL/1246/2016",
    "cnr": "UKHC010041562016",
    "petitioner": "SRI MANOJ KOTHIYAL",
-   "respondent": "",
-   "naam": "M C PANT"
-  },
-  {
-   "case": "ABA/692/2025",
-   "cnr": "UKHC010091942025",
-   "petitioner": "RAMESH CHANDRA LAKHERA",
    "respondent": "",
    "naam": "M C PANT"
   },
@@ -5536,6 +5536,34 @@
    "cnr": "UKHC010001982009",
    "petitioner": "GHANSHYAM PANT",
    "respondent": "STATE COOPERATIVE TRIBUNAL",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSB/781/2026",
+   "cnr": "UKHC010224632026",
+   "petitioner": "GARIB SINGH",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSB/780/2026",
+   "cnr": "UKHC010224412026",
+   "petitioner": "OM PLESH",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSB/779/2026",
+   "cnr": "UKHC010224082026",
+   "petitioner": "BOTI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSB/775/2026",
+   "cnr": "UKHC010223562026",
+   "petitioner": "SATISH KUMAR MITTAL",
+   "respondent": "STATE OF UTTARAKHAND",
    "naam": "M C PANT"
   },
   {
@@ -7020,6 +7048,62 @@
    "cnr": "UKHC010038342009",
    "petitioner": "PREM PRASAD BHATT",
    "respondent": "STATE PUBLIC SERVICE TRIBUNAL DEHRADUN and OTHERS",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSS/3393/2026",
+   "cnr": "UKHC010229772026",
+   "petitioner": "AMIT SATI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSS/3392/2026",
+   "cnr": "UKHC010229762026",
+   "petitioner": "BHUVNESHWARI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSS/3364/2026",
+   "cnr": "UKHC010228052026",
+   "petitioner": "RAVEENDRA SINGH PUNDIR",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSS/3362/2026",
+   "cnr": "UKHC010227842026",
+   "petitioner": "NAWAL NEET NEGI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSS/3304/2026",
+   "cnr": "UKHC010226362026",
+   "petitioner": "SUCHITRA",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSS/3294/2026",
+   "cnr": "UKHC010225252026",
+   "petitioner": "PRADEEP KUMAR SANWAL",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSS/3292/2026",
+   "cnr": "UKHC010225232026",
+   "petitioner": "NARESH SINGH",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPSS/3236/2026",
+   "cnr": "UKHC010222722026",
+   "petitioner": "PRAKASH CHANDRA JOSHI",
+   "respondent": "STATE OF UTTARAKHAND",
    "naam": "M C PANT"
   },
   {
@@ -9484,6 +9568,13 @@
    "cnr": "UKHC010061992018",
    "petitioner": "Brahampal Singh",
    "respondent": "Utpal Kumar",
+   "naam": "M C PANT"
+  },
+  {
+   "case": "WPPIL/178/2026",
+   "cnr": "UKHC010222782026",
+   "petitioner": "UTTARAKHAND VAN VIKAS NIGAM KARAMCHARI SANGH",
+   "respondent": "STATE OF UTTARAKHAND",
    "naam": "M C PANT"
   },
   {
@@ -17934,6 +18025,13 @@
    "petitioner": "BEENA DHAMI",
    "respondent": "DHRUV SHARMA",
    "naam": "M.C. PANT"
+  },
+  {
+   "case": "ABA/692/2025",
+   "cnr": "UKHC010091942025",
+   "petitioner": "RAMESH CHANDRA LAKHERA",
+   "respondent": "",
+   "naam": "M C PANT"
   }
  ]
 }

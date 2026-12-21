@@ -5,7 +5,7 @@
  ],
  "echo": "",
  "status": "Both",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-21",
  "cases": [
   {
    "case": "FA/36/2017",
@@ -2273,13 +2273,6 @@
    "cnr": "UKHC010098832019",
    "petitioner": "ANUJ AGARWAL",
    "respondent": "MAHESH KUMAR GUPTA",
-   "naam": "PIYUSH GARG"
-  },
-  {
-   "case": "SA/13/2012",
-   "cnr": "UKHC010006282012",
-   "petitioner": "SMT. RAJ KUMARI  AGGARWAL (DECEASED)",
-   "respondent": "SMT. GYAN KAUR",
    "naam": "PIYUSH GARG"
   },
   {
@@ -6224,13 +6217,6 @@
    "naam": "PIYUSH GARG"
   },
   {
-   "case": "WPMB/921/2025",
-   "cnr": "UKHC010170112025",
-   "petitioner": "REGISTRAR GENERAL",
-   "respondent": "",
-   "naam": "PIYUSH GARG"
-  },
-  {
    "case": "WPMB/663/2025",
    "cnr": "UKHC010124582025",
    "petitioner": "SEETA CHAUHAN",
@@ -10155,13 +10141,6 @@
    "cnr": "UKHC010013402016",
    "petitioner": "NANDRANI AGNIHOTRI",
    "respondent": "",
-   "naam": "PIYUSH GARG"
-  },
-  {
-   "case": "SA/13/2016",
-   "cnr": "UKHC010032652016",
-   "petitioner": "UDAY SINGH",
-   "respondent": "RAMESH VERMA",
    "naam": "PIYUSH GARG"
   },
   {
@@ -29797,6 +29776,27 @@
    "cnr": "UKHC010049842007",
    "petitioner": "LEELAMBER KANDPAL",
    "respondent": "L.N. GOSWAMI AND OTHERS",
+   "naam": "PIYUSH GARG"
+  },
+  {
+   "case": "SA/13/2012",
+   "cnr": "UKHC010006282012",
+   "petitioner": "SMT. RAJ KUMARI  AGGARWAL (DECEASED)",
+   "respondent": "SMT. GYAN KAUR",
+   "naam": "PIYUSH GARG"
+  },
+  {
+   "case": "WPMB/921/2025",
+   "cnr": "UKHC010170112025",
+   "petitioner": "REGISTRAR GENERAL",
+   "respondent": "",
+   "naam": "PIYUSH GARG"
+  },
+  {
+   "case": "SA/13/2016",
+   "cnr": "UKHC010032652016",
+   "petitioner": "UDAY SINGH",
+   "respondent": "RAMESH VERMA",
    "naam": "PIYUSH GARG"
   }
  ]

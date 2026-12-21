@@ -5,7 +5,7 @@
  ],
  "echo": "",
  "status": "Both",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-21",
  "cases": [
   {
    "case": "FA/207/2019",
@@ -4320,13 +4320,6 @@
    "naam": "PRABHA NAITHANI"
   },
   {
-   "case": "C528/1684/2026",
-   "cnr": "UKHC010135932026",
-   "petitioner": "SURENDRA DUTT NAITHANI AND ORS",
-   "respondent": "USHA NAITHANI",
-   "naam": "PRABHA NAITHANI"
-  },
-  {
    "case": "C528/1641/2026",
    "cnr": "UKHC010132652026",
    "petitioner": "BHARTI RAWAT BARSWAL",
@@ -4898,6 +4891,13 @@
    "cnr": "UKHC010088082023",
    "petitioner": "BHUWAN CHANDRA PANDEY",
    "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPMS/3978/2026",
+   "cnr": "UKHC010229342026",
+   "petitioner": "VIRENDRA SINGH",
+   "respondent": "DISTRICT MAGISTRATE HARIDWAR",
    "naam": "PRABHA NAITHANI"
   },
   {
@@ -6283,6 +6283,195 @@
    "case": "WPSB/37/2020",
    "cnr": "UKHC010017012020",
    "petitioner": "PARAM PAL SINGH",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3376/2026",
+   "cnr": "UKHC010228962026",
+   "petitioner": "VISHAL DEEP",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3349/2026",
+   "cnr": "UKHC010227662026",
+   "petitioner": "RAKESH KUMAR",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3348/2026",
+   "cnr": "UKHC010227652026",
+   "petitioner": "PARMESHWARI BAHUGUNA",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3347/2026",
+   "cnr": "UKHC010227682026",
+   "petitioner": "SHISH RAM UNIYAL",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3346/2026",
+   "cnr": "UKHC010227672026",
+   "petitioner": "DWARIKA PRASAD BAHUGUNA",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3345/2026",
+   "cnr": "UKHC010227622026",
+   "petitioner": "JITENDRA SINGH",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3344/2026",
+   "cnr": "UKHC010227612026",
+   "petitioner": "SWAROOP SINGH",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3343/2026",
+   "cnr": "UKHC010227602026",
+   "petitioner": "MAMTA THAPLIYAL",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3342/2026",
+   "cnr": "UKHC010227582026",
+   "petitioner": "KULANAND",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3341/2026",
+   "cnr": "UKHC010227592026",
+   "petitioner": "KRISHNA NAUTIYAL",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3340/2026",
+   "cnr": "UKHC010227572026",
+   "petitioner": "SANGEETA RATURI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3339/2026",
+   "cnr": "UKHC010227562026",
+   "petitioner": "VIKRAM SINGH PAYAL",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3338/2026",
+   "cnr": "UKHC010227552026",
+   "petitioner": "HARISH KUNWAR",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3337/2026",
+   "cnr": "UKHC010227542026",
+   "petitioner": "VINOD NAWANI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3336/2026",
+   "cnr": "UKHC010227532026",
+   "petitioner": "PRAMILA NEGI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3335/2026",
+   "cnr": "UKHC010227522026",
+   "petitioner": "SHASHI VERMA",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3334/2026",
+   "cnr": "UKHC010227512026",
+   "petitioner": "PRATEEK SAKLANI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3333/2026",
+   "cnr": "UKHC010227482026",
+   "petitioner": "JAYENDRA SINGH BHANDARI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3332/2026",
+   "cnr": "UKHC010227472026",
+   "petitioner": "SANGEETA BHATT",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3331/2026",
+   "cnr": "UKHC010227462026",
+   "petitioner": "GAURI DEVI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3330/2026",
+   "cnr": "UKHC010227452026",
+   "petitioner": "VINOD SINGH",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3329/2026",
+   "cnr": "UKHC010227422026",
+   "petitioner": "SAROJINI VAISHNAV",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3328/2026",
+   "cnr": "UKHC010227402026",
+   "petitioner": "BISHAL MANI AWASTHI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3327/2026",
+   "cnr": "UKHC010227392026",
+   "petitioner": "DHYAN SINGH",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3326/2026",
+   "cnr": "UKHC010227382026",
+   "petitioner": "MURARI SINGH",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3325/2026",
+   "cnr": "UKHC010227372026",
+   "petitioner": "TOTA RAM",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "WPSS/3324/2026",
+   "cnr": "UKHC010227352026",
+   "petitioner": "TRILOCHAN BHATT",
    "respondent": "STATE OF UTTARAKHAND",
    "naam": "PRABHA NAITHANI"
   },
@@ -7704,6 +7893,13 @@
    "case": "C528/941/2024",
    "cnr": "UKHC010196062024",
    "petitioner": "SUSHIL KUMAR",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "BA1/2200/2026",
+   "cnr": "UKHC010222992026",
+   "petitioner": "ABDUL RAHEEM ALIAS CHHOTA ALIAS CHHOTU",
    "respondent": "STATE OF UTTARAKHAND",
    "naam": "PRABHA NAITHANI"
   },
@@ -15191,6 +15387,20 @@
    "naam": "PRABHA NAITHANI"
   },
   {
+   "case": "C528/2891/2026",
+   "cnr": "UKHC010226822026",
+   "petitioner": "ISRAR AHMAD",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "C528/2871/2026",
+   "cnr": "UKHC010225632026",
+   "petitioner": "ARJUN SAINI",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
    "case": "C528/2641/2026",
    "cnr": "UKHC010210192026",
    "petitioner": "KRISHNAKANT",
@@ -16353,6 +16563,13 @@
    "naam": "PRABHA NAITHANI"
   },
   {
+   "case": "WPMS/3966/2026",
+   "cnr": "UKHC010228602026",
+   "petitioner": "SUNITA VIDYARTHI",
+   "respondent": "District Level Development Authority Nainital",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
    "case": "WPMS/3672/2018",
    "cnr": "UKHC010195512018",
    "petitioner": "JASKIRAN SINGH",
@@ -16497,6 +16714,13 @@
    "cnr": "UKHC010069032020",
    "petitioner": "CHAKRADHARI TARA PRASAD SHUKLA",
    "respondent": "ASSISTANT GENERAL MANAGER UCO BANK ZONAL OFFICE DEHRADUN",
+   "naam": "PRABHA NAITHANI"
+  },
+  {
+   "case": "C528/1684/2026",
+   "cnr": "UKHC010135932026",
+   "petitioner": "SURENDRA DUTT NAITHANI AND ORS",
+   "respondent": "USHA NAITHANI",
    "naam": "PRABHA NAITHANI"
   },
   {

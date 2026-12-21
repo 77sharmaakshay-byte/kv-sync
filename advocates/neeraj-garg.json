@@ -5,7 +5,7 @@
  ],
  "echo": "",
  "status": "Both",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-21",
  "cases": [
   {
    "case": "WPMS/3651/2018",
@@ -1170,24 +1170,10 @@
    "naam": "NEERAJ GARG"
   },
   {
-   "case": "SPA/263/2023",
-   "cnr": "UKHC010115342023",
-   "petitioner": "SUBHASH KUMAR",
-   "respondent": "SRI GURU RAM RAI UNIVERSITY",
-   "naam": "NEERAJ GARG"
-  },
-  {
    "case": "WPMS/2247/2011",
    "cnr": "UKHC010062012011",
    "petitioner": "AMARNATH SINGH",
    "respondent": "STATE OF UTTARAKHAND AND ORS",
-   "naam": "NEERAJ GARG"
-  },
-  {
-   "case": "AO/66/2019",
-   "cnr": "UKHC010018182019",
-   "petitioner": "NATIONAL INSURANCE COMPANY LIMITED",
-   "respondent": "SMT. REENA RAWAT",
    "naam": "NEERAJ GARG"
   },
   {
@@ -2524,27 +2510,6 @@
    "case": "WPMB/1056/2025",
    "cnr": "UKHC010196222025",
    "petitioner": "NAGAR PALIKA PARISHAD",
-   "respondent": "",
-   "naam": "NEERAJ GARG"
-  },
-  {
-   "case": "WPMB/178/2023",
-   "cnr": "UKHC010115702023",
-   "petitioner": "GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
-   "respondent": "",
-   "naam": "NEERAJ GARG"
-  },
-  {
-   "case": "WPMB/151/2023",
-   "cnr": "UKHC010103552023",
-   "petitioner": "GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
-   "respondent": "",
-   "naam": "NEERAJ GARG"
-  },
-  {
-   "case": "WPMB/115/2023",
-   "cnr": "UKHC010089032023",
-   "petitioner": "GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLAGE (SGRRIM AND HS)",
    "respondent": "",
    "naam": "NEERAJ GARG"
   },
@@ -4243,13 +4208,6 @@
    "naam": "NEERAJ GARG"
   },
   {
-   "case": "WPMS/775/2023",
-   "cnr": "UKHC010039342023",
-   "petitioner": "GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
-   "respondent": "",
-   "naam": "NEERAJ GARG"
-  },
-  {
    "case": "WPMS/741/2023",
    "cnr": "UKHC010037702023",
    "petitioner": "RASHIDA",
@@ -5626,13 +5584,6 @@
    "cnr": "UKHC010011102014",
    "petitioner": "SMT. NEELAM",
    "respondent": "",
-   "naam": "NEERAJ GARG"
-  },
-  {
-   "case": "SA/108/2014",
-   "cnr": "UKHC010027022014",
-   "petitioner": "SMT. REKHA GOYAL",
-   "respondent": "SRI DALIP SINGH CHAUHAN",
    "naam": "NEERAJ GARG"
   },
   {
@@ -9272,27 +9223,6 @@
    "case": "SPA/323/2023",
    "cnr": "UKHC010141752023",
    "petitioner": "UTTARAKHAND PURV SAINIK KALYAN BOARD NIGAM LTD",
-   "respondent": "",
-   "naam": "NEERAJ GARG"
-  },
-  {
-   "case": "SPA/267/2023",
-   "cnr": "UKHC010115932023",
-   "petitioner": "SRI GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
-   "respondent": "",
-   "naam": "NEERAJ GARG"
-  },
-  {
-   "case": "SPA/266/2023",
-   "cnr": "UKHC010115922023",
-   "petitioner": "SRI GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
-   "respondent": "",
-   "naam": "NEERAJ GARG"
-  },
-  {
-   "case": "SPA/264/2023",
-   "cnr": "UKHC010115382023",
-   "petitioner": "SRI GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
    "respondent": "",
    "naam": "NEERAJ GARG"
   },
@@ -13410,13 +13340,6 @@
    "cnr": "UKHC010091372012",
    "petitioner": "SHAFEEQ AHMED",
    "respondent": "SMT. NIRMAL RANI",
-   "naam": "NEERAJ GARG"
-  },
-  {
-   "case": "CRLR/495/2026",
-   "cnr": "UKHC010112782026",
-   "petitioner": "NIMISHA BHARDWAJ",
-   "respondent": "AASHISH BHARDWAJ",
    "naam": "NEERAJ GARG"
   },
   {
@@ -23819,6 +23742,83 @@
    "cnr": "UKHC010099302012",
    "petitioner": "FOOD CORPORATION OF INDIA",
    "respondent": "RAJBIR SINGH ANAND AND ANR.",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "SPA/263/2023",
+   "cnr": "UKHC010115342023",
+   "petitioner": "SUBHASH KUMAR",
+   "respondent": "SRI GURU RAM RAI UNIVERSITY",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "AO/66/2019",
+   "cnr": "UKHC010018182019",
+   "petitioner": "NATIONAL INSURANCE COMPANY LIMITED",
+   "respondent": "SMT. REENA RAWAT",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "WPMB/178/2023",
+   "cnr": "UKHC010115702023",
+   "petitioner": "GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
+   "respondent": "",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "WPMB/151/2023",
+   "cnr": "UKHC010103552023",
+   "petitioner": "GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
+   "respondent": "",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "WPMB/115/2023",
+   "cnr": "UKHC010089032023",
+   "petitioner": "GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLAGE (SGRRIM AND HS)",
+   "respondent": "",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "WPMS/775/2023",
+   "cnr": "UKHC010039342023",
+   "petitioner": "GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
+   "respondent": "",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "SA/108/2014",
+   "cnr": "UKHC010027022014",
+   "petitioner": "SMT. REKHA GOYAL",
+   "respondent": "SRI DALIP SINGH CHAUHAN",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "SPA/267/2023",
+   "cnr": "UKHC010115932023",
+   "petitioner": "SRI GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
+   "respondent": "",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "SPA/266/2023",
+   "cnr": "UKHC010115922023",
+   "petitioner": "SRI GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
+   "respondent": "",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "SPA/264/2023",
+   "cnr": "UKHC010115382023",
+   "petitioner": "SRI GURU RAM RAI INSTITUTE OF MEDICAL AND HEALTH SCIENCES COLLEGE",
+   "respondent": "",
+   "naam": "NEERAJ GARG"
+  },
+  {
+   "case": "CRLR/495/2026",
+   "cnr": "UKHC010112782026",
+   "petitioner": "NIMISHA BHARDWAJ",
+   "respondent": "AASHISH BHARDWAJ",
    "naam": "NEERAJ GARG"
   }
  ]

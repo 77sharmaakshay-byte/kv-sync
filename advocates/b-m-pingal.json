@@ -6,7 +6,7 @@
  ],
  "echo": "",
  "status": "Both",
- "fetched": "2026-12-11",
+ "fetched": "2026-12-21",
  "cases": [
   {
    "case": "AO/190/2015",
@@ -275,10 +275,24 @@
    "naam": "B M PINGAL"
   },
   {
+   "case": "CRLR/971/2026",
+   "cnr": "UKHC010229602026",
+   "petitioner": "KANCHAN JOSHI",
+   "respondent": "RAHUL JOSHI",
+   "naam": "B M PINGAL"
+  },
+  {
    "case": "CRLR/941/2026",
    "cnr": "UKHC010220892026",
    "petitioner": "NANDAN NAYAL",
    "respondent": "BARKHA",
+   "naam": "B M PINGAL"
+  },
+  {
+   "case": "CRLR/744/2026",
+   "cnr": "UKHC010169232026",
+   "petitioner": "KHUSHI PAINULY",
+   "respondent": "",
    "naam": "B M PINGAL"
   },
   {
@@ -4058,6 +4072,13 @@
    "case": "ABA/467/2023",
    "cnr": "UKHC010095562023",
    "petitioner": "CHANDER SINGH RAPHAL",
+   "respondent": "STATE OF UTTARAKHAND",
+   "naam": "B M PINGAL"
+  },
+  {
+   "case": "BA1/2230/2026",
+   "cnr": "UKHC010228452026",
+   "petitioner": "SHARAD SINGH",
    "respondent": "STATE OF UTTARAKHAND",
    "naam": "B M PINGAL"
   },
@@ -8453,6 +8474,13 @@
   {
    "case": "WPMS/2589/2026",
    "cnr": "UKHC010150272026",
+   "petitioner": "UPASANA MEHTA",
+   "respondent": "KAMAL PRASAD",
+   "naam": "B M PINGAL"
+  },
+  {
+   "case": "WPMS/3853/2026",
+   "cnr": "UKHC010222582026",
    "petitioner": "UPASANA MEHTA",
    "respondent": "KAMAL PRASAD",
    "naam": "B M PINGAL"
