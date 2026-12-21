@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/234/2005:2005-03-19-001",
+ "title": "LAXMAN versus STATE",
+ "petitioner": "LAXMAN",
+ "respondent": "STATE",
+ "case_no": "BA1/234/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-03-19",
+ "cnr": "UKHC010052892005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/234/2005",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55h%2BBcHSzk%2FK9l6X8Ba%2BVmDtK2%2FoZR51hIBrvMHwNcm%2B%2F&caseno=BA1/234/2005&cCode=1&cino=UKHC010052892005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4d479c91c89e61a48ef00ced0aa213835e749865ce2072c1ee6088f54fdddbeb",
+ "fetched_at": "2026-12-21T07:32:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

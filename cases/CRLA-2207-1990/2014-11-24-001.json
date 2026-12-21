@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/2207/1990:2014-11-24-001",
+ "title": "KHEM RAM versus STATE",
+ "petitioner": "KHEM RAM",
+ "respondent": "STATE",
+ "case_no": "CRLA/2207/1990",
+ "case_type": "CRLA",
+ "decision_date": "2014-11-24",
+ "cnr": "UKHC010174662003",
+ "doc_kind": "order",
+ "order_type": "CRLA/2207/1990",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr77lkri2vx0pU71WjLK3adNo4h936%2FNjy2iH2UdNnbwX&caseno=CRLA/2207/1990&cCode=1&cino=UKHC010174662003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "161c9653aee6c612e2d5d152a3a243329498e3ad1855cf72d66cf5b6f6692d0d",
+ "fetched_at": "2026-12-21T08:06:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

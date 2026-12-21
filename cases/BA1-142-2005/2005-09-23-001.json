@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/142/2005:2005-09-23-001",
+ "title": "AMREEK SINGH versus STATE",
+ "petitioner": "AMREEK SINGH",
+ "respondent": "STATE",
+ "case_no": "BA1/142/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-09-23",
+ "cnr": "UKHC010052232005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/142/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55qHGLTrQJvoIoSDme1GKsuYfkA7h8qp9cGMZv9RirgCd&caseno=BA1/142/2005&cCode=1&cino=UKHC010052232005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "91d6385309faded31cf70da3d29647186b1b71d48a49c57652a72eabbc4a50db",
+ "fetched_at": "2026-12-21T07:46:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

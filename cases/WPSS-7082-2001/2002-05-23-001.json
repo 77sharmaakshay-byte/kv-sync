@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/7082/2001:2002-05-23-001",
+ "title": "SHAMBHU NATH versus G.M. STATE SUGAR CORP. DOIWALA",
+ "petitioner": "SHAMBHU NATH",
+ "respondent": "G.M. STATE SUGAR CORP. DOIWALA",
+ "case_no": "WPSS/7082/2001",
+ "case_type": "WPSS",
+ "decision_date": "2002-05-23",
+ "cnr": "UKHC010006392001",
+ "doc_kind": "judgment",
+ "order_type": "WPSS/7082/2001",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice P. C. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=d7dAH0ZhLK3DqPbaawu9o%2F0AUhpLxJjObk9CqJM7mN4FEl9KRqJd1FUrZS6Z7YMM&caseno=WPSS/7082/2001&cCode=1&cino=UKHC010006392001&state_code=15&court_code=1&&appFlag=",
+ "sha256": "65fb6cdb3f95e9e887afa3ced3739cb8e930c8a61095e153508d3424a7334442",
+ "fetched_at": "2026-12-21T08:00:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

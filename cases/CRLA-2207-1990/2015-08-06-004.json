@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/2207/1990:2015-08-06-004",
+ "title": "KHEM RAM versus STATE",
+ "petitioner": "KHEM RAM",
+ "respondent": "STATE",
+ "case_no": "CRLA/2207/1990",
+ "case_type": "CRLA",
+ "decision_date": "2015-08-06",
+ "cnr": "UKHC010174662003",
+ "doc_kind": "order",
+ "order_type": "CRLA/2207/1990",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh,Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr77lkri2vx0pU71WjLK3adOYei5si2XRbh8wZXU1IIl%2B&caseno=CRLA/2207/1990&cCode=1&cino=UKHC010174662003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b2606d13ac2e8c95a46d14941eaddf8039866841f4b0fa159f869db12d4f564e",
+ "fetched_at": "2026-12-21T08:06:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

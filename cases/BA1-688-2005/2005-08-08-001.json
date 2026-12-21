@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/688/2005:2005-08-08-001",
+ "title": "MEWA RAM versus STATE",
+ "petitioner": "MEWA RAM",
+ "respondent": "STATE",
+ "case_no": "BA1/688/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-08-08",
+ "cnr": "UKHC010068952005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/688/2005",
+ "judges": [
+  "Hon'ble Mr. Justice J. C. S. Rawat"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55k7A8VP4ngu0pE3a8%2FCDMLASXJGc%2FMsP3L7G5uzR3PdJ&caseno=BA1/688/2005&cCode=1&cino=UKHC010068952005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ea1ece9d07e10509b598c82984dffabf4e0623de85df0cd76e3d3cd02fce7dbe",
+ "fetched_at": "2026-12-21T07:29:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

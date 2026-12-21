@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/871/2005:2005-09-21-001",
+ "title": "NITIN YADAV versus STATE",
+ "petitioner": "NITIN YADAV",
+ "respondent": "STATE",
+ "case_no": "BA1/871/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-09-21",
+ "cnr": "UKHC010054722005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/871/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55inc%2FBwKr2JbFwKFx3fJTZf6as49y4sU01dlFWeMZrFa&caseno=BA1/871/2005&cCode=1&cino=UKHC010054722005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "87f5eb3968c87ca8886dfd8ed82b31eccb79565b11928b56073ad8c866d5b6f2",
+ "fetched_at": "2026-12-21T07:29:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

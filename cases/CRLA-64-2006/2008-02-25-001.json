@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/64/2006:2008-02-25-001",
+ "title": "RAYEES AHMAD versus STATE",
+ "petitioner": "RAYEES AHMAD",
+ "respondent": "STATE",
+ "case_no": "CRLA/64/2006",
+ "case_type": "CRLA",
+ "decision_date": "2008-02-25",
+ "cnr": "UKHC010071812006",
+ "doc_kind": "judgment",
+ "order_type": "CRLA/64/2006",
+ "judges": [
+  "Hon'ble Mr. Justice Prafulla C. Pant"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FqDBsDHvzMM9z57RVihxzOWKd%2BzPL8MOAKPcHlh9hPEdpFvYNnmWWoJ1BLwT25KT&caseno=CRLA/64/2006&cCode=1&cino=UKHC010071812006&state_code=15&court_code=1&&appFlag=",
+ "sha256": "334a5ad014f470df9e473b179c722115dfe5c5c108f2bdfa11f39f4eb34263c5",
+ "fetched_at": "2026-12-21T07:50:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

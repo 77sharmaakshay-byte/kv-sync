@@ -1,0 +1,63 @@
+{
+ "cnr_number": "UKHC010095222008",
+ "case_type": "DAO",
+ "filing_number": "DAO /1003452/2008",
+ "filing_date": "2008-02-18",
+ "registration_number": "DAO /12/2008",
+ "registration_date": "2008-02-18",
+ "first_hearing_date": "2008-04-15",
+ "next_hearing_date": null,
+ "decision_date": "2008-04-15",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Other",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "DHARAM SINGH",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "CHARAN SINGH AND OTHERS",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2008-04-15",
+   "purpose": "Disposed",
+   "judge": "Other",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2008-04-15",
+   "business_date": "2008-04-15",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2008-04-15",
+   "business_date": "2008-04-03",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-02-19",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": []
+}
