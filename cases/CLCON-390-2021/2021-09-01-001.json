@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/390/2021:2021-09-01-001",
+ "title": "RAJKUMAR versus TANU JAIN",
+ "petitioner": "RAJKUMAR",
+ "respondent": "TANU JAIN",
+ "case_no": "CLCON/390/2021",
+ "case_type": "CLCON",
+ "decision_date": "2021-09-01",
+ "cnr": "UKHC010103582021",
+ "doc_kind": "order",
+ "order_type": "CLCON/390/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIx1dNTEIRGh8WEK6SrwEMRH3MY8DpC04BbWaGDSI88v&caseno=CLCON/390/2021&cCode=1&cino=UKHC010103582021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0ee598eaf24f247300745be2c8874dfac1059c317a7e8d36c76d390ba7db7ecb",
+ "fetched_at": "2026-12-21T12:43:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

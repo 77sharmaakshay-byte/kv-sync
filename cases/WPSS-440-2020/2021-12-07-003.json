@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/440/2020:2021-12-07-003",
+ "title": "AMIT KUMAR versus DISTRICT JUDGE HARIDWAR",
+ "petitioner": "AMIT KUMAR",
+ "respondent": "DISTRICT JUDGE HARIDWAR",
+ "case_no": "WPSS/440/2020",
+ "case_type": "WPSS",
+ "decision_date": "2021-12-07",
+ "cnr": "UKHC010037112020",
+ "doc_kind": "judgment",
+ "order_type": "WPSS/440/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjEijUQT4oDKU6WqacxPEWDpCZ1VtS44wrcbFgG0mg8rq&caseno=WPSS/440/2020&cCode=1&cino=UKHC010037112020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d3ca2ecd8fe3df79b6475b8b1de417cd32aa79454288ade94033cd498f64a08d",
+ "fetched_at": "2026-12-21T12:46:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

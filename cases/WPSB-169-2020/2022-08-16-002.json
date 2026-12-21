@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/169/2020:2022-08-16-002",
+ "title": "STATE OF UTTARAKHAND versus CHANDRA SHEKHAR PANDEY",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "CHANDRA SHEKHAR PANDEY",
+ "case_no": "WPSB/169/2020",
+ "case_type": "WPSB",
+ "decision_date": "2022-08-16",
+ "cnr": "UKHC010067112020",
+ "doc_kind": "order",
+ "order_type": "WPSB/169/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJVr02qSAfXIJfDF7GNFDFM7welUJJ1poQoAEPtfh7tF&caseno=WPSB/169/2020&cCode=1&cino=UKHC010067112020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d4645d0ac979152e9ddd2a4d6233961df3e80e4d249f0b2edf417b3345ea128b",
+ "fetched_at": "2026-12-21T12:36:10+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/169/2020:2022-12-01-003",
+ "title": "STATE OF UTTARAKHAND versus CHANDRA SHEKHAR PANDEY",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "CHANDRA SHEKHAR PANDEY",
+ "case_no": "WPSB/169/2020",
+ "case_type": "WPSB",
+ "decision_date": "2022-12-01",
+ "cnr": "UKHC010067112020",
+ "doc_kind": "order",
+ "order_type": "WPSB/169/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJVr02qSAfXIJfDF7GNFDFN9exu6ZAMbeBrpGv48wbH0&caseno=WPSB/169/2020&cCode=1&cino=UKHC010067112020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9d1eb4e4833a9612d69c278dbb300295b23d0076cea76d62723f02d79d729e66",
+ "fetched_at": "2026-12-21T12:36:11+00:00",
+ "fetched_by": "fetch_live.py"
+}
