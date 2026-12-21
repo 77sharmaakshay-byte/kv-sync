@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/700/2026:2026-11-05-003",
+ "title": "ANSHUMAN MISHRA versus STATE OF UTTARAKHAND",
+ "petitioner": "ANSHUMAN MISHRA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/700/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-11-05",
+ "cnr": "UKHC010196702026",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/700/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQlR%2B%2BjDtUM6J%2ButX6ZuXy9bF13R7L3Y%2FizuLNC7Zu%2F1f&caseno=WPSB/700/2026&cCode=1&cino=UKHC010196702026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b386caa43de596893be18b3ae4248444b5d729f83be3938d2c71115eb633c787",
+ "fetched_at": "2026-12-21T23:45:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

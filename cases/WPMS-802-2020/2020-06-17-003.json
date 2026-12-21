@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/802/2020:2020-06-17-003",
+ "title": "KUSUM LATA versus SOMNATH",
+ "petitioner": "KUSUM LATA",
+ "respondent": "SOMNATH",
+ "case_no": "WPMS/802/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-06-17",
+ "cnr": "UKHC010048392020",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/802/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHLw%2BMRZlrIP6eabpwXBaD81yxJ1BHfiHZfyJh1RsYX5&caseno=WPMS/802/2020&cCode=1&cino=UKHC010048392020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "55982c72ddcdf2d32667168c0713b1507ef2b45910f5e7d5effaccee871de3cb",
+ "fetched_at": "2026-12-21T23:37:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2245/2021:2021-11-29-002",
+ "title": "MOHD IKRAM versus RAJESH BISHT",
+ "petitioner": "MOHD IKRAM",
+ "respondent": "RAJESH BISHT",
+ "case_no": "WPMS/2245/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-11-29",
+ "cnr": "UKHC010131362021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2245/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGsvvI5suTrAnsMGMyNn8pxdIRbON19SSduHURU57zgV&caseno=WPMS/2245/2021&cCode=1&cino=UKHC010131362021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "90a70318608df94727408b8ec7912a6dcdacd0ab87e7528757452b9b098245d7",
+ "fetched_at": "2026-12-21T23:36:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

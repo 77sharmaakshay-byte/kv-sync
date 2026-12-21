@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1123/2020:2020-08-06-004",
+ "title": "S C MATHUR versus PRAVEEN KUMAR",
+ "petitioner": "S C MATHUR",
+ "respondent": "PRAVEEN KUMAR",
+ "case_no": "WPMS/1123/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-08-06",
+ "cnr": "UKHC010065192020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1123/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBinSZxXLRy8TLF%2Fr%2FmQUNezU0ukDlbJMU4StIVA312W&caseno=WPMS/1123/2020&cCode=1&cino=UKHC010065192020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "39fc3de804e122c367ffe3960b9816a907a67c16e8b6278664c9605b6bcd38c0",
+ "fetched_at": "2026-12-21T23:38:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

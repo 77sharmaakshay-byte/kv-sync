@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1363/2020:2020-09-21-002",
+ "title": "JODH SINGH versus SHAKOOR",
+ "petitioner": "JODH SINGH",
+ "respondent": "SHAKOOR",
+ "case_no": "WPMS/1363/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-09-21",
+ "cnr": "UKHC010078822020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1363/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjC0jaYmRXj1llzaZZq6gPqV0gTm1UrpAToEQ7mdvJE2d&caseno=WPMS/1363/2020&cCode=1&cino=UKHC010078822020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b984466eec53120c568e87f12e487c4006fe515b586d8fbd3624c4b604298e1a",
+ "fetched_at": "2026-12-21T23:37:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

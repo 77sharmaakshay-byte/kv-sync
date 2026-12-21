@@ -6,11 +6,11 @@
  "registration_number": "FA /205/2026",
  "registration_date": "2026-10-08",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-03",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
- "case_stage": "Time Barred (Fresh Cases) -247",
+ "case_stage": "Order on Applications (Time Barred Cases) -250",
  "status": "",
- "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Subhash Upadhyay",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani , Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -43,6 +43,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-11-03",
+   "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
    "hearing_date": null,
    "business_date": "2026-10-09",
    "purpose": "FRESH CASES AS DEFECTIVE -236",
@@ -50,5 +57,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-11-03",
+   "order_type": "FA/205/2026",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQo85mSkRbWoMgPQXga1m2%2BsKw%2B3%2BsHh%2BU%2FNCvu%2FQEjUo&caseno=FA/205/2026&cCode=1&cino=UKHC010180832026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
