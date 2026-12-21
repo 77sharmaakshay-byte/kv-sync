@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Civil",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "employ, diseas, accid, workman",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "employ",
+  "diseas",
+  "accid",
+  "workman",
+  "death",
+  "injuri"
+ ],
+ "similar": [
+  {
+   "id": 277101,
+   "side": "other",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Supreme Court",
+   "tag": "Nateeja ? · shabdon se mila",
+   "verified": false,
+   "title": "ORIENTAL INS.CO.LTD. versus DYAMAVVA .",
+   "cite": "C.A. No.-000937-000937 - 2013 · 05.02.2013 · [\"B.S. CHAUHAN,JAGDISH SINGH KHEHAR\"]",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: record mein nahi.",
+   "quote": "“Page 10 10 which the workman was continuously absent from work in consequence of the disablement caused by the disease: Provided further that in case of partial disablement due to the contracting of any such disease and which does not force the workman to absent himself from work the period of two years shall be counted from the day the workman gives notice of the disablement to his employer: Provided further that if…”"
+  },
+  {
+   "id": 28594,
+   "side": "bad",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "ORIENTAL INSURANCE CO. LTD. versus DYAMAWA & ORS.",
+   "cite": "2013 INSC 76 · 05.02.2013",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“752 A section (8) by reason of the fact that payment of compensation to any person has been obtained by fraud, impersonation or other improper means, any amount so paid to or on behalf of such person may be recovered in the manner hereinafter provided in section 31.\" B c D E F G H xxx xxx xxx 10. Notice and Claim.-(1) No claim for compensation shall be entertained by a Commissioner unless notice of the accident has b…”"
+  },
+  {
+   "id": 24303,
+   "side": "good",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "MALLIKARJUNA G. HIREMATH versus BRANCH MANAGER, ORIENTAL INSURANCE CO. LTD.&  ANR.",
+   "cite": "2009 INSC 168 · 12.02.2009",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“' \\, ~ ... • ,..> .. MALLIKARJUNA G. HIREMATH V. BRANCH MANAGER, 329 ORIENTAL INSURANCE CO. LTD.&ANR. [DR. ARIJIT PASAYAT J.] be enough for the workman to succeed, but the same A would depend upon the fact of each case. 15. An accident may lead to death but that an accident had taken place must be proved. Only because a death has taken place in course of employment will not amount to accident. In other words, death m…”"
+  },
+  {
+   "id": 13992,
+   "side": "good",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "THE REGIONAL DIRECTOR, E.S.I. CORPORATION AND ANR. versus FRANCIS DE COSTA AND ANR.",
+   "cite": "1996 INSC 1037 · 11.09.1996",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“-\" ·l 1'1:11 REGNL. DIRECTOR, E.S.L CORPN. v. FRANCIS DECOSTA!SEN,J.] 809 was pronounced dead. The postmortem revealed that he died of cardiac A failure. Both the Employees' Insurance Court and the Single Judge of the High Court held that the employee had not died as a result of an accident in the course of employment. On appeal, the Division Bench held that both the Employees' Insurance Court and the Single Judge we…”"
+  },
+  {
+   "id": 22750,
+   "side": "good",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "THE ORIENTAL INSURANCE COMPANY LTD. versus SORUMAI GOGOI AND ORS.",
+   "cite": "2008 INSC 189 · 14.02.2008",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“886 i_ A 19. The view which we have taken find support from a judgment of this Court in Mackinnon Machenzie & Co. (P) Ltd. ,. v. Ibrahim Hameed lssak [(1969) 2 SCC 607], holding : ,, \"To come within the Act the injury by accident must arise 8 both out of and in the course of employment. The words \"in the course of the employment\" mean \"in the course of the work which the workman is employed to do and which l is incid…”"
+  },
+  {
+   "id": 21105,
+   "side": "bad",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SHAKUNTALA CHANDRAKANT SHRESHTI versus PRABHAKAR MARUTI GARVALI AND ANR.",
+   "cite": "2006 INSC 833 · 10.11.2006",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“946 [2006] SUPP. 8 S.C.R. A cases of accident, whether 'internal' or 'external' is some concrete happening at a definite point of time and incapacity resulting from happening. 17. An accident happening to a person in or about any premises at which, he is for the time being employed for the purpose of his B employer's trade or business shall be deemed to arise out of and in the course of employ~ent.\" c Legal propositi…”"
+  },
+  {
+   "id": 27296,
+   "side": "bad",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SANJEEV KUMAR SAMRAT versus NATIONAL INSURANCE CO. LTD. AND OTHERS",
+   "cite": "2012 INSC 576 · 11.12.2012",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B [2012) 13 S.C.R. 174 SANJEEV KUMAR SAMRAT v. NATIONAL INSURANCE CO. LTD. AND OTHERS (Civil Appeal No. 8925 of 2012 etc.) DECEMBER 11, 2012 [K.S. RADHAKRISHNAN AND DIPAK MISRA, JJ.] Motor Vehicles Act, 1988 - ss. 147 and 167 - Insured goods vehicle - Hired - Accident of the vehicle - Causing C death of the hirer and its two employees - Claim for compensation - Tribunal holding that Insurance company was liable to …”"
+  },
+  {
+   "id": 50294,
+   "side": "bad",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/90/2003 of UNITED INDIA INSURANCE CO. LTD. Vs JANAKI PRASAD and ORS.",
+   "cite": "AO/90/2003 · 27.08.2004",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Company well in time about the death of the aforesaid workman in the said accident. The receipts of the registered letters were also filed on the record before the Tribunal. Hence the ground of challenge has no force. Proviso (a) of Sec. 10 of the Workmen's Compensation Act, 1923 also provides that want of a notice shall not be a bar to the entertainment of a claim preferably in a death case. Proviso (a) of Sec. 10 a…”"
+  },
+  {
+   "id": 74437,
+   "side": "bad",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/326/2006 of FARM MANAGER UTTARANCHAL SAINIK PUNARVAS SANSTHAN Vs COMMISSIONER FOR WORKMEN COMPENSATION and ORS",
+   "cite": "AO/326/2006 · 27.11.2008",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“3 6- Heard learned counsel for the parties and perused the record. 7- Learned counsel for the appellant has submitted that the deceased workman suffered fatal injuries caused by some motor accident at a far off place from the Agricultural Farm where he was employed. The accident neither arose in the course of employment nor out of employment of the deceased workman, therefore, the Workmenís Compensation Commissioner …”"
+  },
+  {
+   "id": 73465,
+   "side": "good",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/437/2007 of UK TRANSPORT CORPORATION AND ANOTHER Vs SMT. SARITA DEVI",
+   "cite": "AO/437/2007 · 15.02.2008",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“(b) In respect of nay 2[injury, not resulting in death 3[or permanent total disablement] cause by] an accident which is directly attributable to- (i) The workman having been at the time thereof under the influence of drink or drugs, or (ii) The willful disobedience of the workman to an order expressly given, or to a rule expressly trained, for the purpose of securing the safety of workmen, or (iii) The willful remova…”"
+  },
+  {
+   "id": 48631,
+   "side": "good",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/238/2000 of BHOPAL SINGH RAWAT Vs FACTORY MANAGER, BHARAT ELECTRONICS LTD.",
+   "cite": "AO/238/2000 · 26.10.2004",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“first of the days during which the workman was continuously absent from work in consequence of the disablement caused by the disease: [Provided] further that in case of partial disablement due to the contracting of any such disease and which does not force the workman to absent himself from work the period of two years shall be counted from the day the workman gives notice of the disablement to his employer: Provided…”"
+  },
+  {
+   "id": 88708,
+   "side": "good",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/531/2007 of NATIONAL INSURANCE CO. LTD. Vs SMT. ANITA AND OTHERS",
+   "cite": "AO/531/2007 · 18.05.2010",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“6 \"3. Employer's liability for compensation:- (1) If personal injury is caused to a workman by accident arising out of and in the course of his employment, his employer shall be liable to pay compensation in accordance with the provisions of this Chapter: Provided that the employer shall not be so liable- (a) in respect of any injury which does not result in the total or partial disablement of the workman for a perio…”"
+  },
+  {
+   "id": 75168,
+   "side": "bad",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/346/2007 of EXECUTIVE ENGINEER Vs SMT. IQBAL BANO AND OTHERS",
+   "cite": "AO/346/2007 · 01.04.2008",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“the claimants/respondents were awarded compensation of Rs. 3,30,324-58 P. 2- The facts, in short, giving rise to this appeal, are that the petitioners/respondents filed a petition before the Workmen's Compensation Commissioner / Assistant Labour Commissioner, Haridwar for compensation in lieu of death of Mahtab Ali in an accident. According to the petitioners deceased Mahtab Ali was employed as a labourer in the Elec…”"
+  },
+  {
+   "id": 102704,
+   "side": "other",
+   "q": "(\"employ\" AND \"diseas\") OR (\"employ\" AND \"accid\") OR (\"employ\" AND \"workman\") OR (\"employ\" AND \"death\") OR (\"diseas\" AND \"accid\") OR (\"diseas\" AND \"workman\") OR (\"diseas\" AND \"death\") OR (\"accid\" AND \"workman\") OR (\"accid\" AND \"death\") OR (\"workman\" AND \"death\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/439/2008 of NATIONAL INSURANCE COMPANY LTD Vs SMT. PREMA DEVI AND OTHERS",
+   "cite": "AO/439/2008 · 22.11.2012",
+   "why": "Is case ke orders ke khaas shabd (employ, diseas, accid, workman, death) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“Appeal From Order No. 439/2008 National Insurance Company. ...Appellant. Versus Smt. Prema Devi and others. ...Respondents. Mr. Lalit Belwal, Advocate for the appellant. Mr. P.S. Rawat and Ms. Joyce Irwin, Advocates for respondent nos. 1 to 4. None appears for respondent no.5. Dated: November 22 , 2012 Hon'ble V.K. Bist, J. This appeal, preferred under Section 30 of Workmen's Compensation Act, 1923 (hereinafter refer…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
