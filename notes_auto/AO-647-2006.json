@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Civil",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "claimant, disabl, accid, compens",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "claimant",
+  "disabl",
+  "accid",
+  "compens",
+  "amput",
+  "driver"
+ ],
+ "similar": [
+  {
+   "id": 22665,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "K. JANARDHAN  versus UNITED INDIA INSURANCE CO. LTD. & ANR.",
+   "cite": "2008 INSC 624 · 09.05.2008",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“160 (2008] 8 S.C.R. A one argument during the course of the hearing. He has submit-ted that the claimant - appellant being a tanker driver, the loss of his right leg ipso facto meant a total disablement as under-stood in terms of Section 2(1)(e) of the Workmen's Compen-sation Act and as such the appellant was entitled to have his s compensation computed on that basis. In support of this plea, the learned counsel has …”"
+  },
+  {
+   "id": 26376,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Supreme Court",
+   "tag": "Aanshik paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "B. KOTHANDAPANI versus TAMIL NADU STATE TRANSPORT CORPORATION LTD.",
+   "cite": "2011 INSC 393 · 12.05.2011",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Aanshik paksh mein.",
+   "quote": "“[2011) 6 S.C.R. 791 B. KOTHANDAPANI v. 1AMIL NADU STATE TRANSPORT CORPORATION LTD. (Civil Appeal Nos. 4330-4331 of 2011) MAY 12, 2011 [P. SATHASIVAM AND DR. B.S. CHAUHAN, JJ.] Motor Vehicles Act, 1988: A B Compensation towards \"permanent disability\" - In a c motor vehicle accident claimant-Foreman suffered partial loss of eye-sight and amputation of right hand finger - HELD: Tribunal rightly awarded compensation unde…”"
+  },
+  {
+   "id": 24831,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "S. SURESH versus ORIENTAL INSURANCE CO. LTD. & ANR.",
+   "cite": "2009 INSC 1135 · 14.09.2009",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A S. SURESH + -..., v. ORIENTAL INSURANCE CO. LTD. & ANR. (Civil Appeal No. 7641 of 2009) B SEPTEMBER 14, 2009 [D.K. JAIN AND H.L. DATTU, JJ.] ,__. Workmen's Compensation Act, 1923: \" c ss. 2(1)(1), 4(1)(c)(ii) - Schedule I - 'Total disablement' - Permanent disability - Loss of 100% earning capacity - Compensation -Lorry driver in an accident got injured - His . leg amputed up to knee - Commissioner for Workmen's Com…”"
+  },
+  {
+   "id": 31442,
+   "side": "other",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Supreme Court",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "THE NEW INDIA ASSURANCE CO. LTD. versus GAJENDER YADAV AND ORS.",
+   "cite": "2017 INSC 614 · 13.07.2017",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“THE NEW INDIA ASSURANCE CO. LTD. v. GAJENDER YADAV AND ORS. (Civil Appeal No. 9006 of 2017) JULY 13, 2017 [KURIAN JOSEPH AND R. BANUMATHI, JJ.) A B Motor accident - Quantum of compensation - On facts, claimant aged 3 7 years, working as Security Officer met with an c accident - Amputation of left leg below knee causing 85% permanent disability - Tribunal awarded compensation of Rs. 6,87,000/- with interest @ 9% pa fr…”"
+  },
+  {
+   "id": 9827,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "RAMESH CHANDRA versus RANDHIR SINGH AND ORS.",
+   "cite": "1990 INSC 180 · 03.05.1990",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“RAMESH CHANDRA v. RANDHIR SINGH AND ORS. (VICE VERSA) MAY 3, 1990 [L.M. SHARMA AND M.M. PUNCHHI, JJ.] Motor Vehicles Act, 1939: Section 110-B-Motor Accident Claim-Award of compensation under separate head \"general damages for pain, suffering and loss of enjoyment of life\" in addition to compen-A B sation for impairment of capacity to earn-Whether justified. C ,,,.- Section 110-CC-Award of interest on amount of compen…”"
+  },
+  {
+   "id": 22703,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "RAJESH KUMAR @ RAJU versus YUDHVIR SINGH & ANR.",
+   "cite": "2008 INSC 655 · 13.05.2008",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“536 A the total qisability at 30% only. It was pointed out that the appel-lant was an indoor patient in the Lady Harding Hospital for a month. The injury suffered by him was considered to be a griev-ous one and allegedly one-third of his lower limb had been amputated. In view of the fact that no evidence, contrary thereto, B has been produced by the respondents, it was urged that the learned Tribunal as also the High…”"
+  },
+  {
+   "id": 5937,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "PRATAP NARAIN SINGH DEO versus SRINIVAS SABATA AND ANR.",
+   "cite": "1975 INSC 301 · 04.12.1975",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B c D 874 (1976] 2 S.C.R. and ordered the payment of penalty to the extent of ?0 p.;:r cent, together with interest at 6 percent per annum, makmg a total of Rs. 15,092/-. The appellant felt aggrieved and filed a writ petition in the High Court of Orissa, but it was dismissed summarily on October 10, 1969. He has therefore come up in appeal to this Court by special leave. It has not been disputed before us that the …”"
+  },
+  {
+   "id": 263861,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/45/2012 of SMT. MOHNI DEVI Vs M/S. KASHIPUR AUTOMOBILES SERVICE",
+   "cite": "AO/45/2012 · 29.12.2025",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2 Udhawala on Afzalgarh-Jaspur road, Police Station Afzalgarh, District Bijnor, a tractor-trolley came from the opposite direction. In an attempt to save the tractor-trolley, the tanker went out of control and collided with a house. Due to the impact, the cleaner side window opened, as a result of which the claimant fell down from the tanker and his right hand was crushed under the rear wheel of the tanker. Immediate…”"
+  },
+  {
+   "id": 59713,
+   "side": "other",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/257/2006 of PRADEEP NEGI Vs UTTARANCHAL STATE TRANSPORT CORP.",
+   "cite": "AO/257/2006 · 26.04.2006",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“disabled for rest of his life and the same has adversely affected all his future prospects. 4. Respondent Uttaranchal Road Transport Corporation contested the claim denying the manner of the accident alleged in the claim petition. 5. The Tribunal, on the evidence led by the parties, found that claimant Pradeep Negi suffered multiple injuries in the accident which took place on 16.11.2004; that the injuries suffered b…”"
+  },
+  {
+   "id": 47981,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/284/2002 of ORIENTAL INSURANCE CO. LTD. Vs NAVIN CHANDRA PANDAY and ORS.",
+   "cite": "AO/284/2002 · 28.08.2004",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“No. D.I.G.-8827 being driven rashly and negligently by its driver with the result the claimant sustained grievous injuries and consequently, the leg of the claimant was amputated at thigh level. The claimant was going to his motor bike No. UP 04C-0107 on the fateful day. Due to the injuries received by the claimant, he has become permanently disabled, hence the claim petition was preferred. The Opposite Parties conte…”"
+  },
+  {
+   "id": 50233,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/133/2003 of UNITED INDIA INSURANCE CO. LTD. Vs BHAGWAN SINGH and ORS.",
+   "cite": "AO/133/2003 · 26.08.2004",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Brief facts of the case are that the claimant was driver in Swaraj Mazda Truck No. U.P. 29-1069. He was driving the said Truck on 29.6.2001 from Champawat to Bareilly. At about 2 a.m. in the night of 29/30.6.2001, there was head-on collision of this truck with the offending bus no. UP-26-8302, which was being driven rashly and negligently by its driver. In the accident, the claimant sustained grievous injuries and hi…”"
+  },
+  {
+   "id": 184869,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/559/2014 of National Insurance Co. Ltd. Vs Bhuwan Chandra Gunwant AND OTHERS",
+   "cite": "AO/559/2014 · 12.02.2020",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“5 upon the income tax return filed by the injured for financial year 2008-09 has held the annual income of the claimant as `1,22,080/-. The Tribunal has rightly held annual income of the injured as ` 1,22,080/- on the basis of the income tax return. Income tax return is the best document to prove the income of a person. Therefore, the Tribunal has not committed illegality in taking into consideration the said documen…”"
+  },
+  {
+   "id": 158371,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/252/2009 of VIRENDER SINGH @ VEERU Vs PRAMOD KUMAR GUPTA and OTHERS",
+   "cite": "AO/252/2009 · 22.06.2018",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“4 9. Neither the owner of the offending vehicle nor the National Insurance Company Ltd. has filed the appeal against the findings recorded by the Tribunal in judgment and award dated 30.04.2009. The claimant/injured has filed the present appeal, challenging the impugned judgment and award, for enhancement of compensation. Thus, the sole controversy before this Court is whether the compensation granted by the Tribunal…”"
+  },
+  {
+   "id": 217387,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"accid\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"amput\") OR (\"disabl\" AND \"accid\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"amput\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"amput\") OR (\"compens\" AND \"amput\")",
+   "court": "Nainital HC",
+   "tag": "Aanshik paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/294/2009 of VIJAY KUMAR Vs BAINY SINGH",
+   "cite": "AO/294/2009 · 08.04.2022",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, accid, compens, amput) isi faisle ke paragraph mein. Court ka nateeja: Aanshik paksh mein.",
+   "quote": "“2 cycle, he met with an accident with a tractor trolley, bearing registration No. U.A.-06D/1628. It was contended by the claimant in the Claim Petition, that on the date of the accident, the tractor trolley was being driven rashly and negligently by the driver of the vehicle, which hit the claimant from the back, due to which, he suffered with grievous injuries, because he was trapped in the rear wheels of the offend…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}

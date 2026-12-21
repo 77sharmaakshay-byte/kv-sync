@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Civil",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "accid, claimant, tractor, compens",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "accid",
+  "claimant",
+  "tractor",
+  "compens",
+  "deceas",
+  "annum"
+ ],
+ "similar": [
+  {
+   "id": 22721,
+   "side": "good",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "HARIJAN MANGRI SIDDAKKA AND ORS. versus ORIENTAL INSURANCE CO. LTD. AND ANR.",
+   "cite": "2008 INSC 838 · 16.07.2008",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“-Ir-HARIJAN MANGRI SIDDAKKA AND ORS. A v. ORIENTAL INSURANCE CO. LTD. AND ANR. (Civil Appeal No. 4437 of 2008) JULY 16, 2008 B [DR. ARIJIT PASAYAT AND HARJIT SINGH BEDI, JJ.] Workmen's Compensation Act, 1923 - S.30(1) - Load-ing of mud in trailor of tractor- Huge quantity of mud collapsed from quarry - Resulting in death of workmen - Claim for com-. c . pensation - Held: Claimants required to show that there was. use…”"
+  },
+  {
+   "id": 25201,
+   "side": "bad",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "BHUWAN SINGH versus M/S ORIENTAL INSURANCE COMPANY LTD. & ANR.",
+   "cite": "2009 INSC 320 · 05.03.2009",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“[2009) 4 S.C.R. 195 BHUWAN SINGH A v M/S ORIENTAL INSURANCE COMPANY LTD. & ANR. Civil Appeal No. 1537 of 2009 MARCH 5, 2009 B [S.B. SINHA AND DR. MUKUNDAKAM SHARMA, JJ.] Motor Vehicles Act, 1988 - s. 149 - Central Motor Vehicle Rules, 1989 - r. 4 - Tractor met with accident resulting in death \\ of a person -Appellant owned the tractor and was also driving the same at the relevant time- Claim petition -Award passed c …”"
+  },
+  {
+   "id": 279874,
+   "side": "other",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Supreme Court",
+   "tag": "Nateeja ? · shabdon se mila",
+   "verified": false,
+   "title": "ANIL versus NEW INDIA ASSURANCE CO. LTD..",
+   "cite": "C.A. No.-003291-003292 - 2011 · 19.01.2018 · [\"HON'BLE THE CHIEF JUSTICE, HON'BLE MR. JUSTICE A.M. KHANWILKAR\"]",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: record mein nahi.",
+   "quote": "“2 \"brazenly false case...to stage manage a fake involvement of the insured's vehicle\". 2 The deceased was a person by the name of Ram Kanwar. His brother Satbir Singh was the owner of a tractor. The case of the claimants which was sought to be established through PW1 Bhawani Shankar was that on 12 January 1995 he together with two others namely Rohtas and Ghanshyam (PW2) were proceeding in a tractor driven by Dharamp…”"
+  },
+  {
+   "id": 31745,
+   "side": "bad",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "ANIL & ORS versus NEW INDIA ASSURANCE CO. LTD. & ORS",
+   "cite": "2018 INSC 40 · 19.01.2018",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B C D E F G H 323 2. The deceased was a person by the name of Ram Kanwar. His brother Satbir Singh was the owner of a tractor. The case of the claimants which was sought to be established through PW1 Bhawani Shankar was that on 12 January 1995 he together with two others namely Rohtas and Ghanshyam (PW2) were proceeding in a tractor driven by Dharampal from Sehjahpur to village Jat Behrod. Ram Kanwar signalled for …”"
+  },
+  {
+   "id": 31652,
+   "side": "good",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "M/S. ELITE ENGINEERING AND CONSTRUCTION (HYD.) PRIVATE LIMITED REP. BY ITS MANAGING DIRECTOR versus M/S. TEACHTRANS CONSTRUCTION INDIA PRIVATE LIMITED REP. BY ITS MANAGING DIRECTOR",
+   "cite": "2018 INSC 192 · 23.02.2018",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A B C D E F G H 600 Allowing the appeal, the Court HELD: 1.1 The Tribunal had analysed the evidence of PW-2 (eye-witness) and PW-1 (mother of the deceased) in its entirety and also took into account other evidence in the shape of charge-sheet filed by the Investigating Officer, in respect of the accident in question for accepting the factum that deceased had travelled in the tractor along with his goods to Holealur w…”"
+  },
+  {
+   "id": 283753,
+   "side": "good",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "SYED SADIQ ETC. versus DIVISIONAL MANAGER,UNITED INDIA INS.CO.",
+   "cite": "C.A. No.-000662-000664 - 2014 · 16.01.2014 · [\"SUDHANSU JYOTI MUKHOPADHAYA,V. GOPALA GOWDA\"]",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“Page 26 C.A.@SLP(C) 16739-16741 of 2012 26 Contributory Negligence 28. On the matter of extent of contribution to the accident, it is held by the Tribunal that the appellants/claimants herein should have taken utmost care while moving on the highway. Looking at the spot of the accident, the Tribunal concluded that the appellants/claimants were moving on the middle of the road which led to the accident. Therefore, the…”"
+  },
+  {
+   "id": 37437,
+   "side": "bad",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "THE ROYAL SUNDARAM ALLIANCE INSURANCE  COMPANY LIMITED versus SMT. HONNAMMA & ORS.",
+   "cite": "2025 INSC 625 · 04.05.2025",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“The Royal Sundaram Alliance Insurance Company Limited v. Smt. Honnamma & Ors. R1: Smt. Honnamma R2: Kum. Bhagya R3: Kum. Ramya R4: Sri H. Nagaraj (Civil Appeal No. 6336 of 2025) 05 May 2025 [Sudhanshu Dhulia and Ahsanuddin Amanullah,* JJ.] Issue for Consideration Matter pertains to the correctness of the order passed by the High Court partly allowing the appeal of the respondents, enhancing the compensation and faste…”"
+  },
+  {
+   "id": 77842,
+   "side": "bad",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/179/2005 of RAJ PAL @ RAJA RAM Vs ANAND PRAKASH AND OTHERS",
+   "cite": "AO/179/2005 · 17.06.2008",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“2 accident Ram Pal Singh and claimant-Raj Pal sustained injuries on their person. The claimant-Raj Pal used to work as labourer in the said Tractor and used to get Rs.80/- per day. Besides this, the claimant also used to earn Rs.40/- per day by selling milk and thus the monthly income of claimant was Rs.3600/-. Due to the said accident the claimant has been suffering mental and physical agony and his source of income…”"
+  },
+  {
+   "id": 75962,
+   "side": "other",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/281/2007 of UNITED INDIA INSURANCE CO. Vs GANGA DEVI AND ORS.",
+   "cite": "AO/281/2007 · 04.01.2008",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“report about the accident was lodged against the driver of the Tractor (Hardev Singh) at Police station Bazpur. It was further pleaded in the claim petition that deceased Kishan Lal was aged about 39 years and used to earn Rs. 6,000/- per month as Mason. 4. The owner and insurer of the offending vehicle Tractor contested the claim and denied their liability to pay compensation to the claimants. The owner of the Tract…”"
+  },
+  {
+   "id": 167282,
+   "side": "bad",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/374/2015 of Manmohan Singh AND ANOTHER Vs Oriental Insurance Company Ltd AND OTHERS",
+   "cite": "AO/374/2015 · 10.12.2019",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“4 10. Although findings have been recorded by the Tribunal that the tractor was not even insured at that time as by the time the accident had taken place, the insurance had lapsed, however, these findings are of no help to the claimants, as the Tribunal has given a categorical finding that the so called tractor was not involved in the accident. 11. Even if we appreciate the claim of the claimants under Section 140 of…”"
+  },
+  {
+   "id": 214756,
+   "side": "bad",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/517/2015 of YOGESH TOMAR Vs SMT. KAMLESH",
+   "cite": "AO/517/2015 · 31.03.2022",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Hon'ble Sharad Kumar Sharma, J. The appellant before this Court, in the present an appeal from order is the owner of the offending vehicle, that is a tractor trolley, bearing Registration No.U.A. 08G 9635 and the trolley was bearing the Registration No. U.A. 08G 9636. It is contended that when the tractor trolley was engaged in carrying mine and minerals, on the date of the accident i.e. on 08.03.2014, the deceased M…”"
+  },
+  {
+   "id": 265619,
+   "side": "good",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/365/2012 of KULWANT SINGH Vs SMT. ANITA RANI",
+   "cite": "AO/365/2012 · 24.02.2026",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“4 finding that the tractor-trolley was being driven rashly and negligently. It was held that the tractor-trolley driver suddenly applied brakes without giving any signal or indicator, resulting in collision with the Maruti car. The Tribunal rejected the plea of contributory negligence and held that the accident occurred solely due to the negligence of the tractor-trolley driver. Accordingly, Issue No. 1 was decided i…”"
+  },
+  {
+   "id": 77990,
+   "side": "good",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/137/2006 of SMT JAIRA and ORS Vs NISHAN SINGH and ANR",
+   "cite": "AO/137/2006 · 11.03.2008",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“with motorcycle, on account of which Hanif and Abdul Kareem sustained serious injuries. Abdul Kareem was admitted in Government Hospital, Haldwani where he died. Hanif was admitted in Krishna Hospital Research Center and thereafter he was referred to Sushila Hospital, Haldwani and there during treatment he also died. The claimants have claimed Rs. 50,000/- as medical expenses during treatment of Hanif (deceased). The…”"
+  },
+  {
+   "id": 263861,
+   "side": "good",
+   "q": "(\"accid\" AND \"claimant\") OR (\"accid\" AND \"tractor\") OR (\"accid\" AND \"compens\") OR (\"accid\" AND \"deceas\") OR (\"claimant\" AND \"tractor\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"deceas\") OR (\"tractor\" AND \"compens\") OR (\"tractor\" AND \"deceas\") OR (\"compens\" AND \"deceas\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/45/2012 of SMT. MOHNI DEVI Vs M/S. KASHIPUR AUTOMOBILES SERVICE",
+   "cite": "AO/45/2012 · 29.12.2025",
+   "why": "Is case ke orders ke khaas shabd (accid, claimant, tractor, compens, deceas) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“4 disability certificate and income claimed by the claimant. It was further pleaded that the driver did not possess a valid and effective driving licence at the time of the accident and, therefore, the insurer was not liable to indemnify the insured. 6. On the basis of the pleadings of the parties, the Tribunal framed the following issues for determination: 1. Whether on 25.06.2008 at about 12:00 midnight, near villa…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
