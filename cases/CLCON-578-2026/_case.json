@@ -6,11 +6,11 @@
  "registration_number": "CLCON /578/2026",
  "registration_date": "2026-09-30",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-01",
+ "next_hearing_date": null,
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "",
  "status": "",
- "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "coram": "Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -49,6 +49,20 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-01",
+   "purpose": "Restored",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-01",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": ""
   },
   {
    "hearing_date": "2026-12-01",

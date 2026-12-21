@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/17/2019:2026-12-07-003",
+ "title": "ATISH versus UNION OF INDIA",
+ "petitioner": "ATISH",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSB/17/2019",
+ "case_type": "WPSB",
+ "decision_date": "2026-12-07",
+ "cnr": "UKHC010003702019",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/17/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwilBRx7GqmBhlkMTHST6OLXOzG38Mj42eGaTLnIJP66&caseno=WPSB/17/2019&cCode=1&cino=UKHC010003702019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0448cf0084c4df825a0f968d707c3adbe340677d9a2bfbf55541fa4ef3bb0ff7",
+ "fetched_at": "2026-12-21T10:06:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

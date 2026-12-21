@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/1523/2018:2022-03-04-011",
+ "title": "NAVEEN PANDE versus UTTARAKHAND PUBLIC SERVICE COMMISSION, GURUKUL KANGARI",
+ "petitioner": "NAVEEN PANDE",
+ "respondent": "UTTARAKHAND PUBLIC SERVICE COMMISSION, GURUKUL KANGARI",
+ "case_no": "WPSS/1523/2018",
+ "case_type": "WPSS",
+ "decision_date": "2022-03-04",
+ "cnr": "UKHC010012442018",
+ "doc_kind": "order",
+ "order_type": "WPSS/1523/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL5WO9lpV%2B%2Fd0D%2B%2BfTbrrFxre5YWRIYj8Ow8DP0lxRUXW&caseno=WPSS/1523/2018&cCode=1&cino=UKHC010012442018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dd66f64764cc1484d09b03b5164fdf1bfc35d5f67f2547f6d3ee9ce392c9fd80",
+ "fetched_at": "2026-12-21T10:11:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

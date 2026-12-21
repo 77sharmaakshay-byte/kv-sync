@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/227/2002:2002-10-03-001",
+ "title": "GOVIND SINGH versus DIRECTOR GENERAL OF POLICE and ORS",
+ "petitioner": "GOVIND SINGH",
+ "respondent": "DIRECTOR GENERAL OF POLICE and ORS",
+ "case_no": "WPSB/227/2002",
+ "case_type": "WPSB",
+ "decision_date": "2002-10-03",
+ "cnr": "UKHC010050242003",
+ "doc_kind": "order",
+ "order_type": "WPSB/227/2002",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice P. C. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtrz6CELDWIWZTYmIJZOjArE84c7G88xbsBEdgpUsOs9ed&caseno=WPSB/227/2002&cCode=1&cino=UKHC010050242003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2ae3922b9a8672272d232ca46d8731ddd9253b337062ff203301c03f5dff75b7",
+ "fetched_at": "2026-12-21T09:38:47+00:00",
+ "fetched_by": "fetch_live.py"
+}
