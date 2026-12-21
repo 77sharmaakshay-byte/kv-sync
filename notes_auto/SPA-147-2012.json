@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Service",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "electr, suppli, distribut, agenc",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "electr",
+  "suppli",
+  "distribut",
+  "agenc",
+  "convey",
+  "liabil"
+ ],
+ "similar": [
+  {
+   "id": 35547,
+   "side": "good",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "M/S. JINDAL STEEL AND POWER LIMITED versus THE CHHATTISGARH STATE ELECTRICITY REGULATORY COMMISSION AND ORS.",
+   "cite": "2022 INSC 1036 · 29.09.2022",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A B C D E F G H 387 iii. No-objection letter dated 28.02.2004 also does not confer any such right on the applicant. If the said letter conveyed any right, either the application for licence would not have been made or a claim of existing right should have been made. The application of JSPL clearly stated that it had no licence. Further, the second letter of the said date, conveying No-objection of the State Governmen…”"
+  },
+  {
+   "id": 38309,
+   "side": "bad",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "INDIAN RAILWAYS versus WEST BENGAL STATE ELECTRICITY DISTRIBUTION COMPANY LIMITED & ORS.",
+   "cite": "2026 INSC 464 · 08.05.2026",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Indian Railways v. West Bengal State Electricity Distribution Company Limited & Ors 5.7. Vide its Final Judgment and Order (\"Impugned Judgment\") dated 12.02.2024, however, APTEL rejected the claim of the Appellant to be recognised as a deemed distribution licensee within the ambit of the third proviso to Section 14 of the Electricity Act. It further held that since the entire electricity received by the Railways is c…”"
+  },
+  {
+   "id": 35654,
+   "side": "other",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Supreme Court",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "K. C. NINAN versus KERALA STATE ELECTRICITY BOARD & ORS.",
+   "cite": "2023 INSC 560 · 19.05.2023",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“A B C D E F G H 691 connection to subdivided premises shall be given only after the share of the outstanding dues attributed to such premises is duly paid by the applicant. This Court held that a distribution licensee can stipulate such terms necessary for supply of electricity, including that the arrears due in regard to the supply of electricity made to the premises when they were in the occupation of the previous …”"
+  },
+  {
+   "id": 35238,
+   "side": "bad",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SOUTHERN POWER DISTRIBUTION POWER COMPANY LIMITED OF ANDHRA PRADESH (APSPDCL) & ANR. versus M/S HINDUJA NATIONAL POWER CORPORATION LIMITED & ANR",
+   "cite": "2022 INSC 136 · 02.02.2022",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B C D E F G H 231 89. The appellants - DISCOMS have heavily relied on the judgment of this Court in the case of Tata Power Company Limited v. Reliance Energy Limited and others16, and particularly, on paragraph 106 thereof, which reads thus: \"106. The scheme of the Act, namely, the generation of electricity is outside the licensing purview and subject to fulfilment of the conditions laid down under Section 42 of th…”"
+  },
+  {
+   "id": 27441,
+   "side": "good",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "UNION OF INDIA THROUGH GENERAL MANAGER  NORTHERN RAILWAYS versus CHAIRMAN, UP STATE ELECTRICITY BOARD & ORS.",
+   "cite": "2012 INSC 84 · 09.02.2012",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“UNION OF INDIA THROUGH GEN. MANAGER NORTHERN 425 RAILWAYS v. CHAIRMAN, U.PS.E.B. [H.L. GOKHALE, J.) Appropriate Government or the Appropriate Commission shall A be entitled to engage in the activities of transmission or distribution of electricity. However, in the case of Railways, the transmission of electricity is governed by the provisions of a special enactment, i.e. the Railways Act, 1989 and not by the enactmen…”"
+  },
+  {
+   "id": 38043,
+   "side": "good",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "TORRENT POWER LIMITED versus U.P. ELECTRICITY REGULATORY COMMISSION & ORS",
+   "cite": "2025 INSC 838 · 14.07.2025",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“73. It is well settled that the relationship between the distribution licensee and franchisee is one of agency. As a natural corollary, the franchisee is accountable only to the distribution licensee, who in turn is accountable to the consumers. We refer to the APTEL's decision in City Corporation Limited v. Maharashtra Electricity Regulatory Commission and Anr. reported in 2024 SCC OnLine APTEL 103 to fortify this p…”"
+  },
+  {
+   "id": 17396,
+   "side": "bad",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "WEST BENGAL STATE ELECTRICITY BOARD versus CALCUTTA ELECTRIC SUPPLY CORPN. LTD.",
+   "cite": "2001 INSC 595 · 04.12.2001",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B c D 454 [2001] SUPP. 5 S.C.R. Board and the licensee with regard to the said revised cost in respect of which, further consent has been given by tte Board and in lhis view of the matter, the Division Bench of the Calcutta High Court was fully justified in holding that the dispute is in relation to the provisions contained in Section 44 and as such arbitrable and the Award cannot be held to be without jurisdiction…”"
+  },
+  {
+   "id": 98391,
+   "side": "other",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "SPA/147/2012 of SMT. SASHI ARYA Vs MANAGING DIRECTOR UTTARAKHAND POWER CO. and ORS.",
+   "cite": "SPA/147/2012 · 10.07.2012",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“2 2. In the event the appellant is interested to obtain supply of electricity to the said property, it shall be open to the appellant to pay the dues due and payable by the person who is said to have obtained supply of electricity from the respondent/distribution agency to the said property. Upon payment of such sum, respondent/distribution agency shall effect supply of electricity to the appellant on the usual terms…”"
+  },
+  {
+   "id": 217559,
+   "side": "good",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Nainital HC",
+   "tag": "Aanshik paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/2742/2015 of SAI ENTERPRISES PLOT NO.23-B, SECTOR-2 Vs UTTARAKHAND POWER CORPORATION THROUGH ITS EXECUTIVE ENGINEER",
+   "cite": "WPMS/2742/2015 · 22.04.2022",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Aanshik paksh mein.",
+   "quote": "“5 10. In fact, if the provisions of law as contained under Sub Section (2) of Section 56 of the Electricity Act, is taken into consideration though an attempt has been sought to be made to carve out a distinction, by the respondents' counsel on the pretext, that Sub Section (2) of Section 56 of the Electricity Act, could not be read in isolation to the provisions of Sub Section (1) of Section 56 of the Electricity Ac…”"
+  },
+  {
+   "id": 192104,
+   "side": "bad",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/1047/2021 of UTTARAKHAND POWER CORPORATION LIMITED Vs MANJEET KAUR",
+   "cite": "WPMS/1047/2021 · 14.06.2021",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“7 13. On 25.01.2021, in fact, the Superintending Engineer, UPCL, it was after considering the report of the SDO dated 07.01.2021, and the cost thus assessed by the SDO, had granted a technical sanction for shifting the line, as proposed by the said report of the SDO dated 07.01.2021, but only with a rider, was attached to it, to the effect, that the cost thus assessed by the SDO as Rs. 3,83,223/- was directed to be p…”"
+  },
+  {
+   "id": 137499,
+   "side": "bad",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SPA/290/2016 of M/s Sumo Steels Pvt. Ltd. Vs Uttaranchal Power Corporation Limited AND OTHERS",
+   "cite": "SPA/290/2016 · 25.10.2016",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“6 area of supply and to supply electricity in accordance with the provisions contained in this Act. (2) The State Commission shall introduce open access in such phases and subject to such conditions, (including the cross subsidies, and other operational constraints) as may be specified within one year of the appointed date by it and in specifying the extent of open access in successive phases and in determini9ng in c…”"
+  },
+  {
+   "id": 134983,
+   "side": "bad",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/1820/2010 of UTTARAKHAND POWER CORPORATION LTD Vs DOIWALA SUGAR COMPANY LTD",
+   "cite": "WPMS/1820/2010 · 10.04.2015",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“7 therefore, Regulation No. 3.1.3 (6) cannot curtail the powers of the Board not to recover the amount for more than six months. Section 56 reads as under :- ìDisconnection of supply in default of payment- (1) Where any person neglects to pay any charge for electricity or any sum other than a charge for electricity due from hi to a licensee or the generating company in respect of supply, transmission or distribution …”"
+  },
+  {
+   "id": 178025,
+   "side": "good",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/320/2013 of EXECUTIVE ENGINEER ELECTRICITY DISTRIBUTION DIV. Vs M/S PUSHKAR STEELS PVT. LTD.",
+   "cite": "WPMS/320/2013 · 11.07.2019",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2 Hoursî. These powers have been given under Section 23 of the Electricity Act, 2003 which reads as under:- ì23. Directions to licenses. ñ If the Appropriate Commission is of the opinion that it is necessary or expedient so to do for maintaining the efficient supply, securing the equitable distribution of electricity and promoting competition, it may, by order, provide for regulating supply, distribution, consumption…”"
+  },
+  {
+   "id": 167579,
+   "side": "good",
+   "q": "(\"electr\" AND \"suppli\") OR (\"electr\" AND \"distribut\") OR (\"electr\" AND \"agenc\") OR (\"electr\" AND \"convey\") OR (\"suppli\" AND \"distribut\") OR (\"suppli\" AND \"agenc\") OR (\"suppli\" AND \"convey\") OR (\"distribut\" AND \"agenc\") OR (\"distribut\" AND \"convey\") OR (\"agenc\" AND \"convey\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/2165/2008 of UTTARAKHAND POWER CORPORATION LTD. Vs THE ELECTRICITY OMBUDSMAN and ORS",
+   "cite": "WPMS/2165/2008 · 11.07.2019",
+   "why": "Is case ke orders ke khaas shabd (electr, suppli, distribut, agenc, convey) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2 ì23. Directions to licenses. ñ If the Appropriate Commission is of the opinion that it is necessary or expedient so to do for maintaining the efficient supply, securing the equitable distribution of electricity and promoting competition, it may, by order, provide for regulating supply, distribution, consumption or use thereof.î”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
