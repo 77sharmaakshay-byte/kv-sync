@@ -6,11 +6,11 @@
  "registration_number": "CRLR /944/2026",
  "registration_date": "2026-12-10",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-14",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
- "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -45,7 +45,24 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-14",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST II"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-14",
+   "order_type": "CRLR/944/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQr%2FtfoX7B7Xi1dfky0akRnTGZsBRM%2BTsH%2BTwl2WITo6G&caseno=CRLR/944/2026&cCode=1&cino=UKHC010221622026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

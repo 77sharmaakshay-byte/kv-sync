@@ -6,7 +6,7 @@
  "registration_number": "WPSS /2292/2018",
  "registration_date": "2018-07-18",
  "first_hearing_date": "2018-09-05",
- "next_hearing_date": "2026-12-14",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
@@ -775,6 +775,13 @@
   },
   {
    "hearing_date": null,
+   "business_date": "2026-12-14",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
    "business_date": "2026-11-19",
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
@@ -949,6 +956,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2026-02-20",
+   "business_date": "2026-02-18",
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-02-23",
    "business_date": null,
    "purpose": "PERSONAL APPEARANCE -4",
@@ -956,9 +970,9 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-02-20",
-   "business_date": "2026-02-18",
-   "purpose": "PERSONAL APPEARANCE -4",
+   "hearing_date": "2026-02-18",
+   "business_date": null,
+   "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -972,13 +986,6 @@
   {
    "hearing_date": null,
    "business_date": "2026-02-16",
-   "purpose": "ORDERS ON APPLICATIONS -22",
-   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
-   "cause_list_type": "DAILY CAUSE LIST"
-  },
-  {
-   "hearing_date": "2026-02-18",
-   "business_date": null,
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -1075,16 +1082,16 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2025-06-16",
+   "hearing_date": null,
    "business_date": "2025-06-02",
-   "purpose": "Restored",
+   "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": ""
   },
   {
-   "hearing_date": null,
+   "hearing_date": "2025-06-16",
    "business_date": "2025-06-02",
-   "purpose": "Disposed",
+   "purpose": "Restored",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": ""
   },

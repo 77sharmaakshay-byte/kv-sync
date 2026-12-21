@@ -6,7 +6,7 @@
  "registration_number": "BA1 /2087/2026",
  "registration_date": "2026-11-30",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-02",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
@@ -25,7 +25,7 @@
  "respondents": [
   {
    "name": "STATE OF UTTARAKHAND",
-   "advocate": "G.A."
+   "advocate": "G.A.,"
   }
  ],
  "acts": [
@@ -41,7 +41,56 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-16",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-16",
+   "business_date": "2026-12-10",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-10",
+   "business_date": "2026-12-02",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-02",
+   "order_type": "BA1/2087/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQljdIbFnYNxebDa%2FqaWvDImZUyxYE8lIlsIBfj2kLYkm&caseno=BA1/2087/2026&cCode=1&cino=UKHC010213322026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-10",
+   "order_type": "BA1/2087/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQljdIbFnYNxebDa%2FqaWvDImy6Sp5yMp2MtqJkBXZ6yQG&caseno=BA1/2087/2026&cCode=1&cino=UKHC010213322026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-16",
+   "order_type": "BA1/2087/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQljdIbFnYNxebDa%2FqaWvDImULeYr3RkfinPbd0%2BF74xz&caseno=BA1/2087/2026&cCode=1&cino=UKHC010213322026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

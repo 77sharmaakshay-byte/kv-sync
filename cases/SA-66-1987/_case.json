@@ -6,7 +6,7 @@
  "registration_number": "SA /66/1987",
  "registration_date": "2003-09-15",
  "first_hearing_date": "2005-07-28",
- "next_hearing_date": "2026-10-13",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "FOR ORDERS -103",
  "status": "",
@@ -190,6 +190,34 @@
    "cause_list_type": ""
   },
   {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-15",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-11-25",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-25",
+   "business_date": "2026-10-27",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-10-27",
+   "business_date": "2026-10-13",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": "2026-10-13",
    "business_date": "2026-09-16",
    "purpose": "FOR ORDERS -103",
@@ -282,14 +310,14 @@
   },
   {
    "hearing_date": "2026-04-06",
-   "business_date": null,
+   "business_date": "2026-03-16",
    "purpose": "FOR ORDERS -103",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-04-06",
-   "business_date": "2026-03-16",
+   "business_date": null,
    "purpose": "FOR ORDERS -103",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -993,6 +1021,15 @@
    "order_type": "SA/66/1987",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtrzUEplpAqO%2FWFEvgQmt1iOw%2Fn%2BoHZEaw1bQVtyEcschU&caseno=SA/66/1987&cCode=1&cino=UKHC010219592003&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-13",
+   "order_type": "SA/66/1987",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtrzUEplpAqO%2FWFEvgQmt1iOziQf9xu1ut%2BFAXaLU0arPP&caseno=SA/66/1987&cCode=1&cino=UKHC010219592003&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

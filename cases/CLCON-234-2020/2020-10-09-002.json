@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/234/2020:2020-10-09-002",
+ "title": "AMIT KUMAR versus M P S CHAUHAN",
+ "petitioner": "AMIT KUMAR",
+ "respondent": "M P S CHAUHAN",
+ "case_no": "CLCON/234/2020",
+ "case_type": "CLCON",
+ "decision_date": "2020-10-09",
+ "cnr": "UKHC010067752020",
+ "doc_kind": "order",
+ "order_type": "CLCON/234/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "OLD MATTERS -253",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGJqkYL8WU0CpyGf0NqBFoNLug6952T1TDGrYitT8VnM&caseno=CLCON/234/2020&cCode=1&cino=UKHC010067752020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "74ac2000eb0c4d65bc36f103ac6a38cd246e52ab05f8d636399bec301092da0a",
+ "fetched_at": "2026-12-21T22:06:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

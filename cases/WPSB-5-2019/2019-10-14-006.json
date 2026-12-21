@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/5/2019:2019-10-14-006",
+ "title": "ARUN KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ARUN KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/5/2019",
+ "case_type": "WPSB",
+ "decision_date": "2019-10-14",
+ "cnr": "UKHC010001382019",
+ "doc_kind": "order",
+ "order_type": "WPSB/5/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7tV6p8EJ4PaY1RmIXILarNf2t1fMFsDcQZn2JTP26Wv&caseno=WPSB/5/2019&cCode=1&cino=UKHC010001382019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7630ca9ee886e4ab9fcfddc8fc9bc78c937b91aa9321b170a4d1b06762f64964",
+ "fetched_at": "2026-12-21T22:07:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

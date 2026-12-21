@@ -6,7 +6,7 @@
  "registration_number": "WPMS /3478/1996",
  "registration_date": "2003-09-12",
  "first_hearing_date": "2006-08-05",
- "next_hearing_date": "2026-10-13",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "FOR ORDERS -103",
  "status": "",
@@ -96,6 +96,34 @@
    "purpose": "",
    "judge": "",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-15",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-11-25",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-25",
+   "business_date": "2026-10-27",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-10-27",
+   "business_date": "2026-10-13",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-10-13",
@@ -371,17 +399,17 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2006-08-05",
-   "business_date": "2006-08-05",
-   "purpose": "ORDERS ON APPLICATIONS -22",
-   "judge": "",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": null,
    "business_date": "2006-08-05",
    "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Rajesh Tandon",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2006-08-05",
+   "business_date": "2006-08-05",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
    "cause_list_type": ""
   },
   {

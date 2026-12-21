@@ -1,24 +1,120 @@
 {
  "cnr_number": "UKHC010220022026",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /11304/2026",
+ "filing_date": "2026-12-09",
+ "registration_number": "WPMS /3808/2026",
+ "registration_date": "2026-12-09",
  "first_hearing_date": null,
- "next_hearing_date": null,
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
- "case_stage": "",
+ "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
- "coram": "",
- "bench_type": "",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Tehri Garhwal",
+ "petitioners": [
+  {
+   "name": "SHRAWAN KUMAR",
+   "advocate": "NIRANJAN BHATT"
+  },
+  {
+   "name": "SURESH MEDUDI",
+   "advocate": ""
+  },
+  {
+   "name": "RAVINDRA DUTT",
+   "advocate": ""
+  },
+  {
+   "name": "CHANDRA BHUSHAN",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "ENGINEER IN CHIEF",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "COMMISSIONER GARHWAL MANDAL PAURI",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "DISTRICT MAGISTRATE",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "SUB DIVISION MAGISTRATE PRATAP NAGAR",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "TEHSILDAR PRATAP NAGAR",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "CHIEF ENGINEER PUBLIC WORKS DEPARTMENT",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "SUPERINTENDENT ENGINEER",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "EXECUTIVE ENGINEER PROVINCIAL DIVISION PUBLIC WORKS DEPARTMENT",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "ASSISTANT ENGINEER",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "MAN SINGH RAUTELA",
+   "advocate": ""
+  },
+  {
+   "name": "BALVEER SINGH RAJWAR",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2026-12-11",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-11",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2026-12-11",
+   "order_type": "WPMS/3808/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrIY01mltaKXRpg4KKWKWNv4gofRR95lB5wX3JwwbHVq&caseno=WPMS/3808/2026&cCode=1&cino=UKHC010220022026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

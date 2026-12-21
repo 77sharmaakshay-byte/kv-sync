@@ -6,7 +6,7 @@
  "registration_number": "WPMS /2965/2023",
  "registration_date": "2023-10-17",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-03",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "PART HEARD MATTERS -132",
  "status": "",
@@ -25,7 +25,7 @@
  "respondents": [
   {
    "name": "STATE OF UTTARAKHAND",
-   "advocate": "C.S.C."
+   "advocate": "C.S.C.,"
   },
   {
    "name": "DISTRICT MAGISTRATE",
@@ -52,6 +52,27 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-10",
+   "purpose": "PART HEARD MATTERS -132",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-10",
+   "business_date": "2026-12-09",
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-09",
+   "business_date": "2026-12-03",
+   "purpose": "PART HEARD MATTERS -132",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -188,15 +209,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-01-08",
-   "business_date": "2026-01-07",
+   "hearing_date": "2026-02-16",
+   "business_date": null,
    "purpose": "PART HEARD MATTERS -132",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-02-16",
-   "business_date": null,
+   "hearing_date": "2026-01-08",
+   "business_date": "2026-01-07",
    "purpose": "PART HEARD MATTERS -132",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -801,6 +822,15 @@
    "order_type": "WPMS/2965/2023",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY97kgHg0vIezK8U4gkeYfciPJkgiMyquLUw4QI8mIiUe&caseno=WPMS/2965/2023&cCode=1&cino=UKHC010170422023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-03",
+   "order_type": "WPMS/2965/2023",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY97kgHg0vIezK8U4gkeYfcgk7ebrLRjIZasFnzOdulS4&caseno=WPMS/2965/2023&cCode=1&cino=UKHC010170422023&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

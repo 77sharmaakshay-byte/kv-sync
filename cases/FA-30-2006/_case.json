@@ -6,7 +6,7 @@
  "registration_number": "FA /30/2006",
  "registration_date": "2006-04-17",
  "first_hearing_date": "2008-06-06",
- "next_hearing_date": "2026-10-13",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "FOR ORDERS -103",
  "status": "",
@@ -64,6 +64,34 @@
    "purpose": "OLD MATTERS -253",
    "judge": "",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-15",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-11-25",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-25",
+   "business_date": "2026-10-27",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-10-27",
+   "business_date": "2026-10-13",
+   "purpose": "FOR ORDERS -103",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-10-13",
@@ -453,7 +481,7 @@
   {
    "hearing_date": "2024-06-06",
    "business_date": "2024-05-09",
-   "purpose": "DIGITAL ARREST/CYBER FRAUD/ONLINE FRAUD MATTERS -258",
+   "purpose": "PENSION MATTERS -258",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -507,17 +535,17 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2008-06-06",
-   "business_date": "2008-06-06",
-   "purpose": "ORDERS ON APPLICATIONS -22",
-   "judge": "",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": null,
    "business_date": "2008-06-06",
    "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Rajesh Tandon",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2008-06-06",
+   "business_date": "2008-06-06",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
    "cause_list_type": ""
   },
   {

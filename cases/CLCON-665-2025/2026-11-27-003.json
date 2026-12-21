@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/665/2025:2026-11-27-003",
+ "title": "POONAM versus SANJAY KHANNA",
+ "petitioner": "POONAM",
+ "respondent": "SANJAY KHANNA",
+ "case_no": "CLCON/665/2025",
+ "case_type": "CLCON",
+ "decision_date": "2026-11-27",
+ "cnr": "UKHC010206302025",
+ "doc_kind": "order",
+ "order_type": "CLCON/665/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "PERSONAL APPEARANCE -4",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm0iJ4QyUdnhZJsoTr2qALJ6qKYyl1XrV57jtv9a5odcP&caseno=CLCON/665/2025&cCode=1&cino=UKHC010206302025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3e37633e627663065f49d32f22dcc4df6ac3138baac0609f63f45ba74159e2b3",
+ "fetched_at": "2026-12-21T21:48:54+00:00",
+ "fetched_by": "fetch_live.py"
+}
