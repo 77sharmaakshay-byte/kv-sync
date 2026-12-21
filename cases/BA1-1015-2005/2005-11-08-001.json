@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1015/2005:2005-11-08-001",
+ "title": "TASLEEM versus STATE",
+ "petitioner": "TASLEEM",
+ "respondent": "STATE",
+ "case_no": "BA1/1015/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-11-08",
+ "cnr": "UKHC010055692005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1015/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55k3TB6hIoPaundkcPGsYlmaDGtN%2BqQePvHsvA5oa39fW&caseno=BA1/1015/2005&cCode=1&cino=UKHC010055692005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a3ce255d760358bfef73b19f8db45c33fecf10a8f3a46e98e97ef1c295528741",
+ "fetched_at": "2026-12-21T06:48:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

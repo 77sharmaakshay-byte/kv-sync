@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/777/2008:2008-11-19-001",
+ "title": "AMIT versus STATE",
+ "petitioner": "AMIT",
+ "respondent": "STATE",
+ "case_no": "BA1/777/2008",
+ "case_type": "BA1",
+ "decision_date": "2008-11-19",
+ "cnr": "UKHC010094732008",
+ "doc_kind": "judgment",
+ "order_type": "BA1/777/2008",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFEOw3q7HY88r2RGcYjtAez4YnFriAG3MzxfLZgYM8IcJ&caseno=BA1/777/2008&cCode=1&cino=UKHC010094732008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0ca48a7ba3c7b83d698afc9132e09e89764373360eb1abff447969b28d66d5b4",
+ "fetched_at": "2026-12-21T06:36:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

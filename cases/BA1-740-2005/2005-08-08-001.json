@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/740/2005:2005-08-08-001",
+ "title": "MUSSWAR versus STATE",
+ "petitioner": "MUSSWAR",
+ "respondent": "STATE",
+ "case_no": "BA1/740/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-08-08",
+ "cnr": "UKHC010069342005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/740/2005",
+ "judges": [
+  "Hon'ble Mr. Justice J. C. S. Rawat"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55pbAJttQH7GuvCmf2CYd2xKe69SVUF5o7m2J2lEC2ZtJ&caseno=BA1/740/2005&cCode=1&cino=UKHC010069342005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a915747792f07f33fcfcd6f56408d68c7ff0ca087cd79f898109e2ed0c7b0ead",
+ "fetched_at": "2026-12-21T06:36:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C482/314/2008:2010-05-05-003",
+ "title": "NIZAMUDDIN versus STATE AND ANOTHER",
+ "petitioner": "NIZAMUDDIN",
+ "respondent": "STATE AND ANOTHER",
+ "case_no": "C482/314/2008",
+ "case_type": "C482",
+ "decision_date": "2010-05-05",
+ "cnr": "UKHC010050182008",
+ "doc_kind": "judgment",
+ "order_type": "C482/314/2008",
+ "judges": [
+  "Hon'ble Mr. Justice Prafulla C. Pant"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFBgUEn0Zq1BwhUAdL5bsH6iLCPW0udm4G2KDf5Pr66qN&caseno=C482/314/2008&cCode=1&cino=UKHC010050182008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "69295a4369a36ea123f896471c1a7db67064e03005ec5622d059943dc29dc16f",
+ "fetched_at": "2026-12-21T06:37:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

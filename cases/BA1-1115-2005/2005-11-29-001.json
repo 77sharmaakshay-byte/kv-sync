@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1115/2005:2005-11-29-001",
+ "title": "SOMPAL versus STATE",
+ "petitioner": "SOMPAL",
+ "respondent": "STATE",
+ "case_no": "BA1/1115/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-11-29",
+ "cnr": "UKHC010056232005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1115/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55pNBhOHXDVY70Rrza2TwYUSYGDgT%2BZtrGnnAm%2Bs8OFT9&caseno=BA1/1115/2005&cCode=1&cino=UKHC010056232005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "de36024734f4812abb6e2d8cad19b535f99f6ad2438bd9de6024b506603a5947",
+ "fetched_at": "2026-12-21T06:26:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

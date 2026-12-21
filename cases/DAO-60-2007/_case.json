@@ -1,0 +1,77 @@
+{
+ "cnr_number": "UKHC010119092007",
+ "case_type": "DAO",
+ "filing_number": "DAO /1004118/2007",
+ "filing_date": "2007-04-19",
+ "registration_number": "DAO /60/2007",
+ "registration_date": "2007-04-19",
+ "first_hearing_date": "2007-12-14",
+ "next_hearing_date": null,
+ "decision_date": "2007-12-14",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Other",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "OTHER",
+ "petitioners": [
+  {
+   "name": "SMT. GODHANI DEVI",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "GOVIND SINGH ADHIKARI AND ANOTHER",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": "2007-12-14",
+   "business_date": "2007-12-14",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-12-14",
+   "purpose": "Disposed",
+   "judge": "Other",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2007-12-14",
+   "business_date": "2007-12-06",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-10-30",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-10-26",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-04-20",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": []
+}

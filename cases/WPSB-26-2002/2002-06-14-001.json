@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/26/2002:2002-06-14-001",
+ "title": "PREM SINGH and ORS versus U.P. STATE SUGAR CORP and ANOTHER",
+ "petitioner": "PREM SINGH and ORS",
+ "respondent": "U.P. STATE SUGAR CORP and ANOTHER",
+ "case_no": "WPSB/26/2002",
+ "case_type": "WPSB",
+ "decision_date": "2002-06-14",
+ "cnr": "UKHC010019612002",
+ "doc_kind": "order",
+ "order_type": "WPSB/26/2002",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice Ashok A. Desai"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=CXznOGzoOHcqRrIFKJ9U6Ekr7iHLVOdekJ8rIOHcsf7XJtn0ZGzid9MCgl8r6JfJ&caseno=WPSB/26/2002&cCode=1&cino=UKHC010019612002&state_code=15&court_code=1&&appFlag=",
+ "sha256": "01115e8ab3158b25ab03063299b92999d3e22cdf21e804ac137fe05f7bc165eb",
+ "fetched_at": "2026-12-21T07:13:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

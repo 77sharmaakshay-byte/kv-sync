@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/972/2006:2006-11-01-001",
+ "title": "SHAHJAD versus STATE",
+ "petitioner": "SHAHJAD",
+ "respondent": "STATE",
+ "case_no": "BA1/972/2006",
+ "case_type": "BA1",
+ "decision_date": "2006-11-01",
+ "cnr": "UKHC010070882006",
+ "doc_kind": "judgment",
+ "order_type": "BA1/972/2006",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FqDBsDHvzMM9z57RVihxzI8hrAGDDyOMF%2FeZ1ZMjQUT8CA9Jpo6NmNajpxzo5d2%2B&caseno=BA1/972/2006&cCode=1&cino=UKHC010070882006&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6453122f5381ff19d755224284a1d7a051e879709f4ed41335699d5638f1c952",
+ "fetched_at": "2026-12-21T06:30:29+00:00",
+ "fetched_by": "fetch_live.py"
+}
