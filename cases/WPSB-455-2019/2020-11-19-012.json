@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/455/2019:2020-11-19-012",
+ "title": "ANUPA CHAUDHARY versus STATE OF UTTARAKHAND",
+ "petitioner": "ANUPA CHAUDHARY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/455/2019",
+ "case_type": "WPSB",
+ "decision_date": "2020-11-19",
+ "cnr": "UKHC010155502019",
+ "doc_kind": "order",
+ "order_type": "WPSB/455/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF5wMBFSE0AoQL8bL9B%2FnYeMF8gM1fjcyPEMfpD9tUZ21&caseno=WPSB/455/2019&cCode=1&cino=UKHC010155502019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "68a11b66c6c2b66b34b679cc8e1a9a323a20c541f4df4a888768ebf2907fd9dd",
+ "fetched_at": "2026-12-22T07:14:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

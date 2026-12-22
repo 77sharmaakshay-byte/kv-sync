@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/462/2019:2020-11-02-003",
+ "title": "RAJESH PRAKASH JOSHI versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJESH PRAKASH JOSHI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/462/2019",
+ "case_type": "WPSB",
+ "decision_date": "2020-11-02",
+ "cnr": "UKHC010157592019",
+ "doc_kind": "order",
+ "order_type": "WPSB/462/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF%2BW9A4ub5wGhSE3YDB3bTB%2Fd3I4WVC61ny8SoEWa3bHY&caseno=WPSB/462/2019&cCode=1&cino=UKHC010157592019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7b35a2c3c3af407327c2fc305801e6e9d92cc0a922658559f05ba900b6670125",
+ "fetched_at": "2026-12-22T07:16:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

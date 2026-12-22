@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/378/2019:2019-08-19-001",
+ "title": "MANU SRIVASTAVA versus STATE OF UTTARAKHAND",
+ "petitioner": "MANU SRIVASTAVA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/378/2019",
+ "case_type": "WPSB",
+ "decision_date": "2019-08-19",
+ "cnr": "UKHC010128242019",
+ "doc_kind": "order",
+ "order_type": "WPSB/378/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF03bghgyUR0o9X4oLGCEBD2GRDMA%2BgOyvvzBXmoZsoh4&caseno=WPSB/378/2019&cCode=1&cino=UKHC010128242019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3ffecc34bf4608796d9aee55cc2f458b733b766d68c58cf0331d02ad8e8ec7b9",
+ "fetched_at": "2026-12-22T07:15:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

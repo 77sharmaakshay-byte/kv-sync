@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/2/2021:2021-01-06-001",
+ "title": "RAM BAHADUR PATEL versus STATE OF UTTARAKHAND",
+ "petitioner": "RAM BAHADUR PATEL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/2/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-01-06",
+ "cnr": "UKHC010000542021",
+ "doc_kind": "order",
+ "order_type": "WPSB/2/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS -35",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNvvglAsfwTsLmKGzKBwcsIDgjbRv31gf0m4NnDiB2%2Bz&caseno=WPSB/2/2021&cCode=1&cino=UKHC010000542021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "133c181dda5f48cb99c8e7bd16b1f7cebec93f917e4dafcd3f3d893284442517",
+ "fetched_at": "2026-12-22T07:14:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

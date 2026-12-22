@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/287/2020:2025-03-05-016",
+ "title": "SANDEEP UNIYAL versus TEHRI HYDROELECTRIC DEVELOPMENT CORPORATION INDIA LIMITED",
+ "petitioner": "SANDEEP UNIYAL",
+ "respondent": "TEHRI HYDROELECTRIC DEVELOPMENT CORPORATION INDIA LIMITED",
+ "case_no": "SPA/287/2020",
+ "case_type": "SPA",
+ "decision_date": "2025-03-05",
+ "cnr": "UKHC010120692020",
+ "doc_kind": "order",
+ "order_type": "SPA/287/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjE%2BS%2B%2FEz881CH3A4sufCQu5lxigVIbOrHmBWuy4H7Qnc&caseno=SPA/287/2020&cCode=1&cino=UKHC010120692020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "892a9b1d8fece77e90e99e9e019a11fe79f8c073c16cd655a2ec89e89a863ef0",
+ "fetched_at": "2026-12-22T07:24:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/443/2020:2021-03-18-002",
+ "title": "MUKTA JUKARIA versus STATE OF UTTARAKHAND",
+ "petitioner": "MUKTA JUKARIA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/443/2020",
+ "case_type": "WPSB",
+ "decision_date": "2021-03-18",
+ "cnr": "UKHC010139382020",
+ "doc_kind": "order",
+ "order_type": "WPSB/443/2020",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJmtLDGF07GRrlDoZFgQ0tzcEjqDwaBfbVOOX%2Bh%2FxnIN&caseno=WPSB/443/2020&cCode=1&cino=UKHC010139382020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c08ae7d63a64f2fc54da0f0185bd8a38938f501ab5d18f2125828813bc6512e0",
+ "fetched_at": "2026-12-22T07:14:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

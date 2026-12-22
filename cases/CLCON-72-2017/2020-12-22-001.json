@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/72/2017:2020-12-22-001",
+ "title": "Pritpal versus Deepak Rawat",
+ "petitioner": "Pritpal",
+ "respondent": "Deepak Rawat",
+ "case_no": "CLCON/72/2017",
+ "case_type": "CLCON",
+ "decision_date": "2020-12-22",
+ "cnr": "UKHC010031782017",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/72/2017",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWShz6%2BeiFxbsiIrMeV58RGyagW2Z6Jt%2FNMYzF%2FLKi6wQeB&caseno=CLCON/72/2017&cCode=1&cino=UKHC010031782017&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9ea89a4ec63de5e123c55232a3980e3cd6d8672bed6ba7d4941c548082842c26",
+ "fetched_at": "2026-12-22T07:32:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

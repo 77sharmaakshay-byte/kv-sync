@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/439/2025:2026-02-09-005",
+ "title": "AJAY KISHOR BAHUGUNA versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY KISHOR BAHUGUNA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/439/2025",
+ "case_type": "WPSB",
+ "decision_date": "2026-02-09",
+ "cnr": "UKHC010157482025",
+ "doc_kind": "order",
+ "order_type": "IA/3/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm2wYwqJg2NjQc5FU7yYrETOlPNVioJWARls2A0NzHQfr&caseno=WPSB/439/2025&cCode=1&cino=UKHC010157482025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5a4d85d99c2aea5c3f14fb14b9a5a2331d56940c5236e6b3fea915aca19fbe80",
+ "fetched_at": "2026-12-22T07:09:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

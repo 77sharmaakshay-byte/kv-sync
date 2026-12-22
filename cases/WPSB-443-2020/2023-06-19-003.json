@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/443/2020:2023-06-19-003",
+ "title": "MUKTA JUKARIA versus STATE OF UTTARAKHAND",
+ "petitioner": "MUKTA JUKARIA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/443/2020",
+ "case_type": "WPSB",
+ "decision_date": "2023-06-19",
+ "cnr": "UKHC010139382020",
+ "doc_kind": "order",
+ "order_type": "WPSB/443/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJmtLDGF07GRrlDoZFgQ0tzLEaCrfXH3ZIieewI4pTtK&caseno=WPSB/443/2020&cCode=1&cino=UKHC010139382020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "56dabe7926d475e3096552b6d5bb5e2c8cfd6202c802c6fe584eff59663f3bff",
+ "fetched_at": "2026-12-22T07:14:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

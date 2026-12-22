@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/314/2019:2020-09-02-004",
+ "title": "AMIT KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/314/2019",
+ "case_type": "WPSB",
+ "decision_date": "2020-09-02",
+ "cnr": "UKHC010110532019",
+ "doc_kind": "order",
+ "order_type": "WPSB/314/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7jU7UkT7Tkpao%2BON2aRK2jnPYh8R1JOsfsLKZ%2BOaTvd&caseno=WPSB/314/2019&cCode=1&cino=UKHC010110532019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2b0efbfee3b57743a90e68d07968b83fb8fa215bf3f87c6ce2b9b50f184d48e6",
+ "fetched_at": "2026-12-22T07:17:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

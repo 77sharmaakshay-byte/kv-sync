@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/181/2016:2020-11-25-002",
+ "title": "Dr Amitabh Kumar versus Dr Ved Prakash Tyagi",
+ "petitioner": "Dr Amitabh Kumar",
+ "respondent": "Dr Ved Prakash Tyagi",
+ "case_no": "CLCON/181/2016",
+ "case_type": "CLCON",
+ "decision_date": "2020-11-25",
+ "cnr": "UKHC010033872016",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/181/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBYz2snSa0HMIktYx4tG5Evs%2BoDWUGB7SHTHM9StNTu5p&caseno=CLCON/181/2016&cCode=1&cino=UKHC010033872016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7658087bc7cd8188c019d9d0281653a34cceaef6e20f48a5e9cacb1345702cdb",
+ "fetched_at": "2026-12-22T07:31:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

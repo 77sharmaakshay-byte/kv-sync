@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/46/2020:2020-02-17-001",
+ "title": "GOVIND PRASAD versus GOVIND BALLABH PANT INSTITUTE OF ENGINEERING AND TECHNOLOGY",
+ "petitioner": "GOVIND PRASAD",
+ "respondent": "GOVIND BALLABH PANT INSTITUTE OF ENGINEERING AND TECHNOLOGY",
+ "case_no": "WPSB/46/2020",
+ "case_type": "WPSB",
+ "decision_date": "2020-02-17",
+ "cnr": "UKHC010022502020",
+ "doc_kind": "order",
+ "order_type": "WPSB/46/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjK6eHlQl%2F33iEK%2Bbj7%2FuTpMs5vW2Z%2BHGQt1YFFkb1U%2FY&caseno=WPSB/46/2020&cCode=1&cino=UKHC010022502020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c38e8de653f2c9d05374370b92b62a4066ef5178613191b96e6dc09b8a1d79c6",
+ "fetched_at": "2026-12-22T07:15:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

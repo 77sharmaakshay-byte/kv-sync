@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/208/2016:2020-12-09-002",
+ "title": "M/s Mannu Lal And Sons versus Atul Gupta",
+ "petitioner": "M/s Mannu Lal And Sons",
+ "respondent": "Atul Gupta",
+ "case_no": "CLCON/208/2016",
+ "case_type": "CLCON",
+ "decision_date": "2020-12-09",
+ "cnr": "UKHC010038342016",
+ "doc_kind": "order",
+ "order_type": "CLCON/208/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBXsGVVme2onCc04t7hSaPbpHoR7N1s2C2LGeX%2B8JXw3F&caseno=CLCON/208/2016&cCode=1&cino=UKHC010038342016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "af29d15836c9b6e9ff0ee4196209fdd13678ef527ca9ce6d14166e2ccf2eba6c",
+ "fetched_at": "2026-12-22T07:28:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

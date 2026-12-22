@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/489/2021:2022-09-27-004",
+ "title": "ALOK SHARMA versus BIRLA INSTITUTE OF APPLIED SCIENCES",
+ "petitioner": "ALOK SHARMA",
+ "respondent": "BIRLA INSTITUTE OF APPLIED SCIENCES",
+ "case_no": "WPSB/489/2021",
+ "case_type": "WPSB",
+ "decision_date": "2022-09-27",
+ "cnr": "UKHC010131342021",
+ "doc_kind": "order",
+ "order_type": "WPSB/489/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPJgg2d84OvH2HWIhGkvBZm7vmTKHqFEca7Eh7HrHyoL&caseno=WPSB/489/2021&cCode=1&cino=UKHC010131342021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7099c29ff7e2e7d12148287de58bc2cc0c62387b547fb08c45af94badba02612",
+ "fetched_at": "2026-12-22T07:13:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

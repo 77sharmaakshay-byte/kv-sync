@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/517/2018:2019-08-09-003",
+ "title": "RAJENDRA SINGH NEGI versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJENDRA SINGH NEGI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/517/2018",
+ "case_type": "WPSB",
+ "decision_date": "2019-08-09",
+ "cnr": "UKHC010167992018",
+ "doc_kind": "order",
+ "order_type": "WPSB/517/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL%2FzNf1n6QkAC8er4CHp%2FKbtkAbYRblbDCCyX8w2hq63R&caseno=WPSB/517/2018&cCode=1&cino=UKHC010167992018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "aa4c46be663bd387bb391ec4fe6ea30b63e772f83b749d5dd71c6d78f5634c3a",
+ "fetched_at": "2026-12-22T07:19:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

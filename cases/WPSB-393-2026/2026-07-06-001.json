@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/393/2026:2026-07-06-001",
+ "title": "HIBA PARVEEN versus STATE OF UTTARAKHAND",
+ "petitioner": "HIBA PARVEEN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/393/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-07-06",
+ "cnr": "UKHC010114172026",
+ "doc_kind": "order",
+ "order_type": "WPSB/393/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrvpl5bpCnr4C3yWudyrETJfsfw4%2FSVUURu7AA%2F2nkjN&caseno=WPSB/393/2026&cCode=1&cino=UKHC010114172026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5b88ec5d6bc380ea49a21d06e3d2d48b1ac71b531169e81add0118823160f56b",
+ "fetched_at": "2026-12-22T07:09:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

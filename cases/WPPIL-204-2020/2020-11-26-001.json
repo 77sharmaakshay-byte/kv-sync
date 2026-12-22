@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/204/2020:2020-11-26-001",
+ "title": "RAJENDRA SINGH RAWAT versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJENDRA SINGH RAWAT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/204/2020",
+ "case_type": "WPPIL",
+ "decision_date": "2020-11-26",
+ "cnr": "UKHC010119902020",
+ "doc_kind": "order",
+ "order_type": "WPPIL/204/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKY%2BHxr%2BD6CGgv6hRNLtn1R%2F33NPkYimIz11vmXZmLCM&caseno=WPPIL/204/2020&cCode=1&cino=UKHC010119902020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "97e48f6e5bcd9e8804a47514967696af03fb5c54d05a90fa1a72cb9254654c37",
+ "fetched_at": "2026-12-22T07:34:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

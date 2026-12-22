@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/287/2020:2022-06-23-009",
+ "title": "SANDEEP UNIYAL versus TEHRI HYDROELECTRIC DEVELOPMENT CORPORATION INDIA LIMITED",
+ "petitioner": "SANDEEP UNIYAL",
+ "respondent": "TEHRI HYDROELECTRIC DEVELOPMENT CORPORATION INDIA LIMITED",
+ "case_no": "SPA/287/2020",
+ "case_type": "SPA",
+ "decision_date": "2022-06-23",
+ "cnr": "UKHC010120692020",
+ "doc_kind": "order",
+ "order_type": "SPA/287/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjE%2BS%2B%2FEz881CH3A4sufCQu5kpLkh03bKQC%2BPbHtksetG&caseno=SPA/287/2020&cCode=1&cino=UKHC010120692020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fead897dc8507e463f306fb1f97abb9b73c6d1628629fab325701873f0e004eb",
+ "fetched_at": "2026-12-22T07:23:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

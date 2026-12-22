@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/321/2021:2021-09-08-001",
+ "title": "PEEYUSH KALA versus UNION OF INDIA",
+ "petitioner": "PEEYUSH KALA",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSB/321/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-09-08",
+ "cnr": "UKHC010092282021",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/321/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEFmsx2noCvZiXqG31Os4XDIEf7b0oNIQSX8bIkIAJdY&caseno=WPSB/321/2021&cCode=1&cino=UKHC010092282021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "05a4b833ed2f674253dc1abdafff97a2a8a998aa4f0f1384e174a1a08ea0bb81",
+ "fetched_at": "2026-12-22T07:13:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

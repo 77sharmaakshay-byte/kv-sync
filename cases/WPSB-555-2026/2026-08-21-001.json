@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/555/2026:2026-08-21-001",
+ "title": "ANIRUDH GUPTA versus STATE OF UTTARAKHAND",
+ "petitioner": "ANIRUDH GUPTA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/555/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-08-21",
+ "cnr": "UKHC010149162026",
+ "doc_kind": "order",
+ "order_type": "WPSB/555/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQucwOhZ8sef%2B%2BSm%2BsBqPDyAJV4wLjch4KYPYi3EO1lPl&caseno=WPSB/555/2026&cCode=1&cino=UKHC010149162026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a77ecae662f4963254da2135180051ef4b52035542e7697f21671d69b781d1b7",
+ "fetched_at": "2026-12-22T07:07:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

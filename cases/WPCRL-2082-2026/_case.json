@@ -6,10 +6,10 @@
  "registration_number": "WPCRL /2082/2026",
  "registration_date": "2026-10-06",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-13",
- "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-10-13",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -37,7 +37,7 @@
   },
   {
    "name": "N.K. BHATT",
-   "advocate": ""
+   "advocate": "BHUPESH KANDPAL"
   },
   {
    "name": "M/S K B SYSTEM PVT. LIMITED",
@@ -60,11 +60,28 @@
   },
   {
    "hearing_date": null,
+   "business_date": "2026-10-13",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
    "business_date": "2026-10-08",
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-10-13",
+   "order_type": "WPCRL/2082/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQtY9f%2FsHK404lOmiYzLfcmFnCyid9kpvDpORM6yL5Jm4&caseno=WPCRL/2082/2026&cCode=1&cino=UKHC010179572026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

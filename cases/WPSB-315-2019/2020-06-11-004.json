@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/315/2019:2020-06-11-004",
+ "title": "MOHD. VASEEM versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD. VASEEM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/315/2019",
+ "case_type": "WPSB",
+ "decision_date": "2020-06-11",
+ "cnr": "UKHC010110542019",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/315/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7ScqDiwphhCjjmNY%2B6rFjYvvZ0Qaz2qramSTgUWLIvx&caseno=WPSB/315/2019&cCode=1&cino=UKHC010110542019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "72a62c72b92bb0a935fc9c587036e4e38ae117f9a8562df184169d3e4d37a0e4",
+ "fetched_at": "2026-12-22T07:16:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

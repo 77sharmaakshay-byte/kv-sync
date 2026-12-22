@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/567/2021:2022-07-18-002",
+ "title": "VINOD KUMAR CHAUHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "VINOD KUMAR CHAUHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/567/2021",
+ "case_type": "WPSB",
+ "decision_date": "2022-07-18",
+ "cnr": "UKHC010151982021",
+ "doc_kind": "order",
+ "order_type": "WPSB/567/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJ4vxjihCkuFcqs6Mxq6X%2FrQ9OwJr2B2evv%2BXxmJcoDo&caseno=WPSB/567/2021&cCode=1&cino=UKHC010151982021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bee96c238349314e625a7967db03ed072b5e456f7a511f205f5c3beaf18b07c4",
+ "fetched_at": "2026-12-22T07:11:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

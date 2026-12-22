@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/241/2021:2025-09-15-007",
+ "title": "HEMANT SINGH CHAUHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "HEMANT SINGH CHAUHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/241/2021",
+ "case_type": "WPSB",
+ "decision_date": "2025-09-15",
+ "cnr": "UKHC010077742021",
+ "doc_kind": "order",
+ "order_type": "WPSB/241/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEB0zc8YsUNd4db20gS%2BrDwfiMoYtRPVXPNYgg9dNKYt&caseno=WPSB/241/2021&cCode=1&cino=UKHC010077742021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d5c05831181a9f5126b6b3cc6cdad52a6eed094136feac72cfdeea59ee2efa99",
+ "fetched_at": "2026-12-22T07:14:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

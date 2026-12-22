@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/21/2026:2026-01-08-003",
+ "title": "PANNA VINAY SHAH versus MS KESAR SUGAR WORKS LTD",
+ "petitioner": "PANNA VINAY SHAH",
+ "respondent": "MS KESAR SUGAR WORKS LTD",
+ "case_no": "SPA/21/2026",
+ "case_type": "SPA",
+ "decision_date": "2026-01-08",
+ "cnr": "UKHC010004602026",
+ "doc_kind": "order",
+ "order_type": "SPA/21/2026",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQngB3BzaEmIENiGwN7rhYnTm7309gwVcZ1PnN0LaJixv&caseno=SPA/21/2026&cCode=1&cino=UKHC010004602026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e627c0a0c17391c0f30dcbd0e02bd05345df674eeebec0c9291ca1c9b9d7a4ed",
+ "fetched_at": "2026-12-22T07:45:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

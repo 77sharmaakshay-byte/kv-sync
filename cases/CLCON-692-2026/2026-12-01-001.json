@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/692/2026:2026-12-01-001",
+ "title": "DANISH versus SHUSIL KUMAR",
+ "petitioner": "DANISH",
+ "respondent": "SHUSIL KUMAR",
+ "case_no": "CLCON/692/2026",
+ "case_type": "CLCON",
+ "decision_date": "2026-12-01",
+ "cnr": "UKHC010212852026",
+ "doc_kind": "order",
+ "order_type": "CLCON/692/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "FRESH CASES FOR ADMISSION -3",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvURHFFi%2FR7qg7PmKGkbc3GzhyEpHt3Ve2OtJZ4pkqC0&caseno=CLCON/692/2026&cCode=1&cino=UKHC010212852026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1ad22a28f3e6d82650eee8e5e922491b252893bf2f8ca245aff6e26caed9c7da",
+ "fetched_at": "2026-12-22T07:25:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

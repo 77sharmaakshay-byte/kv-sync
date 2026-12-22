@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/410/2020:2025-07-30-011",
+ "title": "PUNIT SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "PUNIT SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/410/2020",
+ "case_type": "WPSB",
+ "decision_date": "2025-07-30",
+ "cnr": "UKHC010130512020",
+ "doc_kind": "order",
+ "order_type": "WPSB/410/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjI49JIPwViVUHq3LND4hEPV6gKXxG7Cg4Tv4olBIKVO7&caseno=WPSB/410/2020&cCode=1&cino=UKHC010130512020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d6a3cd233330f395d264ae94a26002046fc838797a862c3926a3278af399daf3",
+ "fetched_at": "2026-12-22T07:13:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

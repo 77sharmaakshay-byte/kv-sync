@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/357/2015:2020-09-30-002",
+ "title": "Smt. Archana Sharma versus Gokul Singh Gosai",
+ "petitioner": "Smt. Archana Sharma",
+ "respondent": "Gokul Singh Gosai",
+ "case_no": "CLCON/357/2015",
+ "case_type": "CLCON",
+ "decision_date": "2020-09-30",
+ "cnr": "UKHC010026072015",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/357/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQzpS639xJoObg3ajylnlvPCfaqwcMAdb437y46TpeuV&caseno=CLCON/357/2015&cCode=1&cino=UKHC010026072015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2a08a9c972af30f82939cea2510caaa5c982683a9fe0ed6e9f92209bc9035f98",
+ "fetched_at": "2026-12-22T07:31:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

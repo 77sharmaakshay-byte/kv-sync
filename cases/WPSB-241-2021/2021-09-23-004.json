@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/241/2021:2021-09-23-004",
+ "title": "HEMANT SINGH CHAUHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "HEMANT SINGH CHAUHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/241/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-09-23",
+ "cnr": "UKHC010077742021",
+ "doc_kind": "order",
+ "order_type": "WPSB/241/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkEB0zc8YsUNd4db20gS%2BrDxK5LVae3PDLikdSFWrJLh6&caseno=WPSB/241/2021&cCode=1&cino=UKHC010077742021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b10ff30d56268f97167b21a00ab7562a0141d6426dc0a039f0f0c8390e6a2c7b",
+ "fetched_at": "2026-12-22T07:14:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

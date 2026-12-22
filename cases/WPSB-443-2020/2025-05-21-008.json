@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/443/2020:2025-05-21-008",
+ "title": "MUKTA JUKARIA versus STATE OF UTTARAKHAND",
+ "petitioner": "MUKTA JUKARIA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/443/2020",
+ "case_type": "WPSB",
+ "decision_date": "2025-05-21",
+ "cnr": "UKHC010139382020",
+ "doc_kind": "order",
+ "order_type": "WPSB/443/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJmtLDGF07GRrlDoZFgQ0txT39jqTtZca5zDIMRvDzv2&caseno=WPSB/443/2020&cCode=1&cino=UKHC010139382020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4348a2f56a972ee307ae8e4a3432b2f1d60f9a0eb4f9f7b0a30a84b7cabf5071",
+ "fetched_at": "2026-12-22T07:14:38+00:00",
+ "fetched_by": "fetch_live.py"
+}
