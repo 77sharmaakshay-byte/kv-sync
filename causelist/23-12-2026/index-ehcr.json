@@ -3,7 +3,9 @@
  "fetched": "22-12-2026",
  "source": "ehcr",
  "uploads": [
-  "DAILY CAUSE LIST (ADVANCE)|21.12.2026 08:18 PM"
+  "DAILY CAUSE LIST (ADVANCE)|21.12.2026 08:18 PM",
+  "DAILY CAUSELIST|22.12.2026 09:17 PM",
+  "DAILY LIST REGISTRAR JUDICIAL|22.12.2026 09:17 PM"
  ],
  "benches": [
   {
@@ -14,6 +16,69 @@
    "source_pdf": "20261223_990_0.pdf",
    "uploaded": "21.12.2026 08:18 PM",
    "chars": 15002
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 02",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261223_1001_0-01-court-02.pdf",
+   "source_pdf": "20261223_1001_0.pdf",
+   "uploaded": "22.12.2026 09:17 PM",
+   "chars": 17169
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 03",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261223_1001_0-02-court-03.pdf",
+   "source_pdf": "20261223_1001_0.pdf",
+   "uploaded": "22.12.2026 09:17 PM",
+   "chars": 96365
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 04",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261223_1001_0-03-court-04.pdf",
+   "source_pdf": "20261223_1001_0.pdf",
+   "uploaded": "22.12.2026 09:17 PM",
+   "chars": 17162
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 05",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261223_1001_0-04-court-05.pdf",
+   "source_pdf": "20261223_1001_0.pdf",
+   "uploaded": "22.12.2026 09:17 PM",
+   "chars": 16013
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 06",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261223_1001_0-05-court-06.pdf",
+   "source_pdf": "20261223_1001_0.pdf",
+   "uploaded": "22.12.2026 09:17 PM",
+   "chars": 847
+  },
+  {
+   "kind": "Daily",
+   "bench": "Court 07",
+   "type": "DAILY CAUSELIST",
+   "file": "ehcr-20261223_1001_0-06-court-07.pdf",
+   "source_pdf": "20261223_1001_0.pdf",
+   "uploaded": "22.12.2026 09:17 PM",
+   "chars": 8933
+  },
+  {
+   "kind": "Daily",
+   "bench": "DAILY LIST REGISTRAR JUDICIAL",
+   "type": "DAILY LIST REGISTRAR JUDICIAL",
+   "file": "ehcr-20261223_1013_0-01.pdf",
+   "source_pdf": "20261223_1013_0.pdf",
+   "uploaded": "22.12.2026 09:17 PM",
+   "chars": 7280
   }
  ]
 }
