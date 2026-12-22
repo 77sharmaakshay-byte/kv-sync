@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/19/2021:2021-01-13-001",
+ "title": "PANKAJ KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "PANKAJ KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/19/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-01-13",
+ "cnr": "UKHC010004212021",
+ "doc_kind": "order",
+ "order_type": "WPSB/19/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "FRESH CASES AS DEFECTIVE -236",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPHE%2Bh2hOedsYBDXRBPTdM0UANcP2KqlVawtCEY0bW0b&caseno=WPSB/19/2021&cCode=1&cino=UKHC010004212021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e8576f5222b84057a07c8100317d8e0d248ce7529f630ac8642bbb687e7a5d0b",
+ "fetched_at": "2026-12-22T09:37:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

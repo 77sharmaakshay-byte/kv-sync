@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/329/2021:2022-08-18-001",
+ "title": "M/S VANTAGE BIOTECH PVT. LTD. versus M/S GOVT. MEDICAL COLLEGE HALDWANI",
+ "petitioner": "M/S VANTAGE BIOTECH PVT. LTD.",
+ "respondent": "M/S GOVT. MEDICAL COLLEGE HALDWANI",
+ "case_no": "SPA/329/2021",
+ "case_type": "SPA",
+ "decision_date": "2022-08-18",
+ "cnr": "UKHC010119472021",
+ "doc_kind": "judgment",
+ "order_type": "SPA/329/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGcdvH6HDhDdiUxIk6aOVwJkdYHQ%2Fkju4DX9VAQbDXRJ&caseno=SPA/329/2021&cCode=1&cino=UKHC010119472021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3425ae7819f6d704bc39e5be25985a6257751622c43be6a889eab3d7d451ef5c",
+ "fetched_at": "2026-12-22T09:42:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

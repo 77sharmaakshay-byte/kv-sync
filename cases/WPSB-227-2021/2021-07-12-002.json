@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/227/2021:2021-07-12-002",
+ "title": "ROBIN SINGH BHADORIA versus STATE OF UTTARAKHAND",
+ "petitioner": "ROBIN SINGH BHADORIA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/227/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-07-12",
+ "cnr": "UKHC010071072021",
+ "doc_kind": "order",
+ "order_type": "WPSB/227/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkM9%2FNEgrHS1dbMNoeUjjiBtDTqIIk4j%2BvA4IqYt0no1F&caseno=WPSB/227/2021&cCode=1&cino=UKHC010071072021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7538eaed29a1f7f79ed0d7e7efe650467ec2516c4b510ad5c76a470349ebff3f",
+ "fetched_at": "2026-12-22T09:39:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,84 @@
+{
+ "cnr_number": "UKHC010045762019",
+ "case_type": "WPMS",
+ "filing_number": "WPMS /2488/2019",
+ "filing_date": "2019-03-29",
+ "registration_number": "WPMS /867/2019",
+ "registration_date": "2019-03-29",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2019-04-02",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Singh",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "NH PHYTONICS PRIVATE LTD.",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "DISTRICT MAGISTRATE DEHRADUN",
+   "advocate": ""
+  },
+  {
+   "name": "SUB DIVISIONAL MAGISTRATE (SADAR)/ASSISTANT COLLECTOR FIRST CLASS",
+   "advocate": "C.S.C."
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2019-04-01",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-04-02",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2019-04-02",
+   "business_date": "2019-04-01",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2019-04-01",
+   "order_type": "WPMS/867/2019",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF0SPWAyGRS%2FSxMcTmkyNQ10MM4WbNihjIuR6GQ%2Frri2x&caseno=WPMS/867/2019&cCode=1&cino=UKHC010045762019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-04-02",
+   "order_type": "WPMS/867/2019",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF0SPWAyGRS%2FSxMcTmkyNQ13Rmugy7raC77eP%2FMqO2ARd&caseno=WPMS/867/2019&cCode=1&cino=UKHC010045762019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/1401/2019:2019-10-01-005",
+ "title": "ARTI SHARMA versus UNION OF INDIA",
+ "petitioner": "ARTI SHARMA",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPSS/1401/2019",
+ "case_type": "WPSS",
+ "decision_date": "2019-10-01",
+ "cnr": "UKHC010091862019",
+ "doc_kind": "order",
+ "order_type": "WPSS/1401/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7IpHWVyOmmST6fXguodKpAcs%2FVwV1C2OcFbYP986%2Bc6&caseno=WPSS/1401/2019&cCode=1&cino=UKHC010091862019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c2dedde5bff4e3fbde113019f0fc74f51b06f1e5e2b28b56d3df86b6c5fc870d",
+ "fetched_at": "2026-12-22T09:50:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

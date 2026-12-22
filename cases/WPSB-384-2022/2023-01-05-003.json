@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/384/2022:2023-01-05-003",
+ "title": "SUNIL KUMAR JOSHI versus STATE OF UTTARAKHAND",
+ "petitioner": "SUNIL KUMAR JOSHI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/384/2022",
+ "case_type": "WPSB",
+ "decision_date": "2023-01-05",
+ "cnr": "UKHC010098122022",
+ "doc_kind": "order",
+ "order_type": "WPSB/384/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT03VmYCj%2BCEStX%2FLKKE%2FiiQXFyO1LN8s3XeVE5swI91F8&caseno=WPSB/384/2022&cCode=1&cino=UKHC010098122022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e232499a2a978af4f7a1a3f4f932e4744cb4ca92bd0c2ed0a21d56d7cc6cd707",
+ "fetched_at": "2026-12-22T09:35:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

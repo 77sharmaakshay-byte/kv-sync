@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/24/2019:2019-04-09-003",
+ "title": "SANJAY SAINI versus STATE OF UTTARAKHAND",
+ "petitioner": "SANJAY SAINI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/24/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-04-09",
+ "cnr": "UKHC010002102019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/24/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF13mXGVDBVvMeoTYiDVxx6yKa36ksxrkOuYkRwAQMU7F&caseno=BA1/24/2019&cCode=1&cino=UKHC010002102019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c9dafb138926a85ac27d3c2def6cebe9345c36512c90d95e0876e6d9a389870b",
+ "fetched_at": "2026-12-22T10:00:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

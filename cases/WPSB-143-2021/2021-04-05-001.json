@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/143/2021:2021-04-05-001",
+ "title": "BISHWAJEET KUMAR PANDEY versus STATE OF UTTARAKHAND",
+ "petitioner": "BISHWAJEET KUMAR PANDEY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/143/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-04-05",
+ "cnr": "UKHC010040272021",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/143/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkK%2FaeAPmmXLMvVaxN3KUATXLZytCpZyecmBESQSJBXtQ&caseno=WPSB/143/2021&cCode=1&cino=UKHC010040272021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "179e3c3551b0e76da4d256000e0b2fc5d9ac67961664a1bb22b6976ad15a6c33",
+ "fetched_at": "2026-12-22T09:35:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

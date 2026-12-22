@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1311/2020:2021-03-23-011",
+ "title": "MUNEER versus STATE OF UTTARAKHAND",
+ "petitioner": "MUNEER",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1311/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-03-23",
+ "cnr": "UKHC010069312020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1311/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNvvoKloORN5TB6A0bWkvvJtgtYxEcb2vnRp6JQ%2BBUgf&caseno=BA1/1311/2020&cCode=1&cino=UKHC010069312020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "271aaae440ac48c7a7255de1b413969343a4afba16e7adb74031e8d1ac87adde",
+ "fetched_at": "2026-12-22T09:56:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

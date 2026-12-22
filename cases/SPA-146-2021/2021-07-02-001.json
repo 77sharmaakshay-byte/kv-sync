@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/146/2021:2021-07-02-001",
+ "title": "M/S VANTAGE BIOTECH PVT. LTD. versus UNION OF INDIA",
+ "petitioner": "M/S VANTAGE BIOTECH PVT. LTD.",
+ "respondent": "UNION OF INDIA",
+ "case_no": "SPA/146/2021",
+ "case_type": "SPA",
+ "decision_date": "2021-07-02",
+ "cnr": "UKHC010045022021",
+ "doc_kind": "order",
+ "order_type": "SPA/146/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "FOR ORDER (DEFECTIVE MATTERS) -70",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkH2SoMlwW2iphF7pRh3PgEzAJazkFK9wTyeonD0V%2F6WM&caseno=SPA/146/2021&cCode=1&cino=UKHC010045022021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "104cbb37cd848fbb1125ce3ee9adb2d0d85b7b8874cddbcd9ec96d04e38f6dbc",
+ "fetched_at": "2026-12-22T09:49:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

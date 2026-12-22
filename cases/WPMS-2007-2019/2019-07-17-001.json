@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2007/2019:2019-07-17-001",
+ "title": "DAMAR BAHADUR versus STATE OF UTTARAKHAND",
+ "petitioner": "DAMAR BAHADUR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2007/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-07-17",
+ "cnr": "UKHC010106092019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2007/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF6CfoTmSoqg9VkaIe5zy%2FhPflhFWouStW2ly3r9yt0l3&caseno=WPMS/2007/2019&cCode=1&cino=UKHC010106092019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e4d53ff7beff0beb99cdffb41548858980a7d61d9261b401e003bdfad48ee9a1",
+ "fetched_at": "2026-12-22T09:30:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

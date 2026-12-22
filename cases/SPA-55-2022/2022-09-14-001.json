@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/55/2022:2022-09-14-001",
+ "title": "NITIN versus STATE OF UTTARAKHAND",
+ "petitioner": "NITIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/55/2022",
+ "case_type": "SPA",
+ "decision_date": "2022-09-14",
+ "cnr": "UKHC010040322022",
+ "doc_kind": "judgment",
+ "order_type": "SPA/55/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07eCBK6r%2FTYa0xw5sTygvbn1fxoHKd%2FX45J5ZK040u5n&caseno=SPA/55/2022&cCode=1&cino=UKHC010040322022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f107d3750b3ac6d6a3411a5fd31a06841521cb3110a5635a8342db4b73c57be8",
+ "fetched_at": "2026-12-22T09:44:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

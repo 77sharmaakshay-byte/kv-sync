@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/11/2021:2021-01-06-001",
+ "title": "ANAND KUMAR JAISWAL versus STATE OF UTTARAKHAND",
+ "petitioner": "ANAND KUMAR JAISWAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/11/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-01-06",
+ "cnr": "UKHC010001262021",
+ "doc_kind": "order",
+ "order_type": "WPSB/11/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNTBriqZVmlOXFt6dEWn5BGTdJNyhiQXdcvGbNSiResc&caseno=WPSB/11/2021&cCode=1&cino=UKHC010001262021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "df382fbf436df20fa7807696607daa7f18938ef33f4c084ab0bfa6f38becf14c",
+ "fetched_at": "2026-12-22T09:35:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

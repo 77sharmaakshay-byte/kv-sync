@@ -1,0 +1,76 @@
+{
+ "cnr_number": "UKHC010040002023",
+ "case_type": "",
+ "filing_number": "C482 /2215/2023",
+ "filing_date": "2023-03-17",
+ "registration_number": "C482 /461/2023",
+ "registration_date": "2023-03-17",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2023-05-13",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Daily Lok Adalat",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Pithoragarh",
+ "petitioners": [
+  {
+   "name": "NAVNEET AGARWAL",
+   "advocate": "BHUPESH KANDPAL"
+  },
+  {
+   "name": "TUSHAR AGARWAL",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND THROUGH SECRETARY HOME AFFAIRS DEHRADUN",
+   "advocate": "G.A."
+  },
+  {
+   "name": "EXCISE INSPECTOR DISTRICT PITHORAGARH U.K.",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "471"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2023-03-18",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-05-13",
+   "purpose": "Disposed",
+   "judge": "Daily Lok Adalat",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2023-06-08",
+   "business_date": "2023-04-26",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-03-18",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": []
+}
