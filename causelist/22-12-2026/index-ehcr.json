@@ -5,7 +5,8 @@
  "uploads": [
   "DAILY CAUSE LIST (ADVANCE)|19.12.2026 02:02 PM",
   "DAILY CAUSELIST|21.12.2026 08:13 PM",
-  "DAILY LIST REGISTRAR JUDICIAL|21.12.2026 08:16 PM"
+  "DAILY LIST REGISTRAR JUDICIAL|21.12.2026 08:16 PM",
+  "HON'BLE MR. JUSTICE MANOJ KUMAR TIWARI   SUPPLEMENTARY 1|22.12.2026 11:37 AM"
  ],
  "benches": [
   {
@@ -115,6 +116,15 @@
    "source_pdf": "20261222_1013_0.pdf",
    "uploaded": "21.12.2026 08:16 PM",
    "chars": 12208
+  },
+  {
+   "kind": "Supplementary",
+   "bench": "HON'BLE MR. JUSTICE MANOJ KUMAR TIWARI   SUPPLEMENTARY 1",
+   "type": "HON'BLE MR. JUSTICE MANOJ KUMAR TIWARI   SUPPLEMENTARY 1",
+   "file": "ehcr-20261222_1003_1033-01.pdf",
+   "source_pdf": "20261222_1003_1033.pdf",
+   "uploaded": "22.12.2026 11:37 AM",
+   "chars": 787
   }
  ]
 }
