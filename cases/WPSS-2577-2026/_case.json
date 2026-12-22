@@ -1,24 +1,143 @@
 {
  "cnr_number": "UKHC010177612026",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPSS",
+ "filing_number": "WPSS /9241/2026",
+ "filing_date": "2026-10-05",
+ "registration_number": "WPSS /2577/2026",
+ "registration_date": "2026-10-05",
  "first_hearing_date": null,
- "next_hearing_date": null,
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
- "case_stage": "",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
- "coram": "",
- "bench_type": "",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "AMAR SINGH",
+   "advocate": "LALIT SAMANT,MADHU NEGI SAMANT,MADHU NEGI SAMANT, ,MADHU NEGI SAMANT"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND   Advocate- ,PANKAJ CHATURVEDI 1123",
+   "advocate": ""
+  },
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "SENIOR MANAGEMENT OFFICER",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "UTTARAKHAND PURVA SAINIK KALYAN NIGAM LIMITED UPNL",
+   "advocate": "NEERAJ GARG"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2026-10-07",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": null,
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-11-26",
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-26",
+   "business_date": null,
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-26",
+   "business_date": "2026-11-23",
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-23",
+   "business_date": "2026-11-20",
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-20",
+   "business_date": "2026-11-18",
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-10-09",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-07",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2026-10-09",
+   "order_type": "WPSS/2577/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrj%2BdxMs0HSAFL%2BVpWOGKCVE0ztYbjtpLQri%2FhOFJBbB&caseno=WPSS/2577/2026&cCode=1&cino=UKHC010177612026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-18",
+   "order_type": "WPSS/2577/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrj%2BdxMs0HSAFL%2BVpWOGKCXLUEP5nyL0dIaQzF6wcKLk&caseno=WPSS/2577/2026&cCode=1&cino=UKHC010177612026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-26",
+   "order_type": "WPSS/2577/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrj%2BdxMs0HSAFL%2BVpWOGKCUG6rNlimO2%2B3lc%2F0JQPUxC&caseno=WPSS/2577/2026&cCode=1&cino=UKHC010177612026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

@@ -6,11 +6,11 @@
  "registration_number": "CRLR /943/2026",
  "registration_date": "2026-12-10",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-14",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
- "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "coram": "Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -29,7 +29,7 @@
   },
   {
    "name": "AYUSH KALRA",
-   "advocate": ""
+   "advocate": "VIKAS ANAND,ZEBA NAAZ"
   }
  ],
  "acts": [
@@ -45,7 +45,24 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-14",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST II"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-14",
+   "order_type": "CRLR/943/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhw63TdarHYH12FeuDAbHsuRzY1FRlzkaC5mMHCJC2g2&caseno=CRLR/943/2026&cCode=1&cino=UKHC010221422026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

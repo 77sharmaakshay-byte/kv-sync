@@ -6,9 +6,9 @@
  "registration_number": "CRLA /15/2026",
  "registration_date": "2026-01-06",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-06",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
- "case_stage": "FOR FINAL HEARING -40",
+ "case_stage": "PRONOUNCEMENT OF JUDGMENT -2",
  "status": "",
  "coram": "Hon'ble Mr. Justice Ravindra Maithani , Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Division Bench",
@@ -39,6 +39,20 @@
    "hearing_date": "2026-01-09",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-10",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-10",
+   "business_date": "2026-11-06",
+   "purpose": "FOR FINAL HEARING -40",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -135,14 +149,14 @@
   },
   {
    "hearing_date": null,
-   "business_date": "2026-03-10",
+   "business_date": null,
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
-   "business_date": null,
+   "business_date": "2026-03-10",
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -324,6 +338,24 @@
    "order_type": "CRLA/15/2026",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQn0IRxLkTY7yKWTDeIc41XS55vUX00VLznScVxtSaDp9&caseno=CRLA/15/2026&cCode=1&cino=UKHC010004612026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-06",
+   "order_type": "CRLA/15/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQn0IRxLkTY7yKWTDeIc41XSpld%2Fzsq72jFlGFS7HQPRQ&caseno=CRLA/15/2026&cCode=1&cino=UKHC010004612026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-10",
+   "order_type": "CRLA/15/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQn0IRxLkTY7yKWTDeIc41XSALAV5y3dMgGakHnxqHRz3&caseno=CRLA/15/2026&cCode=1&cino=UKHC010004612026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

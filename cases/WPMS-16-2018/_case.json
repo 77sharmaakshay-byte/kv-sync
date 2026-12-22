@@ -6,9 +6,9 @@
  "registration_number": "WPMS /16/2018",
  "registration_date": "2018-01-02",
  "first_hearing_date": "2018-03-19",
- "next_hearing_date": "2026-11-28",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+ "case_stage": "FOR FINAL HEARING -40",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -30,6 +30,13 @@
  ],
  "acts": [],
  "history": [
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-11-28",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": null,
    "business_date": "2026-07-23",

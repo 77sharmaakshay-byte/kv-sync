@@ -6,9 +6,9 @@
  "registration_number": "WPMS /2832/2026",
  "registration_date": "2026-09-17",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-14",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
- "case_stage": "FRESH CASES AS DEFECTIVE -236",
+ "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
@@ -24,23 +24,27 @@
  ],
  "respondents": [
   {
-   "name": "STATE OF UTTARAKHAND",
+   "name": "CHIEF  ENGINEER  DEPARTMENT  OF  IRRIGATION",
    "advocate": ""
   },
   {
-   "name": "CHIEF ENGINEER",
-   "advocate": "C.S.C."
+   "name": "WATER  RESOURCES DEPARTMENT",
+   "advocate": ""
   },
   {
-   "name": "WATER RESOURCES DEPARTMENT",
-   "advocate": "C.S.C."
+   "name": "SUPERINTENDING ENGINEER/NODAL OFFICER",
+   "advocate": ""
   },
   {
-   "name": "SUPERINTENDING ENGINEER",
-   "advocate": "C.S.C."
+   "name": "UTTARAKHAND STATE COMMISSION FOR WATER  TAX ON  ELECTRICITY",
+   "advocate": ""
   },
   {
-   "name": "UTTARAKHAND STATE COMMISSION FOR WATER TAX ON ELECTRICITY GENERATION THROUGH ITS CHAIRMAN",
+   "name": "STATE OF UTTARKHAND THROUGH ITS PRINCIPAL SECRETARY,",
+   "advocate": ""
+  },
+  {
+   "name": "SECRETARY DEPARTMENT  OF IRRIGATION,",
    "advocate": ""
   }
  ],
@@ -56,6 +60,13 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-14",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -111,6 +122,15 @@
    "order_type": "WPMS/2832/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpFIYMCNeji0YA2IXtYOBFXDOyVZLDI64tFRdOcI%2FEMt&caseno=WPMS/2832/2026&cCode=1&cino=UKHC010165332026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-14",
+   "order_type": "WPMS/2832/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpFIYMCNeji0YA2IXtYOBFXoaNiu%2Bt2R7HXTFfvpvq8J&caseno=WPMS/2832/2026&cCode=1&cino=UKHC010165332026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

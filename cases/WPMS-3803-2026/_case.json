@@ -6,11 +6,11 @@
  "registration_number": "WPMS /3803/2026",
  "registration_date": "2026-12-09",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-11",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
- "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -37,7 +37,7 @@
   },
   {
    "name": "RAVINDRA BRAHMCHARI",
-   "advocate": ""
+   "advocate": "BHUPESH KANDPAL"
   }
  ],
  "acts": [
@@ -53,7 +53,40 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-15",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-11",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-11",
+   "order_type": "WPMS/3803/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhSUVU8dC4CPoj7LR2OAPFAWzqgkMGhs3Mb71FMyQNaf&caseno=WPMS/3803/2026&cCode=1&cino=UKHC010219922026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-15",
+   "order_type": "WPMS/3803/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhSUVU8dC4CPoj7LR2OAPFBEKy%2B6bsXw8hNF%2FENVYoD4&caseno=WPMS/3803/2026&cCode=1&cino=UKHC010219922026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

@@ -6,7 +6,7 @@
  "registration_number": "AO /535/2012",
  "registration_date": "2012-11-03",
  "first_hearing_date": "2013-05-08",
- "next_hearing_date": "2026-11-05",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
  "case_stage": "DIRECTIONS MATTERS -101",
  "status": "",
@@ -47,6 +47,20 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-08",
+   "purpose": "DIRECTIONS MATTERS -101",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-08",
+   "business_date": "2026-11-05",
+   "purpose": "DIRECTIONS MATTERS -101",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": "2026-11-05",
    "business_date": "2026-10-16",

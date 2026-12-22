@@ -1,24 +1,332 @@
 {
  "cnr_number": "UKHC010034882018",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
- "next_hearing_date": null,
+ "case_type": "WPSS",
+ "filing_number": "WPSS /1000645/2018",
+ "filing_date": "2018-01-10",
+ "registration_number": "WPSS /99/2018",
+ "registration_date": "2018-01-10",
+ "first_hearing_date": "2018-02-15",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
- "case_stage": "",
+ "case_stage": "FOR FINAL HEARING -40",
  "status": "",
- "coram": "",
- "bench_type": "",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "DILIP KUMAR ROUT",
+   "advocate": "R V S KHOKHER, ,ANCHIT KHOKHER"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "UNION OF INDIA, THROUGH SECRETARY HOME   Advocate- ,DEPUTY  S.G.,PANKAJ CHATURVEDI 1123",
+   "advocate": ""
+  },
+  {
+   "name": "THE DIRECTOR GENERAL, CENTRAL INDUSTRIAL SECURITY FORCE",
+   "advocate": "PANKAJ CHATURVEDI"
+  },
+  {
+   "name": "THE DEPUTY INSPECTOR GENERAL, CENTRAL INDUSTRIAL SECURITY FORCE",
+   "advocate": "PANKAJ CHATURVEDI"
+  },
+  {
+   "name": "THE SENIOR COMMANDANT, CENTRAL INDUSTRIAL SECURITY FORCE",
+   "advocate": "PANKAJ CHATURVEDI"
+  },
+  {
+   "name": "THE DEPUTY COMMANDANT, CENTRAL INDUSTRIAL SECURITY FORCE",
+   "advocate": "PANKAJ CHATURVEDI"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2019-05-30",
+   "business_date": null,
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-09",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-01",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-12",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-10-12",
+   "business_date": "2026-09-23",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-09-02",
+   "business_date": "2026-08-03",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-10-16",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-09-24",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-07-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-05-30",
+   "business_date": "2019-05-14",
+   "purpose": "Restored",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-05-14",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-05-13",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-04-04",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-03-18",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-02-21",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-02-11",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2019-02-11",
+   "business_date": "2018-11-20",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-09-11",
+   "business_date": "2018-07-18",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-07-18",
+   "business_date": "2018-02-15",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-02-15",
+   "business_date": "2018-01-12",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2018-01-12",
+   "order_type": "WPSS/99/2018",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2Btz8yrNOCeReUpe26sApr0X&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-07-18",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice V. K. Bist",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2Bsq0ocBho80aBazlXs%2FfCJb&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-11-20",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BvRZTaZmHBM3nT4ro08uoup&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-02-11",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BvSlT7Q1%2FRtSEWR5rZfuDAI&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-02-21",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BsCKi5Ra0zVb9i0Wf%2F0MgRa&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-03-18",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BtXcqWZGfssd3GO4fz8atLW&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-05-14",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BudaWrdg%2FZ7Rg%2BxBaOSA6Vc&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-05-13",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BtldvyQw5x7lE%2Bzlhc5fnHk&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-05-13",
+   "order_type": "IA/6142/2019",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BvAaQw0cE65nbVu1VW4tShi&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-07-01",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BueTDRarAfa1yf1CtEGDVRp&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-05-14",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BsDl2nY2PeOn3Gh2jWq7lSR&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-08-03",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BuVeaRvmmGTPjuRvAzmHhBF&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-09-23",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2Bs%2Fqa1DeV7IeZHxwkh0RkJP&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-01",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2Bs3dnEYHiWDGjoLLgrK6Ojd&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-09",
+   "order_type": "WPSS/99/2018",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1W9RRGR6NhDWRFG9H7Lo%2BvBYGGDs%2FmxmDzlcDXb%2BzKn&caseno=WPSS/99/2018&cCode=1&cino=UKHC010034882018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

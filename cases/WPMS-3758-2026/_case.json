@@ -6,9 +6,9 @@
  "registration_number": "WPMS /3758/2026",
  "registration_date": "2026-12-05",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-15",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
- "case_stage": "TOP OF THE BOARD CASES -117",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
@@ -37,7 +37,7 @@
   },
   {
    "name": "EXECUTIVE ENGINEER NIRMAN SHAKHA",
-   "advocate": "PANKAJ CHATURVEDI"
+   "advocate": "PANKAJ CHATURVEDI,SHAILENDRA SINGH CHAUHAN"
   }
  ],
  "acts": [
@@ -52,6 +52,13 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-15",
+   "purpose": "TOP OF THE BOARD CASES -117",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -82,6 +89,24 @@
    "order_type": "WPMS/3758/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoO8SaE3bgT0a5PTgrv21%2BS%2Bv4%2FfAK%2B5%2FiY5p9j6%2Fiz3&caseno=WPMS/3758/2026&cCode=1&cino=UKHC010217272026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-11",
+   "order_type": "WPMS/3758/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoO8SaE3bgT0a5PTgrv21%2BSR93rrQI9xNI3Te4hPBQQN&caseno=WPMS/3758/2026&cCode=1&cino=UKHC010217272026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-15",
+   "order_type": "WPMS/3758/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQoO8SaE3bgT0a5PTgrv21%2BSsnELdpDccpgeS8jcIRwS0&caseno=WPMS/3758/2026&cCode=1&cino=UKHC010217272026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
