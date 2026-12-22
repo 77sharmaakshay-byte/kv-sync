@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/55/2026:2026-01-07-002",
+ "title": "MANOJ KUMAR SINGHAL versus DISTRICT MAGISTRATE, US NAGAR",
+ "petitioner": "MANOJ KUMAR SINGHAL",
+ "respondent": "DISTRICT MAGISTRATE, US NAGAR",
+ "case_no": "WPCRL/55/2026",
+ "case_type": "WPCRL",
+ "decision_date": "2026-01-07",
+ "cnr": "UKHC010003082026",
+ "doc_kind": "order",
+ "order_type": "WPCRL/55/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQslwPmhn7PJ564BJ61%2FBtBC7tgMCy5SF5z%2FIOIlt%2B2W%2B&caseno=WPCRL/55/2026&cCode=1&cino=UKHC010003082026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6d574732287351da90f06c91212cdc157983fffa8a95f321fcb66ffdf19e51fb",
+ "fetched_at": "2026-12-22T12:06:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

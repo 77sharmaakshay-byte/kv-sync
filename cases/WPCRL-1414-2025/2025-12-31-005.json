@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1414/2025:2025-12-31-005",
+ "title": "PANNA VINAY SHAH versus DISTRICT MAGISTRATE, US NAGAR",
+ "petitioner": "PANNA VINAY SHAH",
+ "respondent": "DISTRICT MAGISTRATE, US NAGAR",
+ "case_no": "WPCRL/1414/2025",
+ "case_type": "WPCRL",
+ "decision_date": "2025-12-31",
+ "cnr": "UKHC010176572025",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/1414/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmz%2Fq7%2BZH5YFDSiILqO0td2YqiLvs6l%2FMFIQUjjso%2F6sD&caseno=WPCRL/1414/2025&cCode=1&cino=UKHC010176572025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3227e511c12d6a3c2517f126e69f71f509e5ce7ce68a889d1baf76081e7d0ee7",
+ "fetched_at": "2026-12-22T12:06:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

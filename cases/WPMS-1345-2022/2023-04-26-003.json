@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1345/2022:2023-04-26-003",
+ "title": "NATHI SINGH NEGI versus GARHWAL MANDAL VIKAS NIGAM",
+ "petitioner": "NATHI SINGH NEGI",
+ "respondent": "GARHWAL MANDAL VIKAS NIGAM",
+ "case_no": "WPMS/1345/2022",
+ "case_type": "WPMS",
+ "decision_date": "2023-04-26",
+ "cnr": "UKHC010079832022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1345/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT08qLcQs89ixaJF29ZhdIBXruyJkoBIA%2F54V6xPBSprzy&caseno=WPMS/1345/2022&cCode=1&cino=UKHC010079832022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d4495803b651250b73dd298f2365a1f47d64d807ddf86aa018b0872b508425b6",
+ "fetched_at": "2026-12-22T12:30:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1234/2021:2022-03-30-003",
+ "title": "NAVNEET AGARWAL versus STATE OF UTTARAKHAND",
+ "petitioner": "NAVNEET AGARWAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1234/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-03-30",
+ "cnr": "UKHC010083072021",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1234/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBg72%2FI4UPq2UoHPlTKlzAq7BdLIbrTdUBEfX%2F1yVSXt&caseno=WPCRL/1234/2021&cCode=1&cino=UKHC010083072021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "baf6ed665b72f3327a79c162af05c238cac65c79680c66ee6e152ac04232040a",
+ "fetched_at": "2026-12-22T12:11:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

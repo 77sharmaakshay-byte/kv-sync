@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1234/2021:2022-11-02-005",
+ "title": "NAVNEET AGARWAL versus STATE OF UTTARAKHAND",
+ "petitioner": "NAVNEET AGARWAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1234/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-11-02",
+ "cnr": "UKHC010083072021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/1234/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBg72%2FI4UPq2UoHPlTKlzApxoKIH39BRlmhafM5YDUTo&caseno=WPCRL/1234/2021&cCode=1&cino=UKHC010083072021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cbac17cb98b575d73ce785fd6490dfb8d042e81cc54c27a2c8bdaabb8e8a5511",
+ "fetched_at": "2026-12-22T12:11:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

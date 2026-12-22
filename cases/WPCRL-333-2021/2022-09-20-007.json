@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/333/2021:2022-09-20-007",
+ "title": "FARIDA BEGUM versus STATE OF UTTARAKAND",
+ "petitioner": "FARIDA BEGUM",
+ "respondent": "STATE OF UTTARAKAND",
+ "case_no": "WPCRL/333/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-09-20",
+ "cnr": "UKHC010022682021",
+ "doc_kind": "order",
+ "order_type": "WPCRL/333/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkAlZCWTFErzGN9cZKLAFV1Ankbb7DeAp1GsuImye8xWc&caseno=WPCRL/333/2021&cCode=1&cino=UKHC010022682021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4eea8d72e2d747d58c3e2547b40b1fb1d900c72caeedb6df4ae3d256b4fa5810",
+ "fetched_at": "2026-12-22T12:12:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/2304/2021:2021-12-23-001",
+ "title": "VISHAL SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "VISHAL SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/2304/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2021-12-23",
+ "cnr": "UKHC010161982021",
+ "doc_kind": "order",
+ "order_type": "WPCRL/2304/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDjcD9ZF9LNXo1HSmTv6A5yxmkc4DKEGKi0Q%2By7jQArW&caseno=WPCRL/2304/2021&cCode=1&cino=UKHC010161982021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5a2ed5ae6d0a8b5031967e64d6695aa1d5866f0d21ae532b039e467e4756aa40",
+ "fetched_at": "2026-12-22T12:11:13+00:00",
+ "fetched_by": "fetch_live.py"
+}

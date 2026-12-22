@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/55/2026:2026-01-08-003",
+ "title": "MANOJ KUMAR SINGHAL versus DISTRICT MAGISTRATE, US NAGAR",
+ "petitioner": "MANOJ KUMAR SINGHAL",
+ "respondent": "DISTRICT MAGISTRATE, US NAGAR",
+ "case_no": "WPCRL/55/2026",
+ "case_type": "WPCRL",
+ "decision_date": "2026-01-08",
+ "cnr": "UKHC010003082026",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/55/2026",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQslwPmhn7PJ564BJ61%2FBtBAEf%2BysYzFV%2FJFHhDLB14fn&caseno=WPCRL/55/2026&cCode=1&cino=UKHC010003082026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d25faada31d89456b5f7ac8df86173de1400deff024b0f889e86959b28c939ff",
+ "fetched_at": "2026-12-22T12:06:06+00:00",
+ "fetched_by": "fetch_live.py"
+}
