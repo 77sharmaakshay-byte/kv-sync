@@ -1,9 +1,16 @@
 # Database (krishivlaw.db.gz, Kaggle krishivlaw/sc-data-set) ka doosra backup: Hugging Face par private dataset
-# <aapka-hf-naam>/krishivlaw-db. Kaggle ko kuch ho to bhi database bacha rahe. Actions > "Database backup" > Run.
+# <aapka-hf-naam>/krishivlaw-db. Kaggle ko kuch ho to bhi database bacha rahe. Har Somvaar apne aap
+# (Ravivaar ko kaggle-db.yml naya database banata hai), haath se: Actions > "Database backup" > Run.
 name: Database backup
 
 on:
+  schedule:
+    - cron: '43 2 * * 1'   # Somvaar subah 08:13 IST (Ravivaar ka naya database Kaggle par taiyaar)
   workflow_dispatch:
+
+concurrency:
+  group: db-backup
+  cancel-in-progress: false
 
 permissions:
   contents: read
@@ -54,17 +61,6 @@ jobs:
         run: |
           [ -n "$HF_TOKEN" ] || { echo "::error::HF_TOKEN secret nahi"; exit 1; }
           pip install --quiet -U huggingface_hub
-          python3 - <<'PY'
-          import os, glob
-          from huggingface_hub import HfApi
-          api = HfApi(token=os.environ["HF_TOKEN"])
-          repo = f"{api.whoami()['name']}/krishivlaw-db"
-          api.create_repo(repo, repo_type="dataset", private=True, exist_ok=True)
-          d = os.path.join(os.environ["RUNNER_TEMP"], "db")
-          files = [f for f in glob.glob(d + "/*") if os.path.isfile(f)]
-          for f in files:
-              print("upload:", os.path.basename(f), os.path.getsize(f) // 2**20, "MB", flush=True)
-              api.upload_file(path_or_fileobj=f, path_in_repo=os.path.basename(f), repo_id=repo, repo_type="dataset",
-                              commit_message="database backup")
-          print("backup:", repo, "(private)", [os.path.basename(f) for f in files])
-          PY
+          db="$RUNNER_TEMP/db/krishivlaw.db"
+          [ -f "$db" ] || gunzip "$db.gz"
+          python3 scripts/db_backup.py "$db"
