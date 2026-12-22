@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/51/2026:2026-02-23-002",
+ "title": "SANAVVAR ALI versus PRINCIPAL CONSERVATOR OF FOREST HOFF",
+ "petitioner": "SANAVVAR ALI",
+ "respondent": "PRINCIPAL CONSERVATOR OF FOREST HOFF",
+ "case_no": "WPMB/51/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-02-23",
+ "cnr": "UKHC010012022026",
+ "doc_kind": "order",
+ "order_type": "WPMB/51/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQi7A6xxleuY%2B0YKmD8v6La91xvMHGWcV3GtPKM5PevCi&caseno=WPMB/51/2026&cCode=1&cino=UKHC010012022026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "47833e0c00d03853c24eb2c7aef68e3103bf7eb3952467c1b12f284d19e8caee",
+ "fetched_at": "2026-12-22T08:01:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

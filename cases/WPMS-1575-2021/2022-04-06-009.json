@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1575/2021:2022-04-06-009",
+ "title": "BABEETA versus STATE OF UTTARAKHAND",
+ "petitioner": "BABEETA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1575/2021",
+ "case_type": "WPMS",
+ "decision_date": "2022-04-06",
+ "cnr": "UKHC010094382021",
+ "doc_kind": "order",
+ "order_type": "WPMS/1575/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkF8lMdtJHNCpm5MfIKlxSTTZ1y07VbG2shKPu40O4mD5&caseno=WPMS/1575/2021&cCode=1&cino=UKHC010094382021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8be7bfc8dcebda7176ba9a8e2264bc08ba01d90dd7fe03bcd583df9052ce3398",
+ "fetched_at": "2026-12-22T08:23:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2848/2022:2023-03-24-006",
+ "title": "KALPANA versus STATE OF UTTARAKHAND",
+ "petitioner": "KALPANA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2848/2022",
+ "case_type": "WPMS",
+ "decision_date": "2023-03-24",
+ "cnr": "UKHC010165392022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2848/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2FWV73tQGfNLErsPuz%2BCltaSTU0%2BWMg0IK%2BVbPdku%2FQ3&caseno=WPMS/2848/2022&cCode=1&cino=UKHC010165392022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fc28a975443b44a8880e3214aa0b22cbc5d312871589e1ef4c3612da47ecd37d",
+ "fetched_at": "2026-12-22T08:16:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

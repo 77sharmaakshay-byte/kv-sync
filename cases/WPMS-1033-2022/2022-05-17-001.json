@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1033/2022:2022-05-17-001",
+ "title": "DHYAN SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "DHYAN SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1033/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-05-17",
+ "cnr": "UKHC010061992022",
+ "doc_kind": "order",
+ "order_type": "WPMS/1033/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0438SNPo0rtC9azHfxQT5uuH827MfyeLWPYQp4man0eO&caseno=WPMS/1033/2022&cCode=1&cino=UKHC010061992022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "80b2458947d756fe7d56be7a9f9032c0e515826996923d76b1173462068a6d57",
+ "fetched_at": "2026-12-22T08:20:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

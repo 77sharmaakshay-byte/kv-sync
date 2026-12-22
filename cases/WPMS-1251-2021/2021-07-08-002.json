@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1251/2021:2021-07-08-002",
+ "title": "KIRANPAL versus DISTRCIT MAGISTRATE DEHRADUN",
+ "petitioner": "KIRANPAL",
+ "respondent": "DISTRCIT MAGISTRATE DEHRADUN",
+ "case_no": "WPMS/1251/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-07-08",
+ "cnr": "UKHC010073862021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1251/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkAA8tkyR4dPPFbZSVx%2FGDBSl%2BsdqP2SJlwLs5oSpykVq&caseno=WPMS/1251/2021&cCode=1&cino=UKHC010073862021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "00da7130a53d4740a1e4e7d5e4aadedd64d352a94103bc88c090df393001db12",
+ "fetched_at": "2026-12-22T08:22:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

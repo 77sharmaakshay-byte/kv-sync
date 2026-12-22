@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/763/2026:2026-04-01-001",
+ "title": "MOHD YUSUF QURESI versus NAGAR PALIKA PARISHAD RAMNAGAR",
+ "petitioner": "MOHD YUSUF QURESI",
+ "respondent": "NAGAR PALIKA PARISHAD RAMNAGAR",
+ "case_no": "WPMS/763/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-04-01",
+ "cnr": "UKHC010048122026",
+ "doc_kind": "order",
+ "order_type": "WPMS/763/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQt81CwPPBA8axa7Z3oTocyqrIX%2BiD6Yykm6wgxzzQdjw&caseno=WPMS/763/2026&cCode=1&cino=UKHC010048122026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "23480baffefc7e39a069a62052b9156f50c05c3b9ca76fff4554a3c4c9c0508b",
+ "fetched_at": "2026-12-22T07:58:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

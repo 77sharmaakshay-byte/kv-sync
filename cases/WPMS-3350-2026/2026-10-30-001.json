@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3350/2026:2026-10-30-001",
+ "title": "DANISH versus SENIOR SUPERINTENDENT OF POLICE",
+ "petitioner": "DANISH",
+ "respondent": "SENIOR SUPERINTENDENT OF POLICE",
+ "case_no": "WPMS/3350/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-10-30",
+ "cnr": "UKHC010193492026",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/3350/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQu9DnSMQ35A3u4Su4vQNYN6ulF0fcm0%2Ffgo2EY30SSDL&caseno=WPMS/3350/2026&cCode=1&cino=UKHC010193492026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a33b6a68f4acff0437514e502904b939994e1117b036f46e53950732464d6c62",
+ "fetched_at": "2026-12-22T08:04:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

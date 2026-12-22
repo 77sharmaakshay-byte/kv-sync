@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3846/2019:2019-12-20-001",
+ "title": "GANDERAM versus STATE OF UTTARAKHAND",
+ "petitioner": "GANDERAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/3846/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-12-20",
+ "cnr": "UKHC010205262019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/3846/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF0qqlM2sySR6whNOoF0GruGfro0omDDugX3hHJ8vySze&caseno=WPMS/3846/2019&cCode=1&cino=UKHC010205262019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e3c656acd60d391a8020bd8c0f97ec1890deebf1fd56ec1e8a0af00afb707aa2",
+ "fetched_at": "2026-12-22T08:25:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

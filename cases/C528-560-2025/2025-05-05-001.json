@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C528/560/2025:2025-05-05-001",
+ "title": "KADIR AHMAD versus RESHMA",
+ "petitioner": "KADIR AHMAD",
+ "respondent": "RESHMA",
+ "case_no": "C528/560/2025",
+ "case_type": "C528",
+ "decision_date": "2025-05-05",
+ "cnr": "UKHC010060102025",
+ "doc_kind": "order",
+ "order_type": "C528/560/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm9I1sXFM1gAk08jEtdw5wzyfYI1r0LfRD9sW5oDuvgj5&caseno=C528/560/2025&cCode=1&cino=UKHC010060102025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8537c8f7fd9f69863dfb9491bd40642b6aa4535ce1581e766a8893171d0c4b4a",
+ "fetched_at": "2026-12-22T07:59:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

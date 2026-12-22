@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2500/2022:2022-10-12-002",
+ "title": "RAJKUMAR DUBEY versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJKUMAR DUBEY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2500/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-10-12",
+ "cnr": "UKHC010147942022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2500/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT08UAM2SaOj651XgYm8u%2BdzAabAvsbYiSWtM%2BU7Vmfq79&caseno=WPMS/2500/2022&cCode=1&cino=UKHC010147942022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b48714be365954754f6f9944a1b420c525c23ca52b9391c815c7d130c5e45d3b",
+ "fetched_at": "2026-12-22T08:19:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

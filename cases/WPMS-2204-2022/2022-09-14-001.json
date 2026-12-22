@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2204/2022:2022-09-14-001",
+ "title": "KALPANA versus STATE OF UTTARAKHAND",
+ "petitioner": "KALPANA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2204/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-09-14",
+ "cnr": "UKHC010132922022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2204/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0351ZhG5Zv8XFcWoeCJrdc7Lu3YgIy912KRDDqy9Blc8&caseno=WPMS/2204/2022&cCode=1&cino=UKHC010132922022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1eab0785ea3bf97b8624b8db9b45c000992af4e05ecbdd2cdd47f408a7a3875c",
+ "fetched_at": "2026-12-22T08:19:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

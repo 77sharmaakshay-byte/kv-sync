@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1425/2021:2021-07-27-001",
+ "title": "M/S VANTAGE BIOTECH PVT. LTD. versus STATE OF UTTARAKHAND",
+ "petitioner": "M/S VANTAGE BIOTECH PVT. LTD.",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1425/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-07-27",
+ "cnr": "UKHC010085252021",
+ "doc_kind": "order",
+ "order_type": "WPMS/1425/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDGVKOMnwsmnwshKjEQOLLMgPZVpYHzQm2fT09VRcVSa&caseno=WPMS/1425/2021&cCode=1&cino=UKHC010085252021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4643b3c0673b8e1c707aac158ff69c945fd1cc5697a5f8495bec316a4b15e741",
+ "fetched_at": "2026-12-22T08:21:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

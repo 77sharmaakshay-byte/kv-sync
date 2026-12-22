@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2749/2021:2022-05-13-002",
+ "title": "YOESH KUMAAR JINDAL versus THE UNION OF INDIA",
+ "petitioner": "YOESH KUMAAR JINDAL",
+ "respondent": "THE UNION OF INDIA",
+ "case_no": "WPMS/2749/2021",
+ "case_type": "WPMS",
+ "decision_date": "2022-05-13",
+ "cnr": "UKHC010159792021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2749/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBe1qG%2BFS%2FL72MpjzJlsg5hww8qHGuMIhuWJkmxWCEPt&caseno=WPMS/2749/2021&cCode=1&cino=UKHC010159792021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cded8ebdf549f932881213e83160c3841656559b2a50dffda6486883ba304be1",
+ "fetched_at": "2026-12-22T07:58:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

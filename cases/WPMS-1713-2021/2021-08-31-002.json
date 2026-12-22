@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1713/2021:2021-08-31-002",
+ "title": "M/S VANTAGE BIOTECH PVT LTD versus M/S GOVT MEDICAL COLLEGE HALDWANI",
+ "petitioner": "M/S VANTAGE BIOTECH PVT LTD",
+ "respondent": "M/S GOVT MEDICAL COLLEGE HALDWANI",
+ "case_no": "WPMS/1713/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-08-31",
+ "cnr": "UKHC010103322021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1713/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkLykFvYAwWLKt8p%2FHJtP6fEnBV2iUoLcFrTXva4RFWQT&caseno=WPMS/1713/2021&cCode=1&cino=UKHC010103322021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "525a4c2d786f19853a781352deb4b608218033b32323cfbc80e7af4f26649a53",
+ "fetched_at": "2026-12-22T08:21:50+00:00",
+ "fetched_by": "fetch_live.py"
+}
