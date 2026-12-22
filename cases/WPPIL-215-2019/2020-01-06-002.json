@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/215/2019:2020-01-06-002",
+ "title": "NITIN versus UNION OF INDIA",
+ "petitioner": "NITIN",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPPIL/215/2019",
+ "case_type": "WPPIL",
+ "decision_date": "2020-01-06",
+ "cnr": "UKHC010202172019",
+ "doc_kind": "order",
+ "order_type": "WPPIL/215/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFzHXLaQ4%2BKsri3frTaLCepi8WlsHbQ48xXdVa13EaoyK&caseno=WPPIL/215/2019&cCode=1&cino=UKHC010202172019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cb4c827fb4a133c1154809506f87f39ad11f63c45d942df5378b8bec10de616c",
+ "fetched_at": "2026-12-22T19:29:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/14/2026:2026-02-24-001",
+ "title": "RAJENDRA SINGH NEGI versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJENDRA SINGH NEGI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/14/2026",
+ "case_type": "WPPIL",
+ "decision_date": "2026-02-24",
+ "cnr": "UKHC010019352026",
+ "doc_kind": "order",
+ "order_type": "WPPIL/14/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhHgNSzV1IL5oC4cLfgye%2FzRpqGYli7gnsAN5DJwuu2K&caseno=WPPIL/14/2026&cCode=1&cino=UKHC010019352026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4ea6bcd27e7da2a9d11a6ae7fc63cf5fb97633f87155464512143a433b94e188",
+ "fetched_at": "2026-12-22T19:34:13+00:00",
+ "fetched_by": "fetch_live.py"
+}

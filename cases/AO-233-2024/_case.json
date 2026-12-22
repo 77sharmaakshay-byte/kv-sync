@@ -6,11 +6,11 @@
  "registration_number": "AO /233/2024",
  "registration_date": "2024-06-05",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-31",
+ "next_hearing_date": "2026-12-24",
  "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+ "case_stage": "ADMISSION MATTERS -25",
  "status": "",
- "coram": "Hon'ble Mr. Justice Ravindra Maithani , Hon'ble Mr. Justice Siddhartha Sah",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -43,6 +43,13 @@
    "hearing_date": "2024-06-11",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-24",
+   "business_date": "2026-10-31",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -226,6 +233,15 @@
    "order_type": "AO/233/2024",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcPTY7ILeA9vQZGZAbWYGxOtEBpOQtWkxKDLPLvxLnZmU&caseno=AO/233/2024&cCode=1&cino=UKHC010081792024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-31",
+   "order_type": "AO/233/2024",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcPTY7ILeA9vQZGZAbWYGxOv6T6j6IjVflHe%2FesRsd05P&caseno=AO/233/2024&cCode=1&cino=UKHC010081792024&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

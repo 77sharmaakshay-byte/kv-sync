@@ -6,7 +6,7 @@
  "registration_number": "SA /113/2015",
  "registration_date": "2015-07-28",
  "first_hearing_date": "2015-08-04",
- "next_hearing_date": "2026-10-13",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "RAJENDRA PRASAD",
-   "advocate": "NEERAJ GARG"
+   "advocate": "YASHPAL SINGH,RAJENDRA ARYA,RAJENDRA ARYA, ,PANKAJ KUMAR,RAJENDRA ARYA"
   }
  ],
  "respondents": [
@@ -53,6 +53,20 @@
    "purpose": "FOR FINAL HEARING -40",
    "judge": "",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": null,
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-10-13",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-10-13",
@@ -91,14 +105,14 @@
   },
   {
    "hearing_date": "2026-05-22",
-   "business_date": "2026-05-15",
+   "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Siddhartha Sah",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-05-22",
-   "business_date": null,
+   "business_date": "2026-05-15",
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Siddhartha Sah",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -132,15 +146,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": null,
-   "business_date": "2025-09-24",
+   "hearing_date": "2025-10-13",
+   "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2025-10-13",
-   "business_date": null,
+   "hearing_date": null,
+   "business_date": "2025-09-24",
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -475,15 +489,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2020-04-29",
-   "business_date": null,
+   "hearing_date": "2020-02-27",
+   "business_date": "2020-02-14",
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Lok Pal Singh",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2020-02-27",
-   "business_date": "2020-02-14",
+   "hearing_date": "2020-04-29",
+   "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Lok Pal Singh",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -671,15 +685,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2019-05-13",
-   "business_date": "2019-04-01",
+   "hearing_date": "2019-04-09",
+   "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2019-04-09",
-   "business_date": null,
+   "hearing_date": "2019-05-13",
+   "business_date": "2019-04-01",
    "purpose": "FOR FINAL HEARING -40",
    "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -1501,6 +1515,15 @@
    "order_type": "SA/113/2015",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWRBJP5w%2FROvCCucUb6ksyJOsYwqTJbfm9j%2F7mIkHR8p1&caseno=SA/113/2015&cCode=1&cino=UKHC010016112015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-13",
+   "order_type": "SA/113/2015",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWRBJP5w%2FROvCCucUb6ksyJOH0YS%2BPTqrtkswC1Jd1d%2FB&caseno=SA/113/2015&cCode=1&cino=UKHC010016112015&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
