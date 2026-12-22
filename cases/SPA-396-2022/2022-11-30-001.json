@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/396/2022:2022-11-30-001",
+ "title": "UTTARAKHAND POWER CORPORATION LTD. versus M/S B T C INDUSTRIES LTD.",
+ "petitioner": "UTTARAKHAND POWER CORPORATION LTD.",
+ "respondent": "M/S B T C INDUSTRIES LTD.",
+ "case_no": "SPA/396/2022",
+ "case_type": "SPA",
+ "decision_date": "2022-11-30",
+ "cnr": "UKHC010170212022",
+ "doc_kind": "judgment",
+ "order_type": "SPA/396/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07oP8lWVgH61qQX9FifqkD3TNrqDHx2L%2Bw2RIXsjFanq&caseno=SPA/396/2022&cCode=1&cino=UKHC010170212022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ff2cf1813260d4a8403a44e49f053f2e755493bc3ccf7317cde3b213b68bdb74",
+ "fetched_at": "2026-12-22T21:49:58+00:00",
+ "fetched_by": "fetch_live.py"
+}
