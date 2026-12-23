@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/854/2021:2021-04-12-001",
+ "title": "M/S JEEVAN REKHA HOSPITAL versus EMPLOYEE STATE INSURANCE CORPORATION",
+ "petitioner": "M/S JEEVAN REKHA HOSPITAL",
+ "respondent": "EMPLOYEE STATE INSURANCE CORPORATION",
+ "case_no": "WPMS/854/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-04-12",
+ "cnr": "UKHC010047302021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/854/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHecB1FNOhB3OBs6zQZaO1HIuzH36ecgQDn7LGcvt8vw&caseno=WPMS/854/2021&cCode=1&cino=UKHC010047302021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "346578280a900087ccb8d35c74f8b620e6d3d6dbb7b85a150561627ceadcaf87",
+ "fetched_at": "2026-12-23T09:32:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

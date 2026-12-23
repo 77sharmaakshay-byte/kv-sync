@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/740/2020:2020-03-23-001",
+ "title": "VIVEK KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VIVEK KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/740/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-03-23",
+ "cnr": "UKHC010042762020",
+ "doc_kind": "order",
+ "order_type": "WPMS/740/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjG1ifZ1WuMz1gRyU9njJ8OHo5kiwOeM8u%2FVB9D1%2FoO1C&caseno=WPMS/740/2020&cCode=1&cino=UKHC010042762020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d18f668c9f624c911dec764443c8ad3df82b49eacb71bb118803367fd7ba8fdd",
+ "fetched_at": "2026-12-23T09:31:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

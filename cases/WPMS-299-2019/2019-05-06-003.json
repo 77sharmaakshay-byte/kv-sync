@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/299/2019:2019-05-06-003",
+ "title": "M/S HINDUSTAN ZINC LTD versus EMPLOYEES STATE INSURANCE CORPORATION",
+ "petitioner": "M/S HINDUSTAN ZINC LTD",
+ "respondent": "EMPLOYEES STATE INSURANCE CORPORATION",
+ "case_no": "WPMS/299/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-05-06",
+ "cnr": "UKHC010015762019",
+ "doc_kind": "order",
+ "order_type": "WPMS/299/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Singh"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFysBVe7Mo%2FKDRwC%2F5h31g6%2BNF9vGGpPiVZdEVSuNCSpO&caseno=WPMS/299/2019&cCode=1&cino=UKHC010015762019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "38598a0b6464d77c0215310b32a561c3527cfd250513f1cadeeda4e784924eca",
+ "fetched_at": "2026-12-23T09:33:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

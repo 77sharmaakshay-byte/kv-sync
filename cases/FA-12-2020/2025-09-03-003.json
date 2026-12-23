@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:FA/12/2020:2025-09-03-003",
+ "title": "SAVITRI DEVI versus SHEKHAR CHANDRA",
+ "petitioner": "SAVITRI DEVI",
+ "respondent": "SHEKHAR CHANDRA",
+ "case_no": "FA/12/2020",
+ "case_type": "FA",
+ "decision_date": "2025-09-03",
+ "cnr": "UKHC010007502020",
+ "doc_kind": "order",
+ "order_type": "FA/12/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAhHD33TAsyPtaciQqoTpLbzVwAjWC3HX0pXFbqy2BC4&caseno=FA/12/2020&cCode=1&cino=UKHC010007502020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ee1badaffa570f8b55146bab4df66c2926114344e20c8c193dd14e5213b47262",
+ "fetched_at": "2026-12-23T09:27:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

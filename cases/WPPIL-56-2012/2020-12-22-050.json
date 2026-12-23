@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/56/2012:2020-12-22-050",
+ "title": "KAVINDRA SINGH KAFALIYA versus STATE OF UTTARAKHAND",
+ "petitioner": "KAVINDRA SINGH KAFALIYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/56/2012",
+ "case_type": "WPPIL",
+ "decision_date": "2020-12-22",
+ "cnr": "UKHC010007152012",
+ "doc_kind": "order",
+ "order_type": "WPPIL/56/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrQfIATLAtHq9c%2BaMl8Tn%2Bu&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cf7db0d308440f8ea6ea4a955269f015004562a58a4ed93d194e5d259116b041",
+ "fetched_at": "2026-12-23T09:53:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/502/2021:2025-07-08-002",
+ "title": "HEMANT BISHT versus STATE OF UTTARAKHAND",
+ "petitioner": "HEMANT BISHT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/502/2021",
+ "case_type": "WPSB",
+ "decision_date": "2025-07-08",
+ "cnr": "UKHC010135602021",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/502/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPyxoNR9pSqyFzhvtXEw%2F%2FnLPJpjPRgTV4BiUfKLxLv6&caseno=WPSB/502/2021&cCode=1&cino=UKHC010135602021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7889e892392a3d20c0aaff0fe64970fa1bb653d2d2f979c88e8d14172272ada9",
+ "fetched_at": "2026-12-23T09:36:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

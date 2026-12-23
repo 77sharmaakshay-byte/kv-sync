@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/123/2022:2022-08-01-004",
+ "title": "PINKEE versus SANTOSH BADONI",
+ "petitioner": "PINKEE",
+ "respondent": "SANTOSH BADONI",
+ "case_no": "CLCON/123/2022",
+ "case_type": "CLCON",
+ "decision_date": "2022-08-01",
+ "cnr": "UKHC010058452022",
+ "doc_kind": "order",
+ "order_type": "CLCON/123/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0xynPWHKkjr29RcIghWKFT9HwlwqRRyVFpKn0nKHxRtc&caseno=CLCON/123/2022&cCode=1&cino=UKHC010058452022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c98855f18c2f5b55c86f4cac876f2c2e118e168fa50ddbbfff9da778304045d2",
+ "fetched_at": "2026-12-23T09:48:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

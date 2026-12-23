@@ -1,0 +1,1455 @@
+{
+ "cnr_number": "UKHC010007152012",
+ "case_type": "WPPIL",
+ "filing_number": "WPPIL /1010235/2012",
+ "filing_date": "2012-07-16",
+ "registration_number": "WPPIL /56/2012",
+ "registration_date": "2012-07-16",
+ "first_hearing_date": "2013-04-15",
+ "next_hearing_date": null,
+ "decision_date": "2020-12-16",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ravi Malimath , Hon'ble Mr. Justice Alok Kumar Verma",
+ "bench_type": "Division Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "KAVINDRA SINGH KAFALIYA",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "C.S.C.,"
+  },
+  {
+   "name": "COMMISSIONER, KUMAUN DIVISION",
+   "advocate": ""
+  },
+  {
+   "name": "DISTRICT MAGISTRATE UDHAM SINGH NAGAR",
+   "advocate": ""
+  },
+  {
+   "name": "SUB DIVISIONAL MAGISTRATE ,KHATIMA",
+   "advocate": ""
+  },
+  {
+   "name": "TEHSILDAR, TEHSIL KHATIMA",
+   "advocate": ""
+  },
+  {
+   "name": "NAGAR PALIKA PARISHAD , KHATIMA",
+   "advocate": "C K SHARMA"
+  },
+  {
+   "name": "EXECUTIVE ENGINEER NATIONAL HIGHWAY DIVISION,",
+   "advocate": ""
+  },
+  {
+   "name": "HORI LAL",
+   "advocate": ""
+  },
+  {
+   "name": "SUNITA DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "RAEES AHMAD",
+   "advocate": ""
+  },
+  {
+   "name": "PARVEJ",
+   "advocate": ""
+  },
+  {
+   "name": "ANUJ SHARMA",
+   "advocate": ""
+  },
+  {
+   "name": "MUNNI BEGUM",
+   "advocate": ""
+  },
+  {
+   "name": "RAMESH @ RAMU",
+   "advocate": ""
+  },
+  {
+   "name": "PREMBALLABH BHATT",
+   "advocate": ""
+  },
+  {
+   "name": "SARAD ALI",
+   "advocate": ""
+  },
+  {
+   "name": "MUKESH MOHAN SHARMA",
+   "advocate": ""
+  },
+  {
+   "name": "ASHWINI AGARWAL",
+   "advocate": ""
+  },
+  {
+   "name": "DORA GARMENTS",
+   "advocate": ""
+  },
+  {
+   "name": "PARVEZ KHAN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SABIR MIYA",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MAHESH CHANDRA GARG",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "RAJ KUMAR KASHYAP",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "PARVEZ MANSURI",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "AMIR AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SAZID KHAN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MERAZ ALI",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "KARAMTULLAH",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ALLAUDDIN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "WAHID",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "NASRUDDIN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "BABUASARFI",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. TANVIR",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. RAFIQ",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. AKHTAR",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "AJAY KUMAR",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "AMIR AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. VAKEEL",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "IRFAN @ GUDDU",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. KAFIL",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SHAN MOHD.",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ANWAR AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ABRAR AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MAHMOOD AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ZAHID KHAN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "RASHID ANSARI",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. IRSHAD",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "TOLE SHAH",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MUKHTYAR AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SAKIR",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. SAZID",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. UMER",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "RIYAZ AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "IMAM BAKHS",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "FIDA HUSSAIN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "WASIM AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. SADAB",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. ASLAM",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SIRAZ AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "AMAR SINGH GAIRA",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "DIGAR SINGH GAIRA",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "POONAM GUPTA",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "RAJ KUMAR",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "AFTAF AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SAHADAT HUSSAIN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. ZAFAR",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "RAKESH GUPTA",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SANDEEP GUPTA",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "IRSHAD HUSSAIN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "HABIB AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "RJESHWARI",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SAMSUDDIN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. ISMILE",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "AASHMOHD.",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "RAGHUVIR",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. SAKEEL",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ANISH AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "YASEEM",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ALIM",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MERAZUDDIN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ZAVED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MAQSOOD",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "AKIL AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "VAKEEL AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. NAEEM",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. ALIM",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "AFSAR KHAN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "GUDDU",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ZAHIR AHMED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MEHBOOB",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "HARUN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. HUSAN",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. ZAFAR",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHAD IRSHAD",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ISHGIZ",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "MOHD. ARIF",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "ZAVED",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "NIRMOD",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SANJAY",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "HARISH",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "WAHID",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "VASEEM",
+   "advocate": "B D PANDE"
+  },
+  {
+   "name": "SATYA PRAKASH GUMBER",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "NARESH BATRA",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "RAJEEV BHATIA",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "SANJAY GROVER",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "SANJAY BATRA",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "VEENA DHINGRA",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "SURENDRA BATRA",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "PARAMJEET BATRA",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "KRISHNA KUMAR",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "SATISH AGRAWAL",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "ANIL BATRA",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "MANJEET KAUR",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "VINOD LAL AGRAWAL",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "AMARJEET BATRA",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "RAJ KUMAR ARORA",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "DUSHYANT GUMBER",
+   "advocate": "SANDEEP TIWARI"
+  },
+  {
+   "name": "AJAY KUMAR",
+   "advocate": "SANDEEP TIWARI"
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2020-12-22",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-12-16",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-12-16",
+   "business_date": "2020-12-10",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-12-10",
+   "business_date": "2020-12-08",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-12-08",
+   "business_date": "2020-12-04",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-12-03",
+   "business_date": "2020-11-26",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-11-26",
+   "business_date": "2020-11-23",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-11-21",
+   "business_date": "2020-11-19",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-11-03",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-11-17",
+   "business_date": "2020-10-19",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-10-19",
+   "business_date": "2020-10-16",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-10-16",
+   "business_date": "2020-10-15",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-09-09",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-08-13",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-03-18",
+   "purpose": "FOR DICTATION OF ORDER -110",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-03-11",
+   "business_date": "2020-03-05",
+   "purpose": "FOR DICTATION OF ORDER -110",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-03-05",
+   "business_date": "2020-03-04",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2018-10-31",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-10-31",
+   "business_date": "2018-10-30",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-08-30",
+   "business_date": "2018-08-03",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-08-03",
+   "business_date": "2018-06-18",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-06-18",
+   "business_date": "2018-05-23",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-05-23",
+   "business_date": "2018-05-16",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-05-16",
+   "business_date": "2018-05-11",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-05-11",
+   "business_date": "2018-02-27",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-02-27",
+   "business_date": "2017-12-19",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-12-19",
+   "business_date": "2017-11-09",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-11-09",
+   "business_date": "2017-09-21",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-09-21",
+   "business_date": "2017-07-13",
+   "purpose": "OLD MATTERS -253",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-07-13",
+   "business_date": "2017-05-12",
+   "purpose": "FOR FINAL DISPOSAL (AFTER FRESH) -221",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-05-12",
+   "business_date": "2017-05-03",
+   "purpose": "FOR FINAL DISPOSAL (AFTER FRESH) -221",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-05-03",
+   "business_date": "2017-04-05",
+   "purpose": "FOR FINAL DISPOSAL (AFTER FRESH) -221",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-04-05",
+   "business_date": "2016-12-22",
+   "purpose": "FOR FINAL DISPOSAL (AFTER FRESH) -221",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2016-12-22",
+   "business_date": "2016-12-09",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2016-12-09",
+   "business_date": "2016-12-05",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2016-12-05",
+   "business_date": "2016-08-08",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2016-08-08",
+   "business_date": "2016-04-06",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2016-04-06",
+   "business_date": "2016-03-05",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2016-03-05",
+   "business_date": "2015-12-16",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-12-16",
+   "business_date": "2015-12-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-12-01",
+   "business_date": "2015-11-30",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-11-30",
+   "business_date": "2015-10-30",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-10-30",
+   "business_date": "2015-10-09",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-10-09",
+   "business_date": "2015-09-07",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-09-07",
+   "business_date": "2015-08-26",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-08-26",
+   "business_date": "2015-08-21",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-08-21",
+   "business_date": "2015-07-24",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-07-24",
+   "business_date": "2015-07-22",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-07-22",
+   "business_date": "2015-07-17",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-07-17",
+   "business_date": "2015-05-20",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-05-20",
+   "business_date": "2015-03-04",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-03-04",
+   "business_date": "2015-03-02",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2014-12-22",
+   "purpose": "Restored",
+   "judge": "Hon'ble Mr. Justice Ramesh Ranganathan",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-07-16",
+   "business_date": "2013-07-16",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-07-16",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ramesh Ranganathan",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-03-02",
+   "business_date": "2013-07-16",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-07-16",
+   "business_date": "2013-07-01",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-07-01",
+   "business_date": "2013-06-17",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-06-15",
+   "purpose": "Restored",
+   "judge": "Hon'ble Mr. Justice Prafulla C. Pant",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-06-17",
+   "business_date": "2013-05-13",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-05-13",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Prafulla C. Pant",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-05-13",
+   "business_date": "2013-04-27",
+   "purpose": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-04-27",
+   "business_date": "2013-04-15",
+   "purpose": "FOR ORDER (DEFECTIVE MATTERS) -70",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-04-15",
+   "business_date": "2013-04-11",
+   "purpose": "FOR ORDER (DEFECTIVE MATTERS) -70",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-01-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-01-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-12-17",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-12-10",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-24",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-07-30",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-07-17",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2012-07-17",
+   "order_type": "WPPIL/56/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpoBUEx54bQGzFpCi5Y0S%2Fs&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-07-30",
+   "order_type": "WPPIL/56/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSp8nB1VlaBJC750bcAGwWnx&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-09-24",
+   "order_type": "WPPIL/56/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpKSLOWpsiwq2I86WG4uh2r&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-11-19",
+   "order_type": "WPPIL/56/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSo8gZgx6r1dhi39L4MJ8rkF&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-12-10",
+   "order_type": "WPPIL/56/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSovtKkQCAxV4zUcDdspt1iY&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-12-17",
+   "order_type": "WPPIL/56/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSq1uLaMZXAyjHiUSmiIhPh7&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-01-01",
+   "order_type": "WPPIL/56/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSraQ%2B%2B50KEfgV9d6wynQZ87&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-04-15",
+   "order_type": "WPPIL/56/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSojVa7ZoahkR44L%2BbP5k3IG&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-04-27",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrub4dbn6tpQZJIOUJIQ2GS&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-05-13",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpAJ1uJzJqX8saMJFdwWUK%2B&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-06-17",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpxF6UtEg8mPD1d4RXcsImA&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-07-01",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSowiB%2BZftsuJeum6zcekpLg&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-07-16",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSoBAwXdJoBUgSIwA15Xx4wE&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-03-02",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpvu%2F8yA59NFSY52LjWiNe3&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-03-04",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrSwruUyvZj4zEaxHW%2BmRGH&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-05-20",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSqGbLvIXLP2yZyNDaCjx7Y2&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-07-17",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpaPcXkxaJqK%2BQNgTp5QQfc&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-07-22",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSo99%2FkAroOEB0ZxGvKDcsdD&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-07-24",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSqVGDQY0PEth2q6hAGZc831&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-08-21",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSqYP8nBJBq546mf08uD3Fd%2B&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-08-26",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpK9dkB2VmPQYslq95Jzj39&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-09-07",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrvCyNz3AEXgRJ0%2FZbr7CbR&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-10-30",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpjU2lmoOFxRuyjcmgqMmcU&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-11-30",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSosGCrlkEVkqlyVT7t8ohyd&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-12-01",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSqvxCQdhvEy2ffEs%2Bbkx7d8&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2016-03-05",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSqHpASG%2F7cNvHR8dshECedW&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2016-12-05",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSoLcaSEi1lrOOATmpd9O5rn&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2016-12-09",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrbq9xcw3AJj%2FlIBs8LIsHS&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2016-12-22",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpSF6U86Ex7dpcxPdn40ick&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-04-05",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrF48s2WBgL%2FiA%2FE1GH6zGp&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-05-03",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSqv1BDKiL9kEXyQTItiI57T&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-05-12",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrEqfNXRhA8SddCU%2Bl2XKdj&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-07-13",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSoqQnlYL1crFEHIsPFgYGDU&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-11-09",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSq7P9BV1J8DCirFuTwsz5Yy&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-02-27",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSoYBAIVAkuCtZmoB7s7hfC3&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-05-11",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSoek10z2K2XuvZ%2B8WH45ut1&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-05-23",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSqBLzM3QEvkZ73D79DwcfGx&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-06-18",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrxBo4XLY7irS%2FRdgGznoeJ&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-10-30",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSoTbFWDtmbo96oaJeajPfym&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-03-05",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ravi Malimath",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrRcQ2iGy%2BbRUDtQi0bxCfr&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-08-13",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Sri Narayan Singh Dhanik, J.",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSqoqNCuiptDT2LCBn2YvQbm&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-08-13",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Sri Narayan Singh Dhanik, J.",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSoL4ig70QdjKgqOnu9hDJ1T&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-09-09",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrPNmSFYA8swXaywMzMhbYb&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-10-19",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrRQuIwZI74sH%2BmeEfsGy9B&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-11-19",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSqYX6%2F9%2BlD9gHfOui6N%2B0vB&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-11-23",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSraX1lqitEhXQl2w6UOsMts&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-11-26",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSpNV65jNUv0iaDCs%2BT%2B55W7&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-12-10",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSozC38eeeOc%2BBOSzSlPnCva&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-12-16",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Alok Kumar Verma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSoPbyGOdk6LQ2GbmYzr0h49&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-12-22",
+   "order_type": "WPPIL/56/2012",
+   "judge": "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Alok Kumar Verma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrB7JWg5EMwzLDFZKCiY7%2BSrQfIATLAtHq9c%2BaMl8Tn%2Bu&caseno=WPPIL/56/2012&cCode=1&cino=UKHC010007152012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

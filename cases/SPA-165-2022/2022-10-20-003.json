@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/165/2022:2022-10-20-003",
+ "title": "SHOBHA versus STATE OF UTTARAKHAND",
+ "petitioner": "SHOBHA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/165/2022",
+ "case_type": "SPA",
+ "decision_date": "2022-10-20",
+ "cnr": "UKHC010086612022",
+ "doc_kind": "order",
+ "order_type": "SPA/165/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Order on Applications (Time Barred Cases) -250",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07E5ikDDy5nJWD6JgmyzlcJnrFP55hPKWKTIIWdMm2z2&caseno=SPA/165/2022&cCode=1&cino=UKHC010086612022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bae0e079942baf5aa71b9dd6dbd86317beda5dba0292e22b19962c5b1a988a84",
+ "fetched_at": "2026-12-23T09:49:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

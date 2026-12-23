@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/442/2020:2020-12-30-002",
+ "title": "AJAY PRASAD UNIYAL versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY PRASAD UNIYAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/442/2020",
+ "case_type": "WPSB",
+ "decision_date": "2020-12-30",
+ "cnr": "UKHC010139292020",
+ "doc_kind": "order",
+ "order_type": "CLMA/11663/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBDiqpoPQPRf9xR7qXXWTGo0kzuyp1hJ7LvBo%2FUBvQuM&caseno=WPSB/442/2020&cCode=1&cino=UKHC010139292020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f9ff27febb25ac687b3489ec781f6429b7a8d1f4117712d5e0d5da4dd1060b18",
+ "fetched_at": "2026-12-23T09:38:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/82/2016:2016-10-05-003",
+ "title": "Vidya Sagar versus Bahadur",
+ "petitioner": "Vidya Sagar",
+ "respondent": "Bahadur",
+ "case_no": "SA/82/2016",
+ "case_type": "SA",
+ "decision_date": "2016-10-05",
+ "cnr": "UKHC010020262016",
+ "doc_kind": "order",
+ "order_type": "SA/82/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBfYBdJXU4sQqT4rGOkovaiVUb4GEHsExlbYXDf3atG8u&caseno=SA/82/2016&cCode=1&cino=UKHC010020262016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dab58d9d870a14eb536a0c3e420b823ca891712357b621785a81bf75a0f54068",
+ "fetched_at": "2026-12-23T09:36:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

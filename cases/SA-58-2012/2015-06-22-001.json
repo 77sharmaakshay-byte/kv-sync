@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/58/2012:2015-06-22-001",
+ "title": "SUSHIL KUMAR versus SHIV MOHAN",
+ "petitioner": "SUSHIL KUMAR",
+ "respondent": "SHIV MOHAN",
+ "case_no": "SA/58/2012",
+ "case_type": "SA",
+ "decision_date": "2015-06-22",
+ "cnr": "UKHC010001742012",
+ "doc_kind": "order",
+ "order_type": "SA/58/2012",
+ "judges": [
+  "Hon'ble Mr. Justice V. K. Bist,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Servesh Kumar Gupta,Hon'ble Mr. Justice U. C. Dhyani"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrCDyZZ%2BArbl8BAqET91Q6Dq0N7HWsbZ4HYmxO%2FV0%2FUwl&caseno=SA/58/2012&cCode=1&cino=UKHC010001742012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5a6567502e163f9a8de4f2525a2cd5186e5fb6860b166d86f5b7501e387823c2",
+ "fetched_at": "2026-12-23T09:18:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

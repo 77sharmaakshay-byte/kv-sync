@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/297/2019:2020-07-01-003",
+ "title": "M/S HINDUSTAN ZINC LTD versus EMPLOYEES STATE INSURANCE CORPORATION",
+ "petitioner": "M/S HINDUSTAN ZINC LTD",
+ "respondent": "EMPLOYEES STATE INSURANCE CORPORATION",
+ "case_no": "WPMS/297/2019",
+ "case_type": "WPMS",
+ "decision_date": "2020-07-01",
+ "cnr": "UKHC010015772019",
+ "doc_kind": "order",
+ "order_type": "WPMS/297/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF6fnoKuYHTFdC1IgQG3Jtn5zyIDKNAM48g%2BxhIjaxOd9&caseno=WPMS/297/2019&cCode=1&cino=UKHC010015772019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6b6930d59f819cfe50f9d92e62c3e07a925bb8170db766e574f1ea9a049508ac",
+ "fetched_at": "2026-12-23T09:32:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

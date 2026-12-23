@@ -6,7 +6,7 @@
  "registration_number": "AO /110/2011",
  "registration_date": "2011-03-16",
  "first_hearing_date": "2013-08-24",
- "next_hearing_date": "2026-11-28",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
@@ -44,7 +44,7 @@
  ],
  "history": [
   {
-   "hearing_date": "2020-04-22",
+   "hearing_date": "2024-06-20",
    "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
    "judge": "",
@@ -58,11 +58,18 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2024-06-20",
+   "hearing_date": "2020-04-22",
    "business_date": null,
    "purpose": "FOR FINAL HEARING -40",
    "judge": "",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-11-28",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-11-20",
@@ -198,17 +205,17 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": null,
-   "business_date": "2024-06-03",
-   "purpose": "Disposed",
-   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": "2024-06-20",
    "business_date": "2024-06-03",
    "purpose": "Restored",
    "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-06-03",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "cause_list_type": ""
   },
   {
@@ -1128,6 +1135,15 @@
    "order_type": "AO/110/2011",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYofOhvawX3GWVWXcg7E5uzCddwVpKulMmTKEebF5LxU%2Fz&caseno=AO/110/2011&cCode=1&cino=UKHC010010262011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-28",
+   "order_type": "AO/110/2011",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYofOhvawX3GWVWXcg7E5uzCffBF2ZQynQwJlXZSV1KVVX&caseno=AO/110/2011&cCode=1&cino=UKHC010010262011&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

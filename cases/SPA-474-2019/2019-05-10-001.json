@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/474/2019:2019-05-10-001",
+ "title": "SUNIL KUMAR versus MEHARBAN",
+ "petitioner": "SUNIL KUMAR",
+ "respondent": "MEHARBAN",
+ "case_no": "SPA/474/2019",
+ "case_type": "SPA",
+ "decision_date": "2019-05-10",
+ "cnr": "UKHC010066792019",
+ "doc_kind": "judgment",
+ "order_type": "SPA/474/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7VBeCd6gqOVeRjB8c3rUpAmzF88He4VFj2JnePmvUnH&caseno=SPA/474/2019&cCode=1&cino=UKHC010066792019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f4783ad11787f43b8157a229738c194fb047f768995e5315d92a0f506fd270f5",
+ "fetched_at": "2026-12-23T09:22:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

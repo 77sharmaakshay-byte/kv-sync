@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/740/2020:2020-10-19-003",
+ "title": "VIVEK KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VIVEK KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/740/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-10-19",
+ "cnr": "UKHC010042762020",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/740/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjG1ifZ1WuMz1gRyU9njJ8OE6WCHdVKBu2qYt1x9V3MCF&caseno=WPMS/740/2020&cCode=1&cino=UKHC010042762020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4a8e47fefd85cfe433f20ceb8c9d42dc10487175ad8cb66d6b98f89cbfd1952b",
+ "fetched_at": "2026-12-23T09:31:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

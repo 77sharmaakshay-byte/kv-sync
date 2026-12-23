@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2084/2020:2020-12-16-004",
+ "title": "VIJAY KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VIJAY KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2084/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-12-16",
+ "cnr": "UKHC010113012020",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2084/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBBfNx25Tq%2F4zQ%2BF6I5%2FTBxZsx2Fba%2B%2Fwxy1ZZBR0jE5&caseno=WPMS/2084/2020&cCode=1&cino=UKHC010113012020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c439b17db15d7cedfc9bebfb34eb73011a8ebe654af95cb9923d23083c1a2364",
+ "fetched_at": "2026-12-23T09:32:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

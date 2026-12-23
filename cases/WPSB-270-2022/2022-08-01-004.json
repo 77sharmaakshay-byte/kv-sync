@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/270/2022:2022-08-01-004",
+ "title": "BHARTI SINGHAL versus STATE OF UTTARAKHAND",
+ "petitioner": "BHARTI SINGHAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/270/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-08-01",
+ "cnr": "UKHC010067202022",
+ "doc_kind": "order",
+ "order_type": "WPSB/270/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "SERVICE MATTERS -82",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT06B5urHq4jFn2rQZKQY4LuvnAGyDDUP3SV5friv0iP%2Bj&caseno=WPSB/270/2022&cCode=1&cino=UKHC010067202022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4ae7066243fce91d620b52c1c849091d87ac80c8fc8034dd77738f1610259b37",
+ "fetched_at": "2026-12-23T09:36:13+00:00",
+ "fetched_by": "fetch_live.py"
+}

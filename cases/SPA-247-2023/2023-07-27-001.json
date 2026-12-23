@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/247/2023:2023-07-27-001",
+ "title": "AJEET versus STATE OF UTTARAKHAND",
+ "petitioner": "AJEET",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/247/2023",
+ "case_type": "SPA",
+ "decision_date": "2023-07-27",
+ "cnr": "UKHC010112052023",
+ "doc_kind": "order",
+ "order_type": "SPA/247/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYwX%2FTxW3Xv7sGWbv3Ev9TtprKZQhbLEJRSQYpMhsBwIu&caseno=SPA/247/2023&cCode=1&cino=UKHC010112052023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "41608c612835322f94830c432b03586528794736124778156a569f59bd7dd68b",
+ "fetched_at": "2026-12-23T09:47:24+00:00",
+ "fetched_by": "fetch_live.py"
+}
