@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/142/2015:2015-10-28-003",
+ "title": "MADAN LAL versus FAJAL-UR-RAHMAN",
+ "petitioner": "MADAN LAL",
+ "respondent": "FAJAL-UR-RAHMAN",
+ "case_no": "SA/142/2015",
+ "case_type": "SA",
+ "decision_date": "2015-10-28",
+ "cnr": "UKHC010011132015",
+ "doc_kind": "order",
+ "order_type": "SA/142/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWdLDYIwREI3MIlnODbo2iHM%2BswhMT8E%2BPS762Z7jUwR%2B&caseno=SA/142/2015&cCode=1&cino=UKHC010011132015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "883a475662956fa9a9a26b62654440cdbccadf6794d68146e7d280971e801e2a",
+ "fetched_at": "2026-12-23T21:54:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

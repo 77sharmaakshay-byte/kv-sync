@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/322/2026:2026-06-10-001",
+ "title": "PUSHPA VERMA versus STATE OF UTTARAKHAND",
+ "petitioner": "PUSHPA VERMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/322/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-06-10",
+ "cnr": "UKHC010096812026",
+ "doc_kind": "order",
+ "order_type": "WPSB/322/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQj4V9hcQRtrJ3c%2FP7AHozTSU6ScbPyLYWBnXAzr6kNHY&caseno=WPSB/322/2026&cCode=1&cino=UKHC010096812026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fac44896b7bc5ba25c2b6b3fb944da7366e65ac42133f1a4d57503effafa9e86",
+ "fetched_at": "2026-12-23T21:40:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

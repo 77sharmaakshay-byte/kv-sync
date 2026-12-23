@@ -6,10 +6,10 @@
  "registration_number": "AO /578/2012",
  "registration_date": "2012-12-01",
  "first_hearing_date": "2012-12-03",
- "next_hearing_date": "2026-12-02",
- "decision_date": null,
- "case_stage": "PRONOUNCEMENT OF JUDGMENT -2",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-12-02",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
@@ -43,6 +43,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-02",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": ""
+  },
   {
    "hearing_date": null,
    "business_date": "2026-10-28",
@@ -383,6 +390,15 @@
    "order_type": "AO/578/2012",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrOa7W8K6YoNOZAoGacPrU7S1TJsVCOvBJfmOva%2BAFPQ9&caseno=AO/578/2012&cCode=1&cino=UKHC010019012012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-02",
+   "order_type": "AO/578/2012",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrOa7W8K6YoNOZAoGacPrU7RQNc0GELwwobk11G%2Frqw6B&caseno=AO/578/2012&cCode=1&cino=UKHC010019012012&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

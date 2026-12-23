@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/101/2022:2022-11-07-002",
+ "title": "SACHIDANAND DABRAL versus UNION OF INDIA",
+ "petitioner": "SACHIDANAND DABRAL",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPPIL/101/2022",
+ "case_type": "WPPIL",
+ "decision_date": "2022-11-07",
+ "cnr": "UKHC010102702022",
+ "doc_kind": "order",
+ "order_type": "WPPIL/101/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT09Nkh89BYaZYi%2FGPqV%2F4FOZcJ70JorynFD2qDdjbuL1F&caseno=WPPIL/101/2022&cCode=1&cino=UKHC010102702022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dcbce20ff1d85bdd45d8fa0499204ff4d14d7651c7184e9d45f6e7bc303f9246",
+ "fetched_at": "2026-12-23T21:47:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

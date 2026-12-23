@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/237/2021:2021-08-16-001",
+ "title": "UNION OF INDIA versus EX RIFLEMEN NO. 63282 JAWAHAR SINGH",
+ "petitioner": "UNION OF INDIA",
+ "respondent": "EX RIFLEMEN NO. 63282 JAWAHAR SINGH",
+ "case_no": "SPA/237/2021",
+ "case_type": "SPA",
+ "decision_date": "2021-08-16",
+ "cnr": "UKHC010091022021",
+ "doc_kind": "order",
+ "order_type": "SPA/237/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkI4OqqbdpA3B%2FLnfOrFebHlqcMUmlryXcMSYBMyejvGB&caseno=SPA/237/2021&cCode=1&cino=UKHC010091022021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "60e8683c6ed8bf9717894fb46ba91f2eeb09a0e2661a4980484b1f51b0f5266f",
+ "fetched_at": "2026-12-23T21:33:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

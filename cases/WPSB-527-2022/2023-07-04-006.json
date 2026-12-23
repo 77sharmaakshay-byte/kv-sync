@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/527/2022:2023-07-04-006",
+ "title": "SHIV DATT SHARMA versus STATE OF UTTARAKHAND",
+ "petitioner": "SHIV DATT SHARMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/527/2022",
+ "case_type": "WPSB",
+ "decision_date": "2023-07-04",
+ "cnr": "UKHC010126382022",
+ "doc_kind": "order",
+ "order_type": "WPSB/527/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "ADMISSION MATTERS (AFTER FRESH) -30",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT06oxCzFLt8y9%2FMrCHzkq47mz3oFxt6pI8qS9Kae7Is3b&caseno=WPSB/527/2022&cCode=1&cino=UKHC010126382022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "66e483d7c7a32746de800621bf466b5f77d046910a2c56721906bbfdfaf21161",
+ "fetched_at": "2026-12-23T21:41:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/25068/1993:2003-11-01-001",
+ "title": "M/S USHA INTERPRISES DEHRADUN versus STATE OF U.P. and ORS.",
+ "petitioner": "M/S USHA INTERPRISES DEHRADUN",
+ "respondent": "STATE OF U.P. and ORS.",
+ "case_no": "WPMS/25068/1993",
+ "case_type": "WPMS",
+ "decision_date": "2003-11-01",
+ "cnr": "UKHC010214272003",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/25068/1993",
+ "judges": [
+  "Hon'ble Mr. Justice M. M. Ghildiyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr4nvBUAbwwlxXPbhTqKYgOWbChV8bDEb%2BKzK%2BASqOEp%2F&caseno=WPMS/25068/1993&cCode=1&cino=UKHC010214272003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a08dd91a1c41e45eb344a62326d1fd4ad29528d78f0a028871462f46963d3f9b",
+ "fetched_at": "2026-12-23T21:30:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

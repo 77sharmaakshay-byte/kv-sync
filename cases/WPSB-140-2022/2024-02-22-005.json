@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/140/2022:2024-02-22-005",
+ "title": "HARISH CHANDRA JOSHI versus STATE OF UTTARAKHAND",
+ "petitioner": "HARISH CHANDRA JOSHI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/140/2022",
+ "case_type": "WPSB",
+ "decision_date": "2024-02-22",
+ "cnr": "UKHC010032302022",
+ "doc_kind": "order",
+ "order_type": "WPSB/140/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0w%2Bhfu9TDWJCtWL2TvLx4Q5UB3fnu1bqcueIvMQxJKH6&caseno=WPSB/140/2022&cCode=1&cino=UKHC010032302022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "12a2524749e9e1687f18509d21a823964a8cffdc05062bb328d50ded491012b4",
+ "fetched_at": "2026-12-23T21:41:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

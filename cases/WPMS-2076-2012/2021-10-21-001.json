@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2076/2012:2021-10-21-001",
+ "title": "PRAMOD KUMAR versus SUSHIL KUMAR",
+ "petitioner": "PRAMOD KUMAR",
+ "respondent": "SUSHIL KUMAR",
+ "case_no": "WPMS/2076/2012",
+ "case_type": "WPMS",
+ "decision_date": "2021-10-21",
+ "cnr": "UKHC010001842012",
+ "doc_kind": "order",
+ "order_type": "WPMS/2076/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrGzyrK9Pz7Rvrfd%2FpwxCE8iwPgi%2F0vGkUPIAv12l4n%2Bf&caseno=WPMS/2076/2012&cCode=1&cino=UKHC010001842012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "867dbf6ea9aa42ec349b5cb51cc381e4408e24f8f686e203c85b124ad9f5da95",
+ "fetched_at": "2026-12-23T21:55:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

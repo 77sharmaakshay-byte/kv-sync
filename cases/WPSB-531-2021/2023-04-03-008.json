@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/531/2021:2023-04-03-008",
+ "title": "NAVEEN CHANDRA BHATT versus STATE OF UTTARAKHAND",
+ "petitioner": "NAVEEN CHANDRA BHATT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/531/2021",
+ "case_type": "WPSB",
+ "decision_date": "2023-04-03",
+ "cnr": "UKHC010144502021",
+ "doc_kind": "order",
+ "order_type": "WPSB/531/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJlu8ZEvX5mPbVWjQy7XYRI619Fg4ehGaRqz%2BhK04D%2FS&caseno=WPSB/531/2021&cCode=1&cino=UKHC010144502021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5a6140538b234c075239a618a94b1d5e0fcf2f62359f19f0a54849764106bee1",
+ "fetched_at": "2026-12-23T21:42:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

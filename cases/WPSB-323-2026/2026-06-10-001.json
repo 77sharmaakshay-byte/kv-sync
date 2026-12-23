@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/323/2026:2026-06-10-001",
+ "title": "ARVIND SINGH YADAV versus STATE OF UTTARAKHAND",
+ "petitioner": "ARVIND SINGH YADAV",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/323/2026",
+ "case_type": "WPSB",
+ "decision_date": "2026-06-10",
+ "cnr": "UKHC010096842026",
+ "doc_kind": "order",
+ "order_type": "WPSB/323/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnWDgSdnZn2JzyUic2TJy2yDxwIw84KYm2NRfeWzlFZ3&caseno=WPSB/323/2026&cCode=1&cino=UKHC010096842026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "376b747e326512702686f2066508717c81f56c18d918002f2873c2902f432f5e",
+ "fetched_at": "2026-12-23T21:37:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

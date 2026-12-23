@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/195/2016:2020-12-08-002",
+ "title": "Bhopal Singh versus Umakant Panwar",
+ "petitioner": "Bhopal Singh",
+ "respondent": "Umakant Panwar",
+ "case_no": "CLCON/195/2016",
+ "case_type": "CLCON",
+ "decision_date": "2020-12-08",
+ "cnr": "UKHC010035492016",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/195/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBXii9DFoxsODCG%2Fv2noy%2BcwS2mY4WOyytVo3wbbnWgRr&caseno=CLCON/195/2016&cCode=1&cino=UKHC010035492016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "546c58aac4d0d00af51bccf44527760fbb7bc970c2894fabbaf4e4ceecfb761d",
+ "fetched_at": "2026-12-23T21:47:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

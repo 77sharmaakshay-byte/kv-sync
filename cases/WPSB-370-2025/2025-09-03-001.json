@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/370/2025:2025-09-03-001",
+ "title": "SRI BHUPEN SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "SRI BHUPEN SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/370/2025",
+ "case_type": "WPSB",
+ "decision_date": "2025-09-03",
+ "cnr": "UKHC010137012025",
+ "doc_kind": "order",
+ "order_type": "WPSB/370/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmx1I2EbboDTIyD7Hn0SB%2FW81%2BhBM85xeeZJBRYkG7zFE&caseno=WPSB/370/2025&cCode=1&cino=UKHC010137012025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f0b91ef911e002daab33ec3c90d4608a12c8c80af8c428c55629bff20fe79c58",
+ "fetched_at": "2026-12-23T21:40:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

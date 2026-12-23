@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/769/2002:2002-08-07-001",
+ "title": "RANJAN SARKAR versus STATE",
+ "petitioner": "RANJAN SARKAR",
+ "respondent": "STATE",
+ "case_no": "BA1/769/2002",
+ "case_type": "BA1",
+ "decision_date": "2002-08-07",
+ "cnr": "UKHC010001352002",
+ "doc_kind": "judgment",
+ "order_type": "BA1/769/2002",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=CXznOGzoOHcqRrIFKJ9U6OWmSrGrsaEmx8ZO0kozj1JVoLqecQg%2Bo9FTYK49LAnQ&caseno=BA1/769/2002&cCode=1&cino=UKHC010001352002&state_code=15&court_code=1&&appFlag=",
+ "sha256": "24ace1c314ad51ef32b043fdb966d56aef7340b72913b3ecd45c78cc7394ae33",
+ "fetched_at": "2026-12-23T21:31:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

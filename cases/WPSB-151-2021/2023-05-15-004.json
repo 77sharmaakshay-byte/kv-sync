@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/151/2021:2023-05-15-004",
+ "title": "NARAYAN DATT KANDPAL versus KUMAUN UNIVERSITY NAINITAL",
+ "petitioner": "NARAYAN DATT KANDPAL",
+ "respondent": "KUMAUN UNIVERSITY NAINITAL",
+ "case_no": "WPSB/151/2021",
+ "case_type": "WPSB",
+ "decision_date": "2023-05-15",
+ "cnr": "UKHC010044392021",
+ "doc_kind": "judgment",
+ "order_type": "IA/1/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPypKQaCzewPmhMLAnuxpiLmwruVMYVX9s9ZglwsGdD3&caseno=WPSB/151/2021&cCode=1&cino=UKHC010044392021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fae96b02772e6120afa21126a107a13f18ae54b0e26e82155bbe96005b9dd432",
+ "fetched_at": "2026-12-23T21:42:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

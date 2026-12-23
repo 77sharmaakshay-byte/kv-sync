@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/140/2022:2023-03-29-003",
+ "title": "HARISH CHANDRA JOSHI versus STATE OF UTTARAKHAND",
+ "petitioner": "HARISH CHANDRA JOSHI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/140/2022",
+ "case_type": "WPSB",
+ "decision_date": "2023-03-29",
+ "cnr": "UKHC010032302022",
+ "doc_kind": "order",
+ "order_type": "WPSB/140/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0w%2Bhfu9TDWJCtWL2TvLx4Q75EQeVsm2jP%2B6hvUMj21A1&caseno=WPSB/140/2022&cCode=1&cino=UKHC010032302022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a3545c3b205b66f3bc02c8eb9db7bb3d8f6ea4a2e0db203ec8f5fcfc4b7a2d0b",
+ "fetched_at": "2026-12-23T21:41:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

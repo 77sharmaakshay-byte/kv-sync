@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/236/2020:2022-08-29-003",
+ "title": "SAGAR SAINI versus UNION OF INDIA",
+ "petitioner": "SAGAR SAINI",
+ "respondent": "UNION OF INDIA",
+ "case_no": "SPA/236/2020",
+ "case_type": "SPA",
+ "decision_date": "2022-08-29",
+ "cnr": "UKHC010104302020",
+ "doc_kind": "order",
+ "order_type": "SPA/236/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDe2HB%2FSaN0HnPUnXRm3Og3kFQqhuiaEE6Ej7h5IkYRW&caseno=SPA/236/2020&cCode=1&cino=UKHC010104302020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b30e9dce105fd70a72feb04486a33c2f7e321d5ba14e85799763a79ed6464e67",
+ "fetched_at": "2026-12-23T21:51:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

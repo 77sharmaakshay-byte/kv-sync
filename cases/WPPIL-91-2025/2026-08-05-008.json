@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/91/2025:2026-08-05-008",
+ "title": "VIPUL PANDEY versus STATE OF UTTARAKHAND",
+ "petitioner": "VIPUL PANDEY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/91/2025",
+ "case_type": "WPPIL",
+ "decision_date": "2026-08-05",
+ "cnr": "UKHC010074722025",
+ "doc_kind": "order",
+ "order_type": "WPPIL/91/2025",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm6SBOjP8ZDE7XRz%2FDNLemXHNhJHBOdD38Q%2FDQbfDedmD&caseno=WPPIL/91/2025&cCode=1&cino=UKHC010074722025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f93d12854e7b593d0e73113d49648c3ab2e74a57d3020629b1df4996fcc41817",
+ "fetched_at": "2026-12-23T21:47:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

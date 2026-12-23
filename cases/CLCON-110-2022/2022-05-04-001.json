@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/110/2022:2022-05-04-001",
+ "title": "JAIPAL SINGH versus PRAVEEN KUMAR",
+ "petitioner": "JAIPAL SINGH",
+ "respondent": "PRAVEEN KUMAR",
+ "case_no": "CLCON/110/2022",
+ "case_type": "CLCON",
+ "decision_date": "2022-05-04",
+ "cnr": "UKHC010054932022",
+ "doc_kind": "order",
+ "order_type": "CLCON/110/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07iVvgrTcOmGpS%2BIIzh%2FIdk0YG%2BlB23ecjbyw9W9dXkN&caseno=CLCON/110/2022&cCode=1&cino=UKHC010054932022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8510135e441e9d7685c3dfca8de84227c2fe7c12343f58e251e8638da789b5f9",
+ "fetched_at": "2026-12-23T21:36:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

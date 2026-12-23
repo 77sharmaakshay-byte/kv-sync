@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:FA/100/2023:2023-06-28-001",
+ "title": "RAVI MOHAN versus SMT KIRAN",
+ "petitioner": "RAVI MOHAN",
+ "respondent": "SMT KIRAN",
+ "case_no": "FA/100/2023",
+ "case_type": "FA",
+ "decision_date": "2023-06-28",
+ "cnr": "UKHC010100312023",
+ "doc_kind": "order",
+ "order_type": "FA/100/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYyJrx1eu4YDhh02ZhPJJDddI8B4ZXGfJbTkHfYLDXSNh&caseno=FA/100/2023&cCode=1&cino=UKHC010100312023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b46d18fecda6d3b13b606ee92eca14ee7f90b82d7db4d261a3d98f0b075b0df3",
+ "fetched_at": "2026-12-23T21:51:08+00:00",
+ "fetched_by": "fetch_live.py"
+}
