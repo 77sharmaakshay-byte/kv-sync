@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/576/2002:2002-06-06-001",
+ "title": "SMT. TARA M. CHANDERA versus STATE and ANR.",
+ "petitioner": "SMT. TARA M. CHANDERA",
+ "respondent": "STATE and ANR.",
+ "case_no": "WPSB/576/2002",
+ "case_type": "WPSB",
+ "decision_date": "2002-06-06",
+ "cnr": "UKHC010023022002",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/576/2002",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice Ashok A. Desai"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=CXznOGzoOHcqRrIFKJ9U6OWNs6dPzQ0YwCWeF2K0DKfs%2B2DCI3%2BUwQB8z2d%2B%2BivP&caseno=WPSB/576/2002&cCode=1&cino=UKHC010023022002&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d67636ec95699169153589414460c26f3564a8e6b688e4aebe22ea195fb23734",
+ "fetched_at": "2026-12-23T18:53:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

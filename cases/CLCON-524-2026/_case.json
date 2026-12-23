@@ -6,9 +6,9 @@
  "registration_number": "CLCON /524/2026",
  "registration_date": "2026-09-08",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-16",
+ "next_hearing_date": "2026-12-10",
  "decision_date": null,
- "case_stage": "ADMISSION MATTERS -25",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
@@ -24,12 +24,12 @@
  ],
  "respondents": [
   {
-   "name": "CHANDRA SHEKHAR SHIMAL",
+   "name": "CHANDRA SHEKHAR SHIMAL   Advocate- ,D S MEHTA,M C PANT 1123",
    "advocate": ""
   },
   {
    "name": "S S TARIYAL",
-   "advocate": ""
+   "advocate": "M.C. Pant,M C PANT"
   }
  ],
  "acts": [
@@ -43,6 +43,20 @@
    "hearing_date": "2026-09-11",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-10",
+   "business_date": "2026-11-23",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-23",
+   "business_date": "2026-11-16",
+   "purpose": "ADMISSION MATTERS -25",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -76,6 +90,15 @@
    "order_type": "CLCON/524/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvIyG%2FVl6tEaOQ9r91tfX8F%2B3B98fvFAD4dUE1%2ByELkZ&caseno=CLCON/524/2026&cCode=1&cino=UKHC010158892026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-16",
+   "order_type": "CLCON/524/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvIyG%2FVl6tEaOQ9r91tfX8GH%2Fo7qlauTkK669LoVJehT&caseno=CLCON/524/2026&cCode=1&cino=UKHC010158892026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1337/2002:2003-02-17-001",
+ "title": "SALEEM @ ISHAQLAL versus STATE",
+ "petitioner": "SALEEM @ ISHAQLAL",
+ "respondent": "STATE",
+ "case_no": "BA1/1337/2002",
+ "case_type": "BA1",
+ "decision_date": "2003-02-17",
+ "cnr": "UKHC010163142003",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1337/2002",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr2PLs32W6K021UDPIlz7AflszRwSG4fE2Ask0Sgx3%2F1E&caseno=BA1/1337/2002&cCode=1&cino=UKHC010163142003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9285fe45de82390ed299825a5d24c27f35828aec79659a654296da86fdb89b66",
+ "fetched_at": "2026-12-23T18:52:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

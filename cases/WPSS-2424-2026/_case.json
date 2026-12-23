@@ -6,7 +6,7 @@
  "registration_number": "WPSS /2424/2026",
  "registration_date": "2026-09-15",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-16",
+ "next_hearing_date": null,
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -35",
  "status": "",
@@ -33,7 +33,7 @@
   },
   {
    "name": "NAGAR PALIKA PARISHAD",
-   "advocate": ""
+   "advocate": "NAVNISH NEGI"
   },
   {
    "name": "EXECUTIVE OFFICER",
@@ -55,6 +55,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": null,
+   "business_date": "2026-12-04",
+   "purpose": "ADMISSION MATTERS -35",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-04",
+   "business_date": "2026-11-16",
+   "purpose": "ADMISSION MATTERS -35",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
    "hearing_date": "2026-11-16",
    "business_date": "2026-09-18",
    "purpose": "FRESH CASES FOR ADMISSION -3",
@@ -68,6 +82,15 @@
    "order_type": "WPSS/2424/2026",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhTYglZ332A4lxcMk2r44rB3Dn%2BGVXzyQJAMN8ZFKldg&caseno=WPSS/2424/2026&cCode=1&cino=UKHC010163612026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-04",
+   "order_type": "WPSS/2424/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhTYglZ332A4lxcMk2r44rCWMRTVCnN2INqKfxvLNy7O&caseno=WPSS/2424/2026&cCode=1&cino=UKHC010163612026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

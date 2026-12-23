@@ -6,7 +6,7 @@
  "registration_number": "WPMS /2243/2023",
  "registration_date": "2023-08-08",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-16",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -257",
  "status": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "MS HENKEL ADHESIVE TECHNOLOGIES INDIA PVT LTD",
-   "advocate": "NARENDRA BALI,RAJEEV BHATT,RAJEEV BHATT, RAJEEV BHATT"
+   "advocate": "NARENDRA BALI,RAJEEV BHATT,RAJEEV BHATT, ,AMAR MURTI SHUKLA,GOPAL NARAIN,RAJEEV BHATT"
   }
  ],
  "respondents": [
@@ -68,6 +68,13 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-11-16",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -236,6 +243,15 @@
    "order_type": "WPMS/2243/2023",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzGRvktX0tlolqRbzEEOeobF5JuV82zxIT59wsJBceUV&caseno=WPMS/2243/2023&cCode=1&cino=UKHC010127552023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-16",
+   "order_type": "WPMS/2243/2023",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzGRvktX0tlolqRbzEEOeobG8%2FL657fovSS6LRA6gYtn&caseno=WPMS/2243/2023&cCode=1&cino=UKHC010127552023&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

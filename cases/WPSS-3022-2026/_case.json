@@ -6,9 +6,9 @@
  "registration_number": "WPSS /3022/2026",
  "registration_date": "2026-11-21",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-01",
+ "next_hearing_date": "2026-12-24",
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "TOP OF THE BOARD CASES -117",
  "status": "",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
@@ -37,7 +37,7 @@
   },
   {
    "name": "UTTARAKHAND SUBORDINATE SERVICE SELECTION COMMISSION",
-   "advocate": "LALIT SHARMA"
+   "advocate": "LALIT SHARMA,PRIYANKA AGRAWAL"
   }
  ],
  "acts": [
@@ -50,6 +50,20 @@
   {
    "hearing_date": "2026-11-25",
    "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-24",
+   "business_date": "2026-12-16",
+   "purpose": "TOP OF THE BOARD CASES -117",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-16",
+   "business_date": "2026-12-01",
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -75,6 +89,24 @@
    "order_type": "WPSS/3022/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsmK61bEB9Gm0pXVXOZMrox6PALSls5XvMx1Wv5NdiXP&caseno=WPSS/3022/2026&cCode=1&cino=UKHC010208592026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-01",
+   "order_type": "WPSS/3022/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsmK61bEB9Gm0pXVXOZMrowcnON3lyv9n%2FhJVQCNRJDR&caseno=WPSS/3022/2026&cCode=1&cino=UKHC010208592026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-16",
+   "order_type": "WPSS/3022/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsmK61bEB9Gm0pXVXOZMroyLQQIYDQw8xRqx7qPKqe6C&caseno=WPSS/3022/2026&cCode=1&cino=UKHC010208592026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

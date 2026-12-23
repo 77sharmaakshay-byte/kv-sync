@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/92/2001:2002-10-08-001",
+ "title": "NAVIN CHANDRA ARYA versus EXECUTIVE OFFICER",
+ "petitioner": "NAVIN CHANDRA ARYA",
+ "respondent": "EXECUTIVE OFFICER",
+ "case_no": "CLCON/92/2001",
+ "case_type": "CLCON",
+ "decision_date": "2002-10-08",
+ "cnr": "UKHC010002812001",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/92/2001",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=d7dAH0ZhLK3DqPbaawu9oxAEwA4u5hTimcnR7r8qg8xR5DuMUyWPJjr1momVS71i&caseno=CLCON/92/2001&cCode=1&cino=UKHC010002812001&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4efe888002d7c5c2c52263e9f1ffef2c6a970bd5bad1df217083087477c791d5",
+ "fetched_at": "2026-12-23T18:54:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

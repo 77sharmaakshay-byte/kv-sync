@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/415/2026:2026-10-29-002",
+ "title": "SALMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SALMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/415/2026",
+ "case_type": "ABA",
+ "decision_date": "2026-10-29",
+ "cnr": "UKHC010175582026",
+ "doc_kind": "order",
+ "order_type": "ABA/415/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgg%2Bo7Edbggi91G3PhpDS6WWjhsDol8BbyWeTufAOziD&caseno=ABA/415/2026&cCode=1&cino=UKHC010175582026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2145c1025b36e95269f514c3678361d660bc94c7b1d9c41c988ab53c91bc7dd2",
+ "fetched_at": "2026-12-23T18:31:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

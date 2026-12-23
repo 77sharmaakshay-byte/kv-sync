@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/415/2026:2026-10-07-001",
+ "title": "SALMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SALMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/415/2026",
+ "case_type": "ABA",
+ "decision_date": "2026-10-07",
+ "cnr": "UKHC010175582026",
+ "doc_kind": "order",
+ "order_type": "ABA/415/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgg%2Bo7Edbggi91G3PhpDS6XilX8q3rf9sthmnPv1KHIu&caseno=ABA/415/2026&cCode=1&cino=UKHC010175582026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "93e956fc26fd80b2fe626f8cbed9eca9ccb4adb4bea9456dfb247957f1acba47",
+ "fetched_at": "2026-12-23T18:31:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

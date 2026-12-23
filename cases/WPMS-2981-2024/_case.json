@@ -6,7 +6,7 @@
  "registration_number": "WPMS /2981/2024",
  "registration_date": "2024-10-24",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-16",
+ "next_hearing_date": "2026-12-22",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -51,6 +51,13 @@
    "hearing_date": "2024-10-25",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-11-16",
+   "purpose": "ADMISSION MATTERS -25",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -178,6 +185,15 @@
    "order_type": "WPMS/2981/2024",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcDPOoAWufUL8EJT52fwofdvAaTkOpXLgLaFd0R8YuNwx&caseno=WPMS/2981/2024&cCode=1&cino=UKHC010171522024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-16",
+   "order_type": "WPMS/2981/2024",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcDPOoAWufUL8EJT52fwofdtfmcOW3H72mLW41O80jYKd&caseno=WPMS/2981/2024&cCode=1&cino=UKHC010171522024&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
