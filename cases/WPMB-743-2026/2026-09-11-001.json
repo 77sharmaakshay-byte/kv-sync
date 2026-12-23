@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/743/2026:2026-09-11-001",
+ "title": "M/S AUTOLINE INDUSTRIES LIMITED versus STATE OF UTTARAKHAND",
+ "petitioner": "M/S AUTOLINE INDUSTRIES LIMITED",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMB/743/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-09-11",
+ "cnr": "UKHC010156502026",
+ "doc_kind": "judgment",
+ "order_type": "WPMB/743/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsiHBQNlmNWc%2BaM5PPgCpOMpaZyG4hYHbkWbowqzPipP&caseno=WPMB/743/2026&cCode=1&cino=UKHC010156502026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6f7e142f8ab48b96a82fe9d00efea67a6ad98dabc13e01599cdf97ab0fd943cb",
+ "fetched_at": "2026-12-23T09:59:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

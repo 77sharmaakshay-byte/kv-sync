@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1990/2020:2020-10-29-001",
+ "title": "BADVE ENGINEERING LIMITED versus UTTARAKHAND STATE MICRO AND SMALL ENTERPRISES FACILITATION COUNCIL",
+ "petitioner": "BADVE ENGINEERING LIMITED",
+ "respondent": "UTTARAKHAND STATE MICRO AND SMALL ENTERPRISES FACILITATION COUNCIL",
+ "case_no": "WPMS/1990/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-10-29",
+ "cnr": "UKHC010107402020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1990/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjLV61s12X9h3d6BUpiQpoAiV%2BP5Cjone2XmsIWd3VvXH&caseno=WPMS/1990/2020&cCode=1&cino=UKHC010107402020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dd7e1fc0a18a18acbbb4a662a09f665e5731a14e38a79a3a1ce8c6e3a8ec6147",
+ "fetched_at": "2026-12-23T10:03:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

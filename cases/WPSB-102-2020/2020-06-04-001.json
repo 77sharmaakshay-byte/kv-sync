@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/102/2020:2020-06-04-001",
+ "title": "ROLI JOSHI versus STATE OF UTTARAKHAND",
+ "petitioner": "ROLI JOSHI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/102/2020",
+ "case_type": "WPSB",
+ "decision_date": "2020-06-04",
+ "cnr": "UKHC010048722020",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/102/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPS15mNFb70LI7Sbu%2BffYgjoq78Vo4sEQBy9Oi3iGvZr&caseno=WPSB/102/2020&cCode=1&cino=UKHC010048722020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6a5d9adfd847d7a29b0e0308fd621408e6d4e4b87f6d90192b3e13772b06e744",
+ "fetched_at": "2026-12-23T10:05:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

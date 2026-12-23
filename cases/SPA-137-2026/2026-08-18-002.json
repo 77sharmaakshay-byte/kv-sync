@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/137/2026:2026-08-18-002",
+ "title": "SHIPTI versus STATE OF UTTARAKHAND",
+ "petitioner": "SHIPTI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/137/2026",
+ "case_type": "SPA",
+ "decision_date": "2026-08-18",
+ "cnr": "UKHC010070652026",
+ "doc_kind": "order",
+ "order_type": "SPA/137/2026",
+ "judges": [
+  "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQi1sPspfC49pgHxiN596xuFNUSU4xiEpH%2FjaGcaBCSjB&caseno=SPA/137/2026&cCode=1&cino=UKHC010070652026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0c63aedd4ba1ec3438e67e0f12ec4b35011225cf876767dae835c746b39020d1",
+ "fetched_at": "2026-12-23T10:08:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

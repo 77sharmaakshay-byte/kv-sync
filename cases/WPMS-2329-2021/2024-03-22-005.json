@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2329/2021:2024-03-22-005",
+ "title": "MOHD IMRAN versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD IMRAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2329/2021",
+ "case_type": "WPMS",
+ "decision_date": "2024-03-22",
+ "cnr": "UKHC010135862021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2329/2021",
+ "judges": [
+  "Hon'ble Ms. Justice Ritu Bahri,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkOr%2Bl8N3HTGTnSvvFmAwX0ZPWkqIu4YEaIqb9YOALkPY&caseno=WPMS/2329/2021&cCode=1&cino=UKHC010135862021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b5f1b69166b260e1608dcf0070905a4b0489dd7e358bb57766d105b4ece74642",
+ "fetched_at": "2026-12-23T10:03:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

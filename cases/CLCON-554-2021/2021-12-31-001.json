@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/554/2021:2021-12-31-001",
+ "title": "VIJAY SAH versus ASHOK KUMAR",
+ "petitioner": "VIJAY SAH",
+ "respondent": "ASHOK KUMAR",
+ "case_no": "CLCON/554/2021",
+ "case_type": "CLCON",
+ "decision_date": "2021-12-31",
+ "cnr": "UKHC010168082021",
+ "doc_kind": "order",
+ "order_type": "CLCON/554/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkAMLUmRJqav1f5quPBa69Me1ArehVhLUvNcOyH2SYvRO&caseno=CLCON/554/2021&cCode=1&cino=UKHC010168082021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4e8847fe126f4e1cec79f88261ea3f927635365c907b0facc86c2ce874b2ca4e",
+ "fetched_at": "2026-12-23T09:57:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

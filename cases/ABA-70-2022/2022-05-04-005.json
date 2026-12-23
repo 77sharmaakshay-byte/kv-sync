@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/70/2022:2022-05-04-005",
+ "title": "VIRENDRA KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VIRENDRA KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/70/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-05-04",
+ "cnr": "UKHC010046372022",
+ "doc_kind": "order",
+ "order_type": "ABA/70/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07EWbOKarU%2F9fAMk3nW027Pi7veJ8ByeFfZ2sd0HWu9r&caseno=ABA/70/2022&cCode=1&cino=UKHC010046372022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c4c2370446dea677659dc9c85e76ff8fac9f0633997fc817b84d2992d5c238ac",
+ "fetched_at": "2026-12-23T10:22:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

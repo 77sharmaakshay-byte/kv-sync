@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/541/2021:2026-09-11-002",
+ "title": "ADITYA KUMAR CHAUHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "ADITYA KUMAR CHAUHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/541/2021",
+ "case_type": "WPSB",
+ "decision_date": "2026-09-11",
+ "cnr": "UKHC010146412021",
+ "doc_kind": "order",
+ "order_type": "WPSB/541/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkC4gOqBKqSZ5oCDKgZaivNnjsey2BN7YAVXGgaJrAWeU&caseno=WPSB/541/2021&cCode=1&cino=UKHC010146412021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b332a7a8567b4a5162623287fa346cd31e0ae14780ab29a75ecaefc16c5c7453",
+ "fetched_at": "2026-12-23T10:05:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

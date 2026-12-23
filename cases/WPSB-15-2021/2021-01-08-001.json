@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/15/2021:2021-01-08-001",
+ "title": "GOVIND BALLABH OLI versus STATE OF UTTARAKHAND",
+ "petitioner": "GOVIND BALLABH OLI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/15/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-01-08",
+ "cnr": "UKHC010002142021",
+ "doc_kind": "order",
+ "order_type": "WPSB/15/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkC3gjDuUILVwf9g57ergLeIsdD6C07n0wG4XoFjM9mSM&caseno=WPSB/15/2021&cCode=1&cino=UKHC010002142021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3c1b0f4cca0759ddba415c650788a60d051a21f466656844a9cf0e1f3044f11b",
+ "fetched_at": "2026-12-23T10:05:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

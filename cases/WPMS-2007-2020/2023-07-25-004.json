@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2007/2020:2023-07-25-004",
+ "title": "NARAYAN SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "NARAYAN SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2007/2020",
+ "case_type": "WPMS",
+ "decision_date": "2023-07-25",
+ "cnr": "UKHC010108912020",
+ "doc_kind": "order",
+ "order_type": "WPMS/2007/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJ43WHpTWlXhQj4uIrLYtcghOsui058yjmQFew3fVOAH&caseno=WPMS/2007/2020&cCode=1&cino=UKHC010108912020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b19177f4e9115e71f3bf893e0c8532ce2fec5e1ac178cb8c10cfd5094bb51471",
+ "fetched_at": "2026-12-23T10:03:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

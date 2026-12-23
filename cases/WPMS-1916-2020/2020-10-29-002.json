@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1916/2020:2020-10-29-002",
+ "title": "KARISHMA versus STATE OF UTTARAKHAND",
+ "petitioner": "KARISHMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1916/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-10-29",
+ "cnr": "UKHC010104862020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1916/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMYYeLNv89VMFeQBjCH8v6aAUyubA9mJ%2F2eYiTgAGMXE&caseno=WPMS/1916/2020&cCode=1&cino=UKHC010104862020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "57af4acfc46fa85ed60d41bb95a0b2418dd8e560e5a05a5d53d31f1379b19258",
+ "fetched_at": "2026-12-23T10:03:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

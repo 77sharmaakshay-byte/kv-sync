@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/243/2015:2021-12-01-006",
+ "title": "Nandan Agarwal versus D.s. Garbiyal",
+ "petitioner": "Nandan Agarwal",
+ "respondent": "D.s. Garbiyal",
+ "case_no": "CLCON/243/2015",
+ "case_type": "CLCON",
+ "decision_date": "2021-12-01",
+ "cnr": "UKHC010002382015",
+ "doc_kind": "order",
+ "order_type": "CLCON/243/2015",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQse%2Bg7MdIQSvVKavp1Zw7vLfNJPCKl%2FByAJOMjABM1Q&caseno=CLCON/243/2015&cCode=1&cino=UKHC010002382015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f1e5332e01cb7331f55e27b6f96973ee36a1cc21885619e25873582a286da600",
+ "fetched_at": "2026-12-23T10:10:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/123/2019:2019-08-20-001",
+ "title": "SANTRAJ SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "SANTRAJ SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/123/2019",
+ "case_type": "WPPIL",
+ "decision_date": "2019-08-20",
+ "cnr": "UKHC010130832019",
+ "doc_kind": "order",
+ "order_type": "WPPIL/123/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7%2FeA1eb0KXnjqdtyQVtNygEeZLgvs2kGuxeky7pdFVe&caseno=WPPIL/123/2019&cCode=1&cino=UKHC010130832019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "460fc8ad9d7f5b7e918cf380ff915b2bb942d965cb192bdd59dc6e428741946b",
+ "fetched_at": "2026-12-23T10:12:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

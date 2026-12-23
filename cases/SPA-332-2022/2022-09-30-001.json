@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/332/2022:2022-09-30-001",
+ "title": "ZYDUS WELLNESS PRODUCTS LTD. versus STATE OF UTTARAKHAND",
+ "petitioner": "ZYDUS WELLNESS PRODUCTS LTD.",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/332/2022",
+ "case_type": "SPA",
+ "decision_date": "2022-09-30",
+ "cnr": "UKHC010145682022",
+ "doc_kind": "judgment",
+ "order_type": "SPA/332/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT069pcqGmxFn4szErWcnO5%2F42ALISUFNLn8BsL4s82CXH&caseno=SPA/332/2022&cCode=1&cino=UKHC010145682022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b400e9b13e8e799c714534d85cb15f8091d44d51d882ad416b09c47be0f630b1",
+ "fetched_at": "2026-12-23T10:09:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

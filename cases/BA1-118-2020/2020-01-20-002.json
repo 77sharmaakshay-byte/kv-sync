@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/118/2020:2020-01-20-002",
+ "title": "SAEED AHAMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "SAEED AHAMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/118/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-01-20",
+ "cnr": "UKHC010008742020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/118/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjCfF1RGq83LlhjmaJBjH00TRv4YXESiXVJw51TDYyIFY&caseno=BA1/118/2020&cCode=1&cino=UKHC010008742020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6f46e418fd1ccc9fb440aada3860a60758a16d33dc97076679aabd10cb1bc81b",
+ "fetched_at": "2026-12-23T10:13:14+00:00",
+ "fetched_by": "fetch_live.py"
+}
