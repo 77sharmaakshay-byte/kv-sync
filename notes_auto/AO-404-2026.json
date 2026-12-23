@@ -1,0 +1,190 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Civil",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "employ, claimant, actual, deposit",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "employ",
+  "claimant",
+  "actual",
+  "deposit",
+  "move"
+ ],
+ "similar": [
+  {
+   "id": 26051,
+   "side": "good",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Aanshik paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "SHAKTI DEVI versus NEW INDIA INSURANCE CO. LTD. & ANR.",
+   "cite": "2010 INSC 767 · 09.11.2010",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Aanshik paksh mein.",
+   "quote": "“584 [2010] 13 (ADDL.) S.C.R. A 12. So far as the present case is concerned, at the time of accident, the deceased was 22-year old and not married. He was running a general store from his house and earning about Rs. 1000/- per month from the business. In Sarla Verma3, this Court stated that where the deceased was self-employed, B the court shall usually take only the actual income at the time of death; a departure fro…”"
+  },
+  {
+   "id": 29299,
+   "side": "good",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "SANJAY VERMA versus HARYANA ROADWAYS",
+   "cite": "2014 INSC 61 · 29.01.2014",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“926 A was married. The age of his wife was 22 years at that time. The claimant had one son who was 1112 years of age. Apart from that the deposition of the claimant himself (PW-2) showed that after the accident he was not able to do any work and one person was always needed to look s after him. [Para 8, 9] [931-H; 932-C-D; 933-B-C] 2. The appellant was a self employed person. Though he had claimed a monthly income of…”"
+  },
+  {
+   "id": 31228,
+   "side": "other",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Bade bench ko · shabdon se mila",
+   "verified": false,
+   "title": "NATIONAL INSURANCE COMPANY LIMITED versus PRANAY SETHI AND ORS.",
+   "cite": "2017 INSC 1068 · 31.10.2017",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Bade bench ko.",
+   "quote": "“NATIONAL INSURANCE COMPANY LIMITED v. PRANAY SETHI AND ORS. [DIPAK MISRA, CJ!] 58. The seminal issue is the fixation of future prospects in cases of deceased who is self-employed or on a fixed salary. Sarla Verma (supra) has carved out an exception permitting the claimants to bring materials on record to get the benefit of addition of future prospects. It has not, per se, allowed any future prospects in respect of th…”"
+  },
+  {
+   "id": 18412,
+   "side": "good",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "THE DIVISIONAL CONTROLLER, KSRTC versus MAHADEVA SHETTY AND ANR.",
+   "cite": "2003 INSC 357 · 31.07.2003",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“26 [2003) SUPP. 2 S.C.R. A Out of the aforesaid sum a sum of Rs.3.5 lakhs along with entire interest payable shall be deposited in a fixed deposit for not less than five years in a nationalized bank. The claimant will be entitled to draw interest on the deposit, which shall be re-deposited for further terms of five years. In case of urgent need it shall be open to the claimant to move Tribunal for release B of any pa…”"
+  },
+  {
+   "id": 278939,
+   "side": "bad",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "TOYOTA JIDOSHA KABUSHIKI KAISHA versus M/S PRIUS AUTO INDUSTRIES LIMITED",
+   "cite": "C.A. No.-005375-005377 - 2017 · 14.12.2017 · [\"HON'BLE THE CHIEF JUSTICE RANJAN GOGOI, HON'BLE MRS. JUSTICE R. BANUMATHI\"]",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“39 store ordinarily employed extra part-time staff on Thursday on the same basis as it did on Saturday which were normally the busiest shopping days.\" The said view has since been upheld by the Irish Supreme Court. 31. Whether the second principle evolved under the trinity test, i.e., triple identity test laid down in Reckitt and Colman Ltd. (supra) would stand established on the test of likelihood of confusion or re…”"
+  },
+  {
+   "id": 288022,
+   "side": "bad",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "PRITHVI RAM versus MALOOK SINGH",
+   "cite": "C.A. No.-001726-001726 - 2008 · 04.03.2008",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“http://JUDIS.NIC.IN SUPREME COURT OF INDIA Page 1 of 2 CASE NO.: Appeal (civil) 1726 of 2008 PETITIONER: Prithvi Ram RESPONDENT: Malook Singh DATE OF JUDGMENT: 04/03/2008 BENCH: ASHOK BHAN & DALVEER BHANDARI JUDGMENT: JUDGMENT O R D E R CIVIL APPEAL NO. 1726 OF 2008 (Arising out of SLP(C) No. 6984 of 2006) Leave granted. Landlord is in appeal. Respondents-claimants were employed as agricultural labourers at the rate …”"
+  },
+  {
+   "id": 13226,
+   "side": "bad",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "K. BASAVARAJAPPA versus TAX RECOVERY COMMISSIONER, BANGALORE AND  OTHERS",
+   "cite": "1996 INSC 1187 · 11.10.1996",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B c D E F G 530 [1996] SUPP. 7 S.C.R. (2) Where a person makes an application under rule 61 for setting aside the sale of his immovable property, he shall not, unless he withdraws that application, be entitled to make or prosecute an application under this rule.\" It is no doubt true that original defaulter Shri Y.S. Devendra Murthy whose property was put to auction had sufficient locus standi to move an applica-tio…”"
+  },
+  {
+   "id": 71824,
+   "side": "other",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/362/2007 of UNITED INDIA INSURANCE CO. LTD. Vs SMT. PAWAN AND OTHERS",
+   "cite": "AO/362/2007 · 23.07.2008",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“7 interest @ 7.5% per annum from the date of filing the petition till the date of actual payment (instead of Rs. 4,15,000/- along with 7% per annum as has been awarded by the Tribunal). The amount so awarded in favour of the claimants shall be paid by the appellant/Insurance Company. 20- The amount awarded in favour of the claimants shall be paid as follows:- The parents of the deceased, Ramkesh Singh and Smt. Somati…”"
+  },
+  {
+   "id": 77283,
+   "side": "bad",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/335/2007 of ABDUL RASHID AND ANOTHER Vs MOHD. HARUN AND ANOTHER",
+   "cite": "AO/335/2007 · 21.08.2008",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“5 14.1.2009, that is, it was valid and effective on the date of accident i.e. 5.6.2006. As far as issue no. 3 with regard to amount of compensation to be awarded in favour of claimants is concerned, the claimants stated in the claim petition that their son deceased-Irfan was employed as Auto Electrician in Libya (abroad) and used to get Rs.15,000/- per month (according to Indian currency), out of which he used to sen…”"
+  },
+  {
+   "id": 118204,
+   "side": "good",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/1617/2006 of SMT BHOORI Vs NATIONAL INSURANCE LTD",
+   "cite": "WPMS/1617/2006 · 17.04.2014",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“WPMS No. 1617 of 2006 Hon'ble Alok Singh, J. Mr. Mohd. Azim, Advocate for the petitioner. Ms. Jyoce Irwin, Advocate on behalf of Mr. D.S. Patni, Advocate for the respondent. Learned M.A.C.T. / District Judge, Udham Singh Nagar, vide award dated 03.01.2006, directed the Insurance Company to deposit the awarded amount of Rs. 4,80,000/- in the Tribunal within thirty days, failing which, Insurance Company would pay inter…”"
+  },
+  {
+   "id": 261607,
+   "side": "bad",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/272/2022 of THE UNITED INDIA INSURANCE COMPANY LTD. Vs HASAN MOHAMAD",
+   "cite": "AO/272/2022 · 10.10.2025",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“2 per annum from the date of filing of the petition till actual payment, in favour of respondent nos.1 & 2/claimants and against the appellant/Insurance Company. 2. The case of the claimants before the learned Commissioner was that the deceased workman, Mohammad Harshid, was employed as a Side Engineer with M/s Singla Construction Company Ltd., Fata. During the course of his employment, on 19.10.2019, while he was en…”"
+  },
+  {
+   "id": 121754,
+   "side": "good",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/12/2011 of SRI G.D.PANDEY Vs SMT. MONIKA DHULIA AND ORS",
+   "cite": "AO/12/2011 · 08.05.2014",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“3 manufactured, fictitious and forged, I find that driver of the vehicle was having valid driving licence, therefore, Insurance company is liable to pay compensation as awarded by the learned Tribunal. Consequently appeal is allowed to the extent that amount of the compensation as fixed by the learned Tribunal shall be paid by the Insurance Company to the claimants within 30 days from today, failing which, Insurance …”"
+  },
+  {
+   "id": 77834,
+   "side": "good",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/324/2006 of NEW INDIA ASSURANCE COMPANY LTD Vs SMT. SHAKEELA BEGUM and ORS",
+   "cite": "AO/324/2006 · 03.01.2008",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“appellant Company of Haldwani in the present petition in question, only to project that the tribunal at Nainital, had the jurisdiction while actually no policy had ever been issued by said branch. 6. We express anguish and displeasure at the manner the claimants and counsel have moved the tribunal at Nainital to decide the claim petition. This Court in United India Insurance Company Vs. Smt. Bholi Begum and others 20…”"
+  },
+  {
+   "id": 148774,
+   "side": "bad",
+   "q": "(\"employ\" AND \"claimant\") OR (\"employ\" AND \"actual\") OR (\"employ\" AND \"deposit\") OR (\"employ\" AND \"move\") OR (\"claimant\" AND \"actual\") OR (\"claimant\" AND \"deposit\") OR (\"claimant\" AND \"move\") OR (\"actual\" AND \"deposit\") OR (\"actual\" AND \"move\") OR (\"deposit\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/630/2016 of Smt. Shobha AND OTHERS Vs Dinesh Chandra Mehrotra AND OTHERS",
+   "cite": "AO/630/2016 · 07.07.2017",
+   "why": "Is case ke orders ke khaas shabd (employ, claimant, actual, deposit, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Honíble Servesh Kumar Gupta, J. This is the appeal for enhancement of the award presented by the claimants against the judgment and order dated 7.9.2016 rendered by the Tribunal. The accident occurred on 29.5.2012 when Jitendra Singh, a youth of 31 years, was travelling on his motorcycle, he was dashed by some tractor. The details disquisitions regarding the accident have been dealt with by the Tribunal granting comp…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
