@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/907/2025:2025-12-24-001",
+ "title": "SALIM AHMAD versus NAZRIN",
+ "petitioner": "SALIM AHMAD",
+ "respondent": "NAZRIN",
+ "case_no": "CRLR/907/2025",
+ "case_type": "CRLR",
+ "decision_date": "2025-12-24",
+ "cnr": "UKHC010206442025",
+ "doc_kind": "order",
+ "order_type": "CRLR/907/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "ORDER MATTERS -17",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm8jrEEz13tsCzfgW8PJMnEq53nXQy2dZspo9X8W0X8A2&caseno=CRLR/907/2025&cCode=1&cino=UKHC010206442025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "999ed72386aa91e25f7dfc229041cc95915961db8a9cbb24289c3063135b5149",
+ "fetched_at": "2026-12-23T12:08:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

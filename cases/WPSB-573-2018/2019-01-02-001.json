@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/573/2018:2019-01-02-001",
+ "title": "DEVESH KUMAR SHARMA versus STATE OF UTTARAKHAND",
+ "petitioner": "DEVESH KUMAR SHARMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/573/2018",
+ "case_type": "WPSB",
+ "decision_date": "2019-01-02",
+ "cnr": "UKHC010178112018",
+ "doc_kind": "order",
+ "order_type": "WPSB/573/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL%2BisNvNvOBpJQJ%2BIrfDKvZmNJUT%2FQz0gcZRYhErEFbsd&caseno=WPSB/573/2018&cCode=1&cino=UKHC010178112018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "476a9ce1eec9fd7d20524e2369eda6abf5393355571fc338af4e56ad9bede534",
+ "fetched_at": "2026-12-23T12:25:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

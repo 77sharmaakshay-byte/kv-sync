@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/425/2020:2020-11-24-001",
+ "title": "IN THE MATTER OF INITIATING CONTEMPT PROCEEDINGS AGAINST THE RESPONDENT NO 6 versus DHARMANAND SHARMA",
+ "petitioner": "IN THE MATTER OF INITIATING CONTEMPT PROCEEDINGS AGAINST THE RESPONDENT NO 6",
+ "respondent": "DHARMANAND SHARMA",
+ "case_no": "CLCON/425/2020",
+ "case_type": "CLCON",
+ "decision_date": "2020-11-24",
+ "cnr": "UKHC010119232020",
+ "doc_kind": "order",
+ "order_type": "CLCON/425/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDnGEaIKtpKzR5Ei3msAJbvuIYOzJ0mPmkg8YeWIKv2v&caseno=CLCON/425/2020&cCode=1&cino=UKHC010119232020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "090aefa22dc8d6ac25da77d857c7ae368887416e311428c7d974a554e0601ee0",
+ "fetched_at": "2026-12-23T12:12:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

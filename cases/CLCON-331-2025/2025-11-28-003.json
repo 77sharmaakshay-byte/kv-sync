@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/331/2025:2025-11-28-003",
+ "title": "HARISH CHANDRA ARYA versus SRI RAM SHARAN SHARMA",
+ "petitioner": "HARISH CHANDRA ARYA",
+ "respondent": "SRI RAM SHARAN SHARMA",
+ "case_no": "CLCON/331/2025",
+ "case_type": "CLCON",
+ "decision_date": "2025-11-28",
+ "cnr": "UKHC010110612025",
+ "doc_kind": "order",
+ "order_type": "CLCON/331/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm0Dc6g81ywrnry8qTmxtElY%2BI9l9B8hm5LzNpN5F4nWT&caseno=CLCON/331/2025&cCode=1&cino=UKHC010110612025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "31d06eb6d5307f6351713949db8657623fb9635bd777aafb181bb0f88fd6adbd",
+ "fetched_at": "2026-12-23T12:02:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/433/2017:2018-03-12-002",
+ "title": "Harish Chandra Arya versus Manoj Burman",
+ "petitioner": "Harish Chandra Arya",
+ "respondent": "Manoj Burman",
+ "case_no": "CLCON/433/2017",
+ "case_type": "CLCON",
+ "decision_date": "2018-03-12",
+ "cnr": "UKHC010047252017",
+ "doc_kind": "order",
+ "order_type": "CLCON/433/2017",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWShzIsaA%2Fri93iMAlxplViHO%2BFq6GGHHVOjJ9L3Dfd59Sy&caseno=CLCON/433/2017&cCode=1&cino=UKHC010047252017&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3d0585a0b8e424a0cf6a18f93a6539bfb9712094652b0e40ed7a58745ef19f3f",
+ "fetched_at": "2026-12-23T12:29:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

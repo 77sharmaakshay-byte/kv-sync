@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1889/2018:2018-10-25-001",
+ "title": "DURVESH versus STATE OF UTTARAKHAND",
+ "petitioner": "DURVESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1889/2018",
+ "case_type": "BA1",
+ "decision_date": "2018-10-25",
+ "cnr": "UKHC010172292018",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1889/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL0Lg4nVzDnZUbdAbbq4seUbuDrulTJ5RB3VUowIJQt1u&caseno=BA1/1889/2018&cCode=1&cino=UKHC010172292018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "034a825a7e732754144810ea40419dee3e131fdd044247170da09402f0b94dbd",
+ "fetched_at": "2026-12-23T12:32:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

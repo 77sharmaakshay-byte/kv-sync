@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2105/2012:2021-12-22-002",
+ "title": "DEV SHANKAR versus M/S ESTER INDUSTRIES LTD",
+ "petitioner": "DEV SHANKAR",
+ "respondent": "M/S ESTER INDUSTRIES LTD",
+ "case_no": "WPMS/2105/2012",
+ "case_type": "WPMS",
+ "decision_date": "2021-12-22",
+ "cnr": "UKHC010002902012",
+ "doc_kind": "order",
+ "order_type": "WPMS/2105/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrGxDQdP5ttU3jbYChme8O4b8HcwGEpM1SaWPXnS3nWdt&caseno=WPMS/2105/2012&cCode=1&cino=UKHC010002902012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2a870fbb6bf78d8b3f4bd1bee4a0f9fcf059ba1716b17fd267c0268ca888b019",
+ "fetched_at": "2026-12-23T12:10:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

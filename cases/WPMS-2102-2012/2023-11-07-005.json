@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2102/2012:2023-11-07-005",
+ "title": "RAM DAS versus M/S ESTER INDUSTRIES LTD",
+ "petitioner": "RAM DAS",
+ "respondent": "M/S ESTER INDUSTRIES LTD",
+ "case_no": "WPMS/2102/2012",
+ "case_type": "WPMS",
+ "decision_date": "2023-11-07",
+ "cnr": "UKHC010005692012",
+ "doc_kind": "order",
+ "order_type": "WPMS/2102/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrJRezjYWHJNO3JYZ3G5DEYI4Mp5bhrLqH%2F5fMOVw8TiR&caseno=WPMS/2102/2012&cCode=1&cino=UKHC010005692012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b2c906d7cc143a1222dd71b0dd2bb21620665f962a3db6dc02d34277133082df",
+ "fetched_at": "2026-12-23T12:10:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

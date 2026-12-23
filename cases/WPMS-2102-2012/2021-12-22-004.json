@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2102/2012:2021-12-22-004",
+ "title": "RAM DAS versus M/S ESTER INDUSTRIES LTD",
+ "petitioner": "RAM DAS",
+ "respondent": "M/S ESTER INDUSTRIES LTD",
+ "case_no": "WPMS/2102/2012",
+ "case_type": "WPMS",
+ "decision_date": "2021-12-22",
+ "cnr": "UKHC010005692012",
+ "doc_kind": "order",
+ "order_type": "WPMS/2102/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrJRezjYWHJNO3JYZ3G5DEYLuKTl1eLOM6dy7rYlJmfaI&caseno=WPMS/2102/2012&cCode=1&cino=UKHC010005692012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1a17380bbfa66deea28077c14c5b62b263e3f4c43a6d919368d9759adcd90901",
+ "fetched_at": "2026-12-23T12:10:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

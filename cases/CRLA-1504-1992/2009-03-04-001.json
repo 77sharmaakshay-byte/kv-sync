@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/1504/1992:2009-03-04-001",
+ "title": "PARSADI versus STATE",
+ "petitioner": "PARSADI",
+ "respondent": "STATE",
+ "case_no": "CRLA/1504/1992",
+ "case_type": "CRLA",
+ "decision_date": "2009-03-04",
+ "cnr": "UKHC010172192003",
+ "doc_kind": "order",
+ "order_type": "CRLA/1504/1992",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr%2BLdjIFvN7MUGoyaGkK7IPRVxC%2BsTgQlunVjtrLOnkE7&caseno=CRLA/1504/1992&cCode=1&cino=UKHC010172192003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8f3595d44a089a20868500438198471ceec368bdcf8c95a6a70cd3ae2357f509",
+ "fetched_at": "2026-12-23T12:15:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

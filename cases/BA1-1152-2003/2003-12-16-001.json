@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1152/2003:2003-12-16-001",
+ "title": "PAVAN versus STATE",
+ "petitioner": "PAVAN",
+ "respondent": "STATE",
+ "case_no": "BA1/1152/2003",
+ "case_type": "BA1",
+ "decision_date": "2003-12-16",
+ "cnr": "UKHC010034412003",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1152/2003",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr64jv7ElFeYrGbtHl3RiARzYnHwg5WTJHM2O%2BFifB4Ka&caseno=BA1/1152/2003&cCode=1&cino=UKHC010034412003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1fc16dd66f13603a9c53769f969cbbadc27f4c95ba9580a36ce1330d4fdfca91",
+ "fetched_at": "2026-12-23T12:39:13+00:00",
+ "fetched_by": "fetch_live.py"
+}

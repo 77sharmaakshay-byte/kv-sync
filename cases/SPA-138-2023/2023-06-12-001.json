@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/138/2023:2023-06-12-001",
+ "title": "M/S NEELKANTHA SOLUTIONS PVT LTD versus STATE OF UTTARAKHAND",
+ "petitioner": "M/S NEELKANTHA SOLUTIONS PVT LTD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPA/138/2023",
+ "case_type": "SPA",
+ "decision_date": "2023-06-12",
+ "cnr": "UKHC010082992023",
+ "doc_kind": "order",
+ "order_type": "SPA/138/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY1lGOQelpW5IOaWPux1%2FiIn1UMdMesYsk0Yw8e57CzBR&caseno=SPA/138/2023&cCode=1&cino=UKHC010082992023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "487eb03b8a2eca68feebf4d00e7ccce6e15ec3dd18d92b9da605b697c828d34d",
+ "fetched_at": "2026-12-23T12:23:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

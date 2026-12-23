@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2104/2012:2019-05-01-001",
+ "title": "RAM KUMAR versus M/S ESTER INDUSTRIES LTD",
+ "petitioner": "RAM KUMAR",
+ "respondent": "M/S ESTER INDUSTRIES LTD",
+ "case_no": "WPMS/2104/2012",
+ "case_type": "WPMS",
+ "decision_date": "2019-05-01",
+ "cnr": "UKHC010010412012",
+ "doc_kind": "order",
+ "order_type": "WPMS/2104/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrJVRyQDPC6sOZ3wTxiKmExWlg%2FD3omjvKb%2BZ%2B7fgGJy2&caseno=WPMS/2104/2012&cCode=1&cino=UKHC010010412012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8234d383996f65f30b2f0e1969f65bc6cf665805fb17090ae976f7ca142c4c0d",
+ "fetched_at": "2026-12-23T12:11:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

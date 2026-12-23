@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/130/2004:2004-03-03-001",
+ "title": "PRAMOD KUMAR versus FAMILY COURT  HARIDWAR",
+ "petitioner": "PRAMOD KUMAR",
+ "respondent": "FAMILY COURT  HARIDWAR",
+ "case_no": "WPMS/130/2004",
+ "case_type": "WPMS",
+ "decision_date": "2004-03-03",
+ "cnr": "UKHC010059632002",
+ "doc_kind": "order",
+ "order_type": "WPMS/130/2004",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=CXznOGzoOHcqRrIFKJ9U6OFMzf7M%2Bc6ZNLPKU6lB2PkV%2Bc0wiEDYxauJCNJSiiZv&caseno=WPMS/130/2004&cCode=1&cino=UKHC010059632002&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d8c4fc13dca24a500aec3c961b59106fe357516b954b54e7c6027aef1b1f00c2",
+ "fetched_at": "2026-12-23T12:20:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,66 @@
+{
+ "cnr_number": "UKHC010060482003",
+ "case_type": "CLCON",
+ "filing_number": "CLCON /1001980/2002",
+ "filing_date": "2003-10-31",
+ "registration_number": "CLCON /64/2002",
+ "registration_date": "2003-10-31",
+ "first_hearing_date": "2003-11-07",
+ "next_hearing_date": null,
+ "decision_date": "2003-11-07",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Other",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "OTHER",
+ "petitioners": [
+  {
+   "name": "GIRISH  KUMAR KOTIA",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "AJAY KUMAR.D.I.G.and ANR.",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2003-11-07",
+   "purpose": "Disposed",
+   "judge": "Other",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2003-11-07",
+   "order_type": "CLCON/64/2002",
+   "judge": "Hon'ble Mr. Justice Irshad Hussain",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr8zWjmXDoAKfQbwg1Wuv%2FxbKPU439fcXa0uAwWK48Kqg&caseno=CLCON/64/2002&cCode=1&cino=UKHC010060482003&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}
