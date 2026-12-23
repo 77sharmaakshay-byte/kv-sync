@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/716/2000:2003-12-31-001",
+ "title": "M/S ESTER INDUSTRIES LTD. KHATIMA versus STATE OF U.P. and ORS",
+ "petitioner": "M/S ESTER INDUSTRIES LTD. KHATIMA",
+ "respondent": "STATE OF U.P. and ORS",
+ "case_no": "WPMB/716/2000",
+ "case_type": "WPMB",
+ "decision_date": "2003-12-31",
+ "cnr": "UKHC010192772003",
+ "doc_kind": "order",
+ "order_type": "WPMB/716/2000",
+ "judges": [
+  "Hon'ble Mr. Justice Rajesh Tandon,Hon'ble Mr. Justice P. C. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr4se3%2Fkmt0zNFyqr3gfomOsh6TVtjBZ84O4s5IdRgZ2J&caseno=WPMB/716/2000&cCode=1&cino=UKHC010192772003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7d88f3c9c26ffb0b818ccdc4e4aaa3a967f7b5c396fa25d440176e71ec74a385",
+ "fetched_at": "2026-12-23T19:44:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

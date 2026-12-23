@@ -6,11 +6,11 @@
  "registration_number": "WPSS /3257/2026",
  "registration_date": "2026-12-15",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-17",
+ "next_hearing_date": "2026-12-24",
  "decision_date": null,
- "case_stage": "FRESH CASES AS DEFECTIVE -236",
+ "case_stage": "PERSONAL APPEARANCE -4",
  "status": "",
- "coram": "Registrar (Judicial)",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -53,11 +53,11 @@
   },
   {
    "name": "DISTRICT COOPERATIVE BANK",
-   "advocate": ""
+   "advocate": "PANKAJ CHATURVEDI,ASHUTOSH THAKRAL"
   },
   {
    "name": "MULTIPURPOSE JHABRERA KISAN SEWA SEHKARI SAMITI LIMITED",
-   "advocate": ""
+   "advocate": "RAJEEV KUMAR"
   }
  ],
  "acts": [
@@ -73,7 +73,38 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-24",
+   "business_date": "2026-12-23",
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-21",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-17",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-21",
+   "order_type": "WPSS/3257/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQkd6cbxsqlz%2FABZ4GdVdcWfWvYrjbePUzk0iFYTfs17W&caseno=WPSS/3257/2026&cCode=1&cino=UKHC010223872026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

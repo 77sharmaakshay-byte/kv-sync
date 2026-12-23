@@ -6,11 +6,11 @@
  "registration_number": "WPMS /461/2019",
  "registration_date": "2019-02-21",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-13",
+ "next_hearing_date": null,
  "decision_date": null,
  "case_stage": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
  "status": "",
- "coram": "Registrar (Judicial)",
+ "coram": "",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -49,6 +49,20 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Hon'ble Mr. Justice Lok Pal Singh",
    "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-25",
+   "purpose": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-13",
+   "purpose": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2023-08-25",

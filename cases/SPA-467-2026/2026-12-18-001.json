@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/467/2026:2026-12-18-001",
+ "title": "ABHINAY versus AJEET KUMAR",
+ "petitioner": "ABHINAY",
+ "respondent": "AJEET KUMAR",
+ "case_no": "SPA/467/2026",
+ "case_type": "SPA",
+ "decision_date": "2026-12-18",
+ "cnr": "UKHC010223502026",
+ "doc_kind": "order",
+ "order_type": "SPA/467/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Time Barred (Fresh Cases) -247",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmV%2BWVgJS0LhtfLlrvDP3wTZmrq0u7k29eZ0cv1sid9J&caseno=SPA/467/2026&cCode=1&cino=UKHC010223502026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2868ababfbd5f071137907c0f064fc6661675546ebeee8fb4bc26c48c334d177",
+ "fetched_at": "2026-12-23T19:19:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

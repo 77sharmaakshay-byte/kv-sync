@@ -6,10 +6,10 @@
  "registration_number": "BA1 /973/2026",
  "registration_date": "2026-05-30",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-26",
- "decision_date": null,
- "case_stage": "BAIL MATTERS -98",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-10-26",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -41,6 +41,13 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Ashish Naithani",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-26",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
   },
   {
    "hearing_date": "2026-10-26",
@@ -133,6 +140,15 @@
    "order_type": "BA1/973/2026",
    "judge": "Hon'ble Mr. Justice Ashish Naithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQtS%2BaHNwANC%2Bsk5GXrC50ee7NCYo%2BX3kNJpiNW%2FY6X81&caseno=BA1/973/2026&cCode=1&cino=UKHC010094162026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-26",
+   "order_type": "BA1/973/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQtS%2BaHNwANC%2Bsk5GXrC50ef0U0k9V5Prjy1K6FETmMNl&caseno=BA1/973/2026&cCode=1&cino=UKHC010094162026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

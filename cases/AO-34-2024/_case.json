@@ -6,11 +6,11 @@
  "registration_number": "AO /34/2024",
  "registration_date": "2024-02-06",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-18",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
- "coram": "Hon'ble Mr. Justice Ravindra Maithani",
+ "coram": "Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -68,6 +68,20 @@
    "business_date": null,
    "purpose": "Time Barred (Fresh Cases) -247",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-21",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": "2026-12-21",
+   "business_date": "2026-12-18",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -180,6 +194,15 @@
    "order_type": "AO/34/2024",
    "judge": "Hon'ble Mr. Justice Vivek Bharti Sharma",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcGK1%2BHkju9Wy6PmZsGxXmf0pZ%2B%2FABwi5%2FpoSSySqT9%2Bl&caseno=AO/34/2024&cCode=1&cino=UKHC010014882024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-21",
+   "order_type": "AO/34/2024",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcGK1%2BHkju9Wy6PmZsGxXmf2zV6XLFwpv5Yjk4L11HvuV&caseno=AO/34/2024&cCode=1&cino=UKHC010014882024&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

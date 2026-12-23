@@ -6,7 +6,7 @@
  "registration_number": "C528 /2873/2026",
  "registration_date": "2026-12-16",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-18",
+ "next_hearing_date": "2026-12-24",
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
@@ -53,7 +53,24 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-24",
+   "business_date": "2026-12-18",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-18",
+   "order_type": "C528/2873/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQjyq7WQz0YwFUqkT5pOz53HUgtoN00laCfGg77P1ZDi4&caseno=C528/2873/2026&cCode=1&cino=UKHC010225852026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

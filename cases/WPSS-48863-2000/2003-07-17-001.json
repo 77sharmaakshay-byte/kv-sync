@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/48863/2000:2003-07-17-001",
+ "title": "UMA SHANKAR MISHRA versus STATE OF U.P. and ORS",
+ "petitioner": "UMA SHANKAR MISHRA",
+ "respondent": "STATE OF U.P. and ORS",
+ "case_no": "WPSS/48863/2000",
+ "case_type": "WPSS",
+ "decision_date": "2003-07-17",
+ "cnr": "UKHC010245082003",
+ "doc_kind": "judgment",
+ "order_type": "WPSS/48863/2000",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice P. C. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr1jF9azE1kEBOdFyN6%2FGQRxsxZ8cIlfN6KOmk5c8uSbm&caseno=WPSS/48863/2000&cCode=1&cino=UKHC010245082003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "408a246e6563a5660ebcaee2bec5705f2b840e7ea07f531dac803b02e2261b13",
+ "fetched_at": "2026-12-23T19:57:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

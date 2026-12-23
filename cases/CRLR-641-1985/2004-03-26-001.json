@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/641/1985:2004-03-26-001",
+ "title": "IQBAL versus STATE",
+ "petitioner": "IQBAL",
+ "respondent": "STATE",
+ "case_no": "CRLR/641/1985",
+ "case_type": "CRLR",
+ "decision_date": "2004-03-26",
+ "cnr": "UKHC010177942003",
+ "doc_kind": "order",
+ "order_type": "CRLR/641/1985",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr1zKNozelOiw4MRxPdCVY1tiuInWuYfF16zqmaAYuofc&caseno=CRLR/641/1985&cCode=1&cino=UKHC010177942003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b6827213a264c21e75d9420577a6e7b1ddb84e8c91969bfaff69badbd1386259",
+ "fetched_at": "2026-12-23T19:54:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

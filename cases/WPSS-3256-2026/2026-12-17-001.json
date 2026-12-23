@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/3256/2026:2026-12-17-001",
+ "title": "BOBY versus STATE OF UTTARAKHAND",
+ "petitioner": "BOBY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSS/3256/2026",
+ "case_type": "WPSS",
+ "decision_date": "2026-12-17",
+ "cnr": "UKHC010223852026",
+ "doc_kind": "order",
+ "order_type": "WPSS/3256/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "OUTSOURCE/CONTRACTUAL/DAILYWAGER EMPLOYEE MATTERS -261",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnUsoYRs3yJTtrrnchg8BUKEDm5X7bOZmvlGNXlt%2FDnF&caseno=WPSS/3256/2026&cCode=1&cino=UKHC010223852026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b2e46a337d96c4ba366dae67193595a2e53068188ec3c668ceb414ce302f67c0",
+ "fetched_at": "2026-12-23T19:27:00+00:00",
+ "fetched_by": "fetch_live.py"
+}
