@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Constitutional",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "leas, renew, remov, illeg",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "leas",
+  "renew",
+  "remov",
+  "illeg",
+  "represent",
+  "construct"
+ ],
+ "similar": [
+  {
+   "id": 11606,
+   "side": "good",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "STATE OF MADHYA PRADESH AND ORS. versus M/S. KRISHNADAS TIKARAM",
+   "cite": "1994 INSC 410 · 21.09.1994",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“.. ' STATE OFM.P. v. K. TIKARAM 749 - is settled law that the gnmt or renewal is a fresh grant and must be made consistent with law. Section 2 prohibited the grant or renewal. In case the State Government decides to grant fresh lease or renewal of the lease it is mandatory that it should obtain prior approval of the Ceri.tral Government. Admittedly, no prior approval of the Central Government had been ob-tained under…”"
+  },
+  {
+   "id": 28979,
+   "side": "bad",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "M/S VIVEK EXPORTS versus STATE OF KARNATAKA & ORS.",
+   "cite": "2014 INSC 992 · 19.08.2014",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“VIVEK EXPORTS v. STATE OF KARNATAKA 1161 [C. NAGAPPAN, J.] renewal of the lease under the transitory provision Rule 59 of A Karnataka Minor Mineral Concession Rules, was pending before the State Government. This contention is devoid of merit for the reason that original lease dated 26.6.1991 granted to appellant was already declared invalid. 7. The first respondent Government issued Notification B dated 20.11.2000 un…”"
+  },
+  {
+   "id": 29014,
+   "side": "other",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Supreme Court",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "GOA FOUNDATION versus UNION OF INDIA & ORS.",
+   "cite": "2014 INSC 962 · 21.04.2014",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“· GOA FOUNDATION v. UNION OF INDIA 303 in State of Goa - Held: Renewal beyond first renewal for a A period of twenty years is conditional upon State Government forming an opinion that in the interest of mineral development, B it is necessary to do so and also conditional upon State Government recording reasons for such renewal of a mining lease in respect of iron ore which is not specified in Part A and Part B of the…”"
+  },
+  {
+   "id": 13096,
+   "side": "good",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "THE DIVISIONAL FOREST OFFICER AND ORS. versus S. NAGESHWARAMMA",
+   "cite": "1996 INSC 938 · 23.08.1996",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“i DIVNLFORESTOFFICER v. S.NAGESWARAMMA 197 lease granted by the Director of Mines on September 18, 1979 to extract A . mines in the forest area for five years, i.e., upto September 12, 1984. The Forest (Conservation) Act, 1980 came into force on October 25, 1980. Therefore, by the date of the expiry of the lease, the authorities were denuded of the power to grant renewal of the mining lease. Lease is right to extract…”"
+  },
+  {
+   "id": 293302,
+   "side": "good",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": null,
+   "cite": "",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“4 Puri to take physical possession of the land and remove the standing structures. On 24/09/1976, the Tahsildar took over the physical possession of the lease hold land along with the building. CASE OF THE PLAINTIFFS/RESPONDENTS 6. In the aforesaid factual scenario, the plaintiffs/respondents herein i.e. legal heirs of Jatindranath Mitra (another son of original lessee) filed a suit for declaration and permanent inju…”"
+  },
+  {
+   "id": 29809,
+   "side": "bad",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "RAHUL YADAV &ANR. versus M/S. INDIAN OIL CORPORATION LTD.AND OTHERS",
+   "cite": "2015 INSC 462 · 01.07.2015",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“992 A B c D E F G in the. Schedule hereunder written TOGETHER WITH structure that may hereafter be erected thereon by the Lessee to hold the premises hereby demised hereafter for brevity's sake referried to as \"the demised premises\" unto the lessee for a term of 30 years commencing from the date of lease signed, renewable and determinable as hereinafter provided yielding and paying therefore during the said term the …”"
+  },
+  {
+   "id": 24260,
+   "side": "bad",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "GIRDHAR GOPAL GUPTA AND ORS. versus AAR GEE BOARD MILLS PVT. LTD. AND ORS.",
+   "cite": "2009 INSC 89 · 02.02.2009",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“(2009] 1 S.C.R. 711 GIRDHAR GOPAL GUPTA AND ORS. A v. MR GEE BOARD MILLS PVT. LTD. AND ORS. (Civil Appeal No. 601 of 2009) FEBRUARY 2, 2009 B [DR. ARIJIT PASAYAT, P. SATHASIVAM AND AFTAB ALAM, JJ.] COMPANIES ACT, 1956: c ss. 397 and 398 - Allegations of oppression and mismanagement, illegal allotment of equity shares resulting in conversion of majority shareholding into minority shareholding, appointment of Additiona…”"
+  },
+  {
+   "id": 152819,
+   "side": "bad",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SA/52/2017 of Balmiki Samaj Sewa Samiti Rajeev Nagar Balmiki Basti AND ANOTHER Vs Nagar Palika Parishad Haridwar AND OTHERS",
+   "cite": "SA/52/2017 · 24.04.2017",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“SA No.52 of 2017 Honíble Servesh Kumar Gupta, J. e Mr. P.K. Chauhan, Advocate for the appellants. Mr. Sandeep Kothari, Advocate for the respondent no.2. Mr. I.P. Kohli, Standing Counsel for the respondent no.3. Having heard the rival submissions of the learned counsels appearing for the parties, it transpires that a vast plot of land, which is the subject matter of dispute, was occupied by a group of scheduled caste …”"
+  },
+  {
+   "id": 84415,
+   "side": "good",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/259/2010 of MAHADEVI KANYA PATHSHALA COLLEGE and ANR Vs DR Y.S.BHATNAGAR and OTHERS",
+   "cite": "AO/259/2010 · 07.09.2010",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“5 Bhatnagar was not authorized to file the suit on behalf of the Society since there was no such resolution on his behalf, and that, the plaintiff Sri N.S. Bhatnagar could raise a dispute before the Registrar under Section 25 of the Societies Registration Act. The trial court further held that no such injunction could be granted in view of Section 41 of the Specific Relief Act. Sri N.S. Bhatnagar, being aggrieved by …”"
+  },
+  {
+   "id": 92913,
+   "side": "bad",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "CRLA/149/2005 of PRADEEP JOSHI Vs STATE",
+   "cite": "CRLA/149/2005 · 27.12.2011",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“6 observed by the culprit in accomplishment of the task. The papers of the renewal of the lease, in anticipation of the sanction of the State Government, were prepared by the office of the Executive Engineer and those were kept in the house of the culprit until fulfilment of his demand of the illegal gratification. 11. The learned Counsel argued that the Executive Engineer at the time of removing the money from his t…”"
+  },
+  {
+   "id": 252345,
+   "side": "bad",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SPA/280/2016 of Rajendra Singh AND ANOTHER Vs Union Of India AND ANOTHER",
+   "cite": "SPA/280/2016 · 02.05.2025",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“13.05.2014 by recording the statement m ade by learned counsel appearing for the Cantonment Board that decision on the question of renewal of lease shall be taken within ninety days and the illegal/ unauthorized construction, if found to be raised on the property in question, shall also be appropriately dealt with. The im pugned notices appear to have been issued to the writ petitioners/ appellants in terms of the st…”"
+  },
+  {
+   "id": 225220,
+   "side": "good",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/2175/2022 of RANJEET SINGH Vs STATE OF UTTARAKHAND",
+   "cite": "WPMS/2175/2022 · 23.05.2023",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“8 87. The elected official is accountable to its electorate because he is being elected by a large number of voters. His removal has serious repercussions as he is removed from the post and declared disqualified to contest the elections for a further period of five years, but it also takes away the right of the people of his constituency to be represented by him. Undoubtedly, the right to hold such a post is statutor…”"
+  },
+  {
+   "id": 271372,
+   "side": "good",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Nainital HC",
+   "tag": "Nirdesh: vibhag vichaar kare · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/1310/2026 of JAHANGIR ALAM Vs DISTRICT MAGISTRATE HARIDWAR",
+   "cite": "WPMS/1310/2026 · 09.06.2026",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Nirdesh: vibhag vichaar kare.",
+   "quote": "“SL. No. Date Office Notes, reports, orders or proceedings or directions and Registrar's order with Signatures COURT'S OR JUDGE'S ORDERS WPMS/1310/2026 Hon'ble Manoj Kumar Tiwari, J. Mr. Bilal Ahmed, Advocate for the petitioner. 2. Mr. Devendra Pant, Standing Counsel for the State of Uttarakhand/ respondent nos. 1 & 2. 3. Ms. Mansi Chauhan, Advocate, holding brief of Mr. S.S. Chauhan, Advocate for respondent no. 2. 4.…”"
+  },
+  {
+   "id": 60402,
+   "side": "other",
+   "q": "(\"leas\" AND \"renew\") OR (\"leas\" AND \"remov\") OR (\"leas\" AND \"illeg\") OR (\"leas\" AND \"represent\") OR (\"renew\" AND \"remov\") OR (\"renew\" AND \"illeg\") OR (\"renew\" AND \"represent\") OR (\"remov\" AND \"illeg\") OR (\"remov\" AND \"represent\") OR (\"illeg\" AND \"represent\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/1087/2006 of DINESH CHANDRA JOSHI Vs REGISTRAR FIRM SOCIETIES and ANOTHER",
+   "cite": "WPMS/1087/2006 · 14.08.2006",
+   "why": "Is case ke orders ke khaas shabd (leas, renew, remov, illeg, represent) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“THE HIGH COURT OF UTTARANCHAL AT NAINITAL Writ Petition (M/S) No. 1087 of 2006. Dinesh Chandra Joshi, S/O Sri B.D. Joshi, Badrikashram, Damuadhunga Panchakki, P.O. Kathgodam, District Nainital. .... Petitioner. Vs. 1. Registrar Firm Societies & Chits, Uttaranchal, Dehradun. 2. Deputy Registrar Firm Societies & Chits, Kumaun Division, Haldwani, Nainital. .... Respondents. Sri V.B.S. Negi, learned counsel for the petit…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
