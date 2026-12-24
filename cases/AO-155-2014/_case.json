@@ -1,24 +1,96 @@
 {
  "cnr_number": "UKHC010017382014",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "AO",
+ "filing_number": "AO /1004139/2014",
+ "filing_date": "2014-04-29",
+ "registration_number": "AO /155/2014",
+ "registration_date": "2014-04-29",
+ "first_hearing_date": "2014-07-22",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2021-07-10",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Daily Lok Adalat",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "NATIONAL INSURANCE COMPANY LIMITED",
+   "advocate": "D S PATNI,PRABHAT PANDE,PRABHAT PANDE, SHRADDA PANDIT,SHRADDA PANDIT,PRABHAT PANDE"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "SURJEET SINGH   Advocate- ,ABHISHEK VERMA 1123",
+   "advocate": ""
+  },
+  {
+   "name": "SMT. JAGAKKABIR KAUR",
+   "advocate": "ABHISHEK VERMA"
+  },
+  {
+   "name": "SANJEEV KUMAR SINGHAL",
+   "advocate": "D C S  RAWAT"
+  },
+  {
+   "name": "RAJEEV KUMAR SINGHAL",
+   "advocate": "D C S  RAWAT"
+  },
+  {
+   "name": "ALIM AHMAD",
+   "advocate": "D C S  RAWAT"
+  }
+ ],
+ "acts": [
+  {
+   "act": "06-AN APPEAL U/S 173 OF MOTOR VEHICLES ACT, 1988.",
+   "sections": "OTHER"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2021-07-10",
+   "purpose": "Disposed",
+   "judge": "Daily Lok Adalat",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-12-12",
+   "business_date": "2014-06-18",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-07-22",
+   "business_date": "2014-04-30",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2014-04-30",
+   "order_type": "AO/155/2014",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobNOYoa1a0xhhCQOURdZU497BX3H%2F%2FVCU%2BvuYM9G%2BaCCP&caseno=AO/155/2014&cCode=1&cino=UKHC010017382014&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-06-18",
+   "order_type": "AO/155/2014",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobNOYoa1a0xhhCQOURdZU495b94lDSZUxyjotxV3Sp5fM&caseno=AO/155/2014&cCode=1&cino=UKHC010017382014&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

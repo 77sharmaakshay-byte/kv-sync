@@ -1,24 +1,90 @@
 {
  "cnr_number": "UKHC010062532017",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPSS",
+ "filing_number": "WPSS /1013247/2017",
+ "filing_date": "2017-09-19",
+ "registration_number": "WPSS /2710/2017",
+ "registration_date": "2017-09-19",
+ "first_hearing_date": "2017-11-06",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2022-05-11",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "SATYAJEET SINGH",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND THROUGH EDUCATION SECRETARY DEHRADUN   Advocate- ,C.S.C.,ADDL C.S.C. (UP) 1123",
+   "advocate": ""
+  },
+  {
+   "name": "DIRECTOR SCHOOL EDUCATION (BASIC)",
+   "advocate": ""
+  },
+  {
+   "name": "DISTRICT EDUCATION OFFICER (BASIC) UDHAM SINGH NAGAR",
+   "advocate": ""
+  },
+  {
+   "name": "STATE OF UTTAR PRADESH THROUGH EDUCATION SECRETARY",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2022-05-11",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2018-12-14",
+   "business_date": "2018-11-16",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-08-13",
+   "business_date": "2017-11-06",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-11-06",
+   "business_date": "2017-09-20",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2022-05-11",
+   "order_type": "WPSS/2710/2017",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWShzvx7Jvgnd3SZeMowCqqilVzgpWBZK8TVdzdCk%2FplZVE&caseno=WPSS/2710/2017&cCode=1&cino=UKHC010062532017&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

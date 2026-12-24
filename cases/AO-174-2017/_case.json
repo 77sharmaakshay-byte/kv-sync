@@ -1,24 +1,236 @@
 {
  "cnr_number": "UKHC010072472017",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "AO",
+ "filing_number": "AO /1003758/2017",
+ "filing_date": "2017-04-06",
+ "registration_number": "AO /174/2017",
+ "registration_date": "2017-04-06",
+ "first_hearing_date": "2017-06-15",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2022-03-12",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Daily Lok Adalat",
+ "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "UNITED INDIA INSURANCE CO. LTD.",
+   "advocate": "NARESH PANT"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "SANJAY KUMAR",
+   "advocate": "DEVANG DOBHAL,"
+  },
+  {
+   "name": "ASHOK KUMAR JOLLY",
+   "advocate": "ABHISHEK VERMA"
+  },
+  {
+   "name": "DEEPAK KUMAR JOLLY",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "acts": [
+  {
+   "act": "06-AN APPEAL U/S 173 OF MOTOR VEHICLES ACT, 1988.",
+   "sections": "OTHER"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2022-03-12",
+   "purpose": "Disposed",
+   "judge": "Daily Lok Adalat",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2022-01-04",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-01-04",
+   "business_date": "2021-11-30",
+   "purpose": "DIRECTIONS MATTERS -101",
+   "judge": "Hon'ble Mr. Justice Sanjaya Kumar Mishra",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-11-29",
+   "business_date": "2021-10-06",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-12-09",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-12-09",
+   "business_date": "2019-12-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-12-05",
+   "business_date": "2019-11-16",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-11-16",
+   "business_date": "2019-10-23",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-09-11",
+   "business_date": "2019-08-21",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-08-21",
+   "business_date": "2019-08-06",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-08-06",
+   "business_date": "2019-07-29",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-07-29",
+   "business_date": "2019-07-15",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-07-15",
+   "business_date": "2019-07-01",
+   "purpose": "FOR FINAL DISPOSAL -48",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-07-01",
+   "business_date": "2019-05-27",
+   "purpose": "FOR FINAL DISPOSAL -48",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-09-11",
+   "business_date": "2017-11-23",
+   "purpose": "Order on Applications (Time Barred Cases) -250",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-11-23",
+   "business_date": "2017-06-22",
+   "purpose": "Order on Applications (Time Barred Cases) -250",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-06-22",
+   "business_date": "2017-06-21",
+   "purpose": "Order on Applications (Time Barred Cases) -250",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-06-21",
+   "business_date": "2017-06-15",
+   "purpose": "Order on Applications (Time Barred Cases) -250",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-06-15",
+   "business_date": "2017-04-10",
+   "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2017-04-10",
+   "order_type": "AO/174/2017",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh%2BQz%2FnebyIgAYPjkbRlkGRHP6bvI9%2FBDjstpmzHFWiR8&caseno=AO/174/2017&cCode=1&cino=UKHC010072472017&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-04-10",
+   "order_type": "AO/174/2017",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh%2BQz%2FnebyIgAYPjkbRlkGREPN%2FnaBM78M%2FUE%2B2OmXePt&caseno=AO/174/2017&cCode=1&cino=UKHC010072472017&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-06-15",
+   "order_type": "AO/174/2017",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh%2BQz%2FnebyIgAYPjkbRlkGRGPij85u%2FzxFmz%2BwZFirY9r&caseno=AO/174/2017&cCode=1&cino=UKHC010072472017&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-06-22",
+   "order_type": "AO/174/2017",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh%2BQz%2FnebyIgAYPjkbRlkGRHtkBZOFf9AvjkcwW3uM%2FQn&caseno=AO/174/2017&cCode=1&cino=UKHC010072472017&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-05-27",
+   "order_type": "AO/174/2017",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh%2BQz%2FnebyIgAYPjkbRlkGRGVdj28Vo3Z60T1lETOHUi2&caseno=AO/174/2017&cCode=1&cino=UKHC010072472017&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-10-06",
+   "order_type": "AO/174/2017",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh%2BQz%2FnebyIgAYPjkbRlkGRFcuI%2Fa1%2Fwm5eFbw5eHs0nG&caseno=AO/174/2017&cCode=1&cino=UKHC010072472017&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
