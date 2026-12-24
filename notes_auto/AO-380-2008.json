@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Civil",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "drive, renew, licenc, truck",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "drive",
+  "renew",
+  "licenc",
+  "truck",
+  "accid",
+  "valid"
+ ],
+ "similar": [
+  {
+   "id": 17232,
+   "side": "other",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "ASSURANCE CO., SHIMLA versus KAMLA AND ORS. ETC. ETC.",
+   "cite": "2001 INSC 178 · 27.03.2001",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“+ NEW INDIA ASSURANCE CO. v. KAMLA [THOMAS, J.] 801 accident. Apparently, the truck driver had a valid driving licence on A the date of accident because the same had been issued in his favour by the SDM, Rohru. Admittedly, whenever a licence is renewed, the Licensing Authority is required to satisfy itself about the genuineness of the earlier licence. Thus, there is a presumption to the effect that while renewing the…”"
+  },
+  {
+   "id": 33736,
+   "side": "bad",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "BELI RAM versus RAJINDER KUMAR & ANR.",
+   "cite": "2020 INSC 560 · 23.09.2020",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B C D E F G H 31 BELI RAM v. RAJINDER KUMAR & ANR. (Civil Appeal Nos. 7220-7221 of 2011) SEPTEMBER 23, 2020 [SANJAY KISHAN KAUL, ANIRUDDHA BOSE AND KRISHNA MURARI, JJ.] Workmen's Compensation Act, 1923 - The first respondent was driving the vehicle as the driver of the appellant for almost three years without renewing licence - The first respondent-driver met with an accident while driving a truck and suffered 20 p…”"
+  },
+  {
+   "id": 28489,
+   "side": "good",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "S. IYYAPAN versus M/S UNITED INDIA INSURANCE COMPANY LTD. AND ANOTHER",
+   "cite": "2013 INSC 396 · 01.07.2013",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“S. IYYAPAN v. UNITED INDIA INSURANCE COMPANY 59 LTD. AND ANOTHER [M.Y. EQBAL, J.] period. Within the period of insurance, the truck met with an A accident and got completely damaged. The appellant's claim against the respondent was rejected by the National Consumer Disputes Redressal Commission. The National Commission accepted the respondent's contention that the truck was a goods ~rriage or a transport car~age and …”"
+  },
+  {
+   "id": 37780,
+   "side": "good",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "HIND SAMACHAR LTD. (DELHI UNIT versus NATIONAL INSURANCE COMPANY LTD. & ORS.",
+   "cite": "2025 INSC 1204 · 08.10.2025",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“Hind Samachar Ltd. (Delhi Unit) v. National Insurance Company Ltd. & Ors. claim - The vicarious liability to satisfy the damages caused by the negligence of the employee is on the employer, the later of whom has to contest the matter - Not only was the driving licence, as issued to the driver produced, but, a certificate showing its further renewal was also produced - Order of the High Court set aside, insofar as the…”"
+  },
+  {
+   "id": 23576,
+   "side": "bad",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "RAM BABU versus UNITED INDIAN INSURANCE CO. LTD. & ORS.",
+   "cite": "2008 INSC 893 · 01.08.2008",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“RAM BABU TIWAR1 A v. UNITED' INDIAN INSURANCE CO.· LTD. & ORS. (Civil Appeal No. 4749 of 2008) AUGUST 1, 2008 B (S.B. SINHA AND CYRIAC JOSEPH~ JJ.] Motor Vehicles Act, 1988; Ss. 15, 147 and 159: Motor vehicle accident - Death of two persons - Com-pensation - Contract of insurance - Breach of condition - Li- c ability of insurer~ Held: On the date of accident, the driver of the vehicle did not hold any licence - Breac…”"
+  },
+  {
+   "id": 22202,
+   "side": "good",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "NEW INDIA ASSURANCE CO. LTD. versus PRABHU LAL",
+   "cite": "2007 INSC 1210 · 30.11.2007",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“f-734 A 'renewal of driving licences'. Section 27 empowers the Central r-Government to make mies in respect of matters enumerated therein. Section 66 prohibits an owner of motor vehicle to use or to permit the :>- use of motor vehicle as a transport vehicle in any public place save in accordance with the conditions of permit granted by an appropriate B authority. Whereas Section 14 7 deals with requirements of polici…”"
+  },
+  {
+   "id": 21962,
+   "side": "bad",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "ISHWAR CHANDRA AND ORS. versus THE ORIENT AL INSURANCE CO. LTD. AND ORS.",
+   "cite": "2007 INSC 261 · 08.03.2007",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“ISHWAR CHANDRA r. THE ORIENTAL INSl RANCE CO LTD. [S.B. SINHA, J.] 723 8. Section 15( 1) of the Act and the first proviso appended thereto reads A as under : \"15. Renewal of driving licences. -( 1) Any licensing authority may, on application made to it, renew a driving licence issued under the provisions of this Act with effect from the dale of its expiry: Provided that in any case where the application for the renew…”"
+  },
+  {
+   "id": 125821,
+   "side": "good",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/380/2008 of NATIONAL INSURANCE CO. LTD. Vs BASRUDDIN AND ANOTHER",
+   "cite": "AO/380/2008 · 09.12.2014",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2 Learned counsel for the Insurance Company has drawn the attention of this Court towards Section 15(1) of the M.V. Act, which reads as under:- ìAny licensing authority may, on application made to it, renew a driving licence issued under the provisions of this Act with effect from the date of its expiry: Provided that in any case where the application for the renewal of a licence is made more than thirty days after t…”"
+  },
+  {
+   "id": 146946,
+   "side": "good",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/395/2009 of THE NEW INDIA ASSURANCE CO. LTD Vs SMT. SAHAJAHA BEGUM AND ORS",
+   "cite": "AO/395/2009 · 30.03.2017",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2 this Court towards the statement of the Office Assistant from Haldwani ARTO office who has stated that as per the records, the driving licence of Jaheer Ahmed (driver of the truck) was valid w.e.f. 19.5.2003 to 15.5.2006 and then after the gap of eight and half months, it was further renewed w.e.f. 9.2.2007 to 8.2.2010. During this gap of nearly eight and half months, the accident occurred. So, it can safely be hel…”"
+  },
+  {
+   "id": 73606,
+   "side": "other",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/380/2006 of NATIONAL INSURANCE CO. LTD. Vs SMT. ADRESON and ORS.",
+   "cite": "AO/380/2006 · 13.05.2008",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“4 by National Insurance Company Ltd. The record further reveals that driving licence of deceased-Akbar Ali was valid and effective upto 15.5.2000. The accident in this case took place on 14.8.2001. Neither any application has been filed by the claimant in order to show that the deceased had applied for renewal of driving licence within a period of one month from the date of its expiry nor there is anything available …”"
+  },
+  {
+   "id": 151651,
+   "side": "bad",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/426/2009 of NATIONAL INSURANCE COMPANY LIMITED Vs SMT GUDDI DEVI and OTHERS",
+   "cite": "AO/426/2009 · 22.04.2017",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Honíble Servesh Kumar Gupta, J. Having heard the rival contentions, it transpires that the accident occurred on 10.3.2007 in which the truck driver Pratap Singh, aged 45 years, lost his life in such event while driving the truck no. UP-08-4675. Truck was insured with the National Insurance Company. So, his dependants including his wife and children presented the claim petition no. 9/2007 under Workmenís Compensation …”"
+  },
+  {
+   "id": 56813,
+   "side": "bad",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/3/2001 of DEVI PRASAD PUROHIT and ORS. Vs SHIV PRASAD and ORS.",
+   "cite": "AO/3/2001 · 10.05.2005",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“being driven with rash and negligence and it fell in a Khud due to which five persons succumbed to injuries. This witness has stated that the truck fell in a river which was flowing deep in the Khud. There is nothing on the record which may indicate that the accident took place on account of some mechanical defect occurred in the truck. The factum of the accident is also established from the perusal of the first info…”"
+  },
+  {
+   "id": 62777,
+   "side": "bad",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/388/2004 of NATIONAL INSURANCE CO. LTD. Vs SMT MUNESH and OTHERS",
+   "cite": "AO/388/2004 · 01.12.2006",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“12. I again do not find any force in this argument. The record shows that the driver was having the driving licence which was effective upto 26.12.2002. The driving licence was subsequently renewed w.e.f. 27.12.2003 to 26.12.2005. 13. The submission was also raised by the learned counsel for the appellant that at the time of the accident, the driving licence was not renewed. This submission advanced by learned counse…”"
+  },
+  {
+   "id": 168403,
+   "side": "good",
+   "q": "(\"drive\" AND \"renew\") OR (\"drive\" AND \"licenc\") OR (\"drive\" AND \"truck\") OR (\"drive\" AND \"accid\") OR (\"renew\" AND \"licenc\") OR (\"renew\" AND \"truck\") OR (\"renew\" AND \"accid\") OR (\"licenc\" AND \"truck\") OR (\"licenc\" AND \"accid\") OR (\"truck\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Aanshik paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/493/2015 of The Oriental Insurance Company Limited Vs Smt. Rekha Sharma AND OTHERS",
+   "cite": "AO/493/2015 · 30.07.2019",
+   "why": "Is case ke orders ke khaas shabd (drive, renew, licenc, truck, accid) isi faisle ke paragraph mein. Court ka nateeja: Aanshik paksh mein.",
+   "quote": "“3 7. On the basis of the pleadings of the rival parties, the following issues were framed by the learned Tribunal. \"1. Whether accident was caused by the driver of the Truck No. HR-58-0043 who was driving the vehicle rashly and negligently from the side of Miyawala near Gular Ghati as it hit the back of the motorcycle of the deceased bearing registration no. UP15L-5767, as a result, the deceased sustained grievous in…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
