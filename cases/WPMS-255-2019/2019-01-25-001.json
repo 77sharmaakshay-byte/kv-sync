@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/255/2019:2019-01-25-001",
+ "title": "ZAHID versus DISTRICT MAGISTRATE HARIDWAR",
+ "petitioner": "ZAHID",
+ "respondent": "DISTRICT MAGISTRATE HARIDWAR",
+ "case_no": "WPMS/255/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-01-25",
+ "cnr": "UKHC010013462019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/255/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7BaaIrEgbqj4ZI7RB0ILxYbVXGYVBCzc0WheJQHXmtn&caseno=WPMS/255/2019&cCode=1&cino=UKHC010013462019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b1b38c129dfbc9d2ec3c3c9218d6fb9347959a6899e5ffd0cfd1d909c7c2cfec",
+ "fetched_at": "2026-12-24T18:18:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

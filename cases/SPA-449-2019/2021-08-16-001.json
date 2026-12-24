@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/449/2019:2021-08-16-001",
+ "title": "SUSHILA DEVI versus UTTARANCHAL POWER CORPORATION LTD.",
+ "petitioner": "SUSHILA DEVI",
+ "respondent": "UTTARANCHAL POWER CORPORATION LTD.",
+ "case_no": "SPA/449/2019",
+ "case_type": "SPA",
+ "decision_date": "2021-08-16",
+ "cnr": "UKHC010061242019",
+ "doc_kind": "order",
+ "order_type": "SPA/449/2019",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF8JxmhFxRYaE0UihLJ5ljTw7tMx4QnOK%2FK98tF%2Bvfq44&caseno=SPA/449/2019&cCode=1&cino=UKHC010061242019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3eeda3e1ba2f3d45012e86b52b9bf442eee963e409b3d26a4eb973360b9bc1ba",
+ "fetched_at": "2026-12-24T18:08:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

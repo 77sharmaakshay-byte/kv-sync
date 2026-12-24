@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1200/2010:2021-04-06-005",
+ "title": "VIJAY SINGH versus UDYA SINGH RAWAT",
+ "petitioner": "VIJAY SINGH",
+ "respondent": "UDYA SINGH RAWAT",
+ "case_no": "WPMS/1200/2010",
+ "case_type": "WPMS",
+ "decision_date": "2021-04-06",
+ "cnr": "UKHC010001942010",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1200/2010",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdAcMN7gpphx8%2B8JlDdm1VuDnbcDQrYtwjEdKfaXpGzwE&caseno=WPMS/1200/2010&cCode=1&cino=UKHC010001942010&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8b2ae277af3872775e4b5d7b099387df7a97334d8c0c8f80ba151d0748cd8edd",
+ "fetched_at": "2026-12-24T17:46:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

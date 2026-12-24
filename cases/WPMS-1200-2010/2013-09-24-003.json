@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1200/2010:2013-09-24-003",
+ "title": "VIJAY SINGH versus UDYA SINGH RAWAT",
+ "petitioner": "VIJAY SINGH",
+ "respondent": "UDYA SINGH RAWAT",
+ "case_no": "WPMS/1200/2010",
+ "case_type": "WPMS",
+ "decision_date": "2013-09-24",
+ "cnr": "UKHC010001942010",
+ "doc_kind": "order",
+ "order_type": "WPMS/1200/2010",
+ "judges": [
+  "Hon'ble Mr. Justice U. C. Dhyani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdAcMN7gpphx8%2B8JlDdm1VuBfab9D34ePlLs%2BtcMEjqyL&caseno=WPMS/1200/2010&cCode=1&cino=UKHC010001942010&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e4d9cab218acf629bf2d1ff0090e3e6073badfdd84c712d137adef28df400d24",
+ "fetched_at": "2026-12-24T17:46:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

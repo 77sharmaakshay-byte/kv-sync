@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:REF/3/2022:2023-05-11-007",
+ "title": "IN THE MATTER OF SST NO112/2021 STATE VS RAJKUMAR PENDING IN THE COURT OF ADJ/FTSC RUDRAPUR versus STATE OF UTTARAKHAND",
+ "petitioner": "IN THE MATTER OF SST NO112/2021 STATE VS RAJKUMAR PENDING IN THE COURT OF ADJ/FTSC RUDRAPUR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "REF/3/2022",
+ "case_type": "REF",
+ "decision_date": "2023-05-11",
+ "cnr": "UKHC010170642022",
+ "doc_kind": "order",
+ "order_type": "REF/3/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0welqBeLcG3ooxtlTViG2wLzlAohLUnSWuWmlFAQxe2k&caseno=REF/3/2022&cCode=1&cino=UKHC010170642022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "68360a316d1374fd221553d6e5a64e4fd5258d74e25240af385a90d3804ea7db",
+ "fetched_at": "2026-12-24T17:51:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

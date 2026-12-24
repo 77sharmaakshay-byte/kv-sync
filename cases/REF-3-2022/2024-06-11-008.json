@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:REF/3/2022:2024-06-11-008",
+ "title": "IN THE MATTER OF SST NO112/2021 STATE VS RAJKUMAR PENDING IN THE COURT OF ADJ/FTSC RUDRAPUR versus STATE OF UTTARAKHAND",
+ "petitioner": "IN THE MATTER OF SST NO112/2021 STATE VS RAJKUMAR PENDING IN THE COURT OF ADJ/FTSC RUDRAPUR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "REF/3/2022",
+ "case_type": "REF",
+ "decision_date": "2024-06-11",
+ "cnr": "UKHC010170642022",
+ "doc_kind": "judgment",
+ "order_type": "REF/3/2022",
+ "judges": [
+  "Hon'ble Ms. Justice Ritu Bahri,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0welqBeLcG3ooxtlTViG2wKzZu3%2BjaofkSdz4cAKRPOv&caseno=REF/3/2022&cCode=1&cino=UKHC010170642022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "da228d8c7bf2ff191034ab1c5c6c8fd4f1ad6238219af6ae6c3ca525952134c5",
+ "fetched_at": "2026-12-24T17:51:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

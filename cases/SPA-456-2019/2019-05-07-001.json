@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/456/2019:2019-05-07-001",
+ "title": "M/S BADESHA RICE MILL versus UTTARAKHAND GRAMIN BANK",
+ "petitioner": "M/S BADESHA RICE MILL",
+ "respondent": "UTTARAKHAND GRAMIN BANK",
+ "case_no": "SPA/456/2019",
+ "case_type": "SPA",
+ "decision_date": "2019-05-07",
+ "cnr": "UKHC010061992019",
+ "doc_kind": "judgment",
+ "order_type": "SPA/456/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFxyD8eGBbhNZ7gM3XOnPhh3LdNA5FgqhJywQXVPBd540&caseno=SPA/456/2019&cCode=1&cino=UKHC010061992019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6fa3f01c03800546e340b7cfdcfa2cc5e089910d20af59086d0a93e3437b6400",
+ "fetched_at": "2026-12-24T18:11:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

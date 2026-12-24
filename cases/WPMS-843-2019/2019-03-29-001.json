@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/843/2019:2019-03-29-001",
+ "title": "AMIR ALAM versus STATE BANK OF INDIA",
+ "petitioner": "AMIR ALAM",
+ "respondent": "STATE BANK OF INDIA",
+ "case_no": "WPMS/843/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-03-29",
+ "cnr": "UKHC010044002019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/843/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFybL2%2FyciJVx%2Ba3KCTi4rvpcXNwJMBBly149Ld2VNv6o&caseno=WPMS/843/2019&cCode=1&cino=UKHC010044002019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6348add2d007e43bdaaba704085a84518c96d681a02fc368fe63852d483ced99",
+ "fetched_at": "2026-12-24T18:12:53+00:00",
+ "fetched_by": "fetch_live.py"
+}
