@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:AO/75/2012:2016-07-27-002",
+ "title": "DEVI LAL(Legal Heir) versus REGIONAL MANAGER, UTTARAKHAND STATE ROAD TRANSPORT CORPORATION",
+ "petitioner": "DEVI LAL(Legal Heir)",
+ "respondent": "REGIONAL MANAGER, UTTARAKHAND STATE ROAD TRANSPORT CORPORATION",
+ "case_no": "AO/75/2012",
+ "case_type": "AO",
+ "decision_date": "2016-07-27",
+ "cnr": "UKHC010006302012",
+ "doc_kind": "order",
+ "order_type": "AO/75/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrPNIj2WRKsot1DqAH0Me5CzxH8rW3b066GHwYsZCmPfM&caseno=AO/75/2012&cCode=1&cino=UKHC010006302012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "631b75feb64a515f0483a034f9d364badb655b54acf2c2eec531e22b65b0cc1e",
+ "fetched_at": "2026-12-24T18:35:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

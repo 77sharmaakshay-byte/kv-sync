@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/488/2019:2020-01-02-008",
+ "title": "MANOJ versus STATE OF UTTARAKHAND",
+ "petitioner": "MANOJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/488/2019",
+ "case_type": "BA1",
+ "decision_date": "2020-01-02",
+ "cnr": "UKHC010030522019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/488/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF8Gld%2FI9Uje19Z34zLM0hTJ51VhlEbZCQaycJ4R2BuW9&caseno=BA1/488/2019&cCode=1&cino=UKHC010030522019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dd5262e3b50468c70685d76330fe01be4c68468874107e8951c0325381701bd6",
+ "fetched_at": "2026-12-24T18:26:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

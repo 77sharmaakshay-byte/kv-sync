@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1861/2019:2019-07-01-001",
+ "title": "SARIT KRISHAN CHATURVEDI versus UTTARAKHAND POWER CORPORATION LTD.",
+ "petitioner": "SARIT KRISHAN CHATURVEDI",
+ "respondent": "UTTARAKHAND POWER CORPORATION LTD.",
+ "case_no": "WPMS/1861/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-07-01",
+ "cnr": "UKHC010096032019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1861/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF3YcMnw7ad1K6HASHIFJJM3LlSjD%2BjF8x6%2BwQPI0XoN7&caseno=WPMS/1861/2019&cCode=1&cino=UKHC010096032019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6550d8f3014bcbb6578e0dfe134940e3dc64e3c2d42f3cc79c36a00089248783",
+ "fetched_at": "2026-12-24T18:36:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

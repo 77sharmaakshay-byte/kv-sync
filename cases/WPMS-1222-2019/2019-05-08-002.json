@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1222/2019:2019-05-08-002",
+ "title": "EXECUTIVE ENGINEER ELECTRICITY DISTRIBUTION versus M/S MULTIWALL DUPLEX PVT. LTD.",
+ "petitioner": "EXECUTIVE ENGINEER ELECTRICITY DISTRIBUTION",
+ "respondent": "M/S MULTIWALL DUPLEX PVT. LTD.",
+ "case_no": "WPMS/1222/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-05-08",
+ "cnr": "UKHC010065052019",
+ "doc_kind": "order",
+ "order_type": "WPMS/1222/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF0WJXe9NXR46eQBc9ZwqWRGya7XeMhQfEcMs3CpSAZDc&caseno=WPMS/1222/2019&cCode=1&cino=UKHC010065052019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "14b365d6d113d8380e62e30efc10d3ebb9e98774f7a108e6a298b9960fad1d4d",
+ "fetched_at": "2026-12-24T18:37:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1927/2019:2019-07-05-001",
+ "title": "SAHAB SINGH versus DISTRICT MAGISTRATE/COLLECTOR UDHAM SINGH NAGAR",
+ "petitioner": "SAHAB SINGH",
+ "respondent": "DISTRICT MAGISTRATE/COLLECTOR UDHAM SINGH NAGAR",
+ "case_no": "WPMS/1927/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-07-05",
+ "cnr": "UKHC010100992019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1927/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF%2FaW%2FVPytMG%2Bf5CMYb1NuhPYDEtUlDo1Y3Nn9jy77S%2Bk&caseno=WPMS/1927/2019&cCode=1&cino=UKHC010100992019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1fe68c03d3bab614821122be6baf51d1239c130595af1bf4ea70005ae68af0b6",
+ "fetched_at": "2026-12-24T18:35:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

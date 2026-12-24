@@ -6,7 +6,7 @@
  "registration_number": "FA /146/2013",
  "registration_date": "2013-11-18",
  "first_hearing_date": "2014-02-11",
- "next_hearing_date": "2026-10-27",
+ "next_hearing_date": null,
  "decision_date": null,
  "case_stage": "ORDER MATTERS -17",
  "status": "",
@@ -65,6 +65,13 @@
    "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "",
    "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-27",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Registrar",
+   "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
