@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/548/2008:2008-09-26-001",
+ "title": "MEHFOOJ versus STATE",
+ "petitioner": "MEHFOOJ",
+ "respondent": "STATE",
+ "case_no": "BA1/548/2008",
+ "case_type": "BA1",
+ "decision_date": "2008-09-26",
+ "cnr": "UKHC010033732008",
+ "doc_kind": "judgment",
+ "order_type": "BA1/548/2008",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGKTiMgT4qt7zFbHenUAx6jl83q15ycJO9rPVc9znwaY&caseno=BA1/548/2008&cCode=1&cino=UKHC010033732008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4813e9b3017c9de4576a381b29679dc7f12c1866e7d908e0a3404c778f57a6e1",
+ "fetched_at": "2026-12-24T12:25:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

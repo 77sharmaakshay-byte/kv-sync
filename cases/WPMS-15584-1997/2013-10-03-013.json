@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/15584/1997:2013-10-03-013",
+ "title": "KEHAR SINGH versus STATE AND ANOTHER",
+ "petitioner": "KEHAR SINGH",
+ "respondent": "STATE AND ANOTHER",
+ "case_no": "WPMS/15584/1997",
+ "case_type": "WPMS",
+ "decision_date": "2013-10-03",
+ "cnr": "UKHC010006892006",
+ "doc_kind": "order",
+ "order_type": "WPMS/15584/1997",
+ "judges": [
+  "Hon'ble Mr. Justice U. C. Dhyani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FqDBsDHvzMM9z57RVihxzJyOjETeLG%2BD4NDi4q1cISktWnUsO5J8dPPRzrW45FcF&caseno=WPMS/15584/1997&cCode=1&cino=UKHC010006892006&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e518add438e3d2fc5d056384901e2a7976ad61e4fd52ad9b1a379de5f419adf4",
+ "fetched_at": "2026-12-24T12:29:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

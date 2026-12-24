@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/512/2008:2008-10-14-003",
+ "title": "TULSI DEVI versus STATE",
+ "petitioner": "TULSI DEVI",
+ "respondent": "STATE",
+ "case_no": "BA1/512/2008",
+ "case_type": "BA1",
+ "decision_date": "2008-10-14",
+ "cnr": "UKHC010033552008",
+ "doc_kind": "judgment",
+ "order_type": "BA1/512/2008",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFMI9aJfmXq2bKBrnQ8ekK6RlrdKTg23XqPSQaWHJ0grZ&caseno=BA1/512/2008&cCode=1&cino=UKHC010033552008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5f93c5b8e25c1e5bf672257345c65b7dcc1814122afab66651781dd745790c32",
+ "fetched_at": "2026-12-24T12:28:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

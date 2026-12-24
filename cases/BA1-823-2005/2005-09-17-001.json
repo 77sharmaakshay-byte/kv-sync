@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/823/2005:2005-09-17-001",
+ "title": "SATTAR versus STATE",
+ "petitioner": "SATTAR",
+ "respondent": "STATE",
+ "case_no": "BA1/823/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-09-17",
+ "cnr": "UKHC010054322005",
+ "doc_kind": "order",
+ "order_type": "BA1/823/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55jCNdHhsFb%2F7%2BMOdq0g9vjN79%2FbtwgwEuPPbG0rjJp5c&caseno=BA1/823/2005&cCode=1&cino=UKHC010054322005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cf046b8bd3e3941d33a0db200a663d688d2878f6a8d174c88aff8233a7aafc45",
+ "fetched_at": "2026-12-24T12:26:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

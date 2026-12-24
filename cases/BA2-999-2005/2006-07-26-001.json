@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/999/2005:2006-07-26-001",
+ "title": "PADAM versus STATE",
+ "petitioner": "PADAM",
+ "respondent": "STATE",
+ "case_no": "BA2/999/2005",
+ "case_type": "BA2",
+ "decision_date": "2006-07-26",
+ "cnr": "UKHC010073822005",
+ "doc_kind": "judgment",
+ "order_type": "BA2/999/2005",
+ "judges": [
+  "Hon'ble Mr. Justice J. C. S. Rawat"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55qeT1CRJRW0U9SwKVKgDdAAdpoKurBdsDvqGVMoF5hqA&caseno=BA2/999/2005&cCode=1&cino=UKHC010073822005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f14d9a82b2a0c0122411921377e8d62fa25a577f7227f904682de889d09e38a3",
+ "fetched_at": "2026-12-24T12:28:50+00:00",
+ "fetched_by": "fetch_live.py"
+}
