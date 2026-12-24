@@ -1,0 +1,84 @@
+{
+ "cnr_number": "UKHC010020962023",
+ "case_type": "CLCON",
+ "filing_number": "CLCON /841/2023",
+ "filing_date": "2023-02-15",
+ "registration_number": "CLCON /37/2023",
+ "registration_date": "2023-02-15",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2023-02-23",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "HUKAM SINGH",
+   "advocate": "MANISH LOHANI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "MANISH MISHRA",
+   "advocate": "C S RAWAT,"
+  },
+  {
+   "name": "DHARM SATTU",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "CONTEMPT OF COURT'S ACT,1971",
+   "sections": "12"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2023-02-16",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Sanjaya Kumar Mishra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-02-23",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2023-02-23",
+   "business_date": "2023-02-16",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Sanjaya Kumar Mishra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2023-02-16",
+   "order_type": "CLCON/37/2023",
+   "judge": "Hon'ble Mr. Justice Sanjaya Kumar Mishra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8HgZm1GQHvuvu2Ysn%2FcN7M3K08DS9LUliElJgQubyon&caseno=CLCON/37/2023&cCode=1&cino=UKHC010020962023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-02-23",
+   "order_type": "CLCON/37/2023",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8HgZm1GQHvuvu2Ysn%2FcN7Pz36GsBiIBTD9hgRV3aqIq&caseno=CLCON/37/2023&cCode=1&cino=UKHC010020962023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

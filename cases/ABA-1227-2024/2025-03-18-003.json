@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1227/2024:2025-03-18-003",
+ "title": "VIJAY KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VIJAY KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1227/2024",
+ "case_type": "ABA",
+ "decision_date": "2025-03-18",
+ "cnr": "UKHC010193002024",
+ "doc_kind": "order",
+ "order_type": "ABA/1227/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcLiSmHCXpNZcBfJGlUWA9bmUQBKLX4JQJOaLZTQiLKfV&caseno=ABA/1227/2024&cCode=1&cino=UKHC010193002024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f27e91084a9f9b731ca00aa51e0671e7fc51753334ba26b45770eece5a46ed59",
+ "fetched_at": "2026-12-24T09:33:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

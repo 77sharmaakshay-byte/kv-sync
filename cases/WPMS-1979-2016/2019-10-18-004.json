@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1979/2016:2019-10-18-004",
+ "title": "RAVINDRA SAINI versus GOVERNMENT OF INDIA",
+ "petitioner": "RAVINDRA SAINI",
+ "respondent": "GOVERNMENT OF INDIA",
+ "case_no": "WPMS/1979/2016",
+ "case_type": "WPMS",
+ "decision_date": "2019-10-18",
+ "cnr": "UKHC010044182016",
+ "doc_kind": "order",
+ "order_type": "WPMS/1979/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBW9aFnatUeDVScT7G2aNxzS5ZiWTqb53X%2BJiabkqOnyP&caseno=WPMS/1979/2016&cCode=1&cino=UKHC010044182016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "36592b78f457e9528a1d26100805a758c4af16c3d41fb849e97d4e8eadf8a153",
+ "fetched_at": "2026-12-24T09:36:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/617/2018:2019-02-11-003",
+ "title": "DINESH SINGH NEGI versus STATE OF UTTARAKHAND",
+ "petitioner": "DINESH SINGH NEGI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/617/2018",
+ "case_type": "WPSB",
+ "decision_date": "2019-02-11",
+ "cnr": "UKHC010192332018",
+ "doc_kind": "order",
+ "order_type": "WPSB/617/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGLyvzX9RnKKU754zjFSXx7YVUrstodInWYnDJHXCFB16R&caseno=WPSB/617/2018&cCode=1&cino=UKHC010192332018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4075da4ab13b1a92e5a46134ef2a3e434d8e3ea36a5182eca7699d84985eefdd",
+ "fetched_at": "2026-12-24T09:29:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

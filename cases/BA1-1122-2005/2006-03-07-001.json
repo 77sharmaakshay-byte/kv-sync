@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1122/2005:2006-03-07-001",
+ "title": "RAM SINGH versus STATE",
+ "petitioner": "RAM SINGH",
+ "respondent": "STATE",
+ "case_no": "BA1/1122/2005",
+ "case_type": "BA1",
+ "decision_date": "2006-03-07",
+ "cnr": "UKHC010070242005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1122/2005",
+ "judges": [
+  "Hon'ble Mr. Justice J. C. S. Rawat"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55t7lZi%2BHldfRG4GWqUEtd2h08HaaOqhZO5DzavGXQW3Q&caseno=BA1/1122/2005&cCode=1&cino=UKHC010070242005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5f565155601b46f9c6b9598622c6038971529db6bd1543dcfadadebc8ba08833",
+ "fetched_at": "2026-12-24T09:59:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

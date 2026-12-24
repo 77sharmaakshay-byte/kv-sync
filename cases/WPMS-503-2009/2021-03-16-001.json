@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/503/2009:2021-03-16-001",
+ "title": "PREAM SINGH versus STATE OF UTTARAKHAND THROUGH DISTRICT MAGISTRATE PAURI GARHWAL",
+ "petitioner": "PREAM SINGH",
+ "respondent": "STATE OF UTTARAKHAND THROUGH DISTRICT MAGISTRATE PAURI GARHWAL",
+ "case_no": "WPMS/503/2009",
+ "case_type": "WPMS",
+ "decision_date": "2021-03-16",
+ "cnr": "UKHC010001972009",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/503/2009",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=MGXjNlhHc3b4Zkl4Zse2fn%2FPEbd07v0rVDMslh4I%2BdSxo8WZgHo7QIjDB%2FsofV5j&caseno=WPMS/503/2009&cCode=1&cino=UKHC010001972009&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0fa2309deaa7cc39f63e9132384302f86ff3c035f439bd21084ec5da82802fcd",
+ "fetched_at": "2026-12-24T09:29:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

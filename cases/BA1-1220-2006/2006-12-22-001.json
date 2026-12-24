@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1220/2006:2006-12-22-001",
+ "title": "ARJUN versus STATE",
+ "petitioner": "ARJUN",
+ "respondent": "STATE",
+ "case_no": "BA1/1220/2006",
+ "case_type": "BA1",
+ "decision_date": "2006-12-22",
+ "cnr": "UKHC010038072006",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1220/2006",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FqDBsDHvzMM9z57RVihxzC2fwCEOFPsHI61a6srPkii%2FVfpxDPtcTzVeaGRHqspM&caseno=BA1/1220/2006&cCode=1&cino=UKHC010038072006&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5475b6a1e1e9fe0b2cc976184d46fb3d856639e1eeea07b37ba40af785bcb56f",
+ "fetched_at": "2026-12-24T10:07:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

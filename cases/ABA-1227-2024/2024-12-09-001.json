@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1227/2024:2024-12-09-001",
+ "title": "VIJAY KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VIJAY KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1227/2024",
+ "case_type": "ABA",
+ "decision_date": "2024-12-09",
+ "cnr": "UKHC010193002024",
+ "doc_kind": "order",
+ "order_type": "ABA/1227/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcLiSmHCXpNZcBfJGlUWA9bnPYen6NG8qkHsA1q0WbR4d&caseno=ABA/1227/2024&cCode=1&cino=UKHC010193002024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "687a39ca8b55bbb951b49845e57598128683644e54071658bbe994f9ce501956",
+ "fetched_at": "2026-12-24T09:33:17+00:00",
+ "fetched_by": "fetch_live.py"
+}
