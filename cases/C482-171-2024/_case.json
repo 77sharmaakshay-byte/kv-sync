@@ -1,24 +1,97 @@
 {
  "cnr_number": "UKHC010013602024",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "filing_number": "C482 /739/2024",
+ "filing_date": "2024-02-02",
+ "registration_number": "C482 /171/2024",
+ "registration_date": "2024-02-02",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2024-02-14",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "SUNITA ALIAS REENA ARORA",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  },
+  {
+   "name": "NARESH KUMAR",
+   "advocate": "DHEERAJ JOSHI"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "323,504"
+  },
+  {
+   "act": "Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989 (Act No. 33 of 1989)",
+   "sections": "3(1)(10)"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2024-02-05",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-02-14",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2024-02-14",
+   "business_date": "2024-02-05",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2024-02-05",
+   "order_type": "C482/171/2024",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcGE%2FT0xFUkk3X5v9%2Fgk4GCmgaNFFomOqh4%2FaMOEUEM5W&caseno=C482/171/2024&cCode=1&cino=UKHC010013602024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-02-05",
+   "order_type": "IA/1/2024",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcGE%2FT0xFUkk3X5v9%2Fgk4GCn6gT4IdWZmy017b1vtgIEB&caseno=C482/171/2024&cCode=1&cino=UKHC010013602024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-02-14",
+   "order_type": "C482/171/2024",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcGE%2FT0xFUkk3X5v9%2Fgk4GCnSPud3t6jeHMZAoJoN3T7E&caseno=C482/171/2024&cCode=1&cino=UKHC010013602024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
