@@ -1,24 +1,207 @@
 {
  "cnr_number": "UKHC010137032019",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPSS",
+ "filing_number": "WPSS /7245/2019",
+ "filing_date": "2019-08-27",
+ "registration_number": "WPSS /2036/2019",
+ "registration_date": "2019-08-27",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2020-02-12",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Lok Pal Singh",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Rudraprayag",
+ "petitioners": [
+  {
+   "name": "MANISH KUMAR",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI,KARTIKEY MAULEKHI, KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "PRADEEP UNIYAL",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "PRAVESH PRASAD",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "MAHIDEV",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "PRAKASH",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "YOGENDRA SINGH",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "SANTOSH",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "OMPRAKASH SOLANKI",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "SHAILESH SINGH",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "GUDDULAL",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "HARISH SINGH",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "DEEPAK KUMAR",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  },
+  {
+   "name": "UMENDER SINGH",
+   "advocate": "ADITYA SINGH,KARTIKEY MAULEKHI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "UTTARAKHAND TECNICAL EDUCATION BOARD",
+   "advocate": ""
+  },
+  {
+   "name": "DIRECTOR UTTARAKHAND TECHNICAL EDUCATION BOARD AMWALA DEHRADUN UTTARAKHAND",
+   "advocate": "MUKESH KAPARUWAN"
+  },
+  {
+   "name": "REGISTRAR GENERAL HIGH COURT MALLITAL NAINITAL UTTARAKHAND",
+   "advocate": "BHAGWAT MEHRA"
+  },
+  {
+   "name": "DISTRICT JUDGESHIP RUDRAPRAYAG UTTARAKHAND",
+   "advocate": "BHAGWAT MEHRA"
+  },
+  {
+   "name": "YOUTH WELFARE DEPARTMENT PRANANTIK RAKSHAK DAL THROUGH ITS DIRECTOR LADPUR DEHRADUN UTTARAKHAND",
+   "advocate": "C.S.C."
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2019-08-28",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-02-12",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-10-22",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-10-22",
+   "business_date": "2019-10-21",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-10-15",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-10-15",
+   "business_date": "2019-10-11",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-10-11",
+   "business_date": "2019-10-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-10-01",
+   "business_date": "2019-09-30",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-09-30",
+   "business_date": "2019-09-24",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-09-23",
+   "business_date": "2019-09-21",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-09-04",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-08-28",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2019-09-21",
+   "order_type": "WPSS/2036/2019",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF6rf2xc1iyFJ8dsAJbMNymfq%2B5kpj%2B0P8TzwdcHl0VuM&caseno=WPSS/2036/2019&cCode=1&cino=UKHC010137032019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-10-15",
+   "order_type": "WPSS/2036/2019",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF6rf2xc1iyFJ8dsAJbMNymfNOQ7f%2BV8R3KZGZUSU9LpP&caseno=WPSS/2036/2019&cCode=1&cino=UKHC010137032019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

@@ -1,24 +1,144 @@
 {
  "cnr_number": "UKHC010014342020",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPSB",
+ "filing_number": "WPSB /685/2020",
+ "filing_date": "2020-01-23",
+ "registration_number": "WPSB /27/2020",
+ "registration_date": "2020-01-23",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2025-07-16",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Subhash Upadhyay",
+ "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Pithoragarh",
+ "petitioners": [
+  {
+   "name": "GIRISH CHANDRA PUNETHA",
+   "advocate": "BHAGWAT MEHRA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "CHIEF ENGINEER",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "SUPERINTENDING ENGINEER",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "SRI RAJENDRA SINGH NEGI",
+   "advocate": ""
+  },
+  {
+   "name": "SRI PREM SINGH PANWAR",
+   "advocate": ""
+  },
+  {
+   "name": "SRI GUNANAND GAUR",
+   "advocate": ""
+  },
+  {
+   "name": "SRI JAI NARAIN DEVRANI",
+   "advocate": ""
+  },
+  {
+   "name": "SRI GOVIND SINGH ASWAL",
+   "advocate": ""
+  },
+  {
+   "name": "SRI RAJENDRA SINGH PANWAR",
+   "advocate": ""
+  },
+  {
+   "name": "SRI RAMESH CHANDRA NAINWAL",
+   "advocate": ""
+  },
+  {
+   "name": "BADRI DUTT SEMALTY",
+   "advocate": ""
+  },
+  {
+   "name": "SRI HANS LAL",
+   "advocate": ""
+  },
+  {
+   "name": "SRI RAJESH KUMAR BALMIKI",
+   "advocate": ""
+  },
+  {
+   "name": "SRI SHANKAR DUTT HARBOLA",
+   "advocate": ""
+  },
+  {
+   "name": "SRI TULA RAM",
+   "advocate": ""
+  },
+  {
+   "name": "SRI RAMESH CHANDRA",
+   "advocate": ""
+  },
+  {
+   "name": "SRI MISPAL SINGH BISHT",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2020-01-24",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-07-16",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-01-24",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2020-01-24",
+   "order_type": "WPSB/27/2020",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAXDgcnZ%2FLiwHHglGZ6EmIHJCeK7zgQI8AfE%2BYAqT3ss&caseno=WPSB/27/2020&cCode=1&cino=UKHC010014342020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-07-16",
+   "order_type": "WPSB/27/2020",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAXDgcnZ%2FLiwHHglGZ6EmIH%2F9ih2jXSQ3VkI1hlqhKOu&caseno=WPSB/27/2020&cCode=1&cino=UKHC010014342020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

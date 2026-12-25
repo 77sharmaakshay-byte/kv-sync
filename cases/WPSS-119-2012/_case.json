@@ -1,24 +1,223 @@
 {
  "cnr_number": "UKHC010106142012",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPSS",
+ "filing_number": "WPSS /1010994/2012",
+ "filing_date": "2012-01-23",
+ "registration_number": "WPSS /119/2012",
+ "registration_date": "2012-01-23",
+ "first_hearing_date": "2014-05-02",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2014-05-02",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sudhanshu Dhulia",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Bageshwar",
+ "petitioners": [
+  {
+   "name": "KUNWAR SINGH RAWAT AND ORS",
+   "advocate": ""
+  },
+  {
+   "name": "1- KUNWAR SINGH RAWAT",
+   "advocate": ""
+  },
+  {
+   "name": "2- BALA SINGH ALMIYA",
+   "advocate": ""
+  },
+  {
+   "name": "3- KESHAV DUTT PANT",
+   "advocate": ""
+  },
+  {
+   "name": "4- SMT. DEVKI BISHT",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND AND ORS",
+   "advocate": ""
+  },
+  {
+   "name": "1- STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "2- DIRECTOR",
+   "advocate": ""
+  },
+  {
+   "name": "3- DISTRICT EDUCATION OFFICER",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2014-05-02",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-05-02",
+   "business_date": "2014-05-02",
+   "purpose": "FOR FINAL DISPOSAL -48",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-05-02",
+   "business_date": "2014-04-25",
+   "purpose": "FOR FINAL DISPOSAL -48",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-04-25",
+   "business_date": "2014-04-24",
+   "purpose": "FOR FINAL DISPOSAL -48",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-04-24",
+   "business_date": "2014-04-07",
+   "purpose": "FOR FINAL DISPOSAL -48",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-04-07",
+   "business_date": "2014-03-01",
+   "purpose": "FOR FINAL DISPOSAL -48",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-03-01",
+   "business_date": "2013-12-24",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-12-24",
+   "business_date": "2013-09-06",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-09-06",
+   "business_date": "2013-09-02",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-09-02",
+   "business_date": "2012-12-10",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-11-20",
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-11-09",
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-10-16",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-04-11",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-01-24",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2012-04-11",
+   "order_type": "WPSS/119/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrMOBOUgA%2B%2BGUfdtuR8ymocgDZlK1w%2BG%2BVAFW6GRq%2FyBi&caseno=WPSS/119/2012&cCode=1&cino=UKHC010106142012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-10-16",
+   "order_type": "WPSS/119/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrMOBOUgA%2B%2BGUfdtuR8ymocjpjfIMpvcZbRgIf4Zg8jh5&caseno=WPSS/119/2012&cCode=1&cino=UKHC010106142012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-08-31",
+   "order_type": "WPSS/119/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrMOBOUgA%2B%2BGUfdtuR8ymochwm6tiQz91eUDbGyFIoXME&caseno=WPSS/119/2012&cCode=1&cino=UKHC010106142012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-09-06",
+   "order_type": "WPSS/119/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrMOBOUgA%2B%2BGUfdtuR8ymoch9lJJRTC940WZghM1%2FSgiE&caseno=WPSS/119/2012&cCode=1&cino=UKHC010106142012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-12-24",
+   "order_type": "WPSS/119/2012",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrMOBOUgA%2B%2BGUfdtuR8ymocgMdv60Pdi5QHehrTgNaEqV&caseno=WPSS/119/2012&cCode=1&cino=UKHC010106142012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-05-02",
+   "order_type": "WPSS/119/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrMOBOUgA%2B%2BGUfdtuR8ymocjAk7RqX0LIHtPsONY4oSK7&caseno=WPSS/119/2012&cCode=1&cino=UKHC010106142012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
