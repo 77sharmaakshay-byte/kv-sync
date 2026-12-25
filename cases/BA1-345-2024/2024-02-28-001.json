@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/345/2024:2024-02-28-001",
+ "title": "HASEEN versus STATE OF UTTARAKHAND",
+ "petitioner": "HASEEN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/345/2024",
+ "case_type": "BA1",
+ "decision_date": "2024-02-28",
+ "cnr": "UKHC010026242024",
+ "doc_kind": "order",
+ "order_type": "BA1/345/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcIb1w4YiCStIoESQVF8L255zYvMLN3M9MHzkhJON5CU5&caseno=BA1/345/2024&cCode=1&cino=UKHC010026242024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "97f5451a9e07f7291dc749568872ddc59e8a318634389e9e627dfd4b1de54b79",
+ "fetched_at": "2026-12-25T09:41:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

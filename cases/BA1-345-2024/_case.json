@@ -1,24 +1,103 @@
 {
  "cnr_number": "UKHC010026242024",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "filing_number": "BA1 /1412/2024",
+ "filing_date": "2024-02-27",
+ "registration_number": "BA1 /345/2024",
+ "registration_date": "2024-02-27",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2025-02-21",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ashish Naithani",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "HASEEN",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Narcotic Drugs and Psychotropic Substances Act, 1985 (Act No. 61 of 1985)",
+   "sections": "8/22C"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2024-02-28",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-02-21",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Ashish Naithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-02-21",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ashish Naithani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2024-04-26",
+   "business_date": "2024-04-02",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-04-02",
+   "business_date": "2024-02-28",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2024-02-28",
+   "order_type": "BA1/345/2024",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcIb1w4YiCStIoESQVF8L255zYvMLN3M9MHzkhJON5CU5&caseno=BA1/345/2024&cCode=1&cino=UKHC010026242024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-04-02",
+   "order_type": "BA1/345/2024",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcIb1w4YiCStIoESQVF8L2577s2%2BZcE4Dz%2Bh6SLhVNGe4&caseno=BA1/345/2024&cCode=1&cino=UKHC010026242024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-02-21",
+   "order_type": "BA1/345/2024",
+   "judge": "Hon'ble Mr. Justice Ashish Naithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcIb1w4YiCStIoESQVF8L257JycC7xDQYBm6eMx0MYV2z&caseno=BA1/345/2024&cCode=1&cino=UKHC010026242024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

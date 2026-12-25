@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1950/2022:2022-08-31-001",
+ "title": "BABBAN versus STATE OF UTTARAKHAND",
+ "petitioner": "BABBAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1950/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-08-31",
+ "cnr": "UKHC010126042022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1950/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT009CfvDy%2BCYa2Yen62E0aWy998xK5j9OGISfs7G5QgtH&caseno=BA1/1950/2022&cCode=1&cino=UKHC010126042022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a3ba7cf98f2a328ddc793eb41aaa1970c16af5688b657084aea42f3541b3f207",
+ "fetched_at": "2026-12-25T09:44:52+00:00",
+ "fetched_by": "fetch_live.py"
+}
