@@ -56,6 +56,13 @@
  "history": [
   {
    "hearing_date": null,
+   "business_date": "2026-10-26",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
    "business_date": "2025-06-13",
    "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
@@ -111,17 +118,17 @@
    "cause_list_type": ""
   },
   {
-   "hearing_date": "2014-12-06",
-   "business_date": "2014-12-06",
-   "purpose": "ORDER MATTERS -17",
-   "judge": "",
-   "cause_list_type": ""
-  },
-  {
    "hearing_date": null,
    "business_date": "2014-12-06",
    "purpose": "Disposed",
    "judge": "Hon'ble Mr. Justice Alok Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-12-06",
+   "business_date": "2014-12-06",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
    "cause_list_type": ""
   },
   {
@@ -188,6 +195,15 @@
    "order_type": "AO/299/2010",
    "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdDckk5zJtdNjBJiBh%2B%2FO8FKLtRCkxtJGOAhGjARXRXL6&caseno=AO/299/2010&cCode=1&cino=UKHC010089912010&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-26",
+   "order_type": "AO/299/2010",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdDckk5zJtdNjBJiBh%2B%2FO8FJ%2FTeSrUHaX0EpTVVza%2BRUW&caseno=AO/299/2010&cCode=1&cino=UKHC010089912010&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

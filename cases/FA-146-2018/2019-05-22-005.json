@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:FA/146/2018:2019-05-22-005",
+ "title": "Bank Of Maharashtra versus SUNVOICE ELECTRONICS PVT LTD",
+ "petitioner": "Bank Of Maharashtra",
+ "respondent": "SUNVOICE ELECTRONICS PVT LTD",
+ "case_no": "FA/146/2018",
+ "case_type": "FA",
+ "decision_date": "2019-05-22",
+ "cnr": "UKHC010053842018",
+ "doc_kind": "order",
+ "order_type": "FA/146/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL18GJKDBasScephqmpL%2F%2BWQkTPladuXCVreS9QNCX25A&caseno=FA/146/2018&cCode=1&cino=UKHC010053842018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "15c2f62ae00065a8f9fa634801479569464cb2354ee4ee88a368434f634a6000",
+ "fetched_at": "2026-12-25T18:46:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

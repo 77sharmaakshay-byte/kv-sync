@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/79/2004:2015-09-08-005",
+ "title": "STATE BANK OF INDIA, BRANCH- DANGOLI versus SHER SINGH",
+ "petitioner": "STATE BANK OF INDIA, BRANCH- DANGOLI",
+ "respondent": "SHER SINGH",
+ "case_no": "SA/79/2004",
+ "case_type": "SA",
+ "decision_date": "2015-09-08",
+ "cnr": "UKHC010002982004",
+ "doc_kind": "order",
+ "order_type": "SA/79/2004",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=uW%2Bn37LFVnslSkp6Wc1vIDE7akLLT1ZEJrHJBM5r1AHVKpy4b74F7mhwXNrm6%2B7G&caseno=SA/79/2004&cCode=1&cino=UKHC010002982004&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b033547ebff4d54b10758fd42afa2b1c8f5c0f9dea4e48badd0710b9db2c3d03",
+ "fetched_at": "2026-12-25T18:42:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

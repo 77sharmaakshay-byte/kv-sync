@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/288/2019:2020-01-02-002",
+ "title": "ISHPAL SINGH RAWAT versus STATE OF UTTARAKHAND",
+ "petitioner": "ISHPAL SINGH RAWAT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/288/2019",
+ "case_type": "WPSB",
+ "decision_date": "2020-01-02",
+ "cnr": "UKHC010102012019",
+ "doc_kind": "order",
+ "order_type": "IA/16823/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF5NhE2b3VS1tyJ4Uq6chmiVgkZJik6Q4SVlZGzOCIcwt&caseno=WPSB/288/2019&cCode=1&cino=UKHC010102012019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7eb24e6e53a9d20b0a53395aa9d85b750550b57b3e9a294391f506707d844f7c",
+ "fetched_at": "2026-12-25T18:40:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

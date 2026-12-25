@@ -1,24 +1,90 @@
 {
  "cnr_number": "UKHC010073002011",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPSS",
+ "filing_number": "WPSS /1009963/2011",
+ "filing_date": "2011-08-20",
+ "registration_number": "WPSS /1083/2011",
+ "registration_date": "2011-08-20",
+ "first_hearing_date": "2011-11-11",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2011-11-11",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sudhanshu Dhulia",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "SMT VINITA JOSHI",
+   "advocate": ""
+  },
+  {
+   "name": "1- SMT VINITA JOSHI",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND and OTHERS",
+   "advocate": ""
+  },
+  {
+   "name": "1- STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "2- CHIEF MEDICAL OFFICER",
+   "advocate": ""
+  },
+  {
+   "name": "3- MEDICAL SUPERINTENDENT",
+   "advocate": ""
+  },
+  {
+   "name": "4- SMT. LATA PANDEY",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2011-11-11",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2011-11-11",
+   "business_date": "2011-11-11",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-09-21",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-09-12",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-08-23",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
  "orders": []
 }

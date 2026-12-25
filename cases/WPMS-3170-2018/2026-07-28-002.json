@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/3170/2018:2026-07-28-002",
+ "title": "KANCHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "KANCHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/3170/2018",
+ "case_type": "WPMS",
+ "decision_date": "2026-07-28",
+ "cnr": "UKHC010170052018",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/3170/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGLzuvmui%2BozxIipSMOez10Y0wckkfOx0fECncsn%2FsBGPd&caseno=WPMS/3170/2018&cCode=1&cino=UKHC010170052018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "91792f75ca0fba8a17e612a4b297979dd0e56094346f6c2d9d988dfc49cbbf49",
+ "fetched_at": "2026-12-25T18:43:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/624/2019:2020-09-30-002",
+ "title": "HARI OM versus BHARAT HEAVY ELECTRICALS LTD.",
+ "petitioner": "HARI OM",
+ "respondent": "BHARAT HEAVY ELECTRICALS LTD.",
+ "case_no": "SPA/624/2019",
+ "case_type": "SPA",
+ "decision_date": "2020-09-30",
+ "cnr": "UKHC010087802019",
+ "doc_kind": "order",
+ "order_type": "SPA/624/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF%2Fsq1oxpJ1%2BWSNNkT4JOuJZ1PTFmh0elFzYu91R4HcoE&caseno=SPA/624/2019&cCode=1&cino=UKHC010087802019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f61d398ec2778803c35a4e9467e2fc72522d74cc57c28e046b7e9400750e6d25",
+ "fetched_at": "2026-12-25T18:42:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

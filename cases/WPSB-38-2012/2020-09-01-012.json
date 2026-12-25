@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/38/2012:2020-09-01-012",
+ "title": "DR MAHENDRA RANA versus STATE OF UTTARAKHAND",
+ "petitioner": "DR MAHENDRA RANA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/38/2012",
+ "case_type": "WPSB",
+ "decision_date": "2020-09-01",
+ "cnr": "UKHC010008782012",
+ "doc_kind": "order",
+ "order_type": "WPSB/38/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrNAUJ4ju3oh0eiIart2znj2ChIdyIYDFedA6J2hVCvCE&caseno=WPSB/38/2012&cCode=1&cino=UKHC010008782012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e24e11549b05b251e85e28499373aaf6c88381728d0a63de5359e10a6bfbd02b",
+ "fetched_at": "2026-12-25T18:46:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

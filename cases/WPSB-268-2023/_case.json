@@ -6,7 +6,7 @@
  "registration_number": "WPSB /268/2023",
  "registration_date": "2023-06-27",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-14",
+ "next_hearing_date": "2027-02-25",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "MANOJ KUMAR",
-   "advocate": "C S RAWAT,VIKASH NEGI,VIKASH NEGI, ,DEVESH KANDPAL,KUNAL VERMA,ANIL ANTHWAL,VIVEK KUMAR,VIKASH NEGI"
+   "advocate": "C S RAWAT,DEVESH KANDPAL,DEVESH KANDPAL, ,ANIL ANTHWAL,VIVEK KUMAR,VIKASH NEGI,KUNAL VERMA,DEVESH KANDPAL"
   },
   {
    "name": "VED PRAKASH",
@@ -60,6 +60,20 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-25",
+   "business_date": "2026-12-23",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-14",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -404,6 +418,15 @@
    "order_type": "WPSB/268/2023",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8Rl57ODCeFDv%2FHLHl6uNw1tojDTdq4%2Fjgur2E6C5rYZ&caseno=WPSB/268/2023&cCode=1&cino=UKHC010100592023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-14",
+   "order_type": "WPSB/268/2023",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8Rl57ODCeFDv%2FHLHl6uNw3sI8aaPN94iTJ%2BhNAotua7&caseno=WPSB/268/2023&cCode=1&cino=UKHC010100592023&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
