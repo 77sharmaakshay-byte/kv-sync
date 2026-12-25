@@ -6,7 +6,7 @@
  "registration_number": "AO /359/2026",
  "registration_date": "2026-09-18",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-11",
+ "next_hearing_date": "2027-02-02",
  "decision_date": null,
  "case_stage": "Time Barred (Fresh Cases) -247",
  "status": "",
@@ -51,6 +51,20 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2027-02-02",
+   "business_date": "2026-12-15",
+   "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-15",
+   "business_date": "2026-12-11",
+   "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": null,
    "business_date": "2026-12-08",
    "purpose": "FRESH CASES AS DEFECTIVE -236",
@@ -72,5 +86,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-15",
+   "order_type": "AO/359/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQtIbwNkU1nQlJciY6f4knitLdCaMo607oqSz8hewWIAC&caseno=AO/359/2026&cCode=1&cino=UKHC010166642026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

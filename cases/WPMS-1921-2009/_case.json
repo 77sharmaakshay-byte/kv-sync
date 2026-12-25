@@ -1,24 +1,102 @@
 {
  "cnr_number": "UKHC010047022009",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1006721/2009",
+ "filing_date": "2009-11-16",
+ "registration_number": "WPMS /1921/2009",
+ "registration_date": "2009-11-16",
+ "first_hearing_date": "2009-11-20",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2009-11-20",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice B. S. Verma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "VIRENDRA SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "VIRENDRA SINGH",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "HARI RAM SINGH and OTHERS",
+   "advocate": ""
+  },
+  {
+   "name": "HARI RAM SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "LATE SRI RAM SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "SANJAY PRADHAN",
+   "advocate": ""
+  },
+  {
+   "name": "SANDEEP PRADHAN",
+   "advocate": ""
+  },
+  {
+   "name": "BHAGWAN SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "AJAY SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "DHAN BAHADUR SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "SHYAM SINGH",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2009-11-20",
+   "business_date": "2009-11-20",
+   "purpose": "FOR ADMISSION ( WRIT PETITION TOP ) -95",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-11-20",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice B. S. Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-11-18",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2009-11-20",
+   "order_type": "WPMS/1921/2009",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=MGXjNlhHc3b4Zkl4Zse2fjHO8840s0O7UdSiTj%2BASf5knBzhYQ1yFQCKVz4M3fFq&caseno=WPMS/1921/2009&cCode=1&cino=UKHC010047022009&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

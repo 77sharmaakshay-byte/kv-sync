@@ -1,24 +1,975 @@
 {
  "cnr_number": "UKHC010094292008",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPSS",
+ "filing_number": "WPSS /1008901/2008",
+ "filing_date": "2008-01-11",
+ "registration_number": "WPSS /55/2008",
+ "registration_date": "2008-01-11",
+ "first_hearing_date": "2018-01-10",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2018-01-10",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Singh",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "Mahesh Tripathi And Anr.",
+   "advocate": "Advocate- H.C. Bisht, Lok Pal Singh,H.C. Bisht, Tapan Singh"
+  },
+  {
+   "name": "MAHESH TRIPATHI",
+   "advocate": ""
+  },
+  {
+   "name": "MOHAN TIWARI",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "State And Anr.",
+   "advocate": ""
+  },
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "SECRETARY FINANCE",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2018-01-10",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2018-01-10",
+   "business_date": "2018-01-10",
+   "purpose": "PRONOUNCEMENT OF JUDGMENT -2",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2018-01-10",
+   "business_date": "2018-01-03",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2018-01-03",
+   "business_date": "2017-11-01",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2017-11-01",
+   "business_date": "2017-08-17",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2017-08-17",
+   "business_date": "2017-08-10",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2017-08-10",
+   "business_date": "2017-07-24",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2017-07-24",
+   "business_date": "2017-07-18",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2017-07-18",
+   "business_date": "2017-06-30",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2017-06-30",
+   "business_date": "2016-12-08",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-04-08",
+   "business_date": "2016-03-21",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-12-18",
+   "business_date": "2015-12-10",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-12-10",
+   "business_date": "2015-12-04",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-12-04",
+   "business_date": "2015-11-03",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-11-03",
+   "business_date": "2015-06-18",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-06-18",
+   "business_date": "2015-06-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-06-05",
+   "business_date": "2015-05-07",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-05-07",
+   "business_date": "2015-05-01",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-05-01",
+   "business_date": "2015-04-30",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-04-30",
+   "business_date": "2015-04-28",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-04-28",
+   "business_date": "2015-04-06",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-04-06",
+   "business_date": "2014-09-10",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-09-10",
+   "business_date": "2014-09-03",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-09-03",
+   "business_date": "2014-09-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-09-01",
+   "business_date": "2014-08-29",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-08-29",
+   "business_date": "2014-08-21",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-08-21",
+   "business_date": "2014-08-19",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-08-19",
+   "business_date": "2014-08-07",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-08-07",
+   "business_date": "2014-08-04",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-08-04",
+   "business_date": "2014-08-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-08-01",
+   "business_date": "2014-07-30",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-07-30",
+   "business_date": "2014-07-21",
+   "purpose": "ORDERS ON APPLICATIONS -24",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-07-21",
+   "business_date": "2014-06-20",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-06-20",
+   "business_date": "2014-06-02",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-06-02",
+   "business_date": "2014-05-20",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-05-20",
+   "business_date": "2014-05-13",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-05-13",
+   "business_date": "2014-04-10",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-04-10",
+   "business_date": "2014-04-02",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-04-02",
+   "business_date": "2013-12-12",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-12-12",
+   "business_date": "2013-11-27",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-11-27",
+   "business_date": "2013-11-25",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-11-25",
+   "business_date": "2013-10-04",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-10-04",
+   "business_date": "2013-09-26",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-09-26",
+   "business_date": "2013-09-17",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-09-17",
+   "business_date": "2013-09-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-09-05",
+   "business_date": "2013-08-29",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-08-29",
+   "business_date": "2013-08-19",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-08-19",
+   "business_date": "2013-08-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-08-05",
+   "business_date": "2013-07-23",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-07-23",
+   "business_date": "2013-07-16",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-07-16",
+   "business_date": "2013-06-25",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-06-25",
+   "business_date": "2013-05-28",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-05-28",
+   "business_date": "2013-05-17",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-05-17",
+   "business_date": "2013-05-08",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-05-08",
+   "business_date": "2013-05-02",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-05-02",
+   "business_date": "2013-04-25",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-04-25",
+   "business_date": "2013-04-12",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-04-12",
+   "business_date": "2013-04-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-03-15",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-03-12",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-02-28",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-12-17",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-11-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-25",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-20",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-17",
+   "purpose": "ORDER MATTERS -99",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-08-14",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-08-09",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-08-08",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-08-06",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-08-03",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-08-01",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-07-31",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-07-30",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-06-19",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-06-13",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-06-12",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-04-23",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-04-17",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-09-28",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-04-29",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-02-23",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-04-20",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-03-29",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-11-04",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-11-03",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-10-21",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-07-01",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-06-25",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-06-09",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-06-03",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-04-21",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-12-04",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-11-10",
+   "purpose": "DISPOSED OFF ( Honarable P.C.VERMA) -202",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-09-12",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-08-20",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-07-30",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-07-10",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-05-01",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-03-18",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-01-11",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2008-05-01",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mCSEYU9llXDB92Bh%2BkV2o%2Fg&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2009-10-21",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mCBUTYH1jpYjBwKaW9cw9%2B9&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-06-13",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mCwEqp7R9aLgc1OUCLA%2Bibp&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-06-19",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mC5ht3TADSr3H6GyHgTiMNQ&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-07-30",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mBWWxDxUiC8p3FP7qIIndzK&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-07-31",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mDZmuuuzYMTYNzrKUHSYrOp&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-08-01",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mCCbeoWBKDLWIGdwLc9JyL7&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-08-14",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mCrZCx%2FK%2FBVWoSdM1Ymz0Y7&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-09-17",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mDTCNsnBr3ic4fvKkkOqa3g&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-12-17",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mBYRqzmJLG7JPVPJvxINNjF&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-03-12",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mAlT41ijuVLoNq%2FL8EqgiW9&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-05-17",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mCEGgbvp9NwjoYz2AHeVPJQ&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-05-28",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mBdauSCElc3ShgthULiBqFw&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-06-25",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mBUCO%2F7ChZeLYdq3NlAoPqo&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-08-29",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mB3O5MH9gXIAtE6vgXQokhI&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-09-17",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mB1AtS8ghKs8jSUgAd9UWmt&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-11-27",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mBzUT%2BwHJ%2BKP4i5nZ4Dv%2BiG&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-12-12",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mCQYSSac%2FMJBcKreoYkP5BW&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-07-30",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mC93FlzgKlXusSKnQPBE2lx&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-08-21",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mAau4%2Bn1j2dBXlIi5qJEq0O&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-09-03",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mC1zGYjSYnLrVPwYpVqRLiQ&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-06-30",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mAsSmd1aq%2BPlo89BVzSWUhi&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-11-01",
+   "order_type": "WPSS/55/2008",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mAoT3dxN7iV1qMWTiM84Jme&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-01-10",
+   "order_type": "WPSS/55/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mCgTQRhHne1TGy0npkk8CRf&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

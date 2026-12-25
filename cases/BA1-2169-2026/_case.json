@@ -6,11 +6,11 @@
  "registration_number": "BA1 /2169/2026",
  "registration_date": "2026-12-09",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-11",
- "decision_date": null,
- "case_stage": "FRESH CASES AS DEFECTIVE -236",
- "status": "",
- "coram": "Registrar (Judicial)",
+ "next_hearing_date": null,
+ "decision_date": "2026-12-14",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -41,7 +41,31 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-14",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-11",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-14",
+   "order_type": "BA1/2169/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQiE7%2FmOAK%2B4KRsPRDR7k3ILOSwPFaLht18XLuhbQsHyk&caseno=BA1/2169/2026&cCode=1&cino=UKHC010219822026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

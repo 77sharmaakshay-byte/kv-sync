@@ -1,24 +1,342 @@
 {
  "cnr_number": "UKHC010062642011",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPSS",
+ "filing_number": "WPSS /1011525/2011",
+ "filing_date": "2011-06-24",
+ "registration_number": "WPSS /666/2011",
+ "registration_date": "2011-06-24",
+ "first_hearing_date": "2012-11-08",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2012-11-08",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice V. K. Bist",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "DEVENDRA SINGH RAWAT and OTHERS",
+   "advocate": ""
+  },
+  {
+   "name": "1- DEVENDRA SINGH RAWAT",
+   "advocate": ""
+  },
+  {
+   "name": "2- KAMLESH CHANDRA",
+   "advocate": ""
+  },
+  {
+   "name": "3- JAI PAL SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "4- SHOBHA RAM",
+   "advocate": ""
+  },
+  {
+   "name": "5- SADHU SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "6- BHOPAL DAS",
+   "advocate": ""
+  },
+  {
+   "name": "7- PYARE RAM SHARMA",
+   "advocate": ""
+  },
+  {
+   "name": "8- RAMESH CHANDRA",
+   "advocate": ""
+  },
+  {
+   "name": "9- RAMBHOJ",
+   "advocate": ""
+  },
+  {
+   "name": "10- PRABHU SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "11- RATI RAM",
+   "advocate": ""
+  },
+  {
+   "name": "12- JAGDISH KUMAR",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND and OTHERS",
+   "advocate": ""
+  },
+  {
+   "name": "1- STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "2- COMMISSIONER",
+   "advocate": ""
+  },
+  {
+   "name": "3- DISTRICT MAGISTRATE/COLLECTOR",
+   "advocate": ""
+  },
+  {
+   "name": "4- DISTRICT MAGISTRATE/COLLECTOR",
+   "advocate": ""
+  },
+  {
+   "name": "5- DISTRICT MAGISTRATE/COLLECTOR",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2012-11-08",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice V. K. Bist",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2012-11-08",
+   "business_date": "2012-11-08",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-11-06",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-10-30",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-10-16",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-10-05",
+   "purpose": "FOR ADMISSION ( WRIT PETITION TOP ) -95",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-10-03",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-24",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-17",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-08-09",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-07-06",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-06-15",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-06-07",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-05-09",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-03-19",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-02-22",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-11-09",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-10-13",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-10-11",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-09-29",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-09-19",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-09-14",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-08-23",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-07-27",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-06-27",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2012-02-22",
+   "order_type": "WPSS/666/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYs%2BykqEbcycUKgPN516GgyCwS0RtVNLHS5sxF4DkqWu&caseno=WPSS/666/2011&cCode=1&cino=UKHC010062642011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-03-19",
+   "order_type": "WPSS/666/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYs%2BykqEbcycUKgPN516GgzWtngTymsgUMnsvGqwTQ%2FP&caseno=WPSS/666/2011&cCode=1&cino=UKHC010062642011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-05-09",
+   "order_type": "WPSS/666/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYs%2BykqEbcycUKgPN516Ggw0R5X9EQKF9aJWo5jo04c%2F&caseno=WPSS/666/2011&cCode=1&cino=UKHC010062642011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-06-15",
+   "order_type": "WPSS/666/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYs%2BykqEbcycUKgPN516GgyEM2Ou7NBmlt9wLHbhlwfP&caseno=WPSS/666/2011&cCode=1&cino=UKHC010062642011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-07-06",
+   "order_type": "WPSS/666/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYs%2BykqEbcycUKgPN516Ggxzg6IZqJ0FlfdLg4XdAVey&caseno=WPSS/666/2011&cCode=1&cino=UKHC010062642011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-10-05",
+   "order_type": "WPSS/666/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYs%2BykqEbcycUKgPN516GgxcAyDclA48325uH%2FRsx55k&caseno=WPSS/666/2011&cCode=1&cino=UKHC010062642011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-11-08",
+   "order_type": "WPSS/666/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYs%2BykqEbcycUKgPN516GgxnVErSk2fQ11WiNIcjYKGm&caseno=WPSS/666/2011&cCode=1&cino=UKHC010062642011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

@@ -6,10 +6,10 @@
  "registration_number": "C482 /948/2015",
  "registration_date": "2015-07-30",
  "first_hearing_date": "2015-09-04",
- "next_hearing_date": "2026-12-11",
- "decision_date": null,
- "case_stage": "ORDERS ON APPLICATIONS -22",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-12-11",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "D A V COLLEGE TRUST AND MANAGEMENT SOCIETY KANPUR",
-   "advocate": "LALIT SHARMA,Sharang Dhulia,Sharang Dhulia, ,SAGAR KOTHARI,SANJAY BHATT,Sharang Dhulia"
+   "advocate": "LALIT SHARMA,SAGAR KOTHARI,SAGAR KOTHARI, ,SANJAY BHATT,Sharang Dhulia,SAGAR KOTHARI"
   }
  ],
  "respondents": [
@@ -55,6 +55,13 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-11",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
+  },
   {
    "hearing_date": "2026-12-11",
    "business_date": "2026-10-08",
@@ -324,6 +331,15 @@
    "order_type": "C482/948/2015",
    "judge": "Hon'ble Mr. Justice Siddhartha Sah",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWYBzwT9dw1olNtNpK%2FRkNc5G2%2Fc2Oh4Ru4ErAucRC8lr&caseno=C482/948/2015&cCode=1&cino=UKHC010014992015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-11",
+   "order_type": "C482/948/2015",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWYBzwT9dw1olNtNpK%2FRkNc5kETlLSYoqaj%2Bij%2FIEI%2Bwo&caseno=C482/948/2015&cCode=1&cino=UKHC010014992015&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

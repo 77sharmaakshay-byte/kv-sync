@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/55/2008:2014-08-21-020",
+ "title": "Mahesh Tripathi And Anr. versus State And Anr.",
+ "petitioner": "Mahesh Tripathi And Anr.",
+ "respondent": "State And Anr.",
+ "case_no": "WPSS/55/2008",
+ "case_type": "WPSS",
+ "decision_date": "2014-08-21",
+ "cnr": "UKHC010094292008",
+ "doc_kind": "order",
+ "order_type": "WPSS/55/2008",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFGfofwcOERzS%2FH1qi2Zs2mAau4%2Bn1j2dBXlIi5qJEq0O&caseno=WPSS/55/2008&cCode=1&cino=UKHC010094292008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bafbe34159d8de837fe60945a64f024b9cf0c7c13632f7b9b60644c07b4c615e",
+ "fetched_at": "2026-12-25T12:03:43+00:00",
+ "fetched_by": "fetch_live.py"
+}
