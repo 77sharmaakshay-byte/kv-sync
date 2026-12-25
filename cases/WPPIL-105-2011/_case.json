@@ -1,24 +1,213 @@
 {
  "cnr_number": "UKHC010095422011",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPPIL",
+ "filing_number": "WPPIL /1009376/2011",
+ "filing_date": "2011-12-28",
+ "registration_number": "WPPIL /105/2011",
+ "registration_date": "2011-12-28",
+ "first_hearing_date": "2013-10-22",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2013-10-22",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ramesh Ranganathan",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "ANIL KUMAR",
+   "advocate": ""
+  },
+  {
+   "name": "ANIL KUMAR",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND and OTHERS",
+   "advocate": ""
+  },
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "DISTRICT MAGISTRATE",
+   "advocate": ""
+  },
+  {
+   "name": "DISTRICT DEVELOPMENT OFFICER",
+   "advocate": ""
+  },
+  {
+   "name": "DISTRICT PROGRAMME OFFICER",
+   "advocate": ""
+  },
+  {
+   "name": "CHIEF DEVELOPMENT OFFICER",
+   "advocate": ""
+  },
+  {
+   "name": "KULDEEP KUMAR",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2013-10-22",
+   "business_date": "2013-10-22",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2013-10-22",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ramesh Ranganathan",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-10-22",
+   "business_date": "2012-11-07",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-10-03",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-07-26",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-07-04",
+   "purpose": "PERSONAL APPEARANCE -6",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-06-28",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-05-18",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-04-12",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-01-02",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-12-30",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2012-01-02",
+   "order_type": "WPPIL/105/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYwlYFKH2v6wg85YvI8YtVeVLoleYMD%2BH7SL1YntAPN6&caseno=WPPIL/105/2011&cCode=1&cino=UKHC010095422011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-04-12",
+   "order_type": "WPPIL/105/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYwlYFKH2v6wg85YvI8YtVd60wDYKpazg9YA6cQfvLT7&caseno=WPPIL/105/2011&cCode=1&cino=UKHC010095422011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-05-18",
+   "order_type": "WPPIL/105/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYwlYFKH2v6wg85YvI8YtVfvI2Y2NCs%2BTzg7FpOVQidj&caseno=WPPIL/105/2011&cCode=1&cino=UKHC010095422011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-06-28",
+   "order_type": "WPPIL/105/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYwlYFKH2v6wg85YvI8YtVdwj%2F8pGRbx4amHFTXGnwGW&caseno=WPPIL/105/2011&cCode=1&cino=UKHC010095422011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-07-04",
+   "order_type": "WPPIL/105/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYwlYFKH2v6wg85YvI8YtVf8a0%2FDEz70Nx9I1eCjqmGI&caseno=WPPIL/105/2011&cCode=1&cino=UKHC010095422011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-07-26",
+   "order_type": "WPPIL/105/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYwlYFKH2v6wg85YvI8YtVeDuE00RS%2FmpHm%2BowcbvQpo&caseno=WPPIL/105/2011&cCode=1&cino=UKHC010095422011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-10-03",
+   "order_type": "WPPIL/105/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYwlYFKH2v6wg85YvI8YtVewCegrSOItl45dHt6epJU2&caseno=WPPIL/105/2011&cCode=1&cino=UKHC010095422011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-10-22",
+   "order_type": "WPPIL/105/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYwlYFKH2v6wg85YvI8YtVfq8bZRjs6eYoq8PjnL6tqg&caseno=WPPIL/105/2011&cCode=1&cino=UKHC010095422011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

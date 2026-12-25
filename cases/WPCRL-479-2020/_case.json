@@ -1,24 +1,92 @@
 {
  "cnr_number": "UKHC010034642020",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPCRL",
+ "filing_number": "WPCRL /1855/2020",
+ "filing_date": "2020-03-04",
+ "registration_number": "WPCRL /479/2020",
+ "registration_date": "2020-03-04",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2024-10-01",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Kumar Verma",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "KAPIL KUMAR",
+   "advocate": "ABHISHEK VERMA,Mehboob Rahi,Mehboob Rahi, ,MEHBOOB RAHI"
+  },
+  {
+   "name": "ANKUL KUMAR",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  },
+  {
+   "name": "STATION HOUSE OFFICER PS JASPUR DISTRICT UDHAM SINGH NAGAR",
+   "advocate": "G.A."
+  },
+  {
+   "name": "VIPIN CHANDRA SHARMA",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "471"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2020-03-05",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-10-01",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-04-17",
+   "business_date": "2020-03-05",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2020-03-05",
+   "order_type": "WPCRL/479/2020",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAut242p3TLljzKe0jmU1i%2FSGFV37NqunOsjo50x6Wj2&caseno=WPCRL/479/2020&cCode=1&cino=UKHC010034642020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-10-01",
+   "order_type": "WPCRL/479/2020",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAut242p3TLljzKe0jmU1i8RpBvhSkyq5qTMW%2BjVQ8gL&caseno=WPCRL/479/2020&cCode=1&cino=UKHC010034642020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
