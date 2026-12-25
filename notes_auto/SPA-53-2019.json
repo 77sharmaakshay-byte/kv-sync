@@ -1,0 +1,165 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Service",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "enforc, review, scope, polici",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "enforc",
+  "review",
+  "scope",
+  "polici"
+ ],
+ "similar": [
+  {
+   "id": 33458,
+   "side": "bad",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "GOVERNMENT OF INDIA versus 1.VEDANTA LIMITED (FORMERLY CAIRN INDIA LTD.) 2. RAVVA OIL (SINGAPORE) PTE. LTD. 3. VIDEOCON INDUSTRIES LIMITED",
+   "cite": "2020 INSC 548 · 16.09.2020",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B C D E F G H 45 cannot invite the Court to take a \"second look\" at the Award by seeking a review on merits. Reliance was placed on the judgment of this Court in Shri Lal Mahal Ltd v Progretto Grano Spa, 8 wherein it was held that: \"45. Moreover, Section 48 of the 1996 Act does not give an opportunity to have a 'second look' at the foreign award in the award - enforcement stage. The scope of inquiry under Section 4…”"
+  },
+  {
+   "id": 33805,
+   "side": "good",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "NATIONAL AGRICULTURAL COOPERATIVE MARKETING FEDERATION OF INDIA versus ALIMENTA S.A.",
+   "cite": "2020 INSC 345 · 22.04.2020",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A B C D E F G H 840 and in order to attract the bar of public policy the enforcement of the award must invoke something more than the violation of the law of India. Since the Foreign Awards Act is concerned with recognition and enforcement of foreign awards which are governed by the principles of private international law, the expression \"public policy\" in Section 7(1)(b)(ii) of the Foreign Awards Act must necessaril…”"
+  },
+  {
+   "id": 276319,
+   "side": "good",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "SSANGYONG ENGINEERING AND CONSTRUCTION CO. LTD versus NATIONAL HIGHWAYS AUTHORITY OF INDIA(NHAI)",
+   "cite": "C.A. No.-004779-004779 - 2019 · 08.05.2019 · [\"HON'BLE MR. JUSTICE ROHINTON FALI NARIMAN, HON'BLE MR. JUSTICE VINEET SARAN\"]",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“being contrary to the public policy of the country in which the award is set to be enforced. There is nothing to indicate that the expression \"public policy\" in Article V(2) (b) of the New York Convention and Section 7(1)(b)(ii) of the Foreign Awards Act is not used in the same sense in which it was used in Article I(c) of the Geneva Convention of 1927 and Section 7(1) of the Protocol and Convention Act of 1937. This…”"
+  },
+  {
+   "id": 285583,
+   "side": "other",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Supreme Court",
+   "tag": "Nateeja ? · shabdon se mila",
+   "verified": false,
+   "title": "VIJAY KARIA versus PRYSMIAN CAVI E SISTEMI SRL",
+   "cite": "C.A. No.-001544-001544 - 2020 · 13.02.2020 · [\"HON'BLE MR. JUSTICE ROHINTON FALI NARIMAN, HON'BLE MR. JUSTICE S. RAVINDRA BHAT\"]",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: record mein nahi.",
+   "quote": "“verifying whether an objection of a respondent on the basis of the grounds for refusal of Article V(1) is justified and whether the enforcement of the award would violate the public policy of the law of his country. This limitation must be seen in the light of the principle of international commercial arbitration that a national court should not interfere with the substance of the arbitration.\" (p. 269) 36. Similarly…”"
+  },
+  {
+   "id": 28588,
+   "side": "bad",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SHRI LAL MAHAL LTD. versus PROGETIO GRANO SPA",
+   "cite": "2013 INSC 423 · 03.07.2013",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B c 616 Section 48 of the Act are meant to be construed narrowly and does not permit a review of the foreign award on merits.\" 18. Then in paragraph 25 of the impugned judgment, the High Court observed that there was no serious defence in opposition to the enforcement of two foreign awards. The High Court overruled the objections raised by the sellers to the enforcement of foreign awards and held that they were enf…”"
+  },
+  {
+   "id": 32888,
+   "side": "good",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "SSANGYONG CONSTRUCTION CO. LTD. versus  NATIONAL HIGHWAYS AUTHORITY OF INDIA (NHAI)",
+   "cite": "2019 INSC 647 · 08.05.2019",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A B C D E F G H 571 35. Albert Jan van den Berg in his treatise The New York Arbitration Convention of 1958 : Towards a Uniform Judicial Interpretation, has expressed the view: \"It is a generally accepted interpretation of the Convention that the court before which the enforcement of the foreign award is sought may not review the merits of the award. The main reason is that the exhaustive list of grounds for refusal …”"
+  },
+  {
+   "id": 33838,
+   "side": "bad",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "VIJAY KARIA & ORS. versus PRYSMIAN CAVI E SISTEMI SRL & ORS.",
+   "cite": "2020 INSC 178 · 13.02.2020",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B C D E F G H 386 main reason is that the exhaustive list of grounds for refusal of enforcement enumerated in Article V does not include a mistake in fact or law by the arbitrator. Furthermore, under the Convention the task of the enforcement judge is a limited one. The control exercised by him is limited to verifying whether an objection of a respondent on the basis of the grounds for refusal of Article V(1) is ju…”"
+  },
+  {
+   "id": 255896,
+   "side": "bad",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "WPMB/570/2025 of SKYLINE MOTORS INDIA PVT LTD Vs THE STATE OF UTTARAKHAND THROUGH SECRETARY",
+   "cite": "WPMB/570/2025 · 23.07.2025",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“5 exam ined by the High Court in writ petitions under Article 226 of the Constitution of India to see whether action of the State and/ or instrum entality or agency of the State is fair, just and equitable or that relevant factors are taken into consideration and irrelevant factors have not gone into the decision-m aking process or that the decision is not arbitrary. 7 0 .1 0 . Mere reasonable or legitim ate expectat…”"
+  },
+  {
+   "id": 182851,
+   "side": "other",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "WPPIL/217/2018 of JASVEER SINGH Vs STATE OF UTTARAKHAND THROUGH CHIEF SECRETARY DEHRADUN",
+   "cite": "WPPIL/217/2018 · 27.07.2020",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“39 correctness of the decision impugned, and decide what is the proper view to be taken or the order to be made. (Veerappa Pillai12; and T.C. Basappa13). While exercising the power of judicial review of administrative action, the Court is not an appellate authority, and the Constitution does not permit the Court to direct or advise the executive in matters of policy which, under the Constitution, lies within the sphe…”"
+  },
+  {
+   "id": 113228,
+   "side": "bad",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SPA/89/2010 of SMT. SHAHNAZ MIRJA AND ORS Vs SECRETARY SCHOOL EDUCATION AND ORS",
+   "cite": "SPA/89/2010 · 04.12.2013",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“MCC Review Application No. 693 of 2013 In SPA No. 89 of 2010 Hon'ble Barin Ghosh, C.J. Hon'ble Servesh Kumar Gupta, J. Mr. C.D. Bahuguna, Senior Advocate assisted by Mr. Anup Kumar Verma, Advocate for the appellant. Mr. Vinay Kumar, Standing Counsel of the State of Uttarakhand. The purpose of this Review Application is to place the same wine in a different bottle, i.e. to place the matter once again in a different wa…”"
+  },
+  {
+   "id": 219503,
+   "side": "bad",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SPA/258/2023 of KULDEEP KUMAR Vs STATE OF UTTARAKHAND",
+   "cite": "SPA/258/2023 · 20.07.2023",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“15 (iii) The decision is based on the material that was before the authority concerned. (iv) The STF report cannot be ignored in such a serious matter. (v) The decision has been taken in the larger public interest to maintain the purity of examination.\" 19. Learned Single Judge examined all the contentions raised by learned counsel for the parties and discussed the entire issue in the impugned judgment. Learned Singl…”"
+  },
+  {
+   "id": 170932,
+   "side": "good",
+   "q": "(\"enforc\" AND \"review\") OR (\"enforc\" AND \"scope\") OR (\"enforc\" AND \"polici\") OR (\"review\" AND \"scope\") OR (\"review\" AND \"polici\") OR (\"scope\" AND \"polici\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "WPSB/580/2018 of STATE OF UTTARAKHAND Vs R. P. UPADHAYAY",
+   "cite": "WPSB/580/2018 · 29.04.2019",
+   "why": "Is case ke orders ke khaas shabd (enforc, review, scope, polici) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“In this Writ Petition, the order passed by the Public Services Tribunal in Claim Petition No. 1/DB/2017 dated 17.5.2018 is under challenge. The jurisdiction of the Tribunal was invoked by the respondent herein seeking a direction to quash the order dated 5.2.2016 whereby the petitionerís representation was rejected; a direction was sought to the respondents to consider the case of the petitioner strictly in terms of …”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
