@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Civil",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "claimant, disabl, injur, compens",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "claimant",
+  "disabl",
+  "injur",
+  "compens",
+  "salari",
+  "sustain"
+ ],
+ "similar": [
+  {
+   "id": 22665,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "K. JANARDHAN  versus UNITED INDIA INSURANCE CO. LTD. & ANR.",
+   "cite": "2008 INSC 624 · 09.05.2008",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“160 (2008] 8 S.C.R. A one argument during the course of the hearing. He has submit-ted that the claimant - appellant being a tanker driver, the loss of his right leg ipso facto meant a total disablement as under-stood in terms of Section 2(1)(e) of the Workmen's Compen-sation Act and as such the appellant was entitled to have his s compensation computed on that basis. In support of this plea, the learned counsel has …”"
+  },
+  {
+   "id": 24387,
+   "side": "other",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Supreme Court",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "ORIENTAL INSURANCE CO. LTD. versus RAM PRASAD VARMA & ORS.",
+   "cite": "2009 INSC 24 · 13.01.2009",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“ORIENTAL INSURANCE CO. LTD. v. RAM PRASAD VARMA & ORS. (Civil Appeal No.106 of 2009) JANUARY 13, 2009 [S.S. SINHA AND CYRIAC JOSEPH, JJ.] Motor Vehicles Act, 1988 - ss.166 and 163A: A B Claimant, employee in public sector undertaking, c suffering permanent disability due to accident - Both his legs amputated - Claimant 55 years of age at that time and earning gross income of Rs.2.3 lacs - Determination of cofT)pensat…”"
+  },
+  {
+   "id": 25706,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Supreme Court",
+   "tag": "Aanshik paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "RAJ KUMAR versus AJAY KUMAR & ANR.",
+   "cite": "2010 INSC 703 · 18.10.2010",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Aanshik paksh mein.",
+   "quote": "“RAJ KUMAR v. AJAY KUMAR & ANR. 197 [R.V. RAVEENDRAN, J.] Illustration 'A': The injured, a workman, was aged 30 years A and earning Rs.3000/- per month at the time of accident. As per Doctor's evidence, the permanent disability of the limb as a consequence of the injury was 60% and the consequential permanent disability to the person was quantified at 30%. The loss of earning capacity is however assessed by the Tribun…”"
+  },
+  {
+   "id": 32198,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "ANANT SON OF SIDHESHWAR DUKRE versus PRATAP SON OF ZHAMNNAPPA LAMZANE & ANOTHER",
+   "cite": "2018 INSC 738 · 21.08.2018",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A B C D E F G H 12 . The Appellant was employed by witness No. 3 and was driving his personal car from 01.08.2008 on a monthly salary of Rs. 8,500/-. He also gave a certificate to that effect. The High Court erroneously concluded that it would be just and appropriate if the monthly income of the appellant is considered at Rs. 5,000/- on the ground that the salary of Rs. 8500/- for a driver was on the higher side. [Pa…”"
+  },
+  {
+   "id": 31406,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "NATIONAL INSURANCE CO. LTD. versus REKHABEN & ORS.",
+   "cite": "2017 INSC 209 · 07.03.2017",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“696 [20 I 7] 2 S .C.R. A side of the road and collided with the van. As a result of the collision, the victim was seriously injured and suffered 70% permanent disability of his entire body. He was found unfit for further continuation in the job. B. c D E F G H The wife of the injured was given employment by the employer of the injured in the same post on grounds of compassionate appointment. 7. The claimant viz. the …”"
+  },
+  {
+   "id": 9827,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "RAMESH CHANDRA versus RANDHIR SINGH AND ORS.",
+   "cite": "1990 INSC 180 · 03.05.1990",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“RAMESH CHANDRA v. RANDHIR SINGH AND ORS. (VICE VERSA) MAY 3, 1990 [L.M. SHARMA AND M.M. PUNCHHI, JJ.] Motor Vehicles Act, 1939: Section 110-B-Motor Accident Claim-Award of compensation under separate head \"general damages for pain, suffering and loss of enjoyment of life\" in addition to compen-A B sation for impairment of capacity to earn-Whether justified. C ,,,.- Section 110-CC-Award of interest on amount of compen…”"
+  },
+  {
+   "id": 22767,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "RAMPRASAD BALMIKI versus ANIL KUMAR JAIN & ORS.",
+   "cite": "2008 INSC 1113 · 01.10.2008",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“RAMPRASAD BALMIKI v. ANIL KUMAR 1237 ) JAIN & ORS. [S.B. SINHA, J.] No. 2 by driving rashly and negligently Tempo No. A MIH-7952 has caused the accident? 2. Whether because of accident the applicant sustained severe injuries and permanent disability on different party of his body? c< B 3. Whether applicant is entitled to receive severally and jointly compensation of Rs.17,94,000/- from Non-applicants? The issues Nos.…”"
+  },
+  {
+   "id": 78435,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/92/2007 of NAGAR PALIKA PARISHAD NAINITAL Vs BHUVAN SINGH RAUTELA",
+   "cite": "AO/92/2007 · 26.11.2008",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“3 claimant/injured is getting his full salary along with the disability allowance and other allowances as applicable earlier. He has further submitted that the department has paid the entire amount claimed by the claimant/respondent for his treatment and the claimant has not suffered any financial loss. Therefore, the impugned judgment and award against the appellant is liable to be dismissed. 8. On the other hand, l…”"
+  },
+  {
+   "id": 71990,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/581/2007 of UNITED INDIA INSURANCE CO. LTD. Vs SHREE RAM AND OTHERS",
+   "cite": "AO/581/2007 · 15.10.2008",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“3 7- I have heard the learned counsel for the appellant as well as the learned counsel for the claimant/respondent, and perused the record. 8- Learned counsel for the appellant has submitted that the disability certificate filed by the claimant/respondent, showing 45% disability, has not been proved by examining the doctor and the learned Commissioner has committed a patent error of law in relying on the said disabil…”"
+  },
+  {
+   "id": 79484,
+   "side": "bad",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/509/2005 of UNITED INDIA INSURANCE CO. LTD. Vs VIKRAM CHAND and ANR.",
+   "cite": "AO/509/2005 · 09.04.2008",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Rs.1,65,196=20 as compensation, along with 12% per annum. The opposite party no. 1-M/s Khatima Fibers Ltd. filed written statement and admitted the factum of employment of claimant-injured, accident and injuries sustained in the accident. It has pleaded that salary of claimant-injured was Rs.2596/- per month. It has admitted that the age of deceased was 28 years at the time of accident. It has also been pleaded that …”"
+  },
+  {
+   "id": 158371,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/252/2009 of VIRENDER SINGH @ VEERU Vs PRAMOD KUMAR GUPTA and OTHERS",
+   "cite": "AO/252/2009 · 22.06.2018",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“4 9. Neither the owner of the offending vehicle nor the National Insurance Company Ltd. has filed the appeal against the findings recorded by the Tribunal in judgment and award dated 30.04.2009. The claimant/injured has filed the present appeal, challenging the impugned judgment and award, for enhancement of compensation. Thus, the sole controversy before this Court is whether the compensation granted by the Tribunal…”"
+  },
+  {
+   "id": 268955,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/286/2012 of SRI BBENDRA KUMAR ALIAS BABLU Vs SRI KIRTIBALLABH UPADHYAYA",
+   "cite": "AO/286/2012 · 17.04.2026",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2 and right eye. He was operated on his hand and the doctor gave him 30% Disability Certificate. His sight of the right eye has gone. He is not able to drive the vehicle now. At the relevant time, he was 24 years of age and getting Rs.4,000/- per month salary. 4. The respondent nos.1 and 2, both filed their objections in the claim petition. According to the respondent no.1, the appellant/claimant was under his employ…”"
+  },
+  {
+   "id": 110256,
+   "side": "other",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/288/2008 of BHOPAL SINGH @ BHOOPAL SINGH Vs UNITED INDIA INSURANCE AND ORS.",
+   "cite": "AO/288/2008 · 24.06.2013",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“6 plastered, and he underwent for surgery. The claimant is not in a government job drawing his salary on the medical leave. It is nobodyís case that even after the accident, the employer of the claimant continued to pay him salary. In the circumstances, even if there was no disability certificate, the tribunal should have awarded ` 15,000/- (`5,000 per month) towards financial loss suffered by the claimant for three …”"
+  },
+  {
+   "id": 61939,
+   "side": "good",
+   "q": "(\"claimant\" AND \"disabl\") OR (\"claimant\" AND \"injur\") OR (\"claimant\" AND \"compens\") OR (\"claimant\" AND \"salari\") OR (\"disabl\" AND \"injur\") OR (\"disabl\" AND \"compens\") OR (\"disabl\" AND \"salari\") OR (\"injur\" AND \"compens\") OR (\"injur\" AND \"salari\") OR (\"compens\" AND \"salari\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/486/2003 of INDRA SINGH Vs RAM SINGH and ANOTHER",
+   "cite": "AO/486/2003 · 11.05.2006",
+   "why": "Is case ke orders ke khaas shabd (claimant, disabl, injur, compens, salari) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“special diet. Considering the nature of injuries, period of hospitalization etc. it would be just and proper to award a sum of Rs. 3,000/- to the injured towards special diet. 19- From the perusal of the entire material on record it can be seen that on account of accidental injuries, the claimant has become permanently disabled to the extent of 100% as is evident from the statement of Dr. H.S. Kharayat. This doctor h…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}

@@ -1,0 +1,189 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Constitutional",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "deposit, chequ, claimant, move",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "deposit",
+  "chequ",
+  "claimant",
+  "move"
+ ],
+ "similar": [
+  {
+   "id": 37370,
+   "side": "good",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "PARMINDER SINGH versus HONEY GOYAL AND OTHERS",
+   "cite": "2025 INSC 361 · 17.03.2025",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“deposit of amount. The process of aforesaid disbursement by the Tribunal has its own risks of error or omission, especially considering the huge amount involved therein. Still there may be cases where the amount may remain with the Tribunal because of lack of knowledge to the claimant and/ or non-withdrawal thereof. 14.6 Apparently, no uniform practice is followed regarding deposit of the amount before the Tribunal, …”"
+  },
+  {
+   "id": 24077,
+   "side": "other",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Nateeja ? · shabdon se mila",
+   "verified": false,
+   "title": "JAI PRAKASH versus NATIONAL INSURANCE CO. LTD. & ORS.",
+   "cite": "2009 INSC 1315 · 17.12.2009",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: record mein nahi.",
+   "quote": "“JAi PRAKASH v. NATIONAL INSURANCE CO. LTD. & 731 ORS. [R.V. RAVEENDRAN, J.] to approach either the court or their counsel or the Bank for that A purpose. The scheme should ensure that the amount of compensation is utilized only for the benefit of the injured claimants or in case of death, for the benefit of the dependent family. We extract below the particulars of a special Scheme offered by a nationalized Bank at th…”"
+  },
+  {
+   "id": 285678,
+   "side": "good",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "NAYARA ENERGY LIMITED EARLIER KNOWN AS ESSAR OIL LIMITED versus THE STATE OF GUJARAT",
+   "cite": "C.A. No.-004102-004103 - 2020 · 18.12.2020 · [\"HON'BLE MR. JUSTICE ASHOK BHUSHAN, HON'BLE MR. JUSTICE R. SUBHASH REDDY\"]",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“ii) upon deposit of the aforesaid amount, the learned Reference Court is directed to deposit 75% of the said deposited amount together with proportionate cost and interest, in the cumulative fixed deposit, in any nationalised bank, initially for a period of five years, in the name of the Court, which shall be continued to be renewed from time to time, till the final disposal of the main first appeal. The fixed deposi…”"
+  },
+  {
+   "id": 27481,
+   "side": "bad",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "UNITED INDIA INSURANCE CO. LTD. versus LAXMAMMA & ORS.",
+   "cite": "2012 INSC 175 · 17.04.2012",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“272 [2012) 5 S.C.R. A of the owner was informed that the cheque having been dishonoured by the bank, the insurance policy is cancelled with immediate effect and the company is not at risk. The widow and children of the owner filed a claim for the loss of the vehicle with the insurance company. When the claim was repudiated, 8 they moved the State Consumer Protection Commission (for short, 'Commission'). The Commissio…”"
+  },
+  {
+   "id": 26760,
+   "side": "good",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "IVO AGNELO SANTIMANO FERNANDES & ORS. versus GOVERNMENT OF GOA & ANR.",
+   "cite": "2011 INSC 151 · 23.02.2011",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A IVO AGNELO SANTIMANO FERNANDES & ORS. B v. GOVERNMENT OF GOA & ANR. (CIVIL APPEAL N0.7245 OF 2003) FEBRUARY 23, 2011 [G.S. SINGHVI AND ASOK KUMAR GANGULY, JJ.] LAND ACQUIAS/TION ACT, 1894: c s. 34 read with ss. 28 and 53 - Interest on compensation for land acquired -Amount not collected by /and-owners and deposited in Revenue account of State and utilized - HELD: The Act requires that the amount be deposited in cou…”"
+  },
+  {
+   "id": 32433,
+   "side": "bad",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SHAKEENA & ANR. versus BANK OF INDIA & ORS.",
+   "cite": "2019 INSC 922 · 20.08.2019",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B C D E F G H 360 cheque(s) in the aggregate sum of Rs.25,21,446/- (Rupees Twenty-Five Lacs Twenty-One Thousand Four Hundred Forty-Six Only), on 2nd January, 2006; and once again offering the amount by demand drafts in the sum of Rs.25,06,250/- (Rupees Twenty-Five Lacs Six Thousand Two Hundred Fifty Only), on 18th January, 2006. This stand though attractive at the first blush, will have to be stated to be rejected.…”"
+  },
+  {
+   "id": 34677,
+   "side": "bad",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "DASHRATHBHAI TRIKAMBHAI PATEL versus HITESH MAHENDRABHAI PATEL & ANR",
+   "cite": "2022 INSC 1067 · 11.10.2022",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A B C D E F G H 528 The Trial Court observed that the appellant has failed to prove that he was owed a legally enforceable debt of rupees twenty lakhs: \"Therefore, the plaintiff's complaint proved that the accused has paid Rs, 4,09,315 out of the amount due as per fact. So that on the day the plaintiff deposited in the bank to recover a legal amount of Rs, 20,00,000/- The court believes that the prosecution has faile…”"
+  },
+  {
+   "id": 118204,
+   "side": "good",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/1617/2006 of SMT BHOORI Vs NATIONAL INSURANCE LTD",
+   "cite": "WPMS/1617/2006 · 17.04.2014",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“WPMS No. 1617 of 2006 Hon'ble Alok Singh, J. Mr. Mohd. Azim, Advocate for the petitioner. Ms. Jyoce Irwin, Advocate on behalf of Mr. D.S. Patni, Advocate for the respondent. Learned M.A.C.T. / District Judge, Udham Singh Nagar, vide award dated 03.01.2006, directed the Insurance Company to deposit the awarded amount of Rs. 4,80,000/- in the Tribunal within thirty days, failing which, Insurance Company would pay inter…”"
+  },
+  {
+   "id": 109049,
+   "side": "bad",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/1666/2013 of United India Insurance Company Ltd Vs Workmens Compensation Commissioner/additional District Magistrate AND OTHERS",
+   "cite": "WPMS/1666/2013 · 19.07.2013",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“2 passed by respondent No. 1 and the case was sent back to the Workmen Compensation Commissioner for deciding the application for setting aside the ex-parte order moved by the petitioner afresh and thereafter decide the claim petition according to law. The grievance of the petitioner is that before coming to the High Court against the order of rejection of application under Order 9 Rule 13 of C.P.C, the petitioner de…”"
+  },
+  {
+   "id": 274552,
+   "side": "bad",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "CRLR/184/2021 of CHANDAN SINGH Vs STATE OF UTTARAKHAND",
+   "cite": "CRLR/184/2021 · 14.08.2026",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“and relates to recovery of money. It is, therefore, the impugned judgment is liable to be set aside. 6. Per contra, learned counsel appearing for respondent no.2 would submit that the present revision is liable to be dismissed, inter alia, on the ground that the revisionist has not specifically assailed the judgment of conviction and order passed by the learned trial Court and has confined the challenge to the judgme…”"
+  },
+  {
+   "id": 60781,
+   "side": "bad",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/1119/1988 of STATE Vs SMT.RASHIDAN",
+   "cite": "AO/1119/1988 · 07.06.2006",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“The compensation amount deposited before the learned Workmen Compensation Commissioner Dehradun through Cheque No. D-475101 Dated 17-2-1989 be released in favour of the claimants. ( B.S. Verma, J.) RCP”"
+  },
+  {
+   "id": 227874,
+   "side": "other",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/607/2014 of ANIL KUMAR SHARMA Vs SRI MURARI LAL",
+   "cite": "AO/607/2014 · 13.05.2023",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“Nagar, within a period of three weeks from today and on such deposit after three weeks the claimant-appellant is permitted to move an appropriate application for release of this amount. 6. It is further made clear that if the aforesaid amount is not deposited within the period as stipulated above, the claimant is given a liberty to move an appropriate application before this Court for recall of this order. (Rakesh Th…”"
+  },
+  {
+   "id": 119818,
+   "side": "good",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/249/2009 of UTTARAKHAND POWER CORPORATION LTD Vs SMT GANISHI DEVI and ANOTHER",
+   "cite": "AO/249/2009 · 23.05.2014",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“3 Consequently, appeal is allowed in part. Impugned award is modified to the extent that appellant shall be at liberty to recover the amount of compensation, deposited by appellant from the contractor/respondent no. 2. Since, appellant deposited amount of compensation with the Workmen Compensation Commissioner, therefore, CLMA No. 11497 of 2013 moved by the claimant is allowed. Let entire amount be released in favour…”"
+  },
+  {
+   "id": 108870,
+   "side": "good",
+   "q": "(\"deposit\" AND \"chequ\") OR (\"deposit\" AND \"claimant\") OR (\"deposit\" AND \"move\") OR (\"chequ\" AND \"claimant\") OR (\"chequ\" AND \"move\") OR (\"claimant\" AND \"move\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "C482/285/2008 of DINESH GOEL Vs M.K. GOEL",
+   "cite": "C482/285/2008 · 16.05.2013",
+   "why": "Is case ke orders ke khaas shabd (deposit, chequ, claimant, move) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2 the said order, present application under Section 482 Cr.P.C. was moved. 3. The facts of the case are that the present applicant was the proprietor of M/s Goel Agencies and there was a business transaction between the applicant's company with the Prestige Lights Pvt. Ltd. For the purposes of the business transaction, the applicant's company deposited a blank security cheque bearing number 0277697 in the name of Pre…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
