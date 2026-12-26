@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Civil",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "compens, salari, deceas, claimant",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "compens",
+  "salari",
+  "deceas",
+  "claimant",
+  "owner",
+  "meal"
+ ],
+ "similar": [
+  {
+   "id": 293288,
+   "side": "other",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Supreme Court",
+   "tag": "Nateeja ? · shabdon se mila",
+   "verified": false,
+   "title": null,
+   "cite": "",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: record mein nahi.",
+   "quote": "“18 S.No. TOPIC/ ISSUE COUNSEL'S/ PARTY NAME SUMMARY OF SUGGESTIONS Hon'ble Court in D.K. Basu v. State of W.B., (1997) 1 SCC 416 8. COMPEN SATORY DAMAGE S TO OWNER NI CASE OF MALICIO US OR ILLEGAL DEMOLIT ION COMPEN SATORY DAMAGE S TO OWNER NI CASE OF MALICIO US OR ILLEGAL DEMOLIT ION Mr. C.U. Singh, Sr. Adv. and Ms. Fauzia Shakil, Adv. Damages for Set-Aside Demolition: If the proposed demolition is set aside, the ow…”"
+  },
+  {
+   "id": 24052,
+   "side": "good",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "ASSURANCE COMPANY LTD. versus SADANAND MUKHI AND OTHERS",
+   "cite": "2008 INSC 1491 · 18.12.2008",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A B c D E F G H 1316 unless it is proved the Claim Tribunal cannot pass any order of compensation under the Motor Vehicle Act, 1988. 7. That if is further submitted that the claimants had failed to plead in their claim petition about the negligence which resulted the accident. On the other hand, the ·circumstances speak that it was the deceased himself who was driving the motor vehicle in uncontrollable speed and in …”"
+  },
+  {
+   "id": 9827,
+   "side": "bad",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "RAMESH CHANDRA versus RANDHIR SINGH AND ORS.",
+   "cite": "1990 INSC 180 · 03.05.1990",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“RAMESH CHANDRA v. RANDHIR SINGH AND ORS. (VICE VERSA) MAY 3, 1990 [L.M. SHARMA AND M.M. PUNCHHI, JJ.] Motor Vehicles Act, 1939: Section 110-B-Motor Accident Claim-Award of compensation under separate head \"general damages for pain, suffering and loss of enjoyment of life\" in addition to compen-A B sation for impairment of capacity to earn-Whether justified. C ,,,.- Section 110-CC-Award of interest on amount of compen…”"
+  },
+  {
+   "id": 276010,
+   "side": "good",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "RAJASTHAN STATE ROAD TRANSPORT COROPORATION versus DANISH KHAN .",
+   "cite": "C.A. No.-007802-007802 - 2019 · 04.10.2019 · [\"HON'BLE MR. JUSTICE L. NAGESWARA RAO, HON'BLE MR. JUSTICE HEMANT GUPTA\"]",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“between the basis of classification and the object sought to be achieved by the Regulation. 10. It is useful to refer to a judgment of this Court in National Insurance Company Limited v. Rekhaben and Others. 2 The question that arose for consideration of this Court related to the deduction of salary that was earned by the claimant therein after being appointed on compassionate grounds while calculating the compensati…”"
+  },
+  {
+   "id": 23145,
+   "side": "good",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "SAMUNDRA DEVI AND ORS. versus NARENDRA KAUR AND ORS.",
+   "cite": "2008 INSC 892 · 01.08.2008",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“SAMUNDRA DEVI & ORS. v. NARENDRA 721 .. ~ KAUR & ORS. [S.B. SINHA, J.] recover the amount paied from the owner of the A vehicle (insured), namely the First Respondent, by executing the award.\" \"Normally, we would not have interfered by reducing the compensation in an appeal filed by the claimants. But as B =-'\"\" noticed above, the insurer was exonerated and when it is sought to be made liable, it can point out that t…”"
+  },
+  {
+   "id": 22240,
+   "side": "bad",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "NATIONAL INSURANCE COMPANY LTD. versus INDIRA SRIVASTAVA & ORS.",
+   "cite": "2007 INSC 1273 · 12.12.2007",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“360 (2007] 13 (Addi.) S.C.R. A are otherwise savings from the salary are deducted from the gross -- income and only the net income is taken for computing the t >- dependancy compensation, then the Legal Representatives of the victim would lose considerable portion of the income. In view of the settled proposition oflaw, I am of the view, the Tribunal can B make only statutory deductions such as Income tax and profess…”"
+  },
+  {
+   "id": 14084,
+   "side": "bad",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SMT. AMBEY DEVI versus STATE OF BIHAR AND ANR.",
+   "cite": "1996 INSC 371 · 12.03.1996",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“SMT. AMBEY DEVI A v. STATE OF BIHAR AND ANR. MARCH 12, 1996 [K. RAMASWAMY AND K. VENKATASWAMI, JJ.) B Land Acquisition Act, 1894: Sections 4(1), 12, 18, 20, 23, 26, 30, and 53. Code of Civil Procedure, 1908 : Order I Rule 10. c Land acquisition-Compensation-Enhancement claimed by co-sharer wit/tout seeking reference-Permissibility of-Claimant a co-sharer laying claim for I/4th share of compensation--Award-Apportionme…”"
+  },
+  {
+   "id": 74827,
+   "side": "other",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/600/2006 of UNITED INDIA INSURANCE CO.LTD. Vs HEMANT SAH and ANOTHER",
+   "cite": "AO/600/2006 · 16.06.2008",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“3 7. The record reveals that the claimant in the application filed by him for the compensation has categorically stated that the owner of the vehicle used to pay him Rs. 2,500/- per month. He has also stated the same thing in his deposition before the Workmen Compensation Commissioner. 8. Neither the owner has adduced any evidence that the salary of the claimant was much more than he pleaded in the claim petition nor…”"
+  },
+  {
+   "id": 167065,
+   "side": "bad",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "CROSA/1/2018 of Smt Nirmaljeet Kaur Vs National Insurance Co.ltd. AND ANOTHER",
+   "cite": "CROSA/1/2018 · 26.06.2019",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“2 application under Workmen's Compensation Act, 1923 asserting that at the time of his death, her husband was 48 years old and was employed by Sri Surjit Singh as driver on monthly salary of `4,500/- and apart from salary, employer paid him `50/- per day as diet money. She further contended that since the death of her husband occurred during the course of employment, therefore, she is entitled to `3,68,340/- as compe…”"
+  },
+  {
+   "id": 72467,
+   "side": "bad",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/174/2002 of UNITED INDIA INSURANCE CO. Vs RAJENDRA PRASAD and ORS.",
+   "cite": "AO/174/2002 · 31.03.2008",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“I have carefully considered the judgment cited by learned counsel for the appellant, wherein it has been held ìa bare reading of the said Act shows that the expression ìworkmanî as defined in the Act does not cover a casual worker. There was also no definite material adduced to show that the claimant was employer for the purposes of the employerís trade or business.î In the instant case, the record reveals that the c…”"
+  },
+  {
+   "id": 60764,
+   "side": "bad",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/838/1987 of SMT. HANSA DEVI and ORS. Vs KALAM CHAND and ORS.",
+   "cite": "AO/838/1987 · 22.02.2006",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“of the accident. Respondent No. 1 filed his written statement admitting almost all the pleas of the claimants. However, the respondent No. 2 denied the allegations in claim petition. Learned Workmen Compensation Commissioner framed following three issues in the claim petition: 1. Whether, claimants were dependents on the deceased and are they entitled to sue? 2. Whether, deceased was a salary paid workman of the resp…”"
+  },
+  {
+   "id": 57795,
+   "side": "good",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/399/2006 of SHOBHA DEVI and ORS. Vs NEW INDIA INSURANCE CO. LTD. and ORS.",
+   "cite": "AO/399/2006 · 18.10.2006",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“itself. On the report about the accident, a criminal case was registered at Crime No. 1730 of 2003 at Police Station Kotdwar against the driver of the Bus for the alleged commission of the offences punishable under Sections 279 and 304-A of the I.P.C. The claimants pleaded that deceased Sabar Singh, working as Peon in Hill Guards and Services Pvt. Ltd., Chitranjan Park, New Delhi, was getting monthly salary of Rs. 5,…”"
+  },
+  {
+   "id": 51805,
+   "side": "good",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/110/2004 of THE ORIENTAL INSURANCE Vs REVADHAR and ORS",
+   "cite": "AO/110/2004 · 31.08.2004",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2- Brief facts giving rise to this appeal are that Rakesh-son of the claimant Smt.Narayani Devi was in the employment of Opp.party No.1 as helper in Shaktimaan vehicle No. USX-2219 on the monthly salary of Rs. 3200/-. On 09.06.2001 the said vehicle flown in the water of barrage, due to which Rakesh-deceased also flown in the water and died during the course of employment. His deadbody was not traced despite search. T…”"
+  },
+  {
+   "id": 80766,
+   "side": "good",
+   "q": "(\"compens\" AND \"salari\") OR (\"compens\" AND \"deceas\") OR (\"compens\" AND \"claimant\") OR (\"compens\" AND \"owner\") OR (\"salari\" AND \"deceas\") OR (\"salari\" AND \"claimant\") OR (\"salari\" AND \"owner\") OR (\"deceas\" AND \"claimant\") OR (\"deceas\" AND \"owner\") OR (\"claimant\" AND \"owner\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/377/2008 of NATIONAL INSURANCE CO. Vs SMT. REKHA DEVI AND OTHERS",
+   "cite": "AO/377/2008 · 16.11.2009",
+   "why": "Is case ke orders ke khaas shabd (compens, salari, deceas, claimant, owner) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“3 a.m., when the vehicle reached near Chorakandara, due to rash and negligent driving on the part of the driver, the vehicle met with an accident. Balbir Bharti along with ten others died in the accident. Balbir Bharti was in Government service as a Forester, and he used to get salary of Rs. 9,907/- per month. Claimant No. 1-Rekha Devi, is widow of the deceased and claimants No. 2 and 3, are his children. The First I…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
