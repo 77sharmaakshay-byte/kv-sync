@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPLA/55/2019:2019-06-25-002",
+ "title": "SHANTINAND versus STATE OF UTTARAKHAND",
+ "petitioner": "SHANTINAND",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SPLA/55/2019",
+ "case_type": "SPLA",
+ "decision_date": "2019-06-25",
+ "cnr": "UKHC010069802019",
+ "doc_kind": "order",
+ "order_type": "SPLA/55/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF2l4yj6PaVwHlYRgWXOPdpPtLNNWj%2F7tj%2BIgwN5FAwBf&caseno=SPLA/55/2019&cCode=1&cino=UKHC010069802019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a37f924d77b7921c71db1f895cc2cd4f2ce7c3a734037b2e85056bf3509d69f1",
+ "fetched_at": "2026-12-26T18:05:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

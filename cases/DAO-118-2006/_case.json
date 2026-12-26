@@ -1,0 +1,77 @@
+{
+ "cnr_number": "UKHC010111442006",
+ "case_type": "DAO",
+ "filing_number": "DAO /1004109/2006",
+ "filing_date": "2006-08-17",
+ "registration_number": "DAO /118/2006",
+ "registration_date": "2006-08-17",
+ "first_hearing_date": "2006-09-25",
+ "next_hearing_date": null,
+ "decision_date": "2006-09-25",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Other",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "KAMLESH SINGH",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "NATIONAL INSURANCE CO. and ANR",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": "2006-09-25",
+   "business_date": "2006-09-25",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-09-25",
+   "purpose": "Disposed",
+   "judge": "Other",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2006-09-25",
+   "business_date": "2006-09-25",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-08-21",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-08-19",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-08-18",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": []
+}

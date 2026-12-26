@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1125/2020:2020-07-09-001",
+ "title": "RAVINDRA KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "RAVINDRA KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1125/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-09",
+ "cnr": "UKHC010061072020",
+ "doc_kind": "order",
+ "order_type": "BA1/1125/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjLzpeIXAex3RMo1mKAVujCOB4gywRTteL4oQe5hWELtB&caseno=BA1/1125/2020&cCode=1&cino=UKHC010061072020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bd9cc72789ed85daa8c6cd61009e1bb30d68936c0539a94228b1bc93638991dd",
+ "fetched_at": "2026-12-26T18:04:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

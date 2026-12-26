@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/110/2012:2015-11-26-006",
+ "title": "ABRAR AHMAD versus SATISH CHANDRA JOSHI",
+ "petitioner": "ABRAR AHMAD",
+ "respondent": "SATISH CHANDRA JOSHI",
+ "case_no": "SA/110/2012",
+ "case_type": "SA",
+ "decision_date": "2015-11-26",
+ "cnr": "UKHC010008772012",
+ "doc_kind": "order",
+ "order_type": "SA/110/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ORDERS ON APPLICATIONS -22",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrGM5HWTPJ96oArOz1o9Iq0lKUijp3GfaJ%2BFCJSBPiH9Q&caseno=SA/110/2012&cCode=1&cino=UKHC010008772012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b30bb32f2c10817d4a27035fd81021c7b0c3915c56426ba2b154535aa4d2c7a4",
+ "fetched_at": "2026-12-26T18:05:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

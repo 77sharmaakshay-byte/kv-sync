@@ -1,0 +1,63 @@
+{
+ "cnr_number": "UKHC010119342007",
+ "case_type": "DAO",
+ "filing_number": "DAO /1004156/2007",
+ "filing_date": "2007-08-23",
+ "registration_number": "DAO /95/2007",
+ "registration_date": "2007-08-23",
+ "first_hearing_date": "2007-09-28",
+ "next_hearing_date": null,
+ "decision_date": "2007-09-28",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Other",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "LIYAKAT KHAN AND ANOTHER",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "TAUQEER AHMAD AND ANOTHER",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": "2007-09-28",
+   "business_date": "2007-09-28",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-09-28",
+   "purpose": "Disposed",
+   "judge": "Other",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2007-09-28",
+   "business_date": "2007-09-12",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-08-24",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": []
+}
