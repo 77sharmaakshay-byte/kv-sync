@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/128/2008:2015-05-12-001",
+ "title": "NARENDRA KUMAR BANSAL versus STATE AND OTHERS",
+ "petitioner": "NARENDRA KUMAR BANSAL",
+ "respondent": "STATE AND OTHERS",
+ "case_no": "WPMS/128/2008",
+ "case_type": "WPMS",
+ "decision_date": "2015-05-12",
+ "cnr": "UKHC010088302008",
+ "doc_kind": "order",
+ "order_type": "WPMS/128/2008",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFBlN5y6IREE5CE27IeHsFj4gjNSfLWY8A5BXEMo80CFW&caseno=WPMS/128/2008&cCode=1&cino=UKHC010088302008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8de0787f923c01255429681197a6b01fc3e505ded8ee560f953dc6866d700b02",
+ "fetched_at": "2026-12-26T16:53:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

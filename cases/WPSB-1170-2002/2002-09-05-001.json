@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/1170/2002:2002-09-05-001",
+ "title": "YOGENDRA SINGH versus U.P. JAL NIGAM and ORS",
+ "petitioner": "YOGENDRA SINGH",
+ "respondent": "U.P. JAL NIGAM and ORS",
+ "case_no": "WPSB/1170/2002",
+ "case_type": "WPSB",
+ "decision_date": "2002-09-05",
+ "cnr": "UKHC010005072002",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/1170/2002",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice P. C. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=CXznOGzoOHcqRrIFKJ9U6KVSfv%2BTfIKbb%2BAkQdy36AAoCIXp%2BmokQ1AispkRVzZ8&caseno=WPSB/1170/2002&cCode=1&cino=UKHC010005072002&state_code=15&court_code=1&&appFlag=",
+ "sha256": "051ba4bca4e8f2585bd00fc4db059d5e8a63b8fe7ffa960cd84c8b90907bab13",
+ "fetched_at": "2026-12-26T17:29:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

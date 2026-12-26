@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/123/1998:2010-06-11-002",
+ "title": "SUPREME COURT MONITORING COMMITTEE versus M.D.D.A. and ORS.",
+ "petitioner": "SUPREME COURT MONITORING COMMITTEE",
+ "respondent": "M.D.D.A. and ORS.",
+ "case_no": "CLCON/123/1998",
+ "case_type": "CLCON",
+ "decision_date": "2010-06-11",
+ "cnr": "UKHC010101822009",
+ "doc_kind": "order",
+ "order_type": "CLCON/123/1998",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=MGXjNlhHc3b4Zkl4Zse2fhxeVItvm%2FOOx7vXiZAlyWXCAyA7RwyiydxDUjg1%2FOyD&caseno=CLCON/123/1998&cCode=1&cino=UKHC010101822009&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7ebdb9a213c049901dc6ceb5d8c0c7b3cd049fba96c9dea22d8149c425711ca9",
+ "fetched_at": "2026-12-26T17:20:18+00:00",
+ "fetched_by": "fetch_live.py"
+}
