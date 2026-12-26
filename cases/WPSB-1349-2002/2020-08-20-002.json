@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/1349/2002:2020-08-20-002",
+ "title": "LOVKUSH versus UTTAR PRADESH JAL NIGAM",
+ "petitioner": "LOVKUSH",
+ "respondent": "UTTAR PRADESH JAL NIGAM",
+ "case_no": "WPSB/1349/2002",
+ "case_type": "WPSB",
+ "decision_date": "2020-08-20",
+ "cnr": "UKHC010005052003",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/1349/2002",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr8vVYmRHXNsAUKn%2BW3J92jxWGE3QNtvTjjzdQSZ5mKBD&caseno=WPSB/1349/2002&cCode=1&cino=UKHC010005052003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a53fd7b5c1fbcbc5dbb33c7772e9cbbd65ce12917322b3e23f0a189bccf6b046",
+ "fetched_at": "2026-12-26T07:42:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,70 @@
+{
+ "cnr_number": "UKHC010095342008",
+ "case_type": "DAO",
+ "filing_number": "DAO /1003473/2008",
+ "filing_date": "2008-03-13",
+ "registration_number": "DAO /31/2008",
+ "registration_date": "2008-03-13",
+ "first_hearing_date": "2008-11-14",
+ "next_hearing_date": null,
+ "decision_date": "2008-11-14",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Other",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Tehri Garhwal",
+ "petitioners": [
+  {
+   "name": "ANIL BHANDARI",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "NATIONAL INSURANCE COY LTD",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": "2008-11-14",
+   "business_date": "2008-11-14",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2008-11-14",
+   "business_date": "2008-11-14",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-11-14",
+   "purpose": "Disposed",
+   "judge": "Other",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-11-03",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-03-14",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": []
+}

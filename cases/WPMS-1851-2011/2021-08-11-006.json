@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1851/2011:2021-08-11-006",
+ "title": "M/S ASP SEALING PRODUCTS LTD versus EMPLOYEES PROVIDENT FUND ORGANIZATION",
+ "petitioner": "M/S ASP SEALING PRODUCTS LTD",
+ "respondent": "EMPLOYEES PROVIDENT FUND ORGANIZATION",
+ "case_no": "WPMS/1851/2011",
+ "case_type": "WPMS",
+ "decision_date": "2021-08-11",
+ "cnr": "UKHC010002612011",
+ "doc_kind": "order",
+ "order_type": "WPMS/1851/2011",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoc%2Bm6sNVCQpITH%2B5qO7FdMTbx3R6rybqqrmwphW%2FKqVQ&caseno=WPMS/1851/2011&cCode=1&cino=UKHC010002612011&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2fc170fe687f7ca79cc04a33fdfd01bacf46203ccef6d9d8ac4b07c5abcca2a1",
+ "fetched_at": "2026-12-26T07:46:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

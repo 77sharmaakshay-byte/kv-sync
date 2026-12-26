@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/78/2012:2015-04-03-010",
+ "title": "Member Secretary National Legal Services Authority versus State Of Uttarakhand And Ors.",
+ "petitioner": "Member Secretary National Legal Services Authority",
+ "respondent": "State Of Uttarakhand And Ors.",
+ "case_no": "WPPIL/78/2012",
+ "case_type": "WPPIL",
+ "decision_date": "2015-04-03",
+ "cnr": "UKHC010003322012",
+ "doc_kind": "order",
+ "order_type": "WPPIL/78/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrKrzmaS4BX%2BYlPpm6ks0caixOijyY3py%2FAEC%2FXd%2Bw098&caseno=WPPIL/78/2012&cCode=1&cino=UKHC010003322012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "556ecfa41d94e15a521e6382cd2ecf4de401fcb7d6546e07fc5239c43a905728",
+ "fetched_at": "2026-12-26T07:45:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

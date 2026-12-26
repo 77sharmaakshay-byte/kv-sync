@@ -1,24 +1,72 @@
 {
  "cnr_number": "UKHC010112012021",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPCRL",
+ "filing_number": "WPCRL /6428/2021",
+ "filing_date": "2021-09-15",
+ "registration_number": "WPCRL /1712/2021",
+ "registration_date": "2021-09-15",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2021-09-16",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Sri Narayan Singh Dhanik, J.",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "KULDEEP KUMAR",
+   "advocate": "ABHISHEK VERMA,Mehboob Rahi,Mehboob Rahi, ANKIT AGARWAL,MEHBOOB RAHI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  },
+  {
+   "name": "STATION HOUSE OFFICER POLICE STATION I.T.I. DISTT U.S.NAGAR",
+   "advocate": "G.A."
+  },
+  {
+   "name": "BHUWAN SINGH BISHT",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "380"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2021-09-16",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2021-09-16",
+   "purpose": "Disposed",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2021-09-16",
+   "order_type": "WPCRL/1712/2021",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJt3p0lhwAyPJDw5tlrPsYe45mS8aeKc1lZe0aH%2Fk8wQ&caseno=WPCRL/1712/2021&cCode=1&cino=UKHC010112012021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

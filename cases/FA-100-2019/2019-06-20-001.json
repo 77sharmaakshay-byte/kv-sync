@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:FA/100/2019:2019-06-20-001",
+ "title": "SHEETAL JOSHI versus STATE BANK OF INDIA",
+ "petitioner": "SHEETAL JOSHI",
+ "respondent": "STATE BANK OF INDIA",
+ "case_no": "FA/100/2019",
+ "case_type": "FA",
+ "decision_date": "2019-06-20",
+ "cnr": "UKHC010090692019",
+ "doc_kind": "judgment",
+ "order_type": "FA/100/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF98kvILXtctMCdNBUNrlabd%2BcqhJnVJWCPZxMxK1joPF&caseno=FA/100/2019&cCode=1&cino=UKHC010090692019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "13ffad04faa2db948acd8978597323db1234e969ec1c55051a1c598536d70855",
+ "fetched_at": "2026-12-26T07:42:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

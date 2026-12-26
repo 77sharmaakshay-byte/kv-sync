@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPA/987/2019:2020-12-21-002",
+ "title": "M/S DATT INFRASTRUCTURE AND SERVICES LTD. versus THE UTTARAKHAND POWER CORPORATION LTD.",
+ "petitioner": "M/S DATT INFRASTRUCTURE AND SERVICES LTD.",
+ "respondent": "THE UTTARAKHAND POWER CORPORATION LTD.",
+ "case_no": "SPA/987/2019",
+ "case_type": "SPA",
+ "decision_date": "2020-12-21",
+ "cnr": "UKHC010183592019",
+ "doc_kind": "order",
+ "order_type": "SPA/987/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF1HSa0hhD6oTLAeMg8ZlFKGvBiC2mwoCdfdW4v8%2FG6G8&caseno=SPA/987/2019&cCode=1&cino=UKHC010183592019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1edfbe4c4ce823dc123f6e3996beeb3e6a1ca53b8f88c37ca562659d6dd9e695",
+ "fetched_at": "2026-12-26T07:44:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2050/2010:2020-09-15-003",
+ "title": "INDIA GLYCOLS LTD. versus EMPLOYEES PROVIDENT FUND ORGANISATION",
+ "petitioner": "INDIA GLYCOLS LTD.",
+ "respondent": "EMPLOYEES PROVIDENT FUND ORGANISATION",
+ "case_no": "WPMS/2050/2010",
+ "case_type": "WPMS",
+ "decision_date": "2020-09-15",
+ "cnr": "UKHC010004442010",
+ "doc_kind": "order",
+ "order_type": "WPMS/2050/2010",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdDP8abn94rdDSm5SDp4BJLew1RDeQArKB%2FbIVeSHOXWz&caseno=WPMS/2050/2010&cCode=1&cino=UKHC010004442010&state_code=15&court_code=1&&appFlag=",
+ "sha256": "63bf9c126ad8bafd8284317b291d532184d3e7e3a48cedd059582b954c6e9732",
+ "fetched_at": "2026-12-26T07:44:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

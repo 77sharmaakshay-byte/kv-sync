@@ -6,7 +6,7 @@
  "registration_number": "SPA /275/2026",
  "registration_date": "2026-06-17",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-15",
+ "next_hearing_date": "2027-02-18",
  "decision_date": null,
  "case_stage": "FOR FINAL HEARING -40",
  "status": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "ANUJ KUMAR SHARMA",
-   "advocate": "C S RAWAT,RAJNI SUPYAL/LATWAL,RAJNI SUPYAL/LATWAL, ,VAIBHAV GUPTA,VIVEK KUMAR,RAJNI SUPYAL/LATWAL"
+   "advocate": "C S RAWAT,VAIBHAV GUPTA,VAIBHAV GUPTA, ,RAJNI SUPYAL/LATWAL,VIVEK KUMAR,VAIBHAV GUPTA"
   }
  ],
  "respondents": [
@@ -57,6 +57,20 @@
    "purpose": "Time Barred (Fresh Cases) -247",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": "2027-02-18",
+   "business_date": "2026-12-17",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-16",
+   "business_date": "2026-12-15",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "STAND OUT CAUSE LIST"
   },
   {
    "hearing_date": "2026-12-15",

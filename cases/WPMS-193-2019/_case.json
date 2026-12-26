@@ -1,0 +1,91 @@
+{
+ "cnr_number": "UKHC010010722019",
+ "case_type": "WPMS",
+ "filing_number": "WPMS /621/2019",
+ "filing_date": "2019-01-15",
+ "registration_number": "WPMS /193/2019",
+ "registration_date": "2019-01-15",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2019-04-26",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Singh",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "M/S THDC INDIA LTD.",
+   "advocate": "SHOBHIT SAHARIA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "REGIONAL PROVIDENT FUND COMMISSIONER-I",
+   "advocate": ""
+  },
+  {
+   "name": "PUNJAB NATIONAL BANK BRANCH THDC  INDIA LIMITED PRAGATIPURAM BY PASS ROAD RISHIKESH 249201",
+   "advocate": "I P KOHLI"
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2019-01-16",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-04-26",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2019-03-13",
+   "business_date": "2019-01-21",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-01-21",
+   "business_date": "2019-01-16",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2019-01-21",
+   "order_type": "WPMS/193/2019",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7cYVcFhP9wBKjPPawP5tlJwlWocQBBylG2dDVMp76yr&caseno=WPMS/193/2019&cCode=1&cino=UKHC010010722019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-04-26",
+   "order_type": "WPMS/193/2019",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7cYVcFhP9wBKjPPawP5tlJibl0VFdPuW95hQrCz%2F26n&caseno=WPMS/193/2019&cCode=1&cino=UKHC010010722019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

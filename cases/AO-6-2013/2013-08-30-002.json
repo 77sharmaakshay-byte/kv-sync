@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:AO/6/2013:2013-08-30-002",
+ "title": "UNITED INDIA INSURANCE COMPANY LTD versus PIYUSH GUPTA",
+ "petitioner": "UNITED INDIA INSURANCE COMPANY LTD",
+ "respondent": "PIYUSH GUPTA",
+ "case_no": "AO/6/2013",
+ "case_type": "AO",
+ "decision_date": "2013-08-30",
+ "cnr": "UKHC010008182013",
+ "doc_kind": "order",
+ "order_type": "AO/6/2013",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIWKO0pYD5c%2FqB2isR2siqY%2BMJBY%2F5%2BzVqFzlvfeYcYVM&caseno=AO/6/2013&cCode=1&cino=UKHC010008182013&state_code=15&court_code=1&&appFlag=",
+ "sha256": "25280c75abdfce472c76b480577c9ea179171dcfb362ce1523a93e784199b5c5",
+ "fetched_at": "2026-12-26T07:42:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/23586/1999:2003-07-30-001",
+ "title": "V.K.JOHRI versus M.D., JAL NIGAM and ORS.",
+ "petitioner": "V.K.JOHRI",
+ "respondent": "M.D., JAL NIGAM and ORS.",
+ "case_no": "WPMB/23586/1999",
+ "case_type": "WPMB",
+ "decision_date": "2003-07-30",
+ "cnr": "UKHC010016162003",
+ "doc_kind": "judgment",
+ "order_type": "WPMB/23586/1999",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice P. C. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr6fv%2Bhf1EeOB0mgj59T2qU483dVFs3lzjzBUobSV1T7h&caseno=WPMB/23586/1999&cCode=1&cino=UKHC010016162003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "355fedf823402a8c855ce2bd95dd3b1f4b6f74a83c7c986729bfe85766a971d4",
+ "fetched_at": "2026-12-26T07:59:25+00:00",
+ "fetched_by": "fetch_live.py"
+}
