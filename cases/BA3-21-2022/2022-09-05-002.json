@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA3/21/2022:2022-09-05-002",
+ "title": "KADIR versus STATE OF UTTARAKHAND",
+ "petitioner": "KADIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA3/21/2022",
+ "case_type": "BA3",
+ "decision_date": "2022-09-05",
+ "cnr": "UKHC010075742022",
+ "doc_kind": "judgment",
+ "order_type": "BA3/21/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0ylXL6YK2%2BYilsTGpU3CPO9VCH2iqjAcYleGVH%2FlSvCv&caseno=BA3/21/2022&cCode=1&cino=UKHC010075742022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0a78263d8afc308274251e825ca4af7dc1cc4f4f0391a8304b48d2d621f52912",
+ "fetched_at": "2026-12-26T07:02:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

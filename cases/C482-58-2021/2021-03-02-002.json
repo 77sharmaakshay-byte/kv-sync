@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C482/58/2021:2021-03-02-002",
+ "title": "VIJAY versus STATE OF UTTARAKHAND",
+ "petitioner": "VIJAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "C482/58/2021",
+ "case_type": "C482",
+ "decision_date": "2021-03-02",
+ "cnr": "UKHC010006032021",
+ "doc_kind": "order",
+ "order_type": "C482/58/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPUuPSTW85gHqkHK6gnOm3NO9Q1d9naBQU9K7Lom43Pu&caseno=C482/58/2021&cCode=1&cino=UKHC010006032021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fd42b7e2c6f5d3a7f3efc82d0150db035ab392dd7ad93b73f3a18abf4563f9fa",
+ "fetched_at": "2026-12-26T06:52:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

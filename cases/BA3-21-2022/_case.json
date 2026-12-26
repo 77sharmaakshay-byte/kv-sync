@@ -1,24 +1,110 @@
 {
  "cnr_number": "UKHC010075742022",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "filing_number": "BA3 /4171/2022",
+ "filing_date": "2022-06-09",
+ "registration_number": "BA3 /21/2022",
+ "registration_date": "2022-06-09",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2022-09-05",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "KADIR",
+   "advocate": "ABHISHEK VERMA,MEHBOOB RAHI,MEHBOOB RAHI, ,MEHBOOB RAHI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "439"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2022-06-10",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2022-09-05",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2022-09-05",
+   "business_date": "2022-09-02",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-09-02",
+   "business_date": "2022-07-22",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-07-22",
+   "business_date": "2022-07-08",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-07-08",
+   "business_date": "2022-06-10",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2022-06-10",
+   "order_type": "BA3/21/2022",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0ylXL6YK2%2BYilsTGpU3CPO%2FQh28DZz12GyS%2BX2KWSFEl&caseno=BA3/21/2022&cCode=1&cino=UKHC010075742022&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-09-05",
+   "order_type": "BA3/21/2022",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0ylXL6YK2%2BYilsTGpU3CPO9VCH2iqjAcYleGVH%2FlSvCv&caseno=BA3/21/2022&cCode=1&cino=UKHC010075742022&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-07-08",
+   "order_type": "BA3/21/2022",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0ylXL6YK2%2BYilsTGpU3CPO%2F8DwSacFdzroO4fRyPnils&caseno=BA3/21/2022&cCode=1&cino=UKHC010075742022&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

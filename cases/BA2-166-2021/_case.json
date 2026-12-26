@@ -1,24 +1,279 @@
 {
  "cnr_number": "UKHC010125642021",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "filing_number": "BA2 /7198/2021",
+ "filing_date": "2021-10-07",
+ "registration_number": "BA2 /166/2021",
+ "registration_date": "2021-10-07",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2023-02-25",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "LAKHVINDER SINGH ALIAS LAKKHI",
+   "advocate": "ABHISHEK VERMA,MEHBOOB RAHI,MEHBOOB RAHI, MEHBOOB RAHI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "302,307,353,34"
+  },
+  {
+   "act": "Indian Forest Act, 1927 (Act No. 16 of 1927)",
+   "sections": "26"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2021-10-08",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-02-25",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2023-02-25",
+   "business_date": "2023-01-18",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-01-18",
+   "business_date": "2023-01-13",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-12-09",
+   "business_date": "2022-12-02",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-12-02",
+   "business_date": "2022-11-04",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-11-04",
+   "business_date": "2022-10-14",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-10-14",
+   "business_date": "2022-08-27",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-08-27",
+   "business_date": "2022-08-26",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-08-26",
+   "business_date": "2022-07-29",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-07-29",
+   "business_date": "2022-06-29",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2022-05-06",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-05-06",
+   "business_date": "2022-03-25",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2022-03-11",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-03-02",
+   "business_date": "2022-01-05",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-01-05",
+   "business_date": "2021-11-29",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-11-29",
+   "business_date": "2021-10-29",
+   "purpose": "FOR FURTHER HEARING (TOP) -265",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": "2021-10-29",
+   "business_date": "2021-10-08",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2021-10-08",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTUhTZmWZFglcMIIsABeHOGz&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-10-29",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTVPoIfw20f3VVKpBl4oC4Bb&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-11-29",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTUBYo6zXtTxNULMliJnS4yb&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-01-05",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTVf8za2GhIVLCBm0ZkhEzGH&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-03-25",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTUnT%2FNjYfviy6HK5K%2BkQ%2BBh&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-05-06",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTUJxYTnWgDxBfs7rJst1Q0O&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-06-29",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTVNuGOJXT8h05kaOLWjAsB0&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-08-27",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTVfxwdXEYIOqFJqDY%2FF%2FL1k&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-09-16",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTW339yANq1tTDLyhtXJcOAC&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-11-04",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTUEyHUqji0iUGbDEBYuH3ht&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-12-09",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTUm3tzS7LyfKj3XuZaI2b5O&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-02-25",
+   "order_type": "BA2/166/2021",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHLFvWjOdCZXsMP5sp29aTVIdOSyIlDW2Hx1ynDNYZNT&caseno=BA2/166/2021&cCode=1&cino=UKHC010125642021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
