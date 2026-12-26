@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/565/2006:2006-07-18-001",
+ "title": "MEHTAB versus STATE",
+ "petitioner": "MEHTAB",
+ "respondent": "STATE",
+ "case_no": "BA1/565/2006",
+ "case_type": "BA1",
+ "decision_date": "2006-07-18",
+ "cnr": "UKHC010050682006",
+ "doc_kind": "judgment",
+ "order_type": "BA1/565/2006",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FqDBsDHvzMM9z57RVihxzNAD7WnfSOT7ptwvBHntTKinZ9GmeRoGaU%2BYiAdvQNuC&caseno=BA1/565/2006&cCode=1&cino=UKHC010050682006&state_code=15&court_code=1&&appFlag=",
+ "sha256": "815402e76f2b005a41bf7d1d9b37afa9e23a63d9b2a6fedc1f1afcc340fbfb92",
+ "fetched_at": "2026-12-26T11:37:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

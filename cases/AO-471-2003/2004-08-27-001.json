@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:AO/471/2003:2004-08-27-001",
+ "title": "UNITED INDIA INSURANCE CO. LTD versus SMT. URMILA UNIYAL and ORS",
+ "petitioner": "UNITED INDIA INSURANCE CO. LTD",
+ "respondent": "SMT. URMILA UNIYAL and ORS",
+ "case_no": "AO/471/2003",
+ "case_type": "AO",
+ "decision_date": "2004-08-27",
+ "cnr": "UKHC010038772003",
+ "doc_kind": "judgment",
+ "order_type": "AO/471/2003",
+ "judges": [
+  "Hon'ble Mr. Justice P. C. Verma,Hon'ble Mr. Justice B. S. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtrxcqIh17o6dAgd5L3CIhXGHDcDBvGA2bJ0k7XTvIdXjQ&caseno=AO/471/2003&cCode=1&cino=UKHC010038772003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a7abf2552967618f512fcf8b341794bb1254e7bdecb88a5e06bd3457c2cfd7bc",
+ "fetched_at": "2026-12-26T11:16:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,63 @@
+{
+ "cnr_number": "UKHC010119252007",
+ "case_type": "DAO",
+ "filing_number": "DAO /1004143/2007",
+ "filing_date": "2007-07-05",
+ "registration_number": "DAO /83/2007",
+ "registration_date": "2007-07-05",
+ "first_hearing_date": "2007-11-23",
+ "next_hearing_date": null,
+ "decision_date": "2007-11-23",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Other",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Chamoli",
+ "petitioners": [
+  {
+   "name": "NATIONAL INSURANCE COMPANY LTD.",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "BHASKARANAND AND ANR.",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2007-11-23",
+   "purpose": "Disposed",
+   "judge": "Other",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2007-11-23",
+   "business_date": "2007-11-23",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2007-11-23",
+   "business_date": "2007-10-01",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-07-30",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": []
+}
