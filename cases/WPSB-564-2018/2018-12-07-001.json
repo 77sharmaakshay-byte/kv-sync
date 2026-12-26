@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/564/2018:2018-12-07-001",
+ "title": "RAJESH TYAGI versus STATE BANK OF INDIA",
+ "petitioner": "RAJESH TYAGI",
+ "respondent": "STATE BANK OF INDIA",
+ "case_no": "WPSB/564/2018",
+ "case_type": "WPSB",
+ "decision_date": "2018-12-07",
+ "cnr": "UKHC010176072018",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/564/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1Ue%2B9ZaNWmyeb7a3Hbxv8wP9%2BtXpnImtIA1r03AKFuR&caseno=WPSB/564/2018&cCode=1&cino=UKHC010176072018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9acdca23ac6397bf5db5b06a34d209ebe75903f0a8227335ad70cba492cd51c6",
+ "fetched_at": "2026-12-26T09:07:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

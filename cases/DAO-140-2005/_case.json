@@ -1,0 +1,70 @@
+{
+ "cnr_number": "UKHC010110522005",
+ "case_type": "DAO",
+ "filing_number": "DAO /1003833/2005",
+ "filing_date": "2005-12-01",
+ "registration_number": "DAO /140/2005",
+ "registration_date": "2005-12-01",
+ "first_hearing_date": "2006-05-05",
+ "next_hearing_date": null,
+ "decision_date": "2006-05-05",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Other",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "NATIONAL INSURANCE CO. LTD.",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "VIJAY SINGH RAWAT and ANR.",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": "2006-05-05",
+   "business_date": "2006-05-05",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2006-05-05",
+   "business_date": "2006-05-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-05-05",
+   "purpose": "Disposed",
+   "judge": "Other",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-03-01",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2005-12-02",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": []
+}

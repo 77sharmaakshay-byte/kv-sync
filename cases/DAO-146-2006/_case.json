@@ -1,0 +1,63 @@
+{
+ "cnr_number": "UKHC010111832006",
+ "case_type": "DAO",
+ "filing_number": "DAO /1004139/2006",
+ "filing_date": "2006-09-27",
+ "registration_number": "DAO /146/2006",
+ "registration_date": "2006-09-27",
+ "first_hearing_date": "2006-11-07",
+ "next_hearing_date": null,
+ "decision_date": "2006-11-07",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Other",
+ "bench_type": "",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Bageshwar",
+ "petitioners": [
+  {
+   "name": "NATIONAL INSURANCE CO.LTD.",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "SMT. HEMA DEVI and OTHERS",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": "2006-11-07",
+   "business_date": "2006-11-07",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2006-11-07",
+   "business_date": "2006-11-07",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-11-07",
+   "purpose": "Disposed",
+   "judge": "Other",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-09-28",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": []
+}

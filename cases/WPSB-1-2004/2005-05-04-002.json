@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/1/2004:2005-05-04-002",
+ "title": "PREM SAGAR versus STATE and ORS.",
+ "petitioner": "PREM SAGAR",
+ "respondent": "STATE and ORS.",
+ "case_no": "WPSB/1/2004",
+ "case_type": "WPSB",
+ "decision_date": "2005-05-04",
+ "cnr": "UKHC010043492004",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/1/2004",
+ "judges": [
+  "Hon'ble Mr. Justice P. C. Verma,Hon'ble Mr. Justice B. S. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=uW%2Bn37LFVnslSkp6Wc1vINgc3N3aX8kmWMAwbRibEd65ZzFe%2BhmDbGquZc4jIose&caseno=WPSB/1/2004&cCode=1&cino=UKHC010043492004&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0402e5d0b9d231a1132734cfb1532125daac88a9d7f28a812a166d0a46f1ab0e",
+ "fetched_at": "2026-12-26T09:30:09+00:00",
+ "fetched_by": "fetch_live.py"
+}
