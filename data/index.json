@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T07:41+00:00",
+ "generated_at": "2026-12-26T08:24+00:00",
  "dates": [
   "2026-12-24",
   "2026-12-23",
@@ -3351,6 +3351,14 @@
    "a": 2
   },
   {
+   "id": "AO-1043-1995",
+   "case_no": "AO/1043/1995",
+   "title": "JAGAT SINGH v. SHAMSHAD ALI AND ANOTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "AO-105-2021",
    "case_no": "AO/105/2021",
    "title": "UTTARAKHAND TRANSPORT CORPROATION v. FURKAAN   Advocate- ,VIJAY BHATT,DEVENDRA  PANT,MUKUL DANGI 1123",
@@ -3847,6 +3855,24 @@
    "a": 2
   },
   {
+   "id": "AO-125-2004",
+   "case_no": "AO/125/2004",
+   "title": "KHEM  KARAN and ORS v. DIVYA PRAKASH SINGH and ANOTHER",
+   "advocates": [
+    "D S PATNI,"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "AO-126-1999",
+   "case_no": "AO/126/1999",
+   "title": "NATIONAL INSURANCE CO. LTD. v. AILA DEVI and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "AO-126-2003",
    "case_no": "AO/126/2003",
    "title": "OM PRAKASH v. REGIONAL MANAGEER DEHRADUN",
@@ -4156,6 +4182,14 @@
    "a": 2
   },
   {
+   "id": "AO-136-1994",
+   "case_no": "AO/136/1994",
+   "title": "M/S UNITED INDIA INSURANCE CO. LTD. v. SMT. SAROJ AND OTHERS   Advocate- PRADEEP JOSHI 1123",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "AO-136-2019",
    "case_no": "AO/136/2019",
    "title": "UTTARAKHAND TRANSPORT CORPORATION v. GAURAV SINGH RANA   Advocate- ,TARUN PANDE 1123",
@@ -4383,6 +4417,14 @@
    "a": 2
   },
   {
+   "id": "AO-143-2007",
+   "case_no": "AO/143/2007",
+   "title": "SMT. BEENA VAISNAV AND OTHERS v. NATIONAL INSURANCE CO. LTD. AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "AO-143-2025",
    "case_no": "AO/143/2025",
    "title": "NEW INDIA ASSURANCE COMPANY LIMITED v. SUMITRA MAZUMDAR",
@@ -4518,6 +4560,14 @@
    "a": 2
   },
   {
+   "id": "AO-147-2004",
+   "case_no": "AO/147/2004",
+   "title": "LAXMINARAYAN v. JOGENDER SINGH and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "AO-148-2026",
    "case_no": "AO/148/2026",
    "title": "THE ORIENTAL INSURANCE CO LTD v. SATISH",
@@ -4555,6 +4605,14 @@
     "DEPUTY  S.G.,RAJESH SHARMA"
    ],
    "next_date": "2026-09-10",
+   "a": 2
+  },
+  {
+   "id": "AO-1490-2001",
+   "case_no": "AO/1490/2001",
+   "title": "AKBAR ALI and ORS. v. MOTOR ACCIDENT CLAIM TRIBUNAL and ORS.",
+   "advocates": [],
+   "next_date": null,
    "a": 2
   },
   {
@@ -4617,6 +4675,14 @@
    ],
    "next_date": "2026-11-04",
    "a": 2
+  },
+  {
+   "id": "AO-1521-2001",
+   "case_no": "AO/1521/2001",
+   "title": "SMT. DHANULI DEVI v. INDRA BOND and ANOTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "AO-154-2020",
@@ -4808,6 +4874,17 @@
     "VAIBHAV MAHTOLIA"
    ],
    "next_date": "2026-12-23",
+   "a": 2
+  },
+  {
+   "id": "AO-16-2008",
+   "case_no": "AO/16/2008",
+   "title": "UNITED INDIA INSURANCE CO. LTD. v. MUKHTIYAR SINGH AND OTHERS",
+   "advocates": [
+    "D S PATNI,",
+    "PRABHAT PANDE"
+   ],
+   "next_date": null,
    "a": 2
   },
   {
@@ -6692,12 +6769,40 @@
    "a": 1
   },
   {
+   "id": "AO-224-2009",
+   "case_no": "AO/224/2009",
+   "title": "BHOLA SINGH v. SMT VIDHYA DEVI and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "AO-224-2011",
+   "case_no": "AO/224/2011",
+   "title": "HARJINDER SINGH v. THE NATIONAL INSURANCE COMPANY LTD",
+   "advocates": [
+    "D S PATNI,",
+    "GIRISH CHANDRA LAKHCHAURA,RAJESH CHANDRA SHARMA,RAJESH CHANDRA SHARMA, RAJESH CHANDRA SHARMA",
+    "SANDEEP ADHIKARI"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "AO-224-2024",
    "case_no": "AO/224/2024",
    "title": "THE UNITED INDIA INSURANCE COMPANY LTD v. PUSHPLATA",
    "advocates": [],
    "next_date": "2025-07-24",
    "a": 1
+  },
+  {
+   "id": "AO-225-2005",
+   "case_no": "AO/225/2005",
+   "title": "U.P.S.R.T.C. v. VIKRAM SINGH and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "AO-226-2020",
@@ -6739,6 +6844,18 @@
     "MOHD AZIM,RAM KISHORE ARYA,RAM KISHORE ARYA, RAM KISHORE ARYA"
    ],
    "next_date": "2026-12-12",
+   "a": 2
+  },
+  {
+   "id": "AO-228-2009",
+   "case_no": "AO/228/2009",
+   "title": "REGIONAL MANAGER UTTARAKHAND TRANSPORT CORPORATION v. SHAKIL and OTHERS",
+   "advocates": [
+    "D S PATNI,",
+    "HIMANSHU PAL",
+    "R C SHARMA,G C LAKHECHAURA"
+   ],
+   "next_date": null,
    "a": 2
   },
   {
@@ -6964,6 +7081,22 @@
    ],
    "next_date": "2026-12-12",
    "a": 2
+  },
+  {
+   "id": "AO-235-1999",
+   "case_no": "AO/235/1999",
+   "title": "BABU RAM and OTHERS v. SMT. BHAGWATI and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "AO-235-2005",
+   "case_no": "AO/235/2005",
+   "title": "PAN SINGH v. VISHNU DATT and ANR.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "AO-235-2010",
@@ -8395,6 +8528,14 @@
    "a": 2
   },
   {
+   "id": "AO-281-2005",
+   "case_no": "AO/281/2005",
+   "title": "SHRI DINESH MEHTA v. PREMA SAH JAGATI  and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "AO-281-2012",
    "case_no": "AO/281/2012",
    "title": "UTTARAKHAND POWER CORPORATION LTD. v. EMPLOYEES STATE INSURANCE CORPORATION",
@@ -8472,6 +8613,14 @@
    ],
    "next_date": "2026-12-12",
    "a": 2
+  },
+  {
+   "id": "AO-283-2005",
+   "case_no": "AO/283/2005",
+   "title": "PRAHLAD GIRI GOSWAMI v. ARORA TRANSPORT COMP. and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "AO-283-2014",
@@ -8606,6 +8755,14 @@
    ],
    "next_date": "2026-11-17",
    "a": 2
+  },
+  {
+   "id": "AO-288-2003",
+   "case_no": "AO/288/2003",
+   "title": "YOGESH UNIYAL v. A.D.J. and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "AO-288-2011",
@@ -8969,6 +9126,27 @@
    "title": "UTTARKAHAND TRANSPORT CORPORATION v. VISHAL GUMBAR",
    "advocates": [
     "ASHISH JOSHI"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "AO-3-2010",
+   "case_no": "AO/3/2010",
+   "title": "BHOLA SINGH v. SAHANAJ BEGAM and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "AO-3-2013",
+   "case_no": "AO/3/2013",
+   "title": "LAKHVINDER SINGH v. SMT. PREMWATI",
+   "advocates": [
+    "D S PATNI,",
+    "DEEPAK RAWAT",
+    "SHRADDHA PANDIT",
+    "TARUN PANDE"
    ],
    "next_date": null,
    "a": 2
@@ -10054,6 +10232,14 @@
     "RAJAT KHOLIA,NIPUSH MOLA JOSHI,NIPUSH MOLA JOSHI, ,NIPUSH MOLA JOSHI"
    ],
    "next_date": "2026-12-17",
+   "a": 2
+  },
+  {
+   "id": "AO-339-2003",
+   "case_no": "AO/339/2003",
+   "title": "BALBIR SINGH v. MUNNA SINGH and ORS.",
+   "advocates": [],
+   "next_date": null,
    "a": 2
   },
   {
@@ -12025,6 +12211,17 @@
    "a": 2
   },
   {
+   "id": "AO-404-2012",
+   "case_no": "AO/404/2012",
+   "title": "SMT. ANITA ALIAS NITA v. NATIONAL INSURANCE COMPANY LTD.",
+   "advocates": [
+    "D S PATNI,",
+    "RAMJI SHRIVASTAVA"
+   ],
+   "next_date": "2026-09-18",
+   "a": 2
+  },
+  {
    "id": "AO-404-2026",
    "case_no": "AO/404/2026",
    "title": "KHEMRAJ BHANDARI v. MEENA DEVI",
@@ -12169,6 +12366,17 @@
     "SHOBHIT SAHARIA"
    ],
    "next_date": "2026-12-11",
+   "a": 2
+  },
+  {
+   "id": "AO-409-2018",
+   "case_no": "AO/409/2018",
+   "title": "UNIVERSAL FILLING STATION v. NATIONAL INSURANCE CO. DEHRADUN",
+   "advocates": [
+    "D S PATNI,",
+    "NALIN SAUN"
+   ],
+   "next_date": null,
    "a": 2
   },
   {
@@ -13287,6 +13495,16 @@
    "a": 2
   },
   {
+   "id": "AO-444-2008",
+   "case_no": "AO/444/2008",
+   "title": "BALWANT SINGH AND ANOTHER v. CHAIRMAN/M.D. AND OTHERS",
+   "advocates": [
+    "D S PATNI,"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "AO-444-2012",
    "case_no": "AO/444/2012",
    "title": "SMT. VIMLA DEVI v. UTTARAKHAND TRANSPORT CORPORATION LTD",
@@ -13731,6 +13949,16 @@
     "C.S.C."
    ],
    "next_date": "2026-12-18",
+   "a": 2
+  },
+  {
+   "id": "AO-46-2005",
+   "case_no": "AO/46/2005",
+   "title": "HARISH CHAND v. PUSKAR SINGH BISHT and ORS.",
+   "advocates": [
+    "D S PATNI,"
+   ],
+   "next_date": null,
    "a": 2
   },
   {
@@ -15413,6 +15641,14 @@
    "a": 2
   },
   {
+   "id": "AO-51-2004",
+   "case_no": "AO/51/2004",
+   "title": "SASBHAJEET PANDEY and ANR v. SALVINDER SINGH and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "AO-51-2005",
    "case_no": "AO/51/2005",
    "title": "CHANDRA PRAKASH and ORS v. SADAFVIN  SARAFRAJ  and ANOTHER",
@@ -15563,6 +15799,17 @@
    "advocates": [],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "AO-52-2012",
+   "case_no": "AO/52/2012",
+   "title": "NAGAR NIGAM HAIRDWAR, v. NATIONAL INSURANCE COMPANY LIMITED",
+   "advocates": [
+    "D S PATNI,",
+    "PANKAJ MIGLANI,LALIT MIGLANI,LALIT MIGLANI, ,LALIT MIGLANI"
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "AO-521-2017",
@@ -16657,6 +16904,18 @@
    "a": 2
   },
   {
+   "id": "AO-6-2013",
+   "case_no": "AO/6/2013",
+   "title": "UNITED INDIA INSURANCE COMPANY LTD v. PIYUSH GUPTA",
+   "advocates": [
+    "D S PATNI,",
+    "PRABHAT PANDE,B M PINGAL",
+    "SHRADDHA PANDIT ,PRABHAT PANDE"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "AO-6-2021",
    "case_no": "AO/6/2021",
    "title": "BHAJAN SINGH v. UNITED INDIA INSURANCE COMPANY LTD.",
@@ -16666,6 +16925,14 @@
    ],
    "next_date": "2026-10-26",
    "a": 1
+  },
+  {
+   "id": "AO-602-2006",
+   "case_no": "AO/602/2006",
+   "title": "DELHI TRANSPORT CORPORATION v. MANASVI JAIN AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "AO-602-2015",
@@ -16679,6 +16946,14 @@
    ],
    "next_date": "2025-10-30",
    "a": 2
+  },
+  {
+   "id": "AO-603-2006",
+   "case_no": "AO/603/2006",
+   "title": "DELHI TRANSPORT CORPORATION v. MANASVI JAIN AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "AO-603-2012",
@@ -16838,6 +17113,17 @@
    "advocates": [],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "AO-63-2008",
+   "case_no": "AO/63/2008",
+   "title": "SMT. RUKMA DEVI v. NATIONAL INSURANCE CO. LTD. AND OTHERS",
+   "advocates": [
+    "D S PATNI,",
+    "RAJENDRA DOBHAL"
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "AO-63-2019",
@@ -17735,6 +18021,16 @@
    "a": 2
   },
   {
+   "id": "AO-78-2008",
+   "case_no": "AO/78/2008",
+   "title": "RAJ APL SINGH and ANOTHER v. RAMANUJ GUPTA and ANOTHER",
+   "advocates": [
+    "D S PATNI"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "AO-78-2021",
    "case_no": "AO/78/2021",
    "title": "TUSHAR GUPTA v. SHUBHANJALI CHAUDHARY",
@@ -17755,6 +18051,14 @@
    ],
    "next_date": "2026-12-22",
    "a": 2
+  },
+  {
+   "id": "AO-780-1997",
+   "case_no": "AO/780/1997",
+   "title": "SMT. MADHURI RAWAT and OTHERS v. SHRI YOGAMBER SINGH RAWAT and ANOTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "AO-780-2006",
@@ -18039,6 +18343,14 @@
    "advocates": [],
    "next_date": null,
    "a": 2
+  },
+  {
+   "id": "AO-84-2009",
+   "case_no": "AO/84/2009",
+   "title": "DEEPAK PANDEY v. NATIONAL INSURANCE COMPANY LTD and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "AO-84-2012",
@@ -18349,6 +18661,14 @@
    "a": 2
   },
   {
+   "id": "AO-96-2002",
+   "case_no": "AO/96/2002",
+   "title": "SMT. NEENA SHEKHAR and ANR. v. ADDL. DISTRICT JUDGE/2ND F.T.C. HARIDWAR and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "AO-96-2010",
    "case_no": "AO/96/2010",
    "title": "MEWA RAM and OTHERS v. PAWAN BISHT and OTHERS",
@@ -18517,6 +18837,14 @@
    "id": "AO-9900014-2001",
    "case_no": "AO/9900014/2001",
    "title": "VIJAY SINGH RANA v. SMT. NASEEMA and ANR.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "AO-9900014-2003",
+   "case_no": "AO/9900014/2003",
+   "title": "U.P. S.R.T.C. v. TAHIR MALIK and ANR.",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -18773,6 +19101,17 @@
    "case_no": "ARBAP/4/2011",
    "title": "M/S RIDDHI SIDDHI GLUCO BIOLS LTD v. M/S SSP PVT. LTD.",
    "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "ARBAP-4-2019",
+   "case_no": "ARBAP/4/2019",
+   "title": "M/S SRF LIMITED v. UTTARAKHAND POWER CORPORATION LIMITED",
+   "advocates": [
+    "D S PATNI",
+    "P C PETSHALI,PRASANNA KARNATAK,PRASANNA KARNATAK, PRASANNA KARNATAK"
+   ],
    "next_date": null,
    "a": 2
   },
@@ -31690,7 +32029,7 @@
     "B M PINGAL",
     "G.A."
    ],
-   "next_date": "2026-12-14",
+   "next_date": null,
    "a": 2
   },
   {
@@ -50544,6 +50883,14 @@
    "a": 2
   },
   {
+   "id": "C482-1046-2006",
+   "case_no": "C482/1046/2006",
+   "title": "GULJAR SINGH v. STATE AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "C482-1046-2018",
    "case_no": "C482/1046/2018",
    "title": "Surendra Singh Alias Chinder AND ANOTHER v. State Of Uttarakhand AND ANOTHER   Advocate- G.A. 1123",
@@ -60633,6 +60980,14 @@
    "id": "C482-449-2015",
    "case_no": "C482/449/2015",
    "title": "Bishan Singh AND OTHERS v. Anand Singh Bisht",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "C482-45-2002",
+   "case_no": "C482/45/2002",
+   "title": "GULZAR SINGH v. DEVI DATT and ORS.",
    "advocates": [],
    "next_date": null,
    "a": 2
@@ -78775,6 +79130,14 @@
    "a": 1
   },
   {
+   "id": "CEXA-6-2007",
+   "case_no": "CEXA/6/2007",
+   "title": "COMMISSIONER OF CENTRAL EXCISE MEERUT v. M/S KOTDWAR STEELS LTD. KOTDWAR",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "CLCON-10-2003",
    "case_no": "CLCON/10/2003",
    "title": "HOSHIYAR SINGH BISHT v. RAM SINGH and ANR.",
@@ -78938,6 +79301,14 @@
    "a": 1
   },
   {
+   "id": "CLCON-11-2012",
+   "case_no": "CLCON/11/2012",
+   "title": "PRADEEP KUMAR KANDPAL and ANOTHER v. BHAJAN SINGH",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "CLCON-110-2007",
    "case_no": "CLCON/110/2007",
    "title": "RAVINDRA SINGH NAYAL v. N.S. NAPACHIYAL",
@@ -79066,6 +79437,14 @@
     "B M PINGAL",
     "C.S.C."
    ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "CLCON-12-2012",
+   "case_no": "CLCON/12/2012",
+   "title": "DIGAMBAR CHANDRA TRIPATHI and ANOTHER v. BHAJAN SINGH",
+   "advocates": [],
    "next_date": null,
    "a": 1
   },
@@ -79257,6 +79636,14 @@
    ],
    "next_date": null,
    "a": 2
+  },
+  {
+   "id": "CLCON-13-2012",
+   "case_no": "CLCON/13/2012",
+   "title": "PURAN CHANDRA JOSHI and ANOTHER v. BHAJAN SINGH",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "CLCON-13-2018",
@@ -79497,6 +79884,14 @@
     "B M PINGAL,NARENDRA BALI,NARENDRA BALI, NARENDRA BALI",
     "SANDEEP KOTHARI"
    ],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "CLCON-150-2007",
+   "case_no": "CLCON/150/2007",
+   "title": "TRILOK SINGH BHANDARI v. D.K. GUPTA AND ANOTHER",
+   "advocates": [],
    "next_date": null,
    "a": 2
   },
@@ -81485,6 +81880,16 @@
    "a": 2
   },
   {
+   "id": "CLCON-244-2019",
+   "case_no": "CLCON/244/2019",
+   "title": "NARENDRA SINGH DHAPOLA v. NEERAJ GANDHI",
+   "advocates": [
+    "D.S. PATNI,DHARMENDRA BARTHWAL"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "CLCON-245-2003",
    "case_no": "CLCON/245/2003",
    "title": "HARISH KUMAR NEGI v. C. FRANCIS ADDITIONAL D.I.G GRUP and ORS",
@@ -82370,6 +82775,14 @@
    "a": 2
   },
   {
+   "id": "CLCON-292-2004",
+   "case_no": "CLCON/292/2004",
+   "title": "SATYA PRAKASH GUPTA and ANOTHER v. S.S.SANDHU and ANOTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "CLCON-292-2013",
    "case_no": "CLCON/292/2013",
    "title": "Smt Savitri Devi Rikhari v. Niteshwar Kumar AND ANOTHER   Advocate- S.C.(U.P.) 1123",
@@ -82381,6 +82794,14 @@
    "id": "CLCON-292-2015",
    "case_no": "CLCON/292/2015",
    "title": "Smt Sangeeta Bisht v. Umakant Panwar AND OTHERS   Advocate- SANDEEP KOTHARI 1123",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "CLCON-293-2004",
+   "case_no": "CLCON/293/2004",
+   "title": "RAKAM PAL v. S.S.SANDHU and ANOTHER",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -85937,6 +86358,16 @@
    "a": 2
   },
   {
+   "id": "CLCON-57-2005",
+   "case_no": "CLCON/57/2005",
+   "title": "SONA SPECIALTIES v. SURYA MOHAN NAUTIYAL",
+   "advocates": [
+    "D S PATNI,"
+   ],
+   "next_date": "2025-02-18",
+   "a": 2
+  },
+  {
    "id": "CLCON-57-2022",
    "case_no": "CLCON/57/2022",
    "title": "INTERARCH MAJDOOR SANGHATHAN SIDCUL PANT NAGAR v. MONOJ KUMAR ROHELA",
@@ -88360,6 +88791,17 @@
    "a": 2
   },
   {
+   "id": "CLCON-895-2018",
+   "case_no": "CLCON/895/2018",
+   "title": "MANOJ AGRAWAL v. FAEEM KHAN",
+   "advocates": [
+    "D S PATNI",
+    "PARIKSHIT SAINI"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "CLCON-896-2018",
    "case_no": "CLCON/896/2018",
    "title": "V.K. JOSHI v. HARVASH SINGH CHUNG",
@@ -88514,6 +88956,17 @@
    ],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "CLCON-971-2018",
+   "case_no": "CLCON/971/2018",
+   "title": "ASHA RAM DOBHAL v. MR. LALIT MOHAN KARNATAK",
+   "advocates": [
+    "ASHUTOSH POSTI",
+    "D.S. PATNI"
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "CLCON-98-2016",
@@ -89177,6 +89630,17 @@
    ],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "CLR-13-2019",
+   "case_no": "CLR/13/2019",
+   "title": "JARNAIL SINGH v. STATE BANK OF INDIA (PREVIOUSLY KNOWN AS STATE BANK OF PATIYALA),",
+   "advocates": [
+    "D S PATNI",
+    "VINAY BHATT,RAVI SHANKER KANDPAL,RAVI SHANKER KANDPAL, RAVI SHANKER KANDPAL"
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "CLR-13-2023",
@@ -90696,6 +91160,14 @@
    "a": 2
   },
   {
+   "id": "CLR-460-2000",
+   "case_no": "CLR/460/2000",
+   "title": "KISHAN LAL AGRAWAL v. THE NATIONAL INSURANCE CO. LTD. and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "CLR-47-1995",
    "case_no": "CLR/47/1995",
    "title": "SUNIT KUAMR v. UTTAM SINGH CHAUHAN and ORS.",
@@ -91802,6 +92274,14 @@
    "a": 2
   },
   {
+   "id": "CONTA-1-2007",
+   "case_no": "CONTA/1/2007",
+   "title": "RIKSHAW PULLER WELFARE v. K.N. PANULI and ANR",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "CONTA-2348-1999",
    "case_no": "CONTA/2348/1999",
    "title": "P.P. PANDEY AND OTHERS v. STATE PUBLIC SERVICE TRIBUNAL AND OTHERS   Advocate- ASHISH JOSHI 1123",
@@ -92130,6 +92610,16 @@
    ],
    "next_date": "2026-11-28",
    "a": 1
+  },
+  {
+   "id": "CRJA-25-2025",
+   "case_no": "CRJA/25/2025",
+   "title": "TEJ KUMAR v. STATE OF UTTARAKHAND",
+   "advocates": [
+    "G.A."
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "CRJA-27-2013",
@@ -111887,6 +112377,14 @@
    "a": 1
   },
   {
+   "id": "DAO-105-2005",
+   "case_no": "DAO/105/2005",
+   "title": "SMT. KIRAN and ORS. v. N.I.C. LTD. THROUGH BRANCH MANAGER",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "DAO-107-2004",
    "case_no": "DAO/107/2004",
    "title": "DULI RAM and ORS v. M.A.C.T. and ORS",
@@ -112039,6 +112537,14 @@
    "a": 1
   },
   {
+   "id": "DAO-19-2005",
+   "case_no": "DAO/19/2005",
+   "title": "SHRI DINESH MEHTA v. PREMA SAH JAGATI  and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "DAO-190-2007",
    "case_no": "DAO/190/2007",
    "title": "SMT. PUSHPA AND OTHERS v. RAJENDRA SHARMA AND ANOTHER",
@@ -112047,9 +112553,49 @@
    "a": 1
   },
   {
+   "id": "DAO-23-2005",
+   "case_no": "DAO/23/2005",
+   "title": "PRAHLAD GIRI GOSWAMI v. ARORA TRANSPORT COMP. and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "DAO-31-2008",
+   "case_no": "DAO/31/2008",
+   "title": "ANIL BHANDARI v. NATIONAL INSURANCE COY LTD",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "DAO-32-2003",
+   "case_no": "DAO/32/2003",
+   "title": "SMT. LULEKHA BEGUM v. SHYAM PRAKASH SANWAL and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "DAO-32-2004",
    "case_no": "DAO/32/2004",
    "title": "U.P STATE ROAD TRANSPORT v. TARA DEVI and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "DAO-32-2007",
+   "case_no": "DAO/32/2007",
+   "title": "SMT. BEENA VAISNAV AND OTHERS v. NATIONAL INSURANCE CO. LTD. AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "DAO-33-2007",
+   "case_no": "DAO/33/2007",
+   "title": "SMT. JAYANTI SANWAL AND OTHERS v. CHAIRMAN/MANAGING DIRECTOR AND OTHERS",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -112122,6 +112668,14 @@
    "id": "DAO-72-2007",
    "case_no": "DAO/72/2007",
    "title": "SMT AFROZ and ANR v. SMT AVTAR SINGH and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "DAO-73-2005",
+   "case_no": "DAO/73/2005",
+   "title": "U.P.S.R.T.C. v. VIKRAM SINGH and ORS.",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -112407,6 +112961,14 @@
    "a": 1
   },
   {
+   "id": "DSPA-109-2006",
+   "case_no": "DSPA/109/2006",
+   "title": "STATE AND OTHERS v. ANITA SHARMA",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "DSPA-116-2006",
    "case_no": "DSPA/116/2006",
    "title": "DR. MADHUSUDAN DUTT v. STATE AND OTHERS",
@@ -112631,6 +113193,14 @@
    "a": 1
   },
   {
+   "id": "DSPA-8-2002",
+   "case_no": "DSPA/8/2002",
+   "title": "SUBHASH CHANDRA and ORS. v. NAGAR PALIKA PARISHAD NAINITAL and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "DSPA-81-2006",
    "case_no": "DSPA/81/2006",
    "title": "UNION OF INDIA and OTHERS v. SURESH SINGH",
@@ -112782,6 +113352,16 @@
     "TARUN LAKHERA,SHUBHANG DOBHAL"
    ],
    "next_date": "2026-12-15",
+   "a": 2
+  },
+  {
+   "id": "FA-100-2019",
+   "case_no": "FA/100/2019",
+   "title": "SHEETAL JOSHI v. STATE BANK OF INDIA",
+   "advocates": [
+    "NEETU SINGH,LATA NEGI,LATA NEGI, ,LATA NEGI"
+   ],
+   "next_date": null,
    "a": 2
   },
   {
@@ -115520,11 +116100,34 @@
    "a": 1
   },
   {
+   "id": "FA-41-2015",
+   "case_no": "FA/41/2015",
+   "title": "Smt Neelkamal v. Venkatesh Ramanuj Dass alias Swami Venkateshacharya Shastri",
+   "advocates": [
+    "D S PATNI,",
+    "DHARMENDRA BARTHWAL",
+    "INDU SHARMA,ADITYA SINGH,ADITYA SINGH, ,ADITYA SINGH,PRANAV SINGH,PRADEEP CHAMYAL,ADITYA SINGH,ADITYA SINGH"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "FA-42-2019",
    "case_no": "FA/42/2019",
    "title": "ANIRUDH GURU PRATAP SINGH v. SMT. HARMEET KAUR",
    "advocates": [],
    "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "FA-43-2019",
+   "case_no": "FA/43/2019",
+   "title": "BHUPENDRA SINGH v. UTTARAKHAND GRAMIN BANK",
+   "advocates": [
+    "D S PATNI",
+    "NEERAJ GARG"
+   ],
+   "next_date": "2024-10-01",
    "a": 1
   },
   {
@@ -116362,6 +116965,17 @@
     "TARUN PRAKASH SINGH TAKULI,"
    ],
    "next_date": "2026-12-15",
+   "a": 2
+  },
+  {
+   "id": "FA-9-2019",
+   "case_no": "FA/9/2019",
+   "title": "SANJAY MITTAL v. UTTARAKHAND PAYJAL SANSADHAN VIKAS AND NIRMAN NIGAM",
+   "advocates": [
+    "D S PATNI",
+    "SIDDHARTH JAIN"
+   ],
+   "next_date": null,
    "a": 2
   },
   {
@@ -118880,6 +119494,17 @@
    "a": 2
   },
   {
+   "id": "ITA-49-2018",
+   "case_no": "ITA/49/2018",
+   "title": "COMMISSIONER OF INCOME TAX (TDS) KANPUR v. STATE BANK OF INDIA",
+   "advocates": [
+    "D S PATNI",
+    "HARI MOHAN BHATIA"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "ITA-5-2007",
    "case_no": "ITA/5/2007",
    "title": "COMMISSIONER OF INCOME TAX DEHRADUN v. M/S SEDCO FOREX INTERNATIONAL DRILLING",
@@ -119322,6 +119947,16 @@
    "case_no": "ITA/8/2011",
    "title": "DIRECTOR INCOME TAX INTERNATIONAL TAXATION v. R and B FALCON OFFSHORE LTD   Advocate- S.K.POSTI 1123",
    "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "ITA-8-2016",
+   "case_no": "ITA/8/2016",
+   "title": "Nainital Almora Kshetriya Gramin Bank v. Acit Income Tax Office   Advocate- ,HARI MOHAN BHATIA 1123",
+   "advocates": [
+    "D S PATNI"
+   ],
    "next_date": null,
    "a": 2
   },
@@ -122232,6 +122867,14 @@
    "a": 1
   },
   {
+   "id": "SA-2248-1978",
+   "case_no": "SA/2248/1978",
+   "title": "CHANDRA SHEKHAR JOSHI v. CHANDRA BALLABH PANT   Advocate- D.S. PATNI, ANIL DABRAL,SHARMA 1123",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "SA-2262-1988",
    "case_no": "SA/2262/1988",
    "title": "GANGA SAHAI v. M.C. SHARMA",
@@ -122334,6 +122977,14 @@
     "ASHISH JOSHI",
     "J C BELWAL,JITENDRA CHAUDHARY"
    ],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "SA-280-1988",
+   "case_no": "SA/280/1988",
+   "title": "MUNICIPAL BOARDE NAINITAL and OTHERS v. SEWA SAMITI MALLITAL",
+   "advocates": [],
    "next_date": null,
    "a": 2
   },
@@ -123242,6 +123893,17 @@
    "title": "SUBHASH CHANDRA AHUJA v. SATISH AHUJA   Advocate- SHANKAR AGGARWAL 1123",
    "advocates": [
     "B M PINGAL,AMAR MURTI SHUKLA,AMAR MURTI SHUKLA, ,AMAR MURTI SHUKLA"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "SA-83-2011",
+   "case_no": "SA/83/2011",
+   "title": "RAGHUVEER SINGH (DECEASED)(Legal Heir) v. BIRAM SINGH",
+   "advocates": [
+    "D S PATNI",
+    "SIDDHARTHA SINGH,P. S. BISHT,P. S. BISHT, KULDEEP S RAWAL,P. S. BISHT"
    ],
    "next_date": null,
    "a": 2
@@ -126738,6 +127400,14 @@
    "a": 1
   },
   {
+   "id": "SPA-204-2012",
+   "case_no": "SPA/204/2012",
+   "title": "PRESIDENT CANTONMENT BOARD GARHI CANTT v. REAR ADMIRAL RETD. P.N. AGARWAL AND ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "SPA-204-2024",
    "case_no": "SPA/204/2024",
    "title": "MUKESH KUMAR v. STATE OF UTTARAKHAND",
@@ -127792,6 +128462,16 @@
    "a": 1
   },
   {
+   "id": "SPA-25-2016",
+   "case_no": "SPA/25/2016",
+   "title": "State Bank Of India AND ANOTHER v. Xenium Care Sciences Ltd. AND ANOTHER   Advocate- ,SHOBHIT SAHARIA 1123",
+   "advocates": [
+    "D S PATNI"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "SPA-25-2024",
    "case_no": "SPA/25/2024",
    "title": "INTERARCH BUILDING PRODUCTS PVT LTD v. STATE OF UTTARAKHAND",
@@ -128413,11 +129093,11 @@
    "case_no": "SPA/275/2026",
    "title": "ANUJ KUMAR SHARMA v. STATE OF UTTARAKHAND",
    "advocates": [
-    "C S RAWAT,RAJNI SUPYAL/LATWAL,RAJNI SUPYAL/LATWAL, ,VAIBHAV GUPTA,VIVEK KUMAR,RAJNI SUPYAL/LATWAL",
+    "C S RAWAT,VAIBHAV GUPTA,VAIBHAV GUPTA, ,RAJNI SUPYAL/LATWAL,VIVEK KUMAR,VAIBHAV GUPTA",
     "C.S.C.",
     "SHASHANK UPADHYAYA"
    ],
-   "next_date": "2026-12-15",
+   "next_date": "2027-02-18",
    "a": 2
   },
   {
@@ -131261,6 +131941,14 @@
    "a": 2
   },
   {
+   "id": "SPA-403-2018",
+   "case_no": "SPA/403/2018",
+   "title": "Malvika AND OTHERS v. Yasmoon Akhtar Siddiqui AND OTHERS   Advocate- SUBHANG DOBHAL,SHAILENDRA NAURIYAL,C.S.C.,AAMIR MALIK,PARIKSHIT SAINI 1123",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "SPA-403-2023",
    "case_no": "SPA/403/2023",
    "title": "MANAGING DIRECTOR UTTARAKHAND TRANSPORT CORPORATION v. MOHAN LAL",
@@ -131279,6 +131967,14 @@
     "D N SHARMA,"
    ],
    "next_date": "2026-10-27",
+   "a": 1
+  },
+  {
+   "id": "SPA-404-2018",
+   "case_no": "SPA/404/2018",
+   "title": "Kanika Kapoor AND ANOTHER v. Jitesh Talwar AND OTHERS   Advocate- C.S.C.,AMIR MALIK,PARIKSHIT SAINI,SUBHANG DOBHAL,SHAILENDRA NAURIYAL 1123",
+   "advocates": [],
+   "next_date": null,
    "a": 1
   },
   {
@@ -133549,7 +134245,7 @@
     "C.S.C.",
     "CHITRARTH KANDPAL"
    ],
-   "next_date": "2026-12-15",
+   "next_date": null,
    "a": 1
   },
   {
@@ -133630,6 +134326,16 @@
    "title": "MAYA NEGI v. STATE OF UTTARAKHAND   Advocate- ,C.S.C. 1123",
    "advocates": [
     "C S RAWAT"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "SPA-582-2018",
+   "case_no": "SPA/582/2018",
+   "title": "The Branch Manager State Bank Of India AND OTHERS v. Kulbhushan Singh AND ANOTHER   Advocate- ,RAMAN KUMAR SHAH,DEPUTY  S.G. 1123",
+   "advocates": [
+    "D S PATNI"
    ],
    "next_date": null,
    "a": 1
@@ -136059,6 +136765,16 @@
    "a": 2
   },
   {
+   "id": "SPA-987-2019",
+   "case_no": "SPA/987/2019",
+   "title": "M/S DATT INFRASTRUCTURE AND SERVICES LTD. v. THE UTTARAKHAND POWER CORPORATION LTD.",
+   "advocates": [
+    "PULAK RAJ MULLICK,SAHIL MULLICK,SAHIL MULLICK, ,SAHIL MULLICK"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "SPA-989-2017",
    "case_no": "SPA/989/2017",
    "title": "UTTARAKHAND PUBLIC SERVICE COMMISSION, v. RAMESH CHANDRA JOSHI   Advocate- ,BHAGWAT MEHRA,C.S.C. 1123",
@@ -137721,18 +138437,6 @@
    "case_no": "WPCRL/102/2012",
    "title": "SUMIT SINGH BINDRA v. STATE OF UTTARAKHAND and OTHERS",
    "advocates": [],
-   "next_date": null,
-   "a": 2
-  },
-  {
-   "id": "WPCRL-1021-2022",
-   "case_no": "WPCRL/1021/2022",
-   "title": "AMIR SOHAIL ALIAS SHANU SIDDIQUI v. STATE OF UTTARAKHAND",
-   "advocates": [
-    "ABHISHEK VERMA",
-    "G.A.",
-    "MEHBOOB RAHI"
-   ],
    "next_date": null,
    "a": 2
   },
@@ -140635,17 +141339,6 @@
    "a": 2
   },
   {
-   "id": "WPCRL-1338-2020",
-   "case_no": "WPCRL/1338/2020",
-   "title": "JUNAID v. STATE OF UTTARAKHAND",
-   "advocates": [
-    "ABHISHEK VERMA",
-    "G.A."
-   ],
-   "next_date": null,
-   "a": 2
-  },
-  {
    "id": "WPCRL-134-2021",
    "case_no": "WPCRL/134/2021",
    "title": "KUSHI KUMARI v. SENIOR SUPERINTENDENT OF POLICE",
@@ -142490,6 +143183,17 @@
    "a": 2
   },
   {
+   "id": "WPCRL-1539-2020",
+   "case_no": "WPCRL/1539/2020",
+   "title": "PARAMJEET v. SENIOR SUPERINTENDENT OF POLICE DILSTRICT UDHAM SINGH NAGAR",
+   "advocates": [
+    "ABHISHEK VERMA",
+    "G.A."
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPCRL-1539-2025",
    "case_no": "WPCRL/1539/2025",
    "title": "SURESH SINGHAL v. STATE OF UTTARAKHAND",
@@ -143040,6 +143744,17 @@
     "ABHISHEK VERMA,Mehboob Rahi,Mehboob Rahi, ,MEHBOOB RAHI",
     "G.A.",
     "RAJAT MITTAL"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPCRL-1612-2020",
+   "case_no": "WPCRL/1612/2020",
+   "title": "ARTI v. SENIOR SUPERINTENDENT OF POLICE UDHAM SINGH NAGAR",
+   "advocates": [
+    "ABHISHEK VERMA,Mehboob Rahi,Mehboob Rahi, ,MEHBOOB RAHI",
+    "G.A."
    ],
    "next_date": null,
    "a": 2
@@ -143757,6 +144472,17 @@
    "a": 2
   },
   {
+   "id": "WPCRL-1712-2021",
+   "case_no": "WPCRL/1712/2021",
+   "title": "KULDEEP KUMAR v. STATE OF UTTARAKHAND",
+   "advocates": [
+    "ABHISHEK VERMA,Mehboob Rahi,Mehboob Rahi, ANKIT AGARWAL,MEHBOOB RAHI",
+    "G.A."
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPCRL-1716-2019",
    "case_no": "WPCRL/1716/2019",
    "title": "GOVIND SINGH v. STATE OF UTTARAKHAND",
@@ -144166,6 +144892,17 @@
     "KURBAN ALI"
    ],
    "next_date": "2026-12-23",
+   "a": 2
+  },
+  {
+   "id": "WPCRL-1789-2020",
+   "case_no": "WPCRL/1789/2020",
+   "title": "PRATIKSHA BIRLA v. SENIOR SUPERINTENDENT OF POLICE UDHAM SINGH NAGAR",
+   "advocates": [
+    "ABHISHEK VERMA,Mehboob Rahi,Mehboob Rahi, ,MEHBOOB RAHI",
+    "G.A."
+   ],
+   "next_date": null,
    "a": 2
   },
   {
@@ -146165,17 +146902,6 @@
    "a": 2
   },
   {
-   "id": "WPCRL-205-2022",
-   "case_no": "WPCRL/205/2022",
-   "title": "USMAN v. STATE OF UTTARAKHAND",
-   "advocates": [
-    "ABHISHEK VERMA,Mehboob Rahi,Mehboob Rahi, ,MEHBOOB RAHI",
-    "G.A."
-   ],
-   "next_date": null,
-   "a": 2
-  },
-  {
    "id": "WPCRL-205-2023",
    "case_no": "WPCRL/205/2023",
    "title": "MADHURI GAHLAUT v. STATE OF UTTARAKHAND",
@@ -147553,6 +148279,16 @@
     "MAHENDRA SINGH RAWAT (FOR CAVEATOR)"
    ],
    "next_date": "2026-11-04",
+   "a": 2
+  },
+  {
+   "id": "WPCRL-2196-2019",
+   "case_no": "WPCRL/2196/2019",
+   "title": "CHAMAN JAHAN v. STATE OF UTTARAKHAND",
+   "advocates": [
+    "G.A."
+   ],
+   "next_date": null,
    "a": 2
   },
   {
@@ -153417,18 +154153,6 @@
    "a": 2
   },
   {
-   "id": "WPCRL-43-2020",
-   "case_no": "WPCRL/43/2020",
-   "title": "AMARPREET SINGH ALIAS BUNTY v. STATE OF UTTARAKHAND",
-   "advocates": [
-    "ABHISHEK VERMA,MAHBOOB RAHI,MAHBOOB RAHI, MAHBOOB RAHI",
-    "G.A.",
-    "PAWAN MISHRA"
-   ],
-   "next_date": null,
-   "a": 2
-  },
-  {
    "id": "WPCRL-430-2024",
    "case_no": "WPCRL/430/2024",
    "title": "NEELU SAINI AND ANR v. STATE OF UTTARAKHAND AND ORS",
@@ -153547,6 +154271,18 @@
    "case_no": "WPCRL/44/2011",
    "title": "PRADEEP GOEL AND ANR v. STATE OF UTTARAKHAND AND ORS",
    "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPCRL-44-2020",
+   "case_no": "WPCRL/44/2020",
+   "title": "AMARPREET SINGH ALIAS BUNTY v. STATE OF UTTARAKHAND",
+   "advocates": [
+    "ABHISHEK VERMA",
+    "G.A.",
+    "PAWAN MISHRA"
+   ],
    "next_date": null,
    "a": 2
   },
@@ -155572,6 +156308,14 @@
    "a": 2
   },
   {
+   "id": "WPCRL-66-2011",
+   "case_no": "WPCRL/66/2011",
+   "title": "BAQUAR ALAM and ANOTHER v. STATE OF UTTARAKHAND and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPCRL-660-2018",
    "case_no": "WPCRL/660/2018",
    "title": "Ikrar v. State Of Uttarakhand AND OTHERS   Advocate- G.A. 1123",
@@ -156578,18 +157322,6 @@
     "ABHISHEK VERMA (FOR CAVEATOR),SIDDHARTHA SAH",
     "G.A.",
     "GAURAV SINGH"
-   ],
-   "next_date": null,
-   "a": 2
-  },
-  {
-   "id": "WPCRL-759-2020",
-   "case_no": "WPCRL/759/2020",
-   "title": "VIKAS KUMAR v. STATE OF UTTARAKHAND",
-   "advocates": [
-    "ABHISHEK VERMA,MOHIT KUMAR,MOHIT KUMAR, ,MEHBOOB RAHI,PRASANNA KARNATAK,MOHIT KUMAR KASHYAP",
-    "G.A.",
-    "VINAY BHATT,ABHISHEK DUTT"
    ],
    "next_date": null,
    "a": 2
@@ -158755,6 +159487,14 @@
    "a": 2
   },
   {
+   "id": "WPMB-100-2003",
+   "case_no": "WPMB/100/2003",
+   "title": "FAKEER SINGH v. STATE and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMB-100-2023",
    "case_no": "WPMB/100/2023",
    "title": "RAKESH KUMAR AGARWAL v. CANARA BANK (ERSTWHILE SYNDICATE BANK)",
@@ -159469,6 +160209,14 @@
     "SHOBHIT SAHARIA"
    ],
    "next_date": "2026-12-21",
+   "a": 1
+  },
+  {
+   "id": "WPMB-106-2005",
+   "case_no": "WPMB/106/2005",
+   "title": "SONA SPECIALTIES v. STATE AND OTHERS",
+   "advocates": [],
+   "next_date": null,
    "a": 1
   },
   {
@@ -160491,6 +161239,14 @@
    "a": 1
   },
   {
+   "id": "WPMB-1412-2006",
+   "case_no": "WPMB/1412/2006",
+   "title": "UNITED INSURANCE CO. LTD. v. STATE AND ANOTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMB-1423-2005",
    "case_no": "WPMB/1423/2005",
    "title": "PARENT TEACHER ASSOCIATION v. STATE AND ORS",
@@ -161327,6 +162083,22 @@
    "id": "WPMB-235-2005",
    "case_no": "WPMB/235/2005",
    "title": "SHANTI SWAROOP GUPTA and ANR. v. CHAIRMAN, STATE TRANSPORT AUTHORITY and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMB-23586-1999",
+   "case_no": "WPMB/23586/1999",
+   "title": "V.K.JOHRI v. M.D., JAL NIGAM and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMB-23592-1999",
+   "case_no": "WPMB/23592/1999",
+   "title": "M/S AGARWAL CONSTRUCTIONS RAMPUR v. M.D., JAL NIGAM",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -164335,6 +165107,14 @@
    "a": 2
   },
   {
+   "id": "WPMB-8-2009",
+   "case_no": "WPMB/8/2009",
+   "title": "MOHD AKRAM v. STATE and OTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMB-8-2026",
    "case_no": "WPMB/8/2026",
    "title": "VISHAL NAUTIYAL v. H N B UTTARAKHAND MEDICAL EDUCATION UNIVERSITY",
@@ -164523,6 +165303,14 @@
    "advocates": [],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPMB-83-2003",
+   "case_no": "WPMB/83/2003",
+   "title": "KUSHAL KUMAR v. STATE and ANR.",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPMB-83-2025",
@@ -164912,6 +165700,14 @@
    "a": 2
   },
   {
+   "id": "WPMB-900-2007",
+   "case_no": "WPMB/900/2007",
+   "title": "D.C. UPRETI v. DISTRICT MAGISTRATE NAINITAL AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMB-901-2026",
    "case_no": "WPMB/901/2026",
    "title": "ZENPLUS PRIVATE LIMITED v. STATE OF UTTARAKHAND",
@@ -164926,6 +165722,14 @@
    "id": "WPMB-902-2006",
    "case_no": "WPMB/902/2006",
    "title": "SMT. JERNEJ K. ENGINEER and ANOTHER v. STATE and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMB-902-2007",
+   "case_no": "WPMB/902/2007",
+   "title": "NAV CHALAK NAGARIK SANGATHAN AND ANOTHER v. DISTRICT MAGISTRATE NAINITAL AND OTHERS",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -169153,6 +169957,14 @@
    "a": 2
   },
   {
+   "id": "WPMS-1190-2004",
+   "case_no": "WPMS/1190/2004",
+   "title": "ZAMEEL AHMAD v. M.A.C.T and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-1190-2014",
    "case_no": "WPMS/1190/2014",
    "title": "M/s Amrit Dwellers P Limited v. State Of Uttarakhand AND OTHERS   Advocate- C.S.C.,ANJALI  BHARGAVA (S.C.),DEPUTY  S.G. 1123",
@@ -169354,6 +170166,17 @@
     "C.S.C.",
     "PIYUSH GARG,PRIYANSHU GAIROLA,PRIYANSHU GAIROLA, ,PRIYANSHU GAIROLA",
     "TARUN PRAKASH SINGH TAKULI,DEEPAK BISHT"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMS-1207-2010",
+   "case_no": "WPMS/1207/2010",
+   "title": "VIVEKANANDA SCHOOL JOGIWALA v. REGIONAL EMPLOYEES PROVIDENT FUND COMMISSIONER, UTTARAKHAND",
+   "advocates": [
+    "D S PATNI",
+    "TAPAN SINGH"
    ],
    "next_date": null,
    "a": 1
@@ -169626,6 +170449,21 @@
    "advocates": [],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPMS-1220-2018",
+   "case_no": "WPMS/1220/2018",
+   "title": "TRILOK SINGH RAWAT v. UNION OF INDIA,MINISTRY OF RAILWAYS",
+   "advocates": [
+    "C.S.C.",
+    "D S PATNI,",
+    "DHARMENDRA BARTHWAL",
+    "NIVESH BAHUGUNA,DR. UDYOG SHUKLA",
+    "V K KAPARUWAN",
+    "VINAY KUMAR,GIRISH KUMAR ARYA,GIRISH KUMAR ARYA, ,NIRANJAN BHATT,NIVESH BAHUGUNA,DR. UDYOG SHUKLA,GIRISH KUMAR ARYA"
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPMS-1220-2024",
@@ -171485,6 +172323,14 @@
    "a": 2
   },
   {
+   "id": "WPMS-1322-2011",
+   "case_no": "WPMS/1322/2011",
+   "title": "SMT JAYANTI DEVI v. STATE OT UTTARAKHAND and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-1322-2012",
    "case_no": "WPMS/1322/2012",
    "title": "KRISHNAKANT SINGH and ORS. v. STATE OF UTTARAKHAND and ORS.",
@@ -172080,6 +172926,17 @@
    "a": 2
   },
   {
+   "id": "WPMS-1350-2008",
+   "case_no": "WPMS/1350/2008",
+   "title": "Oil And Natural Gas Corporation Ltd v. Regional Provident Fund Commissioner Uk",
+   "advocates": [
+    "D S PATNI,",
+    "INDU SHARMA,RAKESH THAPLIYAL,RAKESH THAPLIYAL, ,PIYUSH GARG,RAKESH THAPLIYAL"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-1350-2022",
    "case_no": "WPMS/1350/2022",
    "title": "PRAMILA v. DISTRICT MAGISTRATE HARIDWAR",
@@ -172470,6 +173327,14 @@
     "BHUPESH KANDPAL",
     "C.S.C."
    ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMS-1367-2005",
+   "case_no": "WPMS/1367/2005",
+   "title": "DINESH KUMAR VERMA v. STATE and ORS.",
+   "advocates": [],
    "next_date": null,
    "a": 1
   },
@@ -174390,6 +175255,14 @@
    "a": 1
   },
   {
+   "id": "WPMS-1478-2010",
+   "case_no": "WPMS/1478/2010",
+   "title": "CONVENT OF JESUS and MARY v. THE REGIONAL PROVIDENT FUND COMMISSIONER. and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-1478-2019",
    "case_no": "WPMS/1478/2019",
    "title": "MANAV KENDRA SOCIETY v. DISTRICT MAGISTRATE DISTRICT DEHRADUN",
@@ -174724,6 +175597,16 @@
    ],
    "next_date": "2023-07-26",
    "a": 2
+  },
+  {
+   "id": "WPMS-1508-2019",
+   "case_no": "WPMS/1508/2019",
+   "title": "ABHISHEK VERMA v. UTTARAKHAND POWER CORPORATION LTD.",
+   "advocates": [
+    "D S PATNI"
+   ],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "WPMS-1508-2021",
@@ -175661,6 +176544,14 @@
    "a": 2
   },
   {
+   "id": "WPMS-1565-2012",
+   "case_no": "WPMS/1565/2012",
+   "title": "SMT. SANGEETA PILKHWAL SAH v. KUMAON UNIVERSITY NAINITAL AND ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-1566-2019",
    "case_no": "WPMS/1566/2019",
    "title": "M/S GURU INFRA v. BHARAT SANCHAR NIGAM LIMITED",
@@ -175842,6 +176733,14 @@
    "id": "WPMS-1576-2006",
    "case_no": "WPMS/1576/2006",
    "title": "MUNISH CHANDRA v. RANBIR KAPOOR and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMS-1576-2009",
+   "case_no": "WPMS/1576/2009",
+   "title": "FAKEER SINGH v. STATE and ANOTHER",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -179243,6 +180142,14 @@
    "a": 2
   },
   {
+   "id": "WPMS-1775-2006",
+   "case_no": "WPMS/1775/2006",
+   "title": "SURNEDRA KUMAR GOEL v. CIVIL JUDGE S.D. and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-1776-2017",
    "case_no": "WPMS/1776/2017",
    "title": "Sumit Pal v. District Magistrate Dehradun AND ANOTHER   Advocate- G.A. 1123",
@@ -180513,6 +181420,16 @@
    "a": 2
   },
   {
+   "id": "WPMS-1851-2011",
+   "case_no": "WPMS/1851/2011",
+   "title": "M/S ASP SEALING PRODUCTS LTD v. EMPLOYEES PROVIDENT FUND ORGANIZATION",
+   "advocates": [
+    "D S PATNI"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-1851-2018",
    "case_no": "WPMS/1851/2018",
    "title": "Sardar Gurdeep Singh v. District Magistrate Dehradun AND ANOTHER   Advocate- C.S.C. 1123",
@@ -180719,6 +181636,14 @@
    "id": "WPMS-18611-1988",
    "case_no": "WPMS/18611/1988",
    "title": "THE LAND and HOUSE OWNERS ASSO. and ANR. v. STATE OF UTTAR PRADESH",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMS-1862-2009",
+   "case_no": "WPMS/1862/2009",
+   "title": "SMT SAROJ GUPTA v. STATE BANK OF INDIA",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -181872,6 +182797,17 @@
    "a": 2
   },
   {
+   "id": "WPMS-193-2019",
+   "case_no": "WPMS/193/2019",
+   "title": "M/S THDC INDIA LTD. v. REGIONAL PROVIDENT FUND COMMISSIONER-I",
+   "advocates": [
+    "I P KOHLI",
+    "SHOBHIT SAHARIA"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-193-2023",
    "case_no": "WPMS/193/2023",
    "title": "MANJIRA DEVI AYURVEDIC MEDICAL COLLAGE v. STATE OF UTTARAKHAND THROUGH SECRETARY DEPARTMENT OF AYURVEDA AND INDIAN MEDICINE (AYUSH)",
@@ -182811,6 +183747,17 @@
    "advocates": [
     "C S RAWAT",
     "C.S.C."
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMS-1970-2019",
+   "case_no": "WPMS/1970/2019",
+   "title": "MALIK SHUAIB ANWAR v. NAGAR PALIKA PARISHAD NAINITAL",
+   "advocates": [
+    "ALOK DALAKOTI,SYED KASHIF JAFRI",
+    "D S PATNI"
    ],
    "next_date": null,
    "a": 1
@@ -184275,6 +185222,16 @@
    "case_no": "WPMS/2050/2008",
    "title": "PRADEEP RAWAT AND OTHERS v. STATE AND OTHERS   Advocate- BINA PANDEY ( S.C. U.P.) 1123",
    "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPMS-2050-2010",
+   "case_no": "WPMS/2050/2010",
+   "title": "INDIA GLYCOLS LTD. v. EMPLOYEES PROVIDENT FUND ORGANISATION",
+   "advocates": [
+    "D S PATNI"
+   ],
    "next_date": null,
    "a": 2
   },
@@ -186367,6 +187324,14 @@
    "a": 2
   },
   {
+   "id": "WPMS-2172-2007",
+   "case_no": "WPMS/2172/2007",
+   "title": "NAV CHALAK NAGARIK SANGATHAN AND ANOTHER v. DISTRICT MAGISTRATE NAINITAL AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-2172-2012",
    "case_no": "WPMS/2172/2012",
    "title": "BEEHIVE COLLEGE OF ENGINEERING and TECH and OTHERS v. UNION OF INDIA and OTHERS   Advocate- GOPAL K. VERMA,BINA PANDAY,BHUPESH KANDPAL 1123",
@@ -186679,6 +187644,14 @@
    "a": 1
   },
   {
+   "id": "WPMS-2192-2007",
+   "case_no": "WPMS/2192/2007",
+   "title": "D.C. UPRETI v. DISTRICT MAGISTRATE NAINITAL AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-2194-2023",
    "case_no": "WPMS/2194/2023",
    "title": "DR NAVEEN PRAKASH NAUTIYAL v. UNION OF INDIA",
@@ -186787,6 +187760,14 @@
    "advocates": [],
    "next_date": null,
    "a": 2
+  },
+  {
+   "id": "WPMS-22-2007",
+   "case_no": "WPMS/22/2007",
+   "title": "COMMITTEE  OF MANAGEMENT v. ADDITIONAL DIRECTOR OF EDUCATION and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "WPMS-22-2019",
@@ -188734,7 +189715,7 @@
    "advocates": [
     "D S PATNI,"
    ],
-   "next_date": "2026-12-02",
+   "next_date": "2026-12-18",
    "a": 1
   },
   {
@@ -190246,6 +191227,14 @@
    "a": 2
   },
   {
+   "id": "WPMS-23907-1998",
+   "case_no": "WPMS/23907/1998",
+   "title": "PRAYAG DUTT PANDEY and ANR v. DISTRICT JUDGE,NAINITAL andORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-2391-2011",
    "case_no": "WPMS/2391/2011",
    "title": "H.M.T. WATCHES LIMITED v. REGIONAL PROVIDENT FUND COMMISSIONER",
@@ -190869,6 +191858,17 @@
    "a": 2
   },
   {
+   "id": "WPMS-2422-2018",
+   "case_no": "WPMS/2422/2018",
+   "title": "M/S SHIV SHAKTI MINE AND MINERALS BAGESHWAR v. STATE OF UTTARAKHAND THROUGH ITS PRINCIPAL SECRETARY INDUSTRIAL DEVELOPMENT",
+   "advocates": [
+    "D S PATNI,",
+    "RAJNI SUPYAL/LATWAL"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-2422-2022",
    "case_no": "WPMS/2422/2022",
    "title": "NAVEEN AGARWAL v. STATE OF UTTARAKHAND",
@@ -191360,6 +192360,14 @@
    "advocates": [],
    "next_date": null,
    "a": 2
+  },
+  {
+   "id": "WPMS-2452-2011",
+   "case_no": "WPMS/2452/2011",
+   "title": "BHUPENDRA SINGH NEGI and OTHERS v. STATE OF UTTARAKHAND and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "WPMS-2452-2014",
@@ -194653,6 +195661,14 @@
    "a": 2
   },
   {
+   "id": "WPMS-26164-1994",
+   "case_no": "WPMS/26164/1994",
+   "title": "ANWAR v. ADJ NAINITAL AND ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-2618-2011",
    "case_no": "WPMS/2618/2011",
    "title": "KM ROOPALI RAJPUT and OTHERS v. H. N. B. GARHWAL CENTRAL UNIVERSITY and ANR",
@@ -194783,6 +195799,19 @@
    "case_no": "WPMS/2624/2017",
    "title": "Jatin Verma Alias Jitendra v. Narrendra Kumar AND OTHERS",
    "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPMS-2625-2016",
+   "case_no": "WPMS/2625/2016",
+   "title": "ARJUN SINGH v. STATE OF UTTARAKHAND THROUGH ASSISTANT COLLECTOR",
+   "advocates": [
+    "C.S.C.",
+    "D S PATNI,",
+    "DHARMENDRA BARTHWAL",
+    "M K RAY, ,MANINDRA SINGH BHANDARI"
+   ],
    "next_date": null,
    "a": 2
   },
@@ -196154,7 +197183,7 @@
     "BRAHMCHARI SUDHANAND",
     "C.S.C."
    ],
-   "next_date": "2026-12-15",
+   "next_date": "2027-03-16",
    "a": 2
   },
   {
@@ -196636,6 +197665,14 @@
     "YASHPAL SINGH,"
    ],
    "next_date": "2026-10-13",
+   "a": 2
+  },
+  {
+   "id": "WPMS-2756-2011",
+   "case_no": "WPMS/2756/2011",
+   "title": "MAHENDRA @ SHAHENDRA v. STATE OF UTTARAKHAND and OTHERS",
+   "advocates": [],
+   "next_date": null,
    "a": 2
   },
   {
@@ -199126,6 +200163,18 @@
    "a": 1
   },
   {
+   "id": "WPMS-292-2019",
+   "case_no": "WPMS/292/2019",
+   "title": "ANISH MOHAN NIGAM v. UTTARAKHAND GRAMIN BANK",
+   "advocates": [
+    "C.S.C.",
+    "D S PATNI",
+    "RAMJI SHRIVASTAVA,ANKUR SHARMA,ANKUR SHARMA, ,ANKUR SHARMA"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-292-2021",
    "case_no": "WPMS/292/2021",
    "title": "SUBHAM DHAKA v. JYOTI",
@@ -199585,6 +200634,14 @@
     "RAMJI SHRIVASTAVA,SHANKAR AGGARWAL,SHANKAR AGGARWAL, ,SHANKAR AGGARWAL",
     "SHUEB ALI"
    ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMS-296-2003",
+   "case_no": "WPMS/296/2003",
+   "title": "MOHAN SINGH THAPLI v. D.J. and ORS.",
+   "advocates": [],
    "next_date": null,
    "a": 1
   },
@@ -202016,6 +203073,14 @@
    "advocates": [],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPMS-312-2010",
+   "case_no": "WPMS/312/2010",
+   "title": "NAND KISHORE v. STATE OF UTTARAKHAND and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPMS-3120-2025",
@@ -206609,6 +207674,14 @@
    "a": 2
   },
   {
+   "id": "WPMS-338-2009",
+   "case_no": "WPMS/338/2009",
+   "title": "MOHD AKRAM v. STATE and OTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-338-2019",
    "case_no": "WPMS/338/2019",
    "title": "VINOD SINGH MATWAL v. STATE OF UTTARAKHAND THROUGH SECRETARY LAW DEPARTMENT UTTARAKHAND SASHAN DEHRADUN",
@@ -207945,6 +209018,17 @@
    "a": 1
   },
   {
+   "id": "WPMS-3454-2018",
+   "case_no": "WPMS/3454/2018",
+   "title": "GVK EMERGENCY MANAGEMENT AND RESEARCH INSTITUTE DEHRADUN v. ASSISTANT PROVIDENT FUND COMMISSIONER EMPLOYEES PROVIDENT FUND ORGANIZATION DEHRADUN",
+   "advocates": [
+    "D S PATNI,",
+    "GHANSHYAM JOSHI,SUDHIR K GUPTA,SUDHIR K GUPTA, SUDHIR K GUPTA"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-3455-2018",
    "case_no": "WPMS/3455/2018",
    "title": "MAMTA CHAUHAN v. UTTARAKHAND POWER CORPORATION LTD",
@@ -208455,6 +209539,14 @@
    "advocates": [],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPMS-348-2009",
+   "case_no": "WPMS/348/2009",
+   "title": "MAHIPAL SINGH v. STATE and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPMS-348-2021",
@@ -209009,6 +210101,17 @@
     "C.S.C."
    ],
    "next_date": "2026-12-14",
+   "a": 1
+  },
+  {
+   "id": "WPMS-3512-2018",
+   "case_no": "WPMS/3512/2018",
+   "title": "BHARAT GULATI v. UTTARAKHAND GRAMIN BANK",
+   "advocates": [
+    "D S PATNI",
+    "SIDDHARTHA SINGH,P. S. BISHT,P. S. BISHT, ,P. S. BISHT"
+   ],
+   "next_date": null,
    "a": 1
   },
   {
@@ -213332,8 +214435,8 @@
     "ANJALI BHARGAVA",
     "D S MEHTA"
    ],
-   "next_date": "2026-12-15",
-   "a": 1
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPMS-3839-2026",
@@ -214129,6 +215232,14 @@
    ],
    "next_date": "2026-12-18",
    "a": 1
+  },
+  {
+   "id": "WPMS-391-2009",
+   "case_no": "WPMS/391/2009",
+   "title": "SMT SUSHMA CHAUHAN v. JOINT SECRETARY  STATE ELECATION COMM.and OTHERS   Advocate- PRABHAT PANDE 1123",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPMS-391-2024",
@@ -216646,6 +217757,16 @@
    "a": 2
   },
   {
+   "id": "WPMS-437-2013",
+   "case_no": "WPMS/437/2013",
+   "title": "CHANDRA MOHAN DOBRIYAL v. SRI NETRA MANI DOBRIYAL",
+   "advocates": [
+    "D S PATNI"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-437-2017",
    "case_no": "WPMS/437/2017",
    "title": "GURPREET SINGH v. STATE OF UTTARAKHAND THROUGH COLLECTOR UDHAM SINGH NAGAR   Advocate- ,C.S.C. 1123",
@@ -218070,8 +219191,8 @@
     "SANDEEP KOTHARI,ANMOL VASHISTHA,ANMOL VASHISTHA, ANMOL VASHISTHA",
     "VISHAL KUMAR NAUTIYAL (FOR CAVEATOR),ANSHU KUMAR"
    ],
-   "next_date": "2026-12-15",
-   "a": 1
+   "next_date": "2027-03-15",
+   "a": 2
   },
   {
    "id": "WPMS-519-2022",
@@ -218705,6 +219826,14 @@
    "id": "WPMS-549-2006",
    "case_no": "WPMS/549/2006",
    "title": "UMED SINGH BORA v. STATE and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMS-55-2001",
+   "case_no": "WPMS/55/2001",
+   "title": "SANJAY JOSHI v. STATE and ORS.",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -220067,7 +221196,7 @@
     "C.S.C.",
     "SURESH CHANDRA BHATT,GAURAV BHATT,GAURAV BHATT, ,GAURAV BHATT"
    ],
-   "next_date": "2026-12-15",
+   "next_date": "2027-02-11",
    "a": 1
   },
   {
@@ -220612,6 +221741,14 @@
    "advocates": [],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPMS-644-2008",
+   "case_no": "WPMS/644/2008",
+   "title": "RICKSHAW PULLER WELFARE SOCIETY v. NAGAR PALIKA PARISHAD NAINITAL AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPMS-644-2017",
@@ -224253,6 +225390,18 @@
    "a": 2
   },
   {
+   "id": "WPMS-868-2019",
+   "case_no": "WPMS/868/2019",
+   "title": "MANAV KENDRA SOCIETY v. UTTARAKHAND POWER CORPORATION LTD.",
+   "advocates": [
+    "C.S.C.",
+    "D S PATNI",
+    "GURBANI SINGH"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-869-2026",
    "case_no": "WPMS/869/2026",
    "title": "CHANDRAKANT ARORA v. STATE OF UTTARAKHAND",
@@ -224746,6 +225895,16 @@
    "advocates": [
     "BHUPESH KANDPAL",
     "C.S.C."
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMS-902-2019",
+   "case_no": "WPMS/902/2019",
+   "title": "ABHISHEK VERMA v. UTTARAKHAND POWER CORPORATION LTD.",
+   "advocates": [
+    "D S PATNI"
    ],
    "next_date": null,
    "a": 1
@@ -226113,6 +227272,16 @@
    "a": 1
   },
   {
+   "id": "WPMS-976-2019",
+   "case_no": "WPMS/976/2019",
+   "title": "M/S MAPPLE INDUSTRIES v. ASSISTANT PROVIDENT FUND COMMISSIONER",
+   "advocates": [
+    "PANKAJ KUMAR SHARMA,ASHISH SINHA,ASHISH SINHA, ASHISH SINHA"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPMS-976-2026",
    "case_no": "WPMS/976/2026",
    "title": "SURJEET GAREWAL v. STATE OF UTTARAKHAND",
@@ -226625,6 +227794,14 @@
    ],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPPIL-103-2011",
+   "case_no": "WPPIL/103/2011",
+   "title": "DINESH BHARDWAJ v. STATE OF UTTARAKHAND and OTHERS   Advocate- K.N. JOSHI, R.K. RAIZADA, MUNISH BHARADWAJ,K.N. JOSHI,R.K.RAIZADA,LAXMAN SINGH,LALIT SAMANT,7,MUNISH BHARDWAJ,LOK PAL SINGH, TAPAN SINGH ,KULDEEP S.RAWAL, VIKAS BAHUGUNA, PAWAN MISHRA 1123",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPPIL-103-2023",
@@ -227397,6 +228574,14 @@
    "a": 1
   },
   {
+   "id": "WPPIL-137-2009",
+   "case_no": "WPPIL/137/2009",
+   "title": "RAM LAL and OTHERS v. UNION OF INDIA and OTHERS   Advocate- BHARAT JHUNJHUNWALA(IN PERSON),BHARAT JHUNJHUNWALA 1123",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPPIL-137-2022",
    "case_no": "WPPIL/137/2022",
    "title": "HIRA SINGH v. STATE OF UTTARAKHAND",
@@ -227779,7 +228964,7 @@
     "BHUPESH KANDPAL",
     "C.S.C."
    ],
-   "next_date": "2026-12-15",
+   "next_date": null,
    "a": 1
   },
   {
@@ -228266,7 +229451,7 @@
     "SANDEEP TIWARI",
     "VISHWA PRAKASH BAHUGUNA"
    ],
-   "next_date": "2026-12-15",
+   "next_date": "2027-02-17",
    "a": 2
   },
   {
@@ -228302,6 +229487,16 @@
     "DEVIKA TIWARI,JAYVARDHAN KANDPAL"
    ],
    "next_date": "2025-06-05",
+   "a": 2
+  },
+  {
+   "id": "WPPIL-176-2018",
+   "case_no": "WPPIL/176/2018",
+   "title": "IN RE IN THE MATTER OF VIOLATION OF PROTOCOL LAID DOWN BY THE NATIONAL TIGER CONSERVATION AUTHORITY v. STATE OF UTTARAKHAND THROUGH ITS PRINCIPAL SECRETARY DEPARTMENT OF FOREST",
+   "advocates": [
+    "C.S.C."
+   ],
+   "next_date": null,
    "a": 2
   },
   {
@@ -229283,6 +230478,14 @@
    "a": 2
   },
   {
+   "id": "WPPIL-259-2008",
+   "case_no": "WPPIL/259/2008",
+   "title": "RICKSHAW PULLER WELFARE SOCIETY v. NAGAR PALIKA PARISHAD NAINITAL AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPPIL-26-2021",
    "case_no": "WPPIL/26/2021",
    "title": "SUNITA SINGH v. STATE OF UTTARAKHAND",
@@ -229790,6 +230993,16 @@
    "a": 1
   },
   {
+   "id": "WPPIL-49-2018",
+   "case_no": "WPPIL/49/2018",
+   "title": "In Re In The Matter Of Suo Motu Congnizance Regarding Contamination Of Water Of River Ganga v. State Of Uttarakhand AND OTHERS   Advocate- ANURAG BISARIA,C.S.C.,SHIV PANDE,AMAN RAB,DEPUTY  S.G. 1123",
+   "advocates": [
+    "Advocate- D. BARTHWAL (AMICUS CURIAE)"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPPIL-49-2019",
    "case_no": "WPPIL/49/2019",
    "title": "SATISH CHANDRA SHARMA v. STATE OF UTTARAKHAND",
@@ -229946,6 +231159,14 @@
    ],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPPIL-54-2011",
+   "case_no": "WPPIL/54/2011",
+   "title": "BUDDHI BALLABH CHAMOLI and OTHERS v. UNION OF INDIA and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPPIL-54-2018",
@@ -230229,6 +231450,14 @@
    "a": 1
   },
   {
+   "id": "WPPIL-64-2012",
+   "case_no": "WPPIL/64/2012",
+   "title": "IN RE - TRUST/BOARD JAGESHWAR DHAM v. STATE OF UTTARAKHAND AND ORS   Advocate- J.S.BISHT, PRADEEP CHAMYAL,JAYVARDHAN KANDPAL,JITENDRA CHAUDHARY 1123",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPPIL-64-2014",
    "case_no": "WPPIL/64/2014",
    "title": "Kailash Chandra v. State Of Uttarakhand AND OTHERS   Advocate- ANURAG BISARIA,AMAN RAB,C.S.C. 1123",
@@ -230348,6 +231577,14 @@
     "C.S.C."
    ],
    "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPPIL-69-2018",
+   "case_no": "WPPIL/69/2018",
+   "title": "Narendra v. State Of Uttarakhand AND OTHERS   Advocate- B.S. NEGI,SANDEEP KOTHARI,C.S.C. 1123",
+   "advocates": [],
+   "next_date": "2021-04-22",
    "a": 2
   },
   {
@@ -230555,6 +231792,16 @@
    ],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPPIL-78-2012",
+   "case_no": "WPPIL/78/2012",
+   "title": "Member Secretary National Legal Services Authority v. State Of Uttarakhand And Ors.",
+   "advocates": [
+    "Advocate- PARIKSHIT SAINI (AMICUS CURIAE)"
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPPIL-78-2021",
@@ -232095,6 +233342,14 @@
    "a": 1
   },
   {
+   "id": "WPSB-13-2007",
+   "case_no": "WPSB/13/2007",
+   "title": "H.B. BHATT and ORS. v. U.A. PAYJAL SANSADHAN VIKAS EVAM NIRMAN NIGAM and OR",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSB-13-2026",
    "case_no": "WPSB/13/2026",
    "title": "MONIKA GUPTA v. STATE OF UTTARAKHAND",
@@ -232228,6 +233483,16 @@
    "case_no": "WPSB/1345/2002",
    "title": "DHARAM VEER SINGH v. STATE",
    "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPSB-1349-2002",
+   "case_no": "WPSB/1349/2002",
+   "title": "LOVKUSH v. UTTAR PRADESH JAL NIGAM",
+   "advocates": [
+    "D S PATNI"
+   ],
    "next_date": null,
    "a": 1
   },
@@ -235285,6 +236550,14 @@
    "a": 2
   },
   {
+   "id": "WPSB-221-2012",
+   "case_no": "WPSB/221/2012",
+   "title": "S.D. MEHTA, EXECUTIVE ENGINEER and ORS. v. STATE OF UTTARAKHAND and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSB-221-2015",
    "case_no": "WPSB/221/2015",
    "title": "Tushar Kumar v. State Of Uttarakhand AND OTHERS   Advocate- C.S.C.,B.D.KANDPAL,DINESH GAHTORI 1123",
@@ -236849,6 +238122,17 @@
    ],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPSB-270-2010",
+   "case_no": "WPSB/270/2010",
+   "title": "JITENDRA CHAUDHARY v. STATE OF UTTARAKHAND",
+   "advocates": [
+    "ALOK MAHRA,H.S.DHILLON,H.S.DHILLON, ,SUBHASH UPADHYAY,SUBHASH UPADHYAY,H.S.DHILLON",
+    "NANDAN ARYA"
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPSB-270-2022",
@@ -240066,7 +241350,7 @@
     "BHUPESH KANDPAL,",
     "DHARMENDRA BARTHWAL,SIDDHANT MANRAL,SIDDHANT MANRAL, SIDDHANT MANRAL"
    ],
-   "next_date": "2026-12-15",
+   "next_date": null,
    "a": 1
   },
   {
@@ -240077,7 +241361,7 @@
     "Advocate- ,D S PATNI,PANKAJ CHATURVEDI,DHARMENDRA BARTHWAL,Siddhant Manral",
     "BHUPESH KANDPAL"
    ],
-   "next_date": "2026-12-15",
+   "next_date": null,
    "a": 1
   },
   {
@@ -245454,7 +246738,7 @@
     "C.S.C.",
     "RAMJI SHRIVASTAVA"
    ],
-   "next_date": "2026-12-15",
+   "next_date": null,
    "a": 1
   },
   {
@@ -247526,8 +248810,8 @@
     "C.S.C.",
     "VIKAS BAHUGUNA,YASH BISHT,YASH BISHT, ,YASH BISHT"
    ],
-   "next_date": "2026-12-15",
-   "a": 1
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPSB-772-2026",
@@ -247776,6 +249060,14 @@
     "RAMANDEEP SINGH,PRATEEK KANOJIA,PRATEEK KANOJIA, ,TUSHAR ARORA,PRATEEK KANOJIA"
    ],
    "next_date": "2026-12-22",
+   "a": 1
+  },
+  {
+   "id": "WPSB-79-2003",
+   "case_no": "WPSB/79/2003",
+   "title": "FAKEER SINGH v. STATE and ANOTHER",
+   "advocates": [],
+   "next_date": null,
    "a": 1
   },
   {
@@ -248098,6 +249390,16 @@
    "case_no": "WPSB/87/2002",
    "title": "BAZPUR CO-OPERATIVE SUGAR FACTORY v. SABHA NAND YADAV and ORS.",
    "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPSB-87-2006",
+   "case_no": "WPSB/87/2006",
+   "title": "DHIRENDRA KUMAR PANDEY v. UTTARAKHAND PEY JAL SANSADHAN VIKAS AVAM NIRMAN NIGAM",
+   "advocates": [
+    "D S PATNI,"
+   ],
    "next_date": null,
    "a": 1
   },
@@ -251299,6 +252601,14 @@
    "id": "WPSS-1134-2003",
    "case_no": "WPSS/1134/2003",
    "title": "SHIVAM v. DEPUTY GENERAL MANAGER and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPSS-1135-2005",
+   "case_no": "WPSS/1135/2005",
+   "title": "MAHIPAL SINGH v. UNION OF INDIA and ORS.   Advocate- PANKAJ PUROHIT,P.S. SAUN (CENTRAL GOVT.),H.S.RAWAL 1123",
    "advocates": [],
    "next_date": null,
    "a": 2
@@ -255522,6 +256832,14 @@
    "a": 2
   },
   {
+   "id": "WPSS-1317-2005",
+   "case_no": "WPSS/1317/2005",
+   "title": "TRILOK SINGH BHANDARI v. STATE and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSS-1317-2007",
    "case_no": "WPSS/1317/2007",
    "title": "ANAND BALLABH PAPNEI v. ZILA PANCHYAT NAINITAL AND ANR.",
@@ -259677,6 +260995,14 @@
    "a": 2
   },
   {
+   "id": "WPSS-1499-2012",
+   "case_no": "WPSS/1499/2012",
+   "title": "DEEP CHANDRA JOSHI v. CHAIRMAN NAGAR PALIKA PARISHAD ALMORA and ANOTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPSS-1499-2013",
    "case_no": "WPSS/1499/2013",
    "title": "Santosh Kumar Joshi v. State Of Uttarakhand AND OTHERS   Advocate- L. DOBHAL,C.S.C,G.A. 1123",
@@ -259863,6 +261189,14 @@
     "C.S.C.",
     "YOGESH PANDEY"
    ],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPSS-1504-2005",
+   "case_no": "WPSS/1504/2005",
+   "title": "NIRMAL KUMAR DUBE v. STATE and ORS.",
+   "advocates": [],
    "next_date": null,
    "a": 2
   },
@@ -260773,6 +262107,14 @@
    "a": 2
   },
   {
+   "id": "WPSS-1556-2005",
+   "case_no": "WPSS/1556/2005",
+   "title": "RADHEY SHYAM GUPTA v. M.D. and ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSS-1556-2022",
    "case_no": "WPSS/1556/2022",
    "title": "ANIL KUMAR BHARDWAJ v. UTTARAKHAND TRANSPORT CORPORATION",
@@ -261050,6 +262392,14 @@
     "ARVIND KUMAR SHARMA"
    ],
    "next_date": "2026-12-02",
+   "a": 1
+  },
+  {
+   "id": "WPSS-1568-2007",
+   "case_no": "WPSS/1568/2007",
+   "title": "Vinay Singh v. State And Others",
+   "advocates": [],
+   "next_date": null,
    "a": 1
   },
   {
@@ -262045,6 +263395,14 @@
    "id": "WPSS-1599-2007",
    "case_no": "WPSS/1599/2007",
    "title": "UJJAWALA CHAUDHARY v. STATE AND ORS.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPSS-1599-2011",
+   "case_no": "WPSS/1599/2011",
+   "title": "KUNDAN SINGH NEGI v. STATE BANK OF INDIA and OTHERS",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -264834,6 +266192,17 @@
    "a": 2
   },
   {
+   "id": "WPSS-1736-2018",
+   "case_no": "WPSS/1736/2018",
+   "title": "GUDDU LAL v. THE STATE OF UTTARAKHAND THROUGH SECRETARY (LR)",
+   "advocates": [
+    "D S PATNI,",
+    "POORAN SINGH RAWAT"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPSS-1736-2024",
    "case_no": "WPSS/1736/2024",
    "title": "GIRDHAR SINGH RAWAT v. MANAGING DIRECTOR",
@@ -266340,6 +267709,14 @@
    ],
    "next_date": null,
    "a": 2
+  },
+  {
+   "id": "WPSS-1811-2005",
+   "case_no": "WPSS/1811/2005",
+   "title": "GAURI SHANKER JOSHI v. STATE and ANR.",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "WPSS-1812-2024",
@@ -279445,7 +280822,7 @@
     "D S PATNI,",
     "MANGAL SINGH CHAUHAN, HARGOVIND PANT"
    ],
-   "next_date": "2026-12-11",
+   "next_date": null,
    "a": 1
   },
   {
@@ -281321,6 +282698,14 @@
    "a": 1
   },
   {
+   "id": "WPSS-27-2001",
+   "case_no": "WPSS/27/2001",
+   "title": "PRAKASH CHANDRA PANDEY v. THE SECRETARY MINOR IRRIGATION and ANOTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPSS-27-2013",
    "case_no": "WPSS/27/2013",
    "title": "KISHORE KUMAR v. STATE OF UTTARAKHAND and OTHERS   Advocate- RAJEEV SINGH BISHT 1123",
@@ -281934,6 +283319,16 @@
    ],
    "next_date": "2026-12-17",
    "a": 2
+  },
+  {
+   "id": "WPSS-2735-2017",
+   "case_no": "WPSS/2735/2017",
+   "title": "Shri Chand v. State Of Uttarakhand AND OTHERS   Advocate- ,ASHISH JOSHI,C.S.C. 1123",
+   "advocates": [
+    "D S PATNI,DHARMENDRA BARTHWAL,DHARMENDRA BARTHWAL, ,DHARMENDRA BARTHWAL"
+   ],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "WPSS-2736-2017",
@@ -287434,6 +288829,16 @@
    "a": 1
   },
   {
+   "id": "WPSS-3173-2018",
+   "case_no": "WPSS/3173/2018",
+   "title": "MEER MOHAMMAD v. UTTARAKHAND PEY JAL SANSADHAN VIKAS AVIM NIRMAN NIGAM",
+   "advocates": [
+    "D.S. PATNI"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPSS-3176-2017",
    "case_no": "WPSS/3176/2017",
    "title": "Harsh Singh Rajwar AND ANOTHER v. State Of Uttarakhand AND OTHERS   Advocate- C.S.C. 1123",
@@ -291484,6 +292889,16 @@
    "a": 1
   },
   {
+   "id": "WPSS-350-2019",
+   "case_no": "WPSS/350/2019",
+   "title": "KEDAR DATT PANT v. UTTARAKHAND PAYJAL SANSADHAN VIKAS EVAM NIRMAN NIGAM",
+   "advocates": [
+    "MANEESH BISHT"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSS-350-2020",
    "case_no": "WPSS/350/2020",
    "title": "JAVED ALI v. GENERAL MANAGER UTTARAKHAND TRANSPORT CORPORATION",
@@ -291831,6 +293246,17 @@
    "case_no": "WPSS/3602/2017",
    "title": "Bhuwan Ram AND OTHERS v. State Of Uttarakhand AND OTHERS   Advocate- C.S.C. 1123",
    "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPSS-3607-2018",
+   "case_no": "WPSS/3607/2018",
+   "title": "ASHISH PANDEY v. STATE BANK OF INDIA",
+   "advocates": [
+    "D S PATNI",
+    "LALIT SHARMA,AZMEEN,AZMEEN, ,AZMEEN"
+   ],
    "next_date": null,
    "a": 2
   },
@@ -292190,6 +293616,14 @@
    "id": "WPSS-36733-1998",
    "case_no": "WPSS/36733/1998",
    "title": "TRILOCHAN SINGH v. COMMITTEE OF MANAGEMENT, ARMY SCHOOL and ORS.   Advocate- ANJALI BHARGVA-ASSTT.S.G. 1123",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPSS-368-2008",
+   "case_no": "WPSS/368/2008",
+   "title": "NARESH CHANDRA v. DISTRICT JUDGE CHAMPAWAT AND ANOTHER",
    "advocates": [],
    "next_date": null,
    "a": 2
@@ -293085,6 +294519,16 @@
    "a": 1
   },
   {
+   "id": "WPSS-3855-2018",
+   "case_no": "WPSS/3855/2018",
+   "title": "VINOD KUMAR JOSHI v. UTTARAKHAND POWER CORPORATION LIMITED THROUGH ITS MANAGING DIRECTOR DEHRADUN",
+   "advocates": [
+    "D S PATNI"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSS-38586-2000",
    "case_no": "WPSS/38586/2000",
    "title": "KARAN SINGH CHAUDHARY v. PRINCIPAL GIC N.T.L. and ANR.",
@@ -293132,6 +294576,16 @@
    "case_no": "WPSS/387/2007",
    "title": "DEEP SINGH ASWAL v. DIRECTORATE OF PENSION AND ORS.   Advocate- S.C. (U.P.) BEENA PANDE  1123",
    "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPSS-3878-2018",
+   "case_no": "WPSS/3878/2018",
+   "title": "VINOD KUMAR JOSHI v. THE UTTARAKHAND POWER CORPORATION LIMITED",
+   "advocates": [
+    "D S PATNI"
+   ],
    "next_date": null,
    "a": 1
   },
@@ -293299,6 +294753,17 @@
    "a": 1
   },
   {
+   "id": "WPSS-3949-2018",
+   "case_no": "WPSS/3949/2018",
+   "title": "NANDA BALLABH TIWARI v. UTTARAKHAND PAYJAL SANSADHAN VIKAS EVAM NIRMAN NIGAM THROUGH ITS MANAGING DIRECTOR",
+   "advocates": [
+    "D S PATNI",
+    "VIVEK SHUKLA,BHUVNESH JOSHI,BHUVNESH JOSHI, ,BHUVNESH JOSHI"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPSS-395-2020",
    "case_no": "WPSS/395/2020",
    "title": "SURENDRA SINGH CHAUHAN v. STATE OF UTTARAKHAND",
@@ -293309,6 +294774,16 @@
    ],
    "next_date": null,
    "a": 2
+  },
+  {
+   "id": "WPSS-3950-2018",
+   "case_no": "WPSS/3950/2018",
+   "title": "DEVI DUTT BAJETHA v. UTTARAKHAND PAYJAL SANSADHAN VIKAS EVAM NIRMAN NIGAM THROUGH ITS MANAGING DIRECTOR",
+   "advocates": [
+    "VIVEK SHUKLA,BHUVNESH JOSHI,BHUVNESH JOSHI, ,BHUVNESH JOSHI"
+   ],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "WPSS-3959-2018",
@@ -293354,12 +294829,43 @@
    "a": 1
   },
   {
+   "id": "WPSS-3971-2018",
+   "case_no": "WPSS/3971/2018",
+   "title": "VINOD KUMAR JOSHI v. THE UTTARAKHAND POWER CORPORATION LIMITED",
+   "advocates": [
+    "D S PATNI"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPSS-3974-2018",
    "case_no": "WPSS/3974/2018",
    "title": "KHUSHAL ARYA v. UTTARAKHAND ROAD TRANSPORT CORPORATION LTD. THROUGH ITS MANAGING DIRECTOR DEHRADUN",
    "advocates": [
     "ASHISH JOSHI",
     "S K MANDAL,BHAVYA SHARMA,BHAVYA SHARMA, ,ASHISH BELWAL,BHAVYA SHARMA"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPSS-3978-2018",
+   "case_no": "WPSS/3978/2018",
+   "title": "SMT. PARWARI TIWARI v. UTTARAKHAND PAYJAL SANSADHAN VIKAS EVAM NIRMAN NIGAM",
+   "advocates": [
+    "D S PATNI",
+    "VIVEK SHUKLA,BHUVNESH JOSHI,BHUVNESH JOSHI, ,BHUVNESH JOSHI"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPSS-3979-2018",
+   "case_no": "WPSS/3979/2018",
+   "title": "YUGAL KISHORE TIWARI v. UTTARAKHAND PAYJAL SANSADHAN VIKAS EVAM NIRMAN NIGAM DEHRADUN THROUGH ITS MANAGING DIRECTOR",
+   "advocates": [
+    "VIVEK SHUKLA,BHUVNESH JOSHI,BHUVNESH JOSHI, ,BHUVNESH JOSHI"
    ],
    "next_date": null,
    "a": 1
@@ -293374,6 +294880,16 @@
    ],
    "next_date": null,
    "a": 2
+  },
+  {
+   "id": "WPSS-3980-2018",
+   "case_no": "WPSS/3980/2018",
+   "title": "LACHAM SINGH v. UTTARAKHAND PAYJAL SANSADHAN VIKAS EVAM NIRMAN NIGAM DEHRADUN THROUGH ITS MANAGING DIRECTOR",
+   "advocates": [
+    "VIVEK SHUKLA,BHUVNESH JOSHI,BHUVNESH JOSHI, ,BHUVNESH JOSHI"
+   ],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "WPSS-3982-2018",
@@ -294620,6 +296136,14 @@
    "a": 1
   },
   {
+   "id": "WPSS-4338-2001",
+   "case_no": "WPSS/4338/2001",
+   "title": "LAXMAN SINGH v. MANAGING DIRECTOR JAL NIGAM  and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSS-434-2008",
    "case_no": "WPSS/434/2008",
    "title": "VIRENDRA KUMAR PATHAK AND OTHERS v. DIRECTOR INDIAN INSTITUTE OF TECH ROORKEE AND ORS",
@@ -295181,6 +296705,14 @@
    ],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "WPSS-453-2010",
+   "case_no": "WPSS/453/2010",
+   "title": "KISHAN SINGH BISHT v. DISTRICT JUDGE ALMORA",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPSS-453-2014",
@@ -296934,6 +298466,14 @@
    "a": 2
   },
   {
+   "id": "WPSS-5302-1998",
+   "case_no": "WPSS/5302/1998",
+   "title": "TEJ PRATAP SINGH v. STATE and ANOTHER",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPSS-531-2005",
    "case_no": "WPSS/531/2005",
    "title": "MANJU BAGAULI v. STATE and ORS.",
@@ -297667,6 +299207,14 @@
    "a": 1
   },
   {
+   "id": "WPSS-559-2008",
+   "case_no": "WPSS/559/2008",
+   "title": "SATENDRA SINGH v. STATE AND OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPSS-56-2011",
    "case_no": "WPSS/56/2011",
    "title": "LALIT PRASAD ARYA AND ORS v. STATE OF UTTARAKHAND AND ORS",
@@ -298284,6 +299832,16 @@
    "case_no": "WPSS/585/2015",
    "title": "Kuldeep Chauhan AND OTHERS v. State Of Uttarakhand AND ANOTHER   Advocate- B.D. KANDPAL,C.S.C 1123",
    "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPSS-585-2019",
+   "case_no": "WPSS/585/2019",
+   "title": "HEM CHANDRA PANT v. UTTARAKHAND PAYJAL SANSADHAN VIKAS EVEM NIGAM",
+   "advocates": [
+    "KISHORE KUMAR"
+   ],
    "next_date": null,
    "a": 2
   },
@@ -301342,6 +302900,14 @@
    "id": "WPSS-7287-2001",
    "case_no": "WPSS/7287/2001",
    "title": "CHIEF GENERAL MANAGER STATE BANK OF INDIA and ORS v. P.O.L.C. and ORS",
+   "advocates": [],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPSS-729-2005",
+   "case_no": "WPSS/729/2005",
+   "title": "UMAKANT BHATT v. STATE and ORS.   Advocate- SUDHIR SINGH 1123",
    "advocates": [],
    "next_date": null,
    "a": 1
@@ -304986,6 +306552,17 @@
    "a": 2
   },
   {
+   "id": "WPSS-868-2019",
+   "case_no": "WPSS/868/2019",
+   "title": "RAM KISHORE v. NAGAR PALIKA PARISHAD NAINITAL",
+   "advocates": [
+    "D S PATNI",
+    "PRADEEP CHANDRA UPRETI,ABHIJAY NEGI,ABHIJAY NEGI, ,ABHIJAY NEGI"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSS-869-2005",
    "case_no": "WPSS/869/2005",
    "title": "DURGA DEVI JOSHI v. STATE and ORS.",
@@ -305989,6 +307566,14 @@
     "ASHISH JOSHI",
     "GANESH KANDPAL"
    ],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPSS-908-2011",
+   "case_no": "WPSS/908/2011",
+   "title": "RAKESH MOHAN BADOLA v. STATE OF UTTARAKHAND and ANOTHER",
+   "advocates": [],
    "next_date": null,
    "a": 2
   },
