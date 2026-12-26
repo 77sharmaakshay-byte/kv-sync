@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/74/2017:2020-12-11-001",
+ "title": "Dr. Narendra Kumar versus S. RAMASWAMY",
+ "petitioner": "Dr. Narendra Kumar",
+ "respondent": "S. RAMASWAMY",
+ "case_no": "CLCON/74/2017",
+ "case_type": "CLCON",
+ "decision_date": "2020-12-11",
+ "cnr": "UKHC010019762017",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/74/2017",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=a49%2B5s0e2GM8%2BfjVrMWSh9IT9WN3JEYpt0G3AI0kcqMiiQjmtZRwqcolsRaXj9iy&caseno=CLCON/74/2017&cCode=1&cino=UKHC010019762017&state_code=15&court_code=1&&appFlag=",
+ "sha256": "67d37c8dbcef3133d9dd6a2f081358b3edc5c1873c5c2e2f4717dba3b866a7d8",
+ "fetched_at": "2026-12-26T20:59:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

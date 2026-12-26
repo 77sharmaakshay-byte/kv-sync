@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/31/2016:2016-03-03-001",
+ "title": "ANAND SINGH versus HUKUM SINGH",
+ "petitioner": "ANAND SINGH",
+ "respondent": "HUKUM SINGH",
+ "case_no": "SA/31/2016",
+ "case_type": "SA",
+ "decision_date": "2016-03-03",
+ "cnr": "UKHC010035632016",
+ "doc_kind": "order",
+ "order_type": "SA/31/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBQ3iTqFNQbVT9gPt3e9%2B0bg2t%2B7sInVMmcQc1azC%2FJrj&caseno=SA/31/2016&cCode=1&cino=UKHC010035632016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8003263cd28eb18aaffd231f07d7cf5afa827d0feec592ba12a5d2545cdc1108",
+ "fetched_at": "2026-12-26T20:58:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

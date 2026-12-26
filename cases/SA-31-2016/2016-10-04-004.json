@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/31/2016:2016-10-04-004",
+ "title": "ANAND SINGH versus HUKUM SINGH",
+ "petitioner": "ANAND SINGH",
+ "respondent": "HUKUM SINGH",
+ "case_no": "SA/31/2016",
+ "case_type": "SA",
+ "decision_date": "2016-10-04",
+ "cnr": "UKHC010035632016",
+ "doc_kind": "order",
+ "order_type": "SA/31/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBQ3iTqFNQbVT9gPt3e9%2B0bjuo%2FU7R1Zw29ZEBKeU%2FQa3&caseno=SA/31/2016&cCode=1&cino=UKHC010035632016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e20beced598ff70ea3ee4e74122fddea94391688a43dae8d29b81aeff31071fd",
+ "fetched_at": "2026-12-26T20:58:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

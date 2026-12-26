@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/123/2006:2006-07-19-001",
+ "title": "AMARJEET SINGH versus STATE",
+ "petitioner": "AMARJEET SINGH",
+ "respondent": "STATE",
+ "case_no": "BA1/123/2006",
+ "case_type": "BA1",
+ "decision_date": "2006-07-19",
+ "cnr": "UKHC010050232006",
+ "doc_kind": "order",
+ "order_type": "BA1/123/2006",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FqDBsDHvzMM9z57RVihxzLV1Vs7cV0XGxHzmjT6jpuMS%2F6ioun9%2FH5A1sq7TFa0L&caseno=BA1/123/2006&cCode=1&cino=UKHC010050232006&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b50fc68b3d0cb00f8b0d17c3d75c65cfe3725ddb6f4c6dafc1b05ea70fb4e691",
+ "fetched_at": "2026-12-26T20:53:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/9/2016:2020-11-21-001",
+ "title": "Dr. Siraj Ahmad versus S. Ramaswami",
+ "petitioner": "Dr. Siraj Ahmad",
+ "respondent": "S. Ramaswami",
+ "case_no": "CLCON/9/2016",
+ "case_type": "CLCON",
+ "decision_date": "2020-11-21",
+ "cnr": "UKHC010010092016",
+ "doc_kind": "judgment",
+ "order_type": "CLCON/9/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBY%2FOm0cPJfb%2Ff4ncHt2l6G%2BeMKM9J2r9dd%2Buit0VOkhR&caseno=CLCON/9/2016&cCode=1&cino=UKHC010010092016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "71a17442d3b5fcc60df963649d0d2354a3eaea6fe49ffa472f9015c30ec426f7",
+ "fetched_at": "2026-12-26T21:00:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

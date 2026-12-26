@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CLCON/294/2016:2016-11-25-001",
+ "title": "Azeem Khan versus Paritosh Verma",
+ "petitioner": "Azeem Khan",
+ "respondent": "Paritosh Verma",
+ "case_no": "CLCON/294/2016",
+ "case_type": "CLCON",
+ "decision_date": "2016-11-25",
+ "cnr": "UKHC010019642016",
+ "doc_kind": "order",
+ "order_type": "CLCON/294/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBfgl037rNXT4lFheArs3npr6t1lZ2NriczJSlJ4RwySO&caseno=CLCON/294/2016&cCode=1&cino=UKHC010019642016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "35323559ea959cd589e13244a52736dcaf0f533a84d1ae55a5848e2544ccdf39",
+ "fetched_at": "2026-12-26T21:01:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

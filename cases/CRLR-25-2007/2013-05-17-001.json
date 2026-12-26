@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/25/2007:2013-05-17-001",
+ "title": "HANIF versus STATE",
+ "petitioner": "HANIF",
+ "respondent": "STATE",
+ "case_no": "CRLR/25/2007",
+ "case_type": "CRLR",
+ "decision_date": "2013-05-17",
+ "cnr": "UKHC010107862007",
+ "doc_kind": "order",
+ "order_type": "CRLR/25/2007",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh,Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeHYfErCu%2BPElP4i8okQ0LitAxj%2BM2HluUEgiEUkZg703&caseno=CRLR/25/2007&cCode=1&cino=UKHC010107862007&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4f641888c7411dcb4f462098f7e785536115a971035a1022b5711edbe4517ace",
+ "fetched_at": "2026-12-26T20:52:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

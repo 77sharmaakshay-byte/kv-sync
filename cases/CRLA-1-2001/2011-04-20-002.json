@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/1/2001:2011-04-20-002",
+ "title": "JASBEER SINGH and ANOTHER versus STATE",
+ "petitioner": "JASBEER SINGH and ANOTHER",
+ "respondent": "STATE",
+ "case_no": "CRLA/1/2001",
+ "case_type": "CRLA",
+ "decision_date": "2011-04-20",
+ "cnr": "UKHC010116372003",
+ "doc_kind": "judgment",
+ "order_type": "CRLA/1/2001",
+ "judges": [
+  "Hon'ble Mr. Justice V. K. Bist,Hon'ble Mr. Justice Prafulla C. Pant"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr%2BhcrLBFJYkJI%2FoefBkkIrQcCdesF208hqDnxbRcQi%2F5&caseno=CRLA/1/2001&cCode=1&cino=UKHC010116372003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "346090843dc4a1de9c7a2351cf6a1e78b185d47082ccad36370c944735e4ade0",
+ "fetched_at": "2026-12-26T20:35:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

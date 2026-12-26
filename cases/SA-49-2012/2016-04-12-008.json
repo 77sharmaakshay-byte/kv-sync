@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/49/2012:2016-04-12-008",
+ "title": "KANHIYA LAL SAH versus KUNDAN LAL SAH",
+ "petitioner": "KANHIYA LAL SAH",
+ "respondent": "KUNDAN LAL SAH",
+ "case_no": "SA/49/2012",
+ "case_type": "SA",
+ "decision_date": "2016-04-12",
+ "cnr": "UKHC010005752012",
+ "doc_kind": "order",
+ "order_type": "SA/49/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Rajiv Sharma,Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "ORDER ON APPLICATIONS (AS DEFECTIVE) -237",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrBUubhBGsy7aWucrkKLquQyBIjmpbaMj48CKWZ1bbgWf&caseno=SA/49/2012&cCode=1&cino=UKHC010005752012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c0d10753b3a65e0d333ba42839236a98fc8b2c43614d18d50b5f688a0c5e9d4c",
+ "fetched_at": "2026-12-26T20:59:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

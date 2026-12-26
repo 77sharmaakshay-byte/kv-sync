@@ -1,0 +1,81 @@
+{
+ "cnr_number": "UKHC010036512015",
+ "case_type": "CRLR",
+ "filing_number": "CRLR /1010551/2015",
+ "filing_date": "2015-09-07",
+ "registration_number": "CRLR /268/2015",
+ "registration_date": "2015-09-07",
+ "first_hearing_date": "2015-10-14",
+ "next_hearing_date": null,
+ "decision_date": null,
+ "case_stage": "ORDER MATTERS -17",
+ "status": "",
+ "coram": "Daily Lok Adalat",
+ "bench_type": "Division Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Almora",
+ "petitioners": [
+  {
+   "name": "Smt. Gaura Kohali",
+   "advocate": "DINESH CHAUHAN, SUNITA PANDE,RAKESH  NEGI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND THROUGH SECRETARY HOME DEHRADUN   Advocate- G.A. 1123",
+   "advocate": ""
+  },
+  {
+   "name": "OM PRAKASH",
+   "advocate": "VINOD SHARMA"
+  },
+  {
+   "name": "SURENDERA PAL ALIAS SUREEN PAL",
+   "advocate": "VINOD SHARMA"
+  },
+  {
+   "name": "SMT. CHANDRA KOHALI",
+   "advocate": "VINOD SHARMA"
+  },
+  {
+   "name": "PANKAJ KUMAR KOHALI",
+   "advocate": "VINOD SHARMA"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "498-A"
+  },
+  {
+   "act": "Dowry Prohibition Act, 1961 (Act No. 28 of 1961)",
+   "sections": "3/4"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2023-10-07",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Daily Lok Adalat",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2016-05-16",
+   "business_date": "2015-10-14",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-10-14",
+   "business_date": "2015-09-08",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": []
+}

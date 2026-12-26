@@ -1,0 +1,56 @@
+{
+ "cnr_number": "UKHC010005812005",
+ "case_type": "DCRLR",
+ "filing_number": "DCRLR /1003987/2005",
+ "filing_date": "2005-08-31",
+ "registration_number": "DCRLR /23/2005",
+ "registration_date": "2005-08-31",
+ "first_hearing_date": "2006-06-15",
+ "next_hearing_date": null,
+ "decision_date": "2006-05-17",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Daily Lok Adalat",
+ "bench_type": "Division Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "STATE",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "SARTAJ WARSI",
+   "advocate": ""
+  }
+ ],
+ "acts": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-03-02",
+   "purpose": "Disposed",
+   "judge": "Daily Lok Adalat",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2006-06-15",
+   "business_date": "2006-05-17",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": []
+}
