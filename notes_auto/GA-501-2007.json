@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Anya",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "warrant, bailabl, recal, turn",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "warrant",
+  "bailabl",
+  "recal",
+  "turn",
+  "prepar",
+  "serv"
+ ],
+ "similar": [
+  {
+   "id": 285005,
+   "side": "good",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "THE REGISTRAR GENERAL HIGH COURT OF KARNATAKA versus M. NARASIMHA PRASAD",
+   "cite": "C.A. No.-002519-002522 - 2023 · 10.04.2023 · [\"HON'BLE MR. JUSTICE V. RAMASUBRAMANIAN, HON'BLE MR. JUSTICE PANKAJ MITHAL\"]",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“5 to file applications for recalling of the warrants. 4. That the judicial officer had entertained a criminal case and issued a non-bailable warrant to six witnesses and when the witnesses not appeared, did not examine them and ordered that the said witnesses be bound over and insisted that they file applications to recall the warrants. Court was engaged in hearing other/old matters. Not proved 5. That the judicial o…”"
+  },
+  {
+   "id": 36479,
+   "side": "bad",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "SRIKANT UPADHYAY & ORS versus STATE OF BIHAR & ANR.",
+   "cite": "2024 INSC 202 · 14.03.2024",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Srikant Upadhyay & Ors. v. State of Bihar & Anr. and obtained regular bail. Though the appellants filed an application, which they themselves described as \"bail-cum-surrender application\" on 23.08.2022, they got it withdrawn on the fear of being arrested. Even after the issuance of non-bailable warrants on 03.11.2022 they did not care to appear before the Trial Court and did not apply for regular bail after its recal…”"
+  },
+  {
+   "id": 15252,
+   "side": "other",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Supreme Court",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "IN RE: AJAY KUMAR PANDEY, ADVOCATE versus ----",
+   "cite": "1998 INSC 382 · 25.09.1998",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“IN RE: A.K. PANDEY [DR. A.S. ANAND, J.] 97 recall of the order is misconceived for more than one reasons. The A order dated 9th August 1996 is an order in continuation of the order dated 20th February, 1996, the prayer to recall which has already been rejected. By the order dated 9th August 1996 the review petitions filed by the respondent were also dismissed. The prayer for recall of the order dated 9th August 1996 …”"
+  },
+  {
+   "id": 38227,
+   "side": "good",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "RAKESH MITTAL versus AJAY PAL GUPTA @ SONU CHAUDHARY AND ANOTHER",
+   "cite": "2026 INSC 161 · 17.02.2026",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“the registration of multiple FIRs over the years, demonstrates that he is a career criminal and a menace to society. The impugned order reflects that his past antecedents were not even taken into consideration. Similarly, his conduct in the context of the pending case was not noted. Having secured bail in relation to FIR No. 229 of 2017, respondent No.1 chose to abscond, resulting in issuance of a non-bailable warran…”"
+  },
+  {
+   "id": 36990,
+   "side": "good",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Supreme Court",
+   "tag": "Aanshik paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "SONU CHOUDARY versus STATE OF NCT DELHI",
+   "cite": "2024 INSC 864 · 06.11.2024",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Aanshik paksh mein.",
+   "quote": "“Sonu Choudary v. State of NCT Delhi the appellant - accused in accordance with law and also issue the non-bailable warrant as may be required, for undergoing remaining part of sentence, if any,. 14. The Appeal stands partly allowed accordingly. 15. Pending application(s), if any, shall stand disposed of. Result of the case: Appeal partly allowed. † Headnotes prepared by: Nidhi Jain”"
+  },
+  {
+   "id": 28053,
+   "side": "bad",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "NISHANT AGGARWAL versus KAILASH KUMAR SHARMA",
+   "cite": "2013 INSC 382 · 01.07.2013",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“NISHANT AGGARWAL v. KAILASH KUMAR SHARMA 169 [P. SATHASIVAM, J.] c) According to the respondent, on 13.08.2009, when he A presented the same for collection through its bankers, viz., Canara Bank, Bhiwani, Haryana, it was returned unpaid on 11.09.2009 due to stop payment by the appellant. When the respondent approached the appellant about dishonour of the same, he was told to present the same again for collection afte…”"
+  },
+  {
+   "id": 706,
+   "side": "bad",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "TALAB HAJI HUSSAIN  versus MADHUKAR PURSHOTTAM MONDKAR AND ANOTHER",
+   "cite": "1958 INSC 6 · 07.02.1958",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“12:18 SUI'IU~:IIE COUH'l' HE1'0H'l'8 1968 this Court in appeal by special leave. Special leave granted Tu/ab Haji td the appellant has, however, been limited to the question ilu•sai\" of the construction of s. 496 read with s. 56JA ot the Code v. Mudhukar Pur.h-01- of Criminal Procedure. Thus the !)vint of law which falls to '\"\"' :ltondkar be considered in the present appeal is whether, in the case Uajcndrago<lkar J. …”"
+  },
+  {
+   "id": 67147,
+   "side": "bad",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "CRLA/1197/1986 of JAI DATT Vs STATE",
+   "cite": "CRLA/1197/1986 · 26.10.2006",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“2) This appeal was filed before the Allahabad High Court in the year 1986, from where it has been received by transfer to this Court, under Section 35 of the U.P. Re-organization Act, 2000, for its disposal. The notices were sent to the appellant by this Court and the service on the appellant was sufficient. However, when even after service, no one turned up on behalf of the appellant, bailable warrants were directed…”"
+  },
+  {
+   "id": 89609,
+   "side": "bad",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "C482/752/2006 of ABDUL GAFFAR and OTHERS Vs STATE and OTHERS",
+   "cite": "C482/752/2006 · 28.07.2010",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“statements of the witnesses under Section 202 CrPC, came to the conclusion that a prima facie case under Section 379, 406, 504, 506 IPC is made out against the petitioners and accordingly summoned them vide order dated 4.8.2004. When the petitioners did not turn up, non-bailable warrants were issued against the petitioners vide order dated 15.2.2005. Thereafter the petitioners moved an application on 18.3.2005 statin…”"
+  },
+  {
+   "id": 275318,
+   "side": "other",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Nainital HC",
+   "tag": "Nateeja ? · shabdon se mila",
+   "verified": false,
+   "title": null,
+   "cite": "",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: record mein nahi.",
+   "quote": "“SL. No Date Office Notes, reports, orders or proceedings or directions and Registrar's order with Signatures COURT'S OR JUDGES'S ORDERS C 482 No. 421 of 2024 Hon'ble Rakesh Thapliyal, J. 1. Mr. Himanshu Yadav, learned counsel for the applicant through V.C. 2. By the instant application, preferred under Section 482 of Cr.P.C., the applicant is praying that IInd Addl. Civil Judge / Judicial Magistrate, Roorkee be direc…”"
+  },
+  {
+   "id": 272722,
+   "side": "good",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "BA1/2249/2024 of MANJEET GOLIYA ALIAS JAAT Vs STATE OF UTTARAKHAND",
+   "cite": "BA1/2249/2024 · 09.07.2026",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“SL. No. Date Office Notes, reports, orders or proceedings or directions and Registrar's order with Signatures COURT'S OR JUDGE'S ORDERS BA 1st No.2249 of 2024 Hon'ble Rakesh Thapliyal, J. Mr. Lalit Sharma, Mr. Bharat Chaudhary, learned counsel for the applicant. 2. Mr. Himanshu Sain, learned AGA, for the State of Uttarakhand. 3. The present applicant - Manjeet Goliya @ Jaat S/o Shri Subhash Chandra R/o Village Purkha…”"
+  },
+  {
+   "id": 70688,
+   "side": "bad",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "GA/1566/1984 of STATE Vs RAMESH CHAND",
+   "cite": "GA/1566/1984 · 24.04.2007",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“was received in the Court of Munsif-Magistrate, Pithoragarh and the case was adjourned to 19.04.1978, when it was fixed for 12.05.1978. On 20.04.1978, the learned Presiding Officer of the Court recorded that since he did not have the criminal powers, therefore, the case be posted after 35 days. On 12.05.1978, the case was posted for 21.06.1978 for prosecution evidence. On 21.06.1978, none appeared on behalf of the st…”"
+  },
+  {
+   "id": 264183,
+   "side": "good",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "C528/1740/2025 of AWANI KUMAR SINHA Vs STATE OF UTTARAKHAND",
+   "cite": "C528/1740/2025 · 21.11.2025",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“19. The mere description of \"arrest pending\" in police records cannot confer a perpetual authority upon the Investigating Agency to keep a citizen under the threat of coercive criminal process indefinitely, particularly when the investigation has culminated in submission of a police report, and the trial itself has concluded. Criminal process cannot be allowed to remain alive in terrorem. 20. The learned Magistrate, …”"
+  },
+  {
+   "id": 149731,
+   "side": "good",
+   "q": "(\"warrant\" AND \"bailabl\") OR (\"warrant\" AND \"recal\") OR (\"warrant\" AND \"turn\") OR (\"warrant\" AND \"prepar\") OR (\"bailabl\" AND \"recal\") OR (\"bailabl\" AND \"turn\") OR (\"bailabl\" AND \"prepar\") OR (\"recal\" AND \"turn\") OR (\"recal\" AND \"prepar\") OR (\"turn\" AND \"prepar\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "C482/11/2015 of Avnish Kumar Vs State Of Uttarakhand AND OTHERS",
+   "cite": "C482/11/2015 · 03.05.2017",
+   "why": "Is case ke orders ke khaas shabd (warrant, bailabl, recal, turn, prepar) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“of any witness to remain present, it is the duty of the court to take appropriate action including issuance of bailable/non-bailable warrants as the case may be. It should be well understood that prosecution cannot be frustrated by such methods and victims of the crime cannot be left in a lurch.î [Emphasis supplied] 8. The law, therefore, stipulates that all out efforts should be made by the prosecution, as well as t…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
