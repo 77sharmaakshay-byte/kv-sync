@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/711/2002:2002-10-01-001",
+ "title": "BHUWAN RAM versus STATE",
+ "petitioner": "BHUWAN RAM",
+ "respondent": "STATE",
+ "case_no": "BA1/711/2002",
+ "case_type": "BA1",
+ "decision_date": "2002-10-01",
+ "cnr": "UKHC010030372002",
+ "doc_kind": "judgment",
+ "order_type": "BA1/711/2002",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=CXznOGzoOHcqRrIFKJ9U6Pp1Idi6bVN676YFgXLJ3eeFJD1k1z9ttcpOdBTDBHCO&caseno=BA1/711/2002&cCode=1&cino=UKHC010030372002&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8f6c51ffb7c0abddfd2690c396fc551c109388466eb02ee292c7693e0e7d85d7",
+ "fetched_at": "2026-12-27T09:38:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

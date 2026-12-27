@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/761/2005:2005-08-10-001",
+ "title": "MAHAVIR SINGH versus STATE",
+ "petitioner": "MAHAVIR SINGH",
+ "respondent": "STATE",
+ "case_no": "BA1/761/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-08-10",
+ "cnr": "UKHC010069482005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/761/2005",
+ "judges": [
+  "Hon'ble Mr. Justice J. C. S. Rawat"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55vQOKdpd%2BKLz658RPp4xWCTeQarvYYspSOQQOdl7BTck&caseno=BA1/761/2005&cCode=1&cino=UKHC010069482005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2717958f0fbf28647b9c8d0c34c2324c6b2b6393f128f7cbc2e7f2084ee3994a",
+ "fetched_at": "2026-12-27T09:57:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

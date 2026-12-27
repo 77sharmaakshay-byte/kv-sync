@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/1/2011:2020-09-22-002",
+ "title": "PREM SINGH KUNWAR versus KISHAN SINGH",
+ "petitioner": "PREM SINGH KUNWAR",
+ "respondent": "KISHAN SINGH",
+ "case_no": "SA/1/2011",
+ "case_type": "SA",
+ "decision_date": "2020-09-22",
+ "cnr": "UKHC010003082011",
+ "doc_kind": "judgment",
+ "order_type": "SA/1/2011",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoYk506vUtsAzZTq7J7cMQVToXP9zeKPpf8OYz4lO9uRK&caseno=SA/1/2011&cCode=1&cino=UKHC010003082011&state_code=15&court_code=1&&appFlag=",
+ "sha256": "03f3638d91c82d0ea85e3087b152140847fcbd06e35037bbbb23b77a151cf053",
+ "fetched_at": "2026-12-27T09:49:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/360/2003:2003-06-02-001",
+ "title": "MAQSOOD versus STATE",
+ "petitioner": "MAQSOOD",
+ "respondent": "STATE",
+ "case_no": "BA1/360/2003",
+ "case_type": "BA1",
+ "decision_date": "2003-06-02",
+ "cnr": "UKHC010159712003",
+ "doc_kind": "judgment",
+ "order_type": "BA1/360/2003",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtryGcgECqul2WfOiRv%2BOfsHlemLC3yzmFNhC4%2FcpoIhQ3&caseno=BA1/360/2003&cCode=1&cino=UKHC010159712003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cc41c5385d11c4a7a6e8c32afe6eeeffdd8781cff45d4d7c0dd02d8ec7806c89",
+ "fetched_at": "2026-12-27T09:44:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

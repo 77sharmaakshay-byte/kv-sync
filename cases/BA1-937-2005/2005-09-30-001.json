@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/937/2005:2005-09-30-001",
+ "title": "SOBAN KUMAR versus STATE",
+ "petitioner": "SOBAN KUMAR",
+ "respondent": "STATE",
+ "case_no": "BA1/937/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-09-30",
+ "cnr": "UKHC010055232005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/937/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55oO93VdLXdvva0Li%2B317UTuOtj4%2BTYfrOpNWNZR1yozU&caseno=BA1/937/2005&cCode=1&cino=UKHC010055232005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e52cceb43b0bdd9791534cb50ccbf7549b2bd32a4b8513937b420c8113a9d8fd",
+ "fetched_at": "2026-12-27T09:57:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

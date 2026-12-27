@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/120/2003:2005-04-06-001",
+ "title": "RAISE versus STATE",
+ "petitioner": "RAISE",
+ "respondent": "STATE",
+ "case_no": "CRLA/120/2003",
+ "case_type": "CRLA",
+ "decision_date": "2005-04-06",
+ "cnr": "UKHC010106242003",
+ "doc_kind": "judgment",
+ "order_type": "CRLA/120/2003",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtryoHv8jlSYU5S3QXRduBzRAEuWbkjUPuCTGPQSvuN%2BmB&caseno=CRLA/120/2003&cCode=1&cino=UKHC010106242003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a9b72fe65ede4bb68e656ad604b89aac3eb139ca7baca55e558d83a8b6c2c389",
+ "fetched_at": "2026-12-27T09:41:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/350/1987:2003-07-23-001",
+ "title": "RAJENDRA SINGH versus STATE",
+ "petitioner": "RAJENDRA SINGH",
+ "respondent": "STATE",
+ "case_no": "CRLR/350/1987",
+ "case_type": "CRLR",
+ "decision_date": "2003-07-23",
+ "cnr": "UKHC010177222003",
+ "doc_kind": "judgment",
+ "order_type": "CRLR/350/1987",
+ "judges": [
+  "Hon'ble Mr. Justice P. C. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr0DmxropDjKVWZ1yZgQrMWYOCqt4t9uHI37DCBFTfGz4&caseno=CRLR/350/1987&cCode=1&cino=UKHC010177222003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9506dffd456b96b16b8c0213758c8ee94a1728084418cf1103fbe8999d7aa4c7",
+ "fetched_at": "2026-12-27T10:05:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/929/2002:2002-09-10-001",
+ "title": "NARENDRA versus STATE",
+ "petitioner": "NARENDRA",
+ "respondent": "STATE",
+ "case_no": "BA1/929/2002",
+ "case_type": "BA1",
+ "decision_date": "2002-09-10",
+ "cnr": "UKHC010012072002",
+ "doc_kind": "judgment",
+ "order_type": "BA1/929/2002",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=CXznOGzoOHcqRrIFKJ9U6KOvll3d2eavwHmjwth00%2BK7qKVIc7Wi8n28dvq6iupp&caseno=BA1/929/2002&cCode=1&cino=UKHC010012072002&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ea1fbccc1d88f5090567d28dcea4bb0c2ef1300955f3ef05e2da0f65acdd8259",
+ "fetched_at": "2026-12-27T09:39:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

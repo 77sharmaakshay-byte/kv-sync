@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:GA/2376/1987:2008-06-12-002",
+ "title": "STATE versus DHAN SINGH",
+ "petitioner": "STATE",
+ "respondent": "DHAN SINGH",
+ "case_no": "GA/2376/1987",
+ "case_type": "GA",
+ "decision_date": "2008-06-12",
+ "cnr": "UKHC010253522003",
+ "doc_kind": "judgment",
+ "order_type": "GA/2376/1987",
+ "judges": [
+  "Hon'ble Mr. Justice Dharam Veer"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr%2Bp2GYdplhoQ31Onb4LePyPQdgqHXpKLhzxFjMnfQiLH&caseno=GA/2376/1987&cCode=1&cino=UKHC010253522003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9967b071d8de1cd7b3241cc4b3859ff0c2174e1297644ca053fffc28934d6b29",
+ "fetched_at": "2026-12-27T09:47:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

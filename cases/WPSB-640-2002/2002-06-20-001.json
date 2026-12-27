@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/640/2002:2002-06-20-001",
+ "title": "JEEVANAND CHAUHAN versus D.F.O. and ORS.",
+ "petitioner": "JEEVANAND CHAUHAN",
+ "respondent": "D.F.O. and ORS.",
+ "case_no": "WPSB/640/2002",
+ "case_type": "WPSB",
+ "decision_date": "2002-06-20",
+ "cnr": "UKHC010060122002",
+ "doc_kind": "order",
+ "order_type": "WPSB/640/2002",
+ "judges": [
+  "Hon'ble Mr. Justice Ashok A. Desai,Hon'ble Mr. Justice P. C. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=CXznOGzoOHcqRrIFKJ9U6EjBumS6pKK%2BrKRLkrQWiWpIGl%2Bp46XicTENf9RH331M&caseno=WPSB/640/2002&cCode=1&cino=UKHC010060122002&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8ed93075cba816b2f992a0bd261219ea5d4f2e7fa31fd0b500bdeac67c43bcce",
+ "fetched_at": "2026-12-27T09:39:05+00:00",
+ "fetched_by": "fetch_live.py"
+}
