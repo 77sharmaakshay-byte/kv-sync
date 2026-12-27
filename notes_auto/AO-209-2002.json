@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Civil",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "review, theft, vehicl, owner",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "review",
+  "theft",
+  "vehicl",
+  "owner",
+  "accid",
+  "incid"
+ ],
+ "similar": [
+  {
+   "id": 37419,
+   "side": "bad",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "M/S CHATHA SERVICE STATION versus LALMATI DEVI & ORS.",
+   "cite": "2025 INSC 468 · 07.04.2025",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“Review Applications filed from the aforesaid orders in first appeals, both of which stood rejected. 3. Before us, the appeals are filed by the owner of the offending vehicle involved in the motor accident, in which the breadwinners of the claimants' family, who were respectively; riding a bicycle and a pedestrian, died in the accident involving an oil tanker. The First Information Report was registered against the dr…”"
+  },
+  {
+   "id": 6976,
+   "side": "good",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "BISHAN DEVI & ORS. versus SIRBAKSH SINGH & ANR.",
+   "cite": "1979 INSC 153 · 20.08.1979",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A B c D E F G H 300 BISHAN DEVI & ORS. v. SIRBAKSH SINGH & ANR. August 20, 1979 [A. C. GUPTA AND P. S. KAILASAM, JJ.J Motor Vehicl~ Act 1939, S. 110~4-Detenninati!ln and payn1cnt of compen .. sation-No inunediate Qnd adequate relief to Jependents under the existing law-Amend1nent suggested-Provision silnilar as in rail and air accidents--Liability to pay mini1nun1 compensation absolute-Dep,.,\"fldents not satisfied nz…”"
+  },
+  {
+   "id": 23140,
+   "side": "other",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "NATIONAL INSURANCE CO. LTD. versus NITIN KHANDELWAL",
+   "cite": "2008 INSC 609 · 08.05.2008",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“1052 (2008] 7 S.C.R. }- - A 12. Similarly, in Swaran Singh's case (supra), this court has held as under: \"If on facts, it is found that the accident was caused solely because of some other unforeseen or intervening causes B like mechanical failures and similar other causes having no nexus with the driver not possessing requisite type of licence, the insurer will not be allowed to avoid its liability )-. merely for te…”"
+  },
+  {
+   "id": 18945,
+   "side": "bad",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "DEEPAL GIRISHBHAI SONI AND ORS. versus UNITED INDIA ASSURANCE CO. LTD., BARODA",
+   "cite": "2004 INSC 184 · 18.03.2004",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A 224 r2004J 3 S.C.R. victim or the dependants of the victim in the event of death to recover compensation on proof of fault of the person liable to pay the compensation and which fault caused the harm.\" The present Act came into force thereafter in terms whereof inter alia Sections 92-A to 92-E of the 1939 Act were replaced by Sections 140 to 144 B whereby and whereunder the amount of compensation in case of death w…”"
+  },
+  {
+   "id": 38357,
+   "side": "bad",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "NATIONAL INSURANCE CO. LTD.  versus SMT. THUNGALA DHANA LAXMI & ORS.",
+   "cite": "2026 INSC 793 · 04.08.2026",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“National Insurance Co. Ltd. v. Smt. Thungala Dhana Laxmi & Ors. Insurance Policies - Categories: Held: i. Third-Party Liability Insurance- This insurance covers liability for injury, death or damage to property of third-parties - This type of insurance is mandatory u/s.146 of the MVA and is commonly referred to as Act Only Policy - It does not cover damage to the insured vehicle itself - ii. Comprehensive Insurance P…”"
+  },
+  {
+   "id": 20371,
+   "side": "good",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Aanshik paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "THE NEW INDIA ASSURANCE CO. LTD. versus SMT. AFROZ BI AND ORS.",
+   "cite": "2006 INSC 930 · 30.11.2006",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Aanshik paksh mein.",
+   "quote": "“A B THE NEW INDIA ASSURANCE CO. LTD. v. SMT. AFROZ BI AND ORS. NOVEMBER 30, 2006 [ARIJIT PASAYAT AND S.H. KAPADIA, JJ.] Motor Vehicles Act, 1988-Accident claim-Vehicle insured with N company when the accident occurred-For subsequent period insured with C appf!llant-insurer-Liabi/ity of insurer-Tribunal held appellant not liable-High Court held appellant liable, ignoring the fact that the vehicle was insured with N co…”"
+  },
+  {
+   "id": 34107,
+   "side": "good",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "UNITED INDIA INSURANCE CO. LTD. versus SUSHIL KUMAR GODARA",
+   "cite": "2021 INSC 580 · 30.09.2021",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“A B C D E F G H 255 unregistered one; rather a temporary number had been assigned to it, but a few days after its expiry, the theft occurred. In the given circumstances, the preclusion of liability, in the manner expressed in Narinder Singh (supra) by this court, was inapplicable. 10. What is discernible from the above narration of facts, is that the policy holder had purchased a new Bolero which had a temporary regi…”"
+  },
+  {
+   "id": 47750,
+   "side": "good",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/1456/2001 of SMT. SHAKUNTALA DEVI and ORS. Vs AJIT SINGH",
+   "cite": "AO/1456/2001 · 24.08.2004",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“Having considered the contentions of the claimant-appellant from all aspect of the case, we are inclined to hold that it is a case fir for remand, firstly, because from the written statement paper no. 39-B filed by the O.P. Ajit Singh, it is no where mentioned by the owner himself that his motor cycle was stolen by anyone. No plea has been taken by the owner that due to oversight, he had left his motor cycle with its…”"
+  },
+  {
+   "id": 118313,
+   "side": "bad",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/209/2002 of ORIENTAL INSURANCE CO. LTD. and ANR. Vs SMT. KHASTI PANT and ORS.",
+   "cite": "AO/209/2002 · 01.09.2014",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“IN THE Appeal from Order No.209 of 2002 The Oriental Insurance Co. Ltd. & another ÖÖ. Appellants Vs. Smt. Khasti Pant & others. ....Ö. Respondents Mr. Pankaj Purohit, Advocate for the appellants. Mr. S.K. Mandal, Advocate for respondent no.1. Honíble Servesh Kumar Gupta, J. Having heard the learned counsel for the appellants as well as the learned counsel for the claimant/respondent no.1, the facts, as emerging out, …”"
+  },
+  {
+   "id": 72846,
+   "side": "other",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "AO/98/2008 of UNITED INDIA INSURANCE COMP. LTD. Vs SMT. SATISH DORA and ORS.",
+   "cite": "AO/98/2008 · 17.09.2008",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“3 The appeal has already been decided on merits by this Court vide judgment dated 07.09.2006. Thereafter, a review petition was filed by owner of vehicle in question and that review petition after hearing learned counsel for the parties as well as learned counsel for owner of vehicle in question, was dismissed by this Court vide order dated 22.12.2006. In view of the direction issued by the Honíble Apex Court the own…”"
+  },
+  {
+   "id": 57497,
+   "side": "bad",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "AO/104/1984 of KEWSEVI PANT and ANOTHER Vs PRADUMN SINGH and OTHER",
+   "cite": "AO/104/1984 · 24.03.2006",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“for review of the judgment and order passed by this Court on 05.09.2005 in Appeal From Order No. 964 of 2001. 3) By the aforesaid order, the claimant's appeal was allowed and compensation to the tune of Rs. 20,000/- with 6% interest thereon, was awarded in favour of the claimants. The claim petition has arisen out of the death of young child of 10 years in an accident which took place on 25.04.1981. The applicant, In…”"
+  },
+  {
+   "id": 193099,
+   "side": "bad",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "WPMS/444/2012 of THE NEW INDIA ASSURANCE COMPANY LIMITED Vs SH. GULJAR SINGH",
+   "cite": "WPMS/444/2012 · 25.08.2021",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“4 appellant had not filed any application under Section 170 of the Motor Vehicles Act, 1988 before the Tribunal, therefore, it cannot be allowed to challenge the award on quantum of compensation. 8. One year after dismissal of his Appeal, petitioner filed an application, seeking review of the judgment dated 27.08.2004 rendered in A.O. No. 293 of 2002. In the said application, for the first time, a ground was taken th…”"
+  },
+  {
+   "id": 174823,
+   "side": "good",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/26/2015 of United India Insurance Company Limited Vs Smt Farjana AND OTHERS",
+   "cite": "AO/26/2015 · 12.03.2019",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“4 10. As per the argument extended by the counsel for the Insurance Company, his case is that either the tractor or the trolley both were not having any registration number, that is why the FIR was lodged belatedly on next day on 27.03.2012 at 9:30 a.m., against unknown New Holland Tractor 3630. Later on the offending vehicle was traced by the Investigating Officer and chargesheet was submitted against Baleshwar Daya…”"
+  },
+  {
+   "id": 66927,
+   "side": "good",
+   "q": "(\"review\" AND \"theft\") OR (\"review\" AND \"vehicl\") OR (\"review\" AND \"owner\") OR (\"review\" AND \"accid\") OR (\"theft\" AND \"vehicl\") OR (\"theft\" AND \"owner\") OR (\"theft\" AND \"accid\") OR (\"vehicl\" AND \"owner\") OR (\"vehicl\" AND \"accid\") OR (\"owner\" AND \"accid\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "AO/423/2005 of BHUPENDRA SINGH BORA Vs DIWAN SINGH and ANR.",
+   "cite": "AO/423/2005 · 06.12.2006",
+   "why": "Is case ke orders ke khaas shabd (review, theft, vehicl, owner, accid) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“also not permissible to a High Court on a petition filed under Article 227 of the Constitution to review or reweigh the evidence upon which the inferior court or tribunal purports to have passed the order or to correct errors of law in the decision.\" 16. In view of the foregoing discussion, it would be just and proper to reconcile the findings and to provide the opportunity to the parties to enable them to lead the e…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
