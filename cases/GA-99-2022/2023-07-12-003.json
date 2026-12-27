@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:GA/99/2022:2023-07-12-003",
+ "title": "STATE OF UTTARAKHAND versus ANWAR",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "ANWAR",
+ "case_no": "GA/99/2022",
+ "case_type": "GA",
+ "decision_date": "2023-07-12",
+ "cnr": "UKHC010158102022",
+ "doc_kind": "order",
+ "order_type": "IA/1/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05GOhX0zwMwJYe7PkCK7YqwtOoLN8tqryBo7lhU56lvt&caseno=GA/99/2022&cCode=1&cino=UKHC010158102022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "31a9dd1c3fd56fdfa155c394bc60c8073eab34ac75d41cbae8dbde0f07334a4b",
+ "fetched_at": "2026-12-27T11:58:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

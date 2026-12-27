@@ -1,0 +1,58 @@
+{
+ "cnr_number": "UKHC010012582017",
+ "case_type": "CRLA",
+ "filing_number": "CRLA /1018213/2017",
+ "filing_date": "2017-12-27",
+ "registration_number": "CRLA /386/2017",
+ "registration_date": "2017-12-27",
+ "first_hearing_date": "2018-11-26",
+ "next_hearing_date": null,
+ "decision_date": null,
+ "case_stage": "FOR FINAL HEARING -100",
+ "status": "",
+ "coram": "Hon'ble Mr. Justice Sudhanshu Dhulia , Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+ "bench_type": "Division Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "SACHIN",
+   "advocate": "GAURAV SINGH, ,GANGA SINGH NEGI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND   Advocate- ,G.A. 1123",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "304B/34"
+  },
+  {
+   "act": "Dowry Prohibition Act, 1961 (Act No. 28 of 1961)",
+   "sections": "3/4"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2019-05-10",
+   "purpose": "FOR FINAL HEARING -100",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-11-26",
+   "business_date": "2018-01-10",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": []
+}

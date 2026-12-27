@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/878/2019:2019-07-10-003",
+ "title": "MAMTA versus STATE OF UTTARAKHAND",
+ "petitioner": "MAMTA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/878/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-07-10",
+ "cnr": "UKHC010059742019",
+ "doc_kind": "order",
+ "order_type": "BA1/878/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF2rDRLTWY0o7Nour3jJo5xuYybsf9rueXBcyi%2B77aqfD&caseno=BA1/878/2019&cCode=1&cino=UKHC010059742019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4bad332dfcc1fbad0f1ce288dfba3ad059bca10223132b380fb6187ef472e133",
+ "fetched_at": "2026-12-27T12:02:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

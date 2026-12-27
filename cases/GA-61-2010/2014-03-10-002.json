@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:GA/61/2010:2014-03-10-002",
+ "title": "STATE OF UTTARAKHAND versus JAGIRA AND ANR",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "JAGIRA AND ANR",
+ "case_no": "GA/61/2010",
+ "case_type": "GA",
+ "decision_date": "2014-03-10",
+ "cnr": "UKHC010101002010",
+ "doc_kind": "order",
+ "order_type": "GA/61/2010",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Servesh Kumar Gupta,Hon'ble Mr. Justice U. C. Dhyani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdNb2jI1ZY%2BxsJNOygmNbftdA73lMmvWZEBCgjAARCcvN&caseno=GA/61/2010&cCode=1&cino=UKHC010101002010&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c9ebd6bc1feb4f2468572df700c1a03b6c274b4f86b547f390e5a11efc7c81ab",
+ "fetched_at": "2026-12-27T12:00:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

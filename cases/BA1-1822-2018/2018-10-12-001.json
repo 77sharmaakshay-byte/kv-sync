@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1822/2018:2018-10-12-001",
+ "title": "SHAHNAWAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHNAWAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1822/2018",
+ "case_type": "BA1",
+ "decision_date": "2018-10-12",
+ "cnr": "UKHC010166442018",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1822/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL31uf5ZrLjOw%2B0ohJEvUlfHgDAWiDcudYPI8yYk3YkJt&caseno=BA1/1822/2018&cCode=1&cino=UKHC010166442018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7e5b778cb8a482c31f62039ade82409998cb89f13ac73265762a9ce6e3d6bf15",
+ "fetched_at": "2026-12-27T12:01:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

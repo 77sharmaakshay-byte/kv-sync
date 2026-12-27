@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/215/2025:2025-04-04-001",
+ "title": "SHAHJAD versus DR. RAKESH",
+ "petitioner": "SHAHJAD",
+ "respondent": "DR. RAKESH",
+ "case_no": "CRLA/215/2025",
+ "case_type": "CRLA",
+ "decision_date": "2025-04-04",
+ "cnr": "UKHC010044212025",
+ "doc_kind": "order",
+ "order_type": "CRLA/215/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Order on Applications (Time Barred Cases) -250",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5FlAhvw2E91x%2BA%2Bfr5tSnFJe5p2XDR%2BFNgMpfqQXV3X&caseno=CRLA/215/2025&cCode=1&cino=UKHC010044212025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dba80aa49ff75289895987d5e8455f3d7785e9dfab50ec69dae82b24c2b1dd4c",
+ "fetched_at": "2026-12-27T12:01:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

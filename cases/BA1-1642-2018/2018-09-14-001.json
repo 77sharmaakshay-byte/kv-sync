@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1642/2018:2018-09-14-001",
+ "title": "MANISH versus STATE OF UTTARAKHAND",
+ "petitioner": "MANISH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1642/2018",
+ "case_type": "BA1",
+ "decision_date": "2018-09-14",
+ "cnr": "UKHC010146332018",
+ "doc_kind": "order",
+ "order_type": "BA1/1642/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL5YjNNsTfdxhlmx2PbGfOdgBiS6YSt7McrwwaTmgfFS3&caseno=BA1/1642/2018&cCode=1&cino=UKHC010146332018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "15069199a678870e6d3a130a231a44f7e002d3d9cdefa71567ba680589772cac",
+ "fetched_at": "2026-12-27T12:01:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

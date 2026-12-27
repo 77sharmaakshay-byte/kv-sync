@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/206/2004:2004-03-10-001",
+ "title": "BABLU GUPTA versus STATE",
+ "petitioner": "BABLU GUPTA",
+ "respondent": "STATE",
+ "case_no": "BA1/206/2004",
+ "case_type": "BA1",
+ "decision_date": "2004-03-10",
+ "cnr": "UKHC010011782004",
+ "doc_kind": "judgment",
+ "order_type": "BA1/206/2004",
+ "judges": [
+  "Hon'ble Mr. Justice M. M. Ghildiyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=uW%2Bn37LFVnslSkp6Wc1vIBBE3gOaNv%2BlRgIYuOnihnvde7XUxDnbktqG19FCKAUk&caseno=BA1/206/2004&cCode=1&cino=UKHC010011782004&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ad5da3feee453ced042d1e9c90e5b60311137c04a6b28d8fded443451ecaa11e",
+ "fetched_at": "2026-12-27T11:47:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

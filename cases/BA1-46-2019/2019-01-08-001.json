@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/46/2019:2019-01-08-001",
+ "title": "SHAMIM versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAMIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/46/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-01-08",
+ "cnr": "UKHC010003692019",
+ "doc_kind": "order",
+ "order_type": "BA1/46/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwCvJ10CyW4b6mvFO%2BjxCZPM%2FIHl0P0W%2BqWRZxpjP4eV&caseno=BA1/46/2019&cCode=1&cino=UKHC010003692019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6536a6df40ccf1a502d34ee7f4485974a89e6532fab4901c9175da843cc74b47",
+ "fetched_at": "2026-12-27T12:02:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

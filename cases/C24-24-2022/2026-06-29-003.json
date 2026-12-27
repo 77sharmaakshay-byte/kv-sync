@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C24/24/2022:2026-06-29-003",
+ "title": "VISHAKHA versus HIMANSHU",
+ "petitioner": "VISHAKHA",
+ "respondent": "HIMANSHU",
+ "case_no": "C24/24/2022",
+ "case_type": "C24",
+ "decision_date": "2026-06-29",
+ "cnr": "UKHC010036552022",
+ "doc_kind": "order",
+ "order_type": "C24/24/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04MOLig2l%2Fbb3kbYPI5%2BP7uDqo2DFRjtpDnlxE1lgXMF&caseno=C24/24/2022&cCode=1&cino=UKHC010036552022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c73caa3c15ca9e9bb4f12391b0aa2e53ebe40e7ff7cc8b293f41634c67104aa9",
+ "fetched_at": "2026-12-27T11:51:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

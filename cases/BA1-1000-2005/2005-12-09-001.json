@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1000/2005:2005-12-09-001",
+ "title": "SHAKIL AHMAD versus STATE",
+ "petitioner": "SHAKIL AHMAD",
+ "respondent": "STATE",
+ "case_no": "BA1/1000/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-12-09",
+ "cnr": "UKHC010055582005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1000/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55v3PoR8S8ym5idM5NObGVRr3iX%2BxzhnhVBJfdLSiefBW&caseno=BA1/1000/2005&cCode=1&cino=UKHC010055582005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cec9fdc73fd7da4c226fef50db34938bc62df0037b9e73b7b2742996ec6e8308",
+ "fetched_at": "2026-12-27T11:48:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

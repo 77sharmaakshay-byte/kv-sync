@@ -1,0 +1,80 @@
+{
+ "cnr_number": "UKHC010075322026",
+ "case_type": "CRLR",
+ "filing_number": "CRLR /3589/2026",
+ "filing_date": "2026-05-05",
+ "registration_number": "CRLR /347/2026",
+ "registration_date": "2026-05-05",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": null,
+ "case_stage": "PERSONAL APPEARANCE -4",
+ "status": "",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "RAMIT KUMAR",
+   "advocate": "DEEPAK PETSHALI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "BHARTI",
+   "advocate": "GAURAV SINGH"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Bharatiya Nagarik Suraksha Sanhita",
+   "sections": "442"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2026-05-07",
+   "business_date": null,
+   "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-05-18",
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-05-18",
+   "business_date": "2026-05-07",
+   "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2026-05-07",
+   "order_type": "CRLR/347/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvSyRYKcIZ0intVAF6LwNk44ApE0qTURnhSfRD9KIALY&caseno=CRLR/347/2026&cCode=1&cino=UKHC010075322026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-05-18",
+   "order_type": "CRLR/347/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvSyRYKcIZ0intVAF6LwNk43m4Xu6owyJPFZIVHgZzjA&caseno=CRLR/347/2026&cCode=1&cino=UKHC010075322026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

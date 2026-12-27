@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2021/2008:2021-12-16-004",
+ "title": "MOHD. ISHAK and ORS. versus ADDL. COMMISSIOENR and ORS.",
+ "petitioner": "MOHD. ISHAK and ORS.",
+ "respondent": "ADDL. COMMISSIOENR and ORS.",
+ "case_no": "WPMS/2021/2008",
+ "case_type": "WPMS",
+ "decision_date": "2021-12-16",
+ "cnr": "UKHC010092232008",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/2021/2008",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFDzTs51zQzbeJIJC4aJxD6pkKemMF6W8GuwLP7e1%2FQr9&caseno=WPMS/2021/2008&cCode=1&cino=UKHC010092232008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3ec9f96c7fe016ed0a51d824dfc8d508e3c57d5ddbfb32be8f516131d2f1e5fe",
+ "fetched_at": "2026-12-27T11:31:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/1409/2002:2002-10-09-001",
+ "title": "THAKUR SINGH versus STATE and ORS.",
+ "petitioner": "THAKUR SINGH",
+ "respondent": "STATE and ORS.",
+ "case_no": "WPSB/1409/2002",
+ "case_type": "WPSB",
+ "decision_date": "2002-10-09",
+ "cnr": "UKHC010017872002",
+ "doc_kind": "order",
+ "order_type": "WPSB/1409/2002",
+ "judges": [
+  "Hon'ble Mr. Justice Irshad Hussain,Hon'ble Mr. Justice P. C. Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=CXznOGzoOHcqRrIFKJ9U6HdEzPvmQJqxdvvkLcR8GzpJSfQBU7SWAhcLGeXvZRIB&caseno=WPSB/1409/2002&cCode=1&cino=UKHC010017872002&state_code=15&court_code=1&&appFlag=",
+ "sha256": "673e56ddcadb8416f3992589898838bf8492c6fd72465993e77c559cff68d33f",
+ "fetched_at": "2026-12-27T11:35:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPLA/32/2026:2026-03-11-001",
+ "title": "STATE OF UTTARAKHAND versus SHARAFAT",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "SHARAFAT",
+ "case_no": "SPLA/32/2026",
+ "case_type": "SPLA",
+ "decision_date": "2026-03-11",
+ "cnr": "UKHC010032762026",
+ "doc_kind": "order",
+ "order_type": "SPLA/32/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah"
+ ],
+ "case_status": "Time Barred (Fresh Cases) -247",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQuYs1gRQpgWmh8cjIJJz1vhQgNCKBN85tYhTy31qJ5mI&caseno=SPLA/32/2026&cCode=1&cino=UKHC010032762026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "faf05dbfe63aebbb3eaa9bd313e47ca07991b41b302d1ed0526aa599827458ed",
+ "fetched_at": "2026-12-27T12:00:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/424/2022:2023-06-06-004",
+ "title": "REHMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "REHMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLA/424/2022",
+ "case_type": "CRLA",
+ "decision_date": "2023-06-06",
+ "cnr": "UKHC010153302022",
+ "doc_kind": "order",
+ "order_type": "CRLA/424/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT07g9UKgiht3wfTGx7ZdlsMJtz5PPIt216bWLpEV9wxtF&caseno=CRLA/424/2022&cCode=1&cino=UKHC010153302022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5a7bda8d32ee49f287f4a2f1fab685450d7eae2fd6845cbde390925ac3eb46d3",
+ "fetched_at": "2026-12-27T12:02:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

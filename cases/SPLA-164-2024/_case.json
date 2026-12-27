@@ -1,0 +1,80 @@
+{
+ "cnr_number": "UKHC010060742024",
+ "case_type": "SPLA",
+ "filing_number": "SPLA /3290/2024",
+ "filing_date": "2024-04-25",
+ "registration_number": "SPLA /164/2024",
+ "registration_date": "2024-04-25",
+ "first_hearing_date": null,
+ "next_hearing_date": "2025-01-08",
+ "decision_date": null,
+ "case_stage": "Order on Applications (Time Barred Cases) -255",
+ "status": "",
+ "coram": "Hon'ble Mr. Justice Vivek Bharti Sharma",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Uttarkashi",
+ "petitioners": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "USMAN KHAN",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Narcotic Drugs and Psychotropic Substances Act, 1985 (Act No. 61 of 1985)",
+   "sections": "8/21"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2024-06-03",
+   "business_date": null,
+   "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  },
+  {
+   "hearing_date": "2025-01-08",
+   "business_date": "2024-08-21",
+   "purpose": "Order on Applications (Time Barred Cases) -255",
+   "judge": "Hon'ble Mr. Justice Vivek Bharti Sharma",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-08-21",
+   "business_date": "2024-06-03",
+   "purpose": "Time Barred (Fresh Cases) -247",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST II"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2024-06-03",
+   "order_type": "SPLA/164/2024",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKVhRjIOgDWM2Hka%2Fi68Z1HPlaq72kkHRi7TVN0xENp5&caseno=SPLA/164/2024&cCode=1&cino=UKHC010060742024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-08-21",
+   "order_type": "SPLA/164/2024",
+   "judge": "Hon'ble Mr. Justice Vivek Bharti Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKVhRjIOgDWM2Hka%2Fi68Z1GzFeWvuiZB9a6Y0efvekVp&caseno=SPLA/164/2024&cCode=1&cino=UKHC010060742024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

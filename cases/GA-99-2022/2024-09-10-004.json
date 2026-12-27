@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:GA/99/2022:2024-09-10-004",
+ "title": "STATE OF UTTARAKHAND versus ANWAR",
+ "petitioner": "STATE OF UTTARAKHAND",
+ "respondent": "ANWAR",
+ "case_no": "GA/99/2022",
+ "case_type": "GA",
+ "decision_date": "2024-09-10",
+ "cnr": "UKHC010158102022",
+ "doc_kind": "order",
+ "order_type": "GA/99/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05GOhX0zwMwJYe7PkCK7YqyvnfDq5aeryPh95ubLPa0s&caseno=GA/99/2022&cCode=1&cino=UKHC010158102022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c046c756b92f424a90b9129941070b6b4c409e03ad2d83e8ff57923956c1799f",
+ "fetched_at": "2026-12-27T11:58:28+00:00",
+ "fetched_by": "fetch_live.py"
+}
