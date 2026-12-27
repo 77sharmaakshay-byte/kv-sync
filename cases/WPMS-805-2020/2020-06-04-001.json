@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/805/2020:2020-06-04-001",
+ "title": "ABDUL WASIM versus STATE OF UTTARAKHAND",
+ "petitioner": "ABDUL WASIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/805/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-06-04",
+ "cnr": "UKHC010048682020",
+ "doc_kind": "order",
+ "order_type": "WPMS/805/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAI8FCwGzWQ0RHVQ0ZQjj1hf8eCRGhUI7OHYhnx827ag&caseno=WPMS/805/2020&cCode=1&cino=UKHC010048682020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0b380d2669cbcf5bf1718a79c44f17655e8d3691f8c8129b25f78f47b6c30222",
+ "fetched_at": "2026-12-27T21:30:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

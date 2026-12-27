@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1970/2020:2020-12-08-003",
+ "title": "WAZIR ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "WAZIR ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1970/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-12-08",
+ "cnr": "UKHC010107132020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1970/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjN5JH1SR9DQQwZzrM412iTFOvLc8kU3OZVDa0WziMP0G&caseno=WPMS/1970/2020&cCode=1&cino=UKHC010107132020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f91c1339dbbd9f154bf013b44fca93c1a3c5be2126248bb3f8215a7401e41950",
+ "fetched_at": "2026-12-27T21:29:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

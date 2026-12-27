@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1970/2020:2020-10-21-001",
+ "title": "WAZIR ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "WAZIR ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1970/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-10-21",
+ "cnr": "UKHC010107132020",
+ "doc_kind": "order",
+ "order_type": "WPMS/1970/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjN5JH1SR9DQQwZzrM412iTGSorvEqJ5cnsCiRewGicSy&caseno=WPMS/1970/2020&cCode=1&cino=UKHC010107132020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "364e4a4937fadb2d44cdfad85bcba81a599bbbaab4f35fe858d597f310c698ff",
+ "fetched_at": "2026-12-27T21:29:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

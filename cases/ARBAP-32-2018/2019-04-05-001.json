@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ARBAP/32/2018:2019-04-05-001",
+ "title": "Mohd Afjal versus Iqbal",
+ "petitioner": "Mohd Afjal",
+ "respondent": "Iqbal",
+ "case_no": "ARBAP/32/2018",
+ "case_type": "ARBAP",
+ "decision_date": "2019-04-05",
+ "cnr": "UKHC010023302018",
+ "doc_kind": "order",
+ "order_type": "ARBAP/32/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL2vucDW%2B%2BS1sqoMpPdhRF45DGQaxZw1pAMhSlGLnfWHF&caseno=ARBAP/32/2018&cCode=1&cino=UKHC010023302018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8f759bf5c0fdc106a9915d2722a138b3c46302d4c59bf6478472153ce21c33a7",
+ "fetched_at": "2026-12-27T21:08:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

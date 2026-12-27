@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1775/2022:2022-08-01-001",
+ "title": "ANUJ KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ANUJ KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1775/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-08-01",
+ "cnr": "UKHC010107742022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1775/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT00zAj%2Bdu8EFQV11MDHBaFveI5zbmtrSMq6DrTHpG0Avs&caseno=WPMS/1775/2022&cCode=1&cino=UKHC010107742022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "354c4e28eb93c184db03a7a015f4dbc4647288868e78639bfd7099ee0c4191ca",
+ "fetched_at": "2026-12-27T21:29:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

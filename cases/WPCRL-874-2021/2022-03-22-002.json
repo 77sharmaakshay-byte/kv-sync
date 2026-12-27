@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/874/2021:2022-03-22-002",
+ "title": "RUKHSAR versus STATE OF UTTARAKHAND",
+ "petitioner": "RUKHSAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/874/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-03-22",
+ "cnr": "UKHC010062752021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/874/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkFIzcJdPVV7i4rXYpEfxHKnTYQQCOifiY1q%2Be%2FyYBh3y&caseno=WPCRL/874/2021&cCode=1&cino=UKHC010062752021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f949ff3c2a48d0e9980ee9ebcb30373c4d7db9c722278c4c33467d47cd0414d0",
+ "fetched_at": "2026-12-27T21:12:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1774/2022:2022-07-29-001",
+ "title": "ABHISHEK PAL versus STATE OF UTTARAKHAND",
+ "petitioner": "ABHISHEK PAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1774/2022",
+ "case_type": "WPMS",
+ "decision_date": "2022-07-29",
+ "cnr": "UKHC010107752022",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1774/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT08UYLV7wWKI0yu5OPeZMWqQ03o1lIQlN5uJ1H9l5FTLF&caseno=WPMS/1774/2022&cCode=1&cino=UKHC010107752022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "034ec6748fe8d02ee1f3b5039deee3478cfa7c797ae8a06209aa4746e4999ead",
+ "fetched_at": "2026-12-27T21:29:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

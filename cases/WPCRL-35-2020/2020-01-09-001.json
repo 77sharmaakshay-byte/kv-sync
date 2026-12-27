@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/35/2020:2020-01-09-001",
+ "title": "SANT RAM versus STATE OF UTTARAKHAND",
+ "petitioner": "SANT RAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/35/2020",
+ "case_type": "WPCRL",
+ "decision_date": "2020-01-09",
+ "cnr": "UKHC010003082020",
+ "doc_kind": "order",
+ "order_type": "WPCRL/35/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGgZQ9QRoNlXR1gCgZgKnuteN5KN7LcXYyjaY7qbgJ7i&caseno=WPCRL/35/2020&cCode=1&cino=UKHC010003082020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1b8075b983115fcaa092c9be07fbeeb2701f00ee5a037e3f4ddbf4f3c5e16c0c",
+ "fetched_at": "2026-12-27T21:16:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

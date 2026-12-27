@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/132/2020:2020-06-26-001",
+ "title": "NAVEEN CHANDRA JOSHI versus STATE OF UTTARAKHAND",
+ "petitioner": "NAVEEN CHANDRA JOSHI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/132/2020",
+ "case_type": "WPSB",
+ "decision_date": "2020-06-26",
+ "cnr": "UKHC010055682020",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/132/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHrjj8WsiYxlpN1gdalSnU2OoLrGlAnWUZUHBsKMebup&caseno=WPSB/132/2020&cCode=1&cino=UKHC010055682020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "865c4b0b5e51d71534b0e3c7fc76ac2109baea5cee54fa662a92d3cdf07ea195",
+ "fetched_at": "2026-12-27T21:27:13+00:00",
+ "fetched_by": "fetch_live.py"
+}

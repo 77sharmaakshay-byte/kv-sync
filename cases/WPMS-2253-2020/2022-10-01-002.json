@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2253/2020:2022-10-01-002",
+ "title": "FURKAN ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "FURKAN ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/2253/2020",
+ "case_type": "WPMS",
+ "decision_date": "2022-10-01",
+ "cnr": "UKHC010121472020",
+ "doc_kind": "order",
+ "order_type": "WPMS/2253/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjM0VFw2tGxYKjv18RgxlT3Y7F3Zos0E7CulAfbvu7IlQ&caseno=WPMS/2253/2020&cCode=1&cino=UKHC010121472020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "06edf31775cabd62e3a47e20ba1820de8604a1b2c1914395fa35d1e7831c9084",
+ "fetched_at": "2026-12-27T21:29:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

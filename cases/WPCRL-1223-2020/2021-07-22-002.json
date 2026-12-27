@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1223/2020:2021-07-22-002",
+ "title": "AMIT SHARMA versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT SHARMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1223/2020",
+ "case_type": "WPCRL",
+ "decision_date": "2021-07-22",
+ "cnr": "UKHC010073792020",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1223/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKhLcTWJsx0s43BqLUtIyStjWeNpkRJi29CkQLDuJLqm&caseno=WPCRL/1223/2020&cCode=1&cino=UKHC010073792020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e04c900e74f5e54944c618c239d8a232f958372401d38c94f89db1caccdb7cac",
+ "fetched_at": "2026-12-27T21:14:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

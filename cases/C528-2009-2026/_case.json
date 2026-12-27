@@ -6,7 +6,7 @@
  "registration_number": "C528 /2009/2026",
  "registration_date": "2026-09-15",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-02",
+ "next_hearing_date": "2026-11-28",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "INDU GARG AND ORS",
-   "advocate": "NAMAN KAMBOJ,KAPIL PRASAD GAUR,KAPIL PRASAD GAUR, ,KULDEEP SEMWAL,KAPIL PRASAD GAUR"
+   "advocate": "NAMAN KAMBOJ,KULDEEP SEMWAL,KULDEEP SEMWAL, ,KAPIL PRASAD GAUR,KULDEEP SEMWAL"
   }
  ],
  "respondents": [
@@ -44,6 +44,13 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-11-28",
+   "business_date": "2026-11-02",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {

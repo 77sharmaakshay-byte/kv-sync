@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/27/2018:2018-12-13-001",
+ "title": "RAHISH versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHISH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/27/2018",
+ "case_type": "ABA",
+ "decision_date": "2018-12-13",
+ "cnr": "UKHC010199072018",
+ "doc_kind": "judgment",
+ "order_type": "ABA/27/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL9X5BBMFygxl9xja9zjerkQ34vJsoKVpao4GS6YL7%2BsE&caseno=ABA/27/2018&cCode=1&cino=UKHC010199072018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b0814f8e02b059bce6bcfa732bbe49d198f693c9d0d1bfccc235c3c1a133ab78",
+ "fetched_at": "2026-12-27T21:18:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

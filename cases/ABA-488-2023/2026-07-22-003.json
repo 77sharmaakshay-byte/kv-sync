@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/488/2023:2026-07-22-003",
+ "title": "MASVVAR versus STATE OF UTTARAKHAND",
+ "petitioner": "MASVVAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/488/2023",
+ "case_type": "ABA",
+ "decision_date": "2026-07-22",
+ "cnr": "UKHC010097712023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/488/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYyNDM8BabVgM%2Fg5tuk9aJWS2EZ%2BGWjJxuihThPLPlFae&caseno=ABA/488/2023&cCode=1&cino=UKHC010097712023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fbb65c50481c523291ff9b006e257d8be510ca9152ddb67773d9079589c2df0b",
+ "fetched_at": "2026-12-27T21:21:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

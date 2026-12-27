@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/2122/2021:2022-04-07-002",
+ "title": "VICKY versus STATE OF UTTARAKHAND",
+ "petitioner": "VICKY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/2122/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-04-07",
+ "cnr": "UKHC010145522021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/2122/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDk9qsppXyQIDcO57Tocd%2F8IsTrGEXRU9UBWB3JCaVqv&caseno=WPCRL/2122/2021&cCode=1&cino=UKHC010145522021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6d36cdd90a9e10abb314cb59b8d7d1027eafccd287b0f97c06d2869af26ed1c2",
+ "fetched_at": "2026-12-27T21:13:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA4/9/2018:2019-04-22-007",
+ "title": "MANPREET versus STATE OF UTTARAKHAND",
+ "petitioner": "MANPREET",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA4/9/2018",
+ "case_type": "BA4",
+ "decision_date": "2019-04-22",
+ "cnr": "UKHC010200182018",
+ "doc_kind": "judgment",
+ "order_type": "BA4/9/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL5csUGS4gH6W%2BAVdh3p0LHmFkT4gKkjcCO03SBwkcIWK&caseno=BA4/9/2018&cCode=1&cino=UKHC010200182018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ec47563ac229dfe359212d8016dbb348bf1b159417bf2b1beb411ff0845012e7",
+ "fetched_at": "2026-12-27T21:08:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

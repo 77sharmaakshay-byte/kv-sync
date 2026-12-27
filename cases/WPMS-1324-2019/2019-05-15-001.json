@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1324/2019:2019-05-15-001",
+ "title": "FAIZ AHMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "FAIZ AHMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1324/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-05-15",
+ "cnr": "UKHC010070012019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1324/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF3G6QxzOMOcoGrzqGhAOTfbcG24tWNOCxGbaNeIwkRGS&caseno=WPMS/1324/2019&cCode=1&cino=UKHC010070012019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0d4f1ba101f9c0cfcd641b9900f27b71c9ba4a9f0567de16b42fde42b7b5238e",
+ "fetched_at": "2026-12-27T21:30:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/200/2022:2022-08-18-002",
+ "title": "SUNIL DHEK versus STATE OF UTTARAKHAND",
+ "petitioner": "SUNIL DHEK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/200/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-08-18",
+ "cnr": "UKHC010115712022",
+ "doc_kind": "order",
+ "order_type": "ABA/200/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2BeaNaNluJV7HTxbE0WKXr3bHDKoYzOGvjilnk%2FxqFxm&caseno=ABA/200/2022&cCode=1&cino=UKHC010115712022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2861bfbce7774c011ac16b39d6ff330d84838f01b2c2c4bafc632012e03313d2",
+ "fetched_at": "2026-12-27T21:18:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

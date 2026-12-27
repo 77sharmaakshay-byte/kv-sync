@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1950/2020:2021-09-30-002",
+ "title": "KARAN SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "KARAN SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1950/2020",
+ "case_type": "WPCRL",
+ "decision_date": "2021-09-30",
+ "cnr": "UKHC010120052020",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/1950/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjC0OENKewWa8VPaiRBG7pURAB3tS0tDg15tD4yWH5KaY&caseno=WPCRL/1950/2020&cCode=1&cino=UKHC010120052020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ef11cae360681aa28439b352ee95c6e08ab68853928a515a47d158b4caf6217b",
+ "fetched_at": "2026-12-27T21:14:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

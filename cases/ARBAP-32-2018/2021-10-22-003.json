@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ARBAP/32/2018:2021-10-22-003",
+ "title": "Mohd Afjal versus Iqbal",
+ "petitioner": "Mohd Afjal",
+ "respondent": "Iqbal",
+ "case_no": "ARBAP/32/2018",
+ "case_type": "ARBAP",
+ "decision_date": "2021-10-22",
+ "cnr": "UKHC010023302018",
+ "doc_kind": "order",
+ "order_type": "ARBAP/32/2018",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL2vucDW%2B%2BS1sqoMpPdhRF44PgCyEsSzy69nPz0tdXYZ%2B&caseno=ARBAP/32/2018&cCode=1&cino=UKHC010023302018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d837ea033d4f8f4485f07f9186fa7589041c50e91480f14ce278051328623fa8",
+ "fetched_at": "2026-12-27T21:08:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

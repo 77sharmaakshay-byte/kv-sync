@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ARBAP/32/2018:2022-04-01-005",
+ "title": "Mohd Afjal versus Iqbal",
+ "petitioner": "Mohd Afjal",
+ "respondent": "Iqbal",
+ "case_no": "ARBAP/32/2018",
+ "case_type": "ARBAP",
+ "decision_date": "2022-04-01",
+ "cnr": "UKHC010023302018",
+ "doc_kind": "order",
+ "order_type": "ARBAP/32/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL2vucDW%2B%2BS1sqoMpPdhRF46vkOTJ7nKIqkLLUPYmkPyt&caseno=ARBAP/32/2018&cCode=1&cino=UKHC010023302018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "194691f90feb7bd470312c0c22e8fff73ca5772244c98d9cf7f9a8a72e72127c",
+ "fetched_at": "2026-12-27T21:08:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/26/2018:2018-12-13-001",
+ "title": "SHAID versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/26/2018",
+ "case_type": "ABA",
+ "decision_date": "2018-12-13",
+ "cnr": "UKHC010199052018",
+ "doc_kind": "judgment",
+ "order_type": "ABA/26/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL5c4MSPjSk7X338LokQYfdUqs5SzeXfXlsKoA5me0E3w&caseno=ABA/26/2018&cCode=1&cino=UKHC010199052018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2d5083af377c9aaff44fe95f93bc2e1a85f2b9ad5f33e35da8bf9333d0d4f7f7",
+ "fetched_at": "2026-12-27T21:21:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1002/2019:2019-04-10-001",
+ "title": "IRSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "IRSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/1002/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-04-10",
+ "cnr": "UKHC010052332019",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1002/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFxjHfnnkts0dfgNAxdmw8Hu4ya4QBzZX434QiKDx2lQj&caseno=WPMS/1002/2019&cCode=1&cino=UKHC010052332019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "118ce988355d71d868fae04e6af4a5834fb2d23de42cdd048931eaec065c7d7b",
+ "fetched_at": "2026-12-27T21:26:11+00:00",
+ "fetched_by": "fetch_live.py"
+}
