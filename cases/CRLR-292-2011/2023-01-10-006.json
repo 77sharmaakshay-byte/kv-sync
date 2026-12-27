@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/292/2011:2023-01-10-006",
+ "title": "GOVIND KUMAR GOYAL versus STATE OF UTTARAKHAND",
+ "petitioner": "GOVIND KUMAR GOYAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLR/292/2011",
+ "case_type": "CRLR",
+ "decision_date": "2023-01-10",
+ "cnr": "UKHC010009922011",
+ "doc_kind": "order",
+ "order_type": "CRLR/292/2011",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoSJ2bcSBd%2Fd8D9P7XVvI3smie4WohcE51B%2B8O0AjTFoq&caseno=CRLR/292/2011&cCode=1&cino=UKHC010009922011&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f7c2285e6b3c1c538f2fb0f1777c7535e6da7970b8bf28a49a1d2296172871ce",
+ "fetched_at": "2026-12-27T06:40:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

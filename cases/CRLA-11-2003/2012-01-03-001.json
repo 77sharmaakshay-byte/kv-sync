@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/11/2003:2012-01-03-001",
+ "title": "DIWAN SINGH versus STATE",
+ "petitioner": "DIWAN SINGH",
+ "respondent": "STATE",
+ "case_no": "CRLA/11/2003",
+ "case_type": "CRLA",
+ "decision_date": "2012-01-03",
+ "cnr": "UKHC010066002003",
+ "doc_kind": "order",
+ "order_type": "CRLA/11/2003",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtr09g3x0JA6cLX8PZ0aVnRt08i2Hm2Ol1MX2ybccw4kkv&caseno=CRLA/11/2003&cCode=1&cino=UKHC010066002003&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9d773c33633740837967c25921a9e5a72597a095381dde3fa961703aa91bb909",
+ "fetched_at": "2026-12-27T06:31:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

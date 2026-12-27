@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/839/2005:2005-09-29-001",
+ "title": "FIRE RAM versus STATE",
+ "petitioner": "FIRE RAM",
+ "respondent": "STATE",
+ "case_no": "BA1/839/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-09-29",
+ "cnr": "UKHC010054442005",
+ "doc_kind": "order",
+ "order_type": "BA1/839/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55i2sIL6tFtvY26aJ2s1e7KxaIHILJVek4eeEF8mT%2B6dl&caseno=BA1/839/2005&cCode=1&cino=UKHC010054442005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "da8bd6fd29708c7efc5c0c7d236ab9b003bf95f5411c948373ff8715664b639b",
+ "fetched_at": "2026-12-27T06:37:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

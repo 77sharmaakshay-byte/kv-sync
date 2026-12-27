@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/84/2006:2006-02-23-001",
+ "title": "DIWAN SINGH versus STATE",
+ "petitioner": "DIWAN SINGH",
+ "respondent": "STATE",
+ "case_no": "BA1/84/2006",
+ "case_type": "BA1",
+ "decision_date": "2006-02-23",
+ "cnr": "UKHC010060522006",
+ "doc_kind": "judgment",
+ "order_type": "BA1/84/2006",
+ "judges": [
+  "Hon'ble Mr. Justice J. C. S. Rawat"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FqDBsDHvzMM9z57RVihxzMmNMaMTEKWgJ0d3c0zcfkdr4P7NQHlbEd6vFPjWNymG&caseno=BA1/84/2006&cCode=1&cino=UKHC010060522006&state_code=15&court_code=1&&appFlag=",
+ "sha256": "95be74948e395c2f2d5a7001f068b0521bb4e7edb213e529ac2211ff8404483e",
+ "fetched_at": "2026-12-27T06:38:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

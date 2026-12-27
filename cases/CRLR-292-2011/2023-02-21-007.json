@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/292/2011:2023-02-21-007",
+ "title": "GOVIND KUMAR GOYAL versus STATE OF UTTARAKHAND",
+ "petitioner": "GOVIND KUMAR GOYAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLR/292/2011",
+ "case_type": "CRLR",
+ "decision_date": "2023-02-21",
+ "cnr": "UKHC010009922011",
+ "doc_kind": "order",
+ "order_type": "CRLR/292/2011",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoSJ2bcSBd%2Fd8D9P7XVvI3slAVxvHW4Z6L8868Zv0ZLM0&caseno=CRLR/292/2011&cCode=1&cino=UKHC010009922011&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dbdd2e72f6d5d968ddbe90a4d5c945b95b4a70c5340a67259ed7298c7af66f8d",
+ "fetched_at": "2026-12-27T06:40:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/958/2005:2005-10-05-001",
+ "title": "RISHI PAL versus STATE",
+ "petitioner": "RISHI PAL",
+ "respondent": "STATE",
+ "case_no": "BA1/958/2005",
+ "case_type": "BA1",
+ "decision_date": "2005-10-05",
+ "cnr": "UKHC010055352005",
+ "doc_kind": "judgment",
+ "order_type": "BA1/958/2005",
+ "judges": [
+  "Hon'ble Mr. Justice B. C. Kandpal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=8%2FT%2FK2HwevqnNXgPH0P55nB8NBzmP%2F9MKvcpGCwZjK0pjZcPjNJx3zrIkhdZe5Ik&caseno=BA1/958/2005&cCode=1&cino=UKHC010055352005&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bf91e279b6a4b20bb7a649d076a816155f5b21716af69e78fd25ac529315aa0d",
+ "fetched_at": "2026-12-27T06:38:58+00:00",
+ "fetched_by": "fetch_live.py"
+}
