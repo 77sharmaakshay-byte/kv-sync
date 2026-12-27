@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2040/2022:2025-10-16-013",
+ "title": "KURBAN RASOOL versus BATUL",
+ "petitioner": "KURBAN RASOOL",
+ "respondent": "BATUL",
+ "case_no": "WPMS/2040/2022",
+ "case_type": "WPMS",
+ "decision_date": "2025-10-16",
+ "cnr": "UKHC010124142022",
+ "doc_kind": "order",
+ "order_type": "WPMS/2040/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0wiumNrLnx2D63uIQ7%2F94UFzp2rRvtVplKb7kDafvlKL&caseno=WPMS/2040/2022&cCode=1&cino=UKHC010124142022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ff342d9c19403f65646e600a21768d1fa4e4a145bbf58d815bbf65af19a4535b",
+ "fetched_at": "2026-12-27T18:00:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

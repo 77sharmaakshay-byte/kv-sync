@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1209/2021:2021-06-28-001",
+ "title": "PARASRAM versus VIRENDRA SINGH",
+ "petitioner": "PARASRAM",
+ "respondent": "VIRENDRA SINGH",
+ "case_no": "WPMS/1209/2021",
+ "case_type": "WPMS",
+ "decision_date": "2021-06-28",
+ "cnr": "UKHC010070622021",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/1209/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkCzK%2BIU%2FqRmd3UdPTo%2BdOH1EDghDP4xOP82gk2Ctcf7z&caseno=WPMS/1209/2021&cCode=1&cino=UKHC010070622021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a104388eefba6166a57e901cf3ac52fd0af81b3adbb6ff69c53b411edeb8d245",
+ "fetched_at": "2026-12-27T18:01:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

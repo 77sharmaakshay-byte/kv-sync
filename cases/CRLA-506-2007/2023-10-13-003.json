@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/506/2007:2023-10-13-003",
+ "title": "PRAVEEN KUMAR versus STATE",
+ "petitioner": "PRAVEEN KUMAR",
+ "respondent": "STATE",
+ "case_no": "CRLA/506/2007",
+ "case_type": "CRLA",
+ "decision_date": "2023-10-13",
+ "cnr": "UKHC010002942007",
+ "doc_kind": "order",
+ "order_type": "CRLA/506/2007",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeNq0reJ4%2B%2F7BA6onmI0yR7FVBCri9zL8rU8Sm5lT1Xs%2F&caseno=CRLA/506/2007&cCode=1&cino=UKHC010002942007&state_code=15&court_code=1&&appFlag=",
+ "sha256": "91e9884e65d600620605f9046a176ac43fab16831f050fcc99a58d262d1b9489",
+ "fetched_at": "2026-12-27T17:48:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/528/2026:2026-03-09-001",
+ "title": "RAJPAL versus VIKAS",
+ "petitioner": "RAJPAL",
+ "respondent": "VIKAS",
+ "case_no": "WPMS/528/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-03-09",
+ "cnr": "UKHC010032242026",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/528/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqxcqIvCBqJW20Chndut5KzbcXwe%2BeuS%2FUwWRHWyBI0%2B&caseno=WPMS/528/2026&cCode=1&cino=UKHC010032242026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ba73fcf105f31b3b3e21c398ee597f4845ca47a82735b8124fc270358124397e",
+ "fetched_at": "2026-12-27T17:58:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

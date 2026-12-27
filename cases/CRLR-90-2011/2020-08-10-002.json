@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/90/2011:2020-08-10-002",
+ "title": "MESHA versus STATE OF UTTARAKHAND",
+ "petitioner": "MESHA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLR/90/2011",
+ "case_type": "CRLR",
+ "decision_date": "2020-08-10",
+ "cnr": "UKHC010010062011",
+ "doc_kind": "order",
+ "order_type": "CRLR/90/2011",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoWjumdnsHDhO0X4mFltat2ljHX24awv9Q3SDBw0o%2FLGp&caseno=CRLR/90/2011&cCode=1&cino=UKHC010010062011&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5f1ab4219542b398c41dd128de556196ae318034f9eaedcfdbbcf9def6541ad5",
+ "fetched_at": "2026-12-27T17:55:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

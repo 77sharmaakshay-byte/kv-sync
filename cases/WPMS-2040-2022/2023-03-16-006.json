@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2040/2022:2023-03-16-006",
+ "title": "KURBAN RASOOL versus BATUL",
+ "petitioner": "KURBAN RASOOL",
+ "respondent": "BATUL",
+ "case_no": "WPMS/2040/2022",
+ "case_type": "WPMS",
+ "decision_date": "2023-03-16",
+ "cnr": "UKHC010124142022",
+ "doc_kind": "order",
+ "order_type": "WPMS/2040/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0wiumNrLnx2D63uIQ7%2F94UGV1ibKXN5QsXA0j1eue4i7&caseno=WPMS/2040/2022&cCode=1&cino=UKHC010124142022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f25a3d6cfa3da4e90b4bd433c616ecb0d7948298b08045f60a15d63d9aeda9da",
+ "fetched_at": "2026-12-27T18:00:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

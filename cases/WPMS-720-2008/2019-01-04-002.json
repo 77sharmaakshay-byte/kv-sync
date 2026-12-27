@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/720/2008:2019-01-04-002",
+ "title": "Km. Pramila versus Smt. Sunita Giri and Anr",
+ "petitioner": "Km. Pramila",
+ "respondent": "Smt. Sunita Giri and Anr",
+ "case_no": "WPMS/720/2008",
+ "case_type": "WPMS",
+ "decision_date": "2019-01-04",
+ "cnr": "UKHC010000652008",
+ "doc_kind": "order",
+ "order_type": "WPMS/720/2008",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFK7ymhhkjSgVgDRICkY1ZUqbO0vKHKq3v4NR7pDJAO8L&caseno=WPMS/720/2008&cCode=1&cino=UKHC010000652008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "24e99ab3837e23f998624efc0b18b942839edcb48e2e2b5437f34432f539b93b",
+ "fetched_at": "2026-12-27T18:02:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

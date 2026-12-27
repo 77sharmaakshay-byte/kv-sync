@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/5/2025:2025-07-31-001",
+ "title": "NOORJAHAN versus ALISHER",
+ "petitioner": "NOORJAHAN",
+ "respondent": "ALISHER",
+ "case_no": "SA/5/2025",
+ "case_type": "SA",
+ "decision_date": "2025-07-31",
+ "cnr": "UKHC010010382025",
+ "doc_kind": "order",
+ "order_type": "SA/5/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "FRESH CASES AS DEFECTIVE -236",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm2fv0FR7xhhzV6nquFH6o7IbYV35N67MUiTAXgJCcCwr&caseno=SA/5/2025&cCode=1&cino=UKHC010010382025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "546953c7d8d0ffccb3ccdcf83ded050ea31c8b1f002b2a9f8d1db4e56d2a6178",
+ "fetched_at": "2026-12-27T18:02:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

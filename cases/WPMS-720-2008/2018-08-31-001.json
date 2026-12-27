@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/720/2008:2018-08-31-001",
+ "title": "Km. Pramila versus Smt. Sunita Giri and Anr",
+ "petitioner": "Km. Pramila",
+ "respondent": "Smt. Sunita Giri and Anr",
+ "case_no": "WPMS/720/2008",
+ "case_type": "WPMS",
+ "decision_date": "2018-08-31",
+ "cnr": "UKHC010000652008",
+ "doc_kind": "order",
+ "order_type": "WPMS/720/2008",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFK7ymhhkjSgVgDRICkY1ZUpinjKknpGyrb%2FOe4AjXt6q&caseno=WPMS/720/2008&cCode=1&cino=UKHC010000652008&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d338d95c4dbb9d010a46fa3dac7b457a9cda6102d01fbb3dd94742fc2b015a7c",
+ "fetched_at": "2026-12-27T18:02:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

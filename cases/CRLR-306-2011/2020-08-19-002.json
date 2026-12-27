@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/306/2011:2020-08-19-002",
+ "title": "LOKESH versus STATE OF UTTARAKHAD",
+ "petitioner": "LOKESH",
+ "respondent": "STATE OF UTTARAKHAD",
+ "case_no": "CRLR/306/2011",
+ "case_type": "CRLR",
+ "decision_date": "2020-08-19",
+ "cnr": "UKHC010010972011",
+ "doc_kind": "order",
+ "order_type": "CRLR/306/2011",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYoeVHmKwRmgJtLLxtY4a7Y2Osntg0yd610FYHfeUWMgnP&caseno=CRLR/306/2011&cCode=1&cino=UKHC010010972011&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9dc9d3db046394062b9beb29cc01fce7ce8aa72fabfdeb32372a4c862f27ef0b",
+ "fetched_at": "2026-12-27T17:55:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

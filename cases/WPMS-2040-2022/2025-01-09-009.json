@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2040/2022:2025-01-09-009",
+ "title": "KURBAN RASOOL versus BATUL",
+ "petitioner": "KURBAN RASOOL",
+ "respondent": "BATUL",
+ "case_no": "WPMS/2040/2022",
+ "case_type": "WPMS",
+ "decision_date": "2025-01-09",
+ "cnr": "UKHC010124142022",
+ "doc_kind": "order",
+ "order_type": "WPMS/2040/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0wiumNrLnx2D63uIQ7%2F94UG2klsHMUo%2BG%2BV5kbA4fQ5C&caseno=WPMS/2040/2022&cCode=1&cino=UKHC010124142022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f43ffb80edc8cb82242b8a6d466995b2f833551dcbb6bcc85eb4ddfb087d0739",
+ "fetched_at": "2026-12-27T18:00:11+00:00",
+ "fetched_by": "fetch_live.py"
+}
