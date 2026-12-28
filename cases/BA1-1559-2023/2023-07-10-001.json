@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1559/2023:2023-07-10-001",
+ "title": "JAI KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "JAI KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1559/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-07-10",
+ "cnr": "UKHC010107342023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1559/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY3GKGrpKUmNsP9HSTllXQsSJhNSo6IlGXhD9HinFEWOF&caseno=BA1/1559/2023&cCode=1&cino=UKHC010107342023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2e54e34608131ec1ae6b5a4004ce5159e08db7d0bf4639d507308d34afe31bb3",
+ "fetched_at": "2026-12-28T10:20:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1189/2023:2023-06-26-002",
+ "title": "MOHASIN versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHASIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1189/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-06-26",
+ "cnr": "UKHC010078032023",
+ "doc_kind": "order",
+ "order_type": "BA1/1189/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8PiP5hlSC1jh1J4w8tnKkvzQgyyATleavBdZJB85YNx&caseno=BA1/1189/2023&cCode=1&cino=UKHC010078032023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ebaefeb201a5ce3f782391270e5cf0bc8512c8724924ba7e50c9eb74c267970d",
+ "fetched_at": "2026-12-28T10:22:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2507/2022:2022-11-15-001",
+ "title": "RAVI versus STATE OF UTTARAKHAND",
+ "petitioner": "RAVI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2507/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-11-15",
+ "cnr": "UKHC010164772022",
+ "doc_kind": "order",
+ "order_type": "BA1/2507/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT00S2%2BSlnNgvpnuU9TvFhdCvGelqL0f3Wh7j1OJnHOBaK&caseno=BA1/2507/2022&cCode=1&cino=UKHC010164772022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6429ecd6c81257dcd74ba63e9dc41ffeec58f86ee23cf6258c1e38427df71956",
+ "fetched_at": "2026-12-28T10:30:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

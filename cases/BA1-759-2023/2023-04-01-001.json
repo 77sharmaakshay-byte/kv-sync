@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/759/2023:2023-04-01-001",
+ "title": "HAPPY versus STATE OF UTTARAKHAND",
+ "petitioner": "HAPPY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/759/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-04-01",
+ "cnr": "UKHC010049322023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/759/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYx6kfgr%2BLIpBnvTR%2BUDD6ZCwsM8QzBDoJtmeU5ic06t%2F&caseno=BA1/759/2023&cCode=1&cino=UKHC010049322023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cd38263f96e91547b97ddee3fde7cadb950d5e24f556940155ed3ef8b82f0b8a",
+ "fetched_at": "2026-12-28T10:25:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

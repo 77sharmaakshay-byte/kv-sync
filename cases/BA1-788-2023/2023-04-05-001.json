@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/788/2023:2023-04-05-001",
+ "title": "RISHI versus STATE OF UTTARAKHAND",
+ "petitioner": "RISHI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/788/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-04-05",
+ "cnr": "UKHC010050742023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/788/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYy9DEkUAHDgGJj7b8xo7jTQSHV6ytRpTDE2A1H2F1oMG&caseno=BA1/788/2023&cCode=1&cino=UKHC010050742023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "067227dbb41bbba82bd4666bf39173780d92e9a3098313826361b6c706367c11",
+ "fetched_at": "2026-12-28T10:26:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

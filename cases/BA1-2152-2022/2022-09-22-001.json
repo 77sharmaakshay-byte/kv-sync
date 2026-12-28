@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2152/2022:2022-09-22-001",
+ "title": "USMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "USMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2152/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-09-22",
+ "cnr": "UKHC010139102022",
+ "doc_kind": "order",
+ "order_type": "BA1/2152/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0zwk3jKlIUO2zumLAkW6pAhyiK1g9r7FjV9bt0x5g8jG&caseno=BA1/2152/2022&cCode=1&cino=UKHC010139102022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8312ad2587362ce229fe01b7f72cca33e2e94c027af77b5d987b9866c6c76cf1",
+ "fetched_at": "2026-12-28T10:34:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

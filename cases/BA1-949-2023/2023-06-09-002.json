@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/949/2023:2023-06-09-002",
+ "title": "LAKHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "LAKHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/949/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-06-09",
+ "cnr": "UKHC010062682023",
+ "doc_kind": "order",
+ "order_type": "BA1/949/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2FQYaqOqZDz0tsKKefD0w90V11C8d0rw2bdqldwF%2FJjL&caseno=BA1/949/2023&cCode=1&cino=UKHC010062682023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "141a6e6cd56aa24e820fd61f51ea8bfe7c5b74921a493f2087ebf51d02ff407f",
+ "fetched_at": "2026-12-28T10:23:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

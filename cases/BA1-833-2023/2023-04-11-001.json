@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/833/2023:2023-04-11-001",
+ "title": "ASIF versus STATE OF UTTARAKHAND",
+ "petitioner": "ASIF",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/833/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-04-11",
+ "cnr": "UKHC010053912023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/833/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8y5YzrNAeDQv%2Bxb9h3ifQVGuaoZyJ5v0g%2FW0rk9H4bt&caseno=BA1/833/2023&cCode=1&cino=UKHC010053912023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a566c373187703543d4a7a0596493319b108ad3e543296ca71016754460870da",
+ "fetched_at": "2026-12-28T10:24:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

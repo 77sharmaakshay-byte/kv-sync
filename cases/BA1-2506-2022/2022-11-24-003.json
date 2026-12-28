@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2506/2022:2022-11-24-003",
+ "title": "ANEES versus STATE OF UTTARAKHAND",
+ "petitioner": "ANEES",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2506/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-11-24",
+ "cnr": "UKHC010164752022",
+ "doc_kind": "order",
+ "order_type": "BA1/2506/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0x16e5bN96s4Fs6JyihRwd9JNjd6nYl8fauI0ARBrI3S&caseno=BA1/2506/2022&cCode=1&cino=UKHC010164752022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9dbbd270347f80e63c2bb2b07ad81c4969ab499ac4b50c774b8d49cc9e2becae",
+ "fetched_at": "2026-12-28T10:32:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

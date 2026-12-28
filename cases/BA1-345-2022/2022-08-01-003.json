@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/345/2022:2022-08-01-003",
+ "title": "MANJEET versus STATE OF UTTARAKHAND",
+ "petitioner": "MANJEET",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/345/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-08-01",
+ "cnr": "UKHC010020542022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/345/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT08qUM3JNqC2gSy37vZLwALrNGxylgmQv5XzHQ3yId7B7&caseno=BA1/345/2022&cCode=1&cino=UKHC010020542022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "791fb647a0b27bd53e2404ace0c5c4d9bfb5014e7ce8206f36e255de5b6f182a",
+ "fetched_at": "2026-12-28T10:46:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

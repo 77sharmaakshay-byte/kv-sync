@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2053/2022:2022-09-09-001",
+ "title": "ANKUL versus STATE OF UTTARAKHAND",
+ "petitioner": "ANKUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2053/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-09-09",
+ "cnr": "UKHC010131862022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2053/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT01oMzdA0ibs7YToN9hLf0htmCE4jt40P0gW9DSvJWoT5&caseno=BA1/2053/2022&cCode=1&cino=UKHC010131862022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "59bcb808b811f9e687df8f3a9f0cfff1617d3caf245a8c6da17e16284b4d3d40",
+ "fetched_at": "2026-12-28T10:37:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

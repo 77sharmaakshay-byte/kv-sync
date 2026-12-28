@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/487/2022:2022-03-08-001",
+ "title": "SHERKHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SHERKHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/487/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-03-08",
+ "cnr": "UKHC010027412022",
+ "doc_kind": "order",
+ "order_type": "BA1/487/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04Aqj8SsXixJTiLEF6Wvxsri%2FyUEkAWInGjjVw5loJO8&caseno=BA1/487/2022&cCode=1&cino=UKHC010027412022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7cff83ca132965cc83e12de7c6034c49318e62a3fbe6dc402dc319c9ba3237b7",
+ "fetched_at": "2026-12-28T10:43:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

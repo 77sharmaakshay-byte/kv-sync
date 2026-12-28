@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/403/2022:2022-03-04-002",
+ "title": "SANJU versus STATE OF UTTARAKHAND",
+ "petitioner": "SANJU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/403/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-03-04",
+ "cnr": "UKHC010023742022",
+ "doc_kind": "order",
+ "order_type": "BA1/403/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT09xR6hFx7%2FhsNYhfWg5ChZsgJ8DQxYwCyej4QZFdaiMe&caseno=BA1/403/2022&cCode=1&cino=UKHC010023742022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a8e43ae459659880e645815a4cb76d85bbe3e75d4530f2a3aa4802ed95f0ca73",
+ "fetched_at": "2026-12-28T10:45:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

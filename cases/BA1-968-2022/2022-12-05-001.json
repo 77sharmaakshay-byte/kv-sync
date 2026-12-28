@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/968/2022:2022-12-05-001",
+ "title": "AJAY versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/968/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-12-05",
+ "cnr": "UKHC010054662022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/968/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0xU8guVrUDF1OtdrwiqVcUXNtsz97ssmVThoJC9NlsSX&caseno=BA1/968/2022&cCode=1&cino=UKHC010054662022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0c5816b3609f517ee1b54e16d9564129d0303db19dfe0dc751a2df90f8286d66",
+ "fetched_at": "2026-12-28T10:41:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

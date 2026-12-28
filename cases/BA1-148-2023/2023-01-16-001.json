@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/148/2023:2023-01-16-001",
+ "title": "RAKKHA versus STATE OF UTTARAKHAND",
+ "petitioner": "RAKKHA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/148/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-01-16",
+ "cnr": "UKHC010010602023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/148/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY4RRYsFDgUC3eudr4NUkqlEb9tkWONydIhPxFTaPHnXy&caseno=BA1/148/2023&cCode=1&cino=UKHC010010602023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e9f6ebcd6e7060015962583ac729b71221a7cea0537d20544185db9929061b3b",
+ "fetched_at": "2026-12-28T10:27:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

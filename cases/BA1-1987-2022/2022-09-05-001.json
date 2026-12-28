@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1987/2022:2022-09-05-001",
+ "title": "RIZWAN versus STATE OF UTTARAKHAND",
+ "petitioner": "RIZWAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1987/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-09-05",
+ "cnr": "UKHC010128712022",
+ "doc_kind": "order",
+ "order_type": "BA1/1987/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0044x%2FvUGwf8e0H%2FEDrQKqdKQam7a40n4618Fxayo%2B%2BP&caseno=BA1/1987/2022&cCode=1&cino=UKHC010128712022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b73b761b55e5fd63872fadc093e0af27822d1ff1f5b40126a17b409f45e9a040",
+ "fetched_at": "2026-12-28T10:37:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

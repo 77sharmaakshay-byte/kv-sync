@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1343/2022:2022-12-09-003",
+ "title": "SEEMA versus STATE OF UTTARAKHAND",
+ "petitioner": "SEEMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1343/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-12-09",
+ "cnr": "UKHC010079072022",
+ "doc_kind": "order",
+ "order_type": "BA1/1343/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT02lbe766R3VY7qYGGqzqDNMpPdZKGJPNLgTUVrHcg%2B20&caseno=BA1/1343/2022&cCode=1&cino=UKHC010079072022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b549f2fddb023900757ad16fc3017ed3ea3cdba7afe4a35979e91404a04b8934",
+ "fetched_at": "2026-12-28T10:37:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

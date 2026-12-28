@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1473/2022:2022-07-01-001",
+ "title": "ASHU versus STATE OF UTTARAKHAND",
+ "petitioner": "ASHU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1473/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-07-01",
+ "cnr": "UKHC010090782022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1473/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT08L0lDdBbmULMaWGecHGPoGFdKHuJOtyU%2B2ODWk8xVc0&caseno=BA1/1473/2022&cCode=1&cino=UKHC010090782022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e528ebd7e513075d200b177c92de820e91c10a4bb6bd2464dfe3c3a67c056bbb",
+ "fetched_at": "2026-12-28T10:39:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

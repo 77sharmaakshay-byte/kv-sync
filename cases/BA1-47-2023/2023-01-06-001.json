@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/47/2023:2023-01-06-001",
+ "title": "ISRAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ISRAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/47/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-01-06",
+ "cnr": "UKHC010002522023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/47/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYyJHnbIpCli4u4hjzHI8R33OI2lC14JgvqsVyCBcDMm3&caseno=BA1/47/2023&cCode=1&cino=UKHC010002522023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "33e97b6bb76ec7d1eafc74ab41632e5b16c2b7291f37a0f88ea5a49a5ea183e7",
+ "fetched_at": "2026-12-28T10:30:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

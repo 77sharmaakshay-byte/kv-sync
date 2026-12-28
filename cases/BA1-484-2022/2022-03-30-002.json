@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/484/2022:2022-03-30-002",
+ "title": "SUMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "SUMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/484/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-03-30",
+ "cnr": "UKHC010027272022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/484/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05seVRP9wihyJ0QvtCmHPA5JvPOl35NTrB%2B%2FLGmhKhqh&caseno=BA1/484/2022&cCode=1&cino=UKHC010027272022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "625fe50187b0b96fa7c2861e0f45f4786dad9623dcf9ce354f41296e2395db13",
+ "fetched_at": "2026-12-28T10:45:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

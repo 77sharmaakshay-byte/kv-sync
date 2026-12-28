@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2528/2022:2023-06-13-002",
+ "title": "SADDAM versus STATE OF UTTARAKHAND",
+ "petitioner": "SADDAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2528/2022",
+ "case_type": "BA1",
+ "decision_date": "2023-06-13",
+ "cnr": "UKHC010166582022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2528/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0xpM%2FK%2Bycx9AdxN9mSqksM%2F0g27nIqNaORPLw7zzXgiC&caseno=BA1/2528/2022&cCode=1&cino=UKHC010166582022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d8783744c8eb1a227630fd43d7239a8863521359aa00d6b55167afd4d7c1bf78",
+ "fetched_at": "2026-12-28T10:30:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

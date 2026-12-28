@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/345/2022:2022-05-04-002",
+ "title": "MANJEET versus STATE OF UTTARAKHAND",
+ "petitioner": "MANJEET",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/345/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-05-04",
+ "cnr": "UKHC010020542022",
+ "doc_kind": "order",
+ "order_type": "BA1/345/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT08qUM3JNqC2gSy37vZLwALr0smlcFaGEK42JO51%2BS23X&caseno=BA1/345/2022&cCode=1&cino=UKHC010020542022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7770f0740f55798c68a14eec551445d9d004fb4bd886bd6f34477f6018871fae",
+ "fetched_at": "2026-12-28T10:46:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

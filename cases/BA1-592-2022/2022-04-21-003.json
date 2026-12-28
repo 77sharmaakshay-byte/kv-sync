@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/592/2022:2022-04-21-003",
+ "title": "SONU versus STATE OF UTTARAKHAND",
+ "petitioner": "SONU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/592/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-04-21",
+ "cnr": "UKHC010031832022",
+ "doc_kind": "order",
+ "order_type": "BA1/592/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT02rwqo3iGTRh5cmAg4nOg4XPiZ6RPSXdciOR7OOs1bEj&caseno=BA1/592/2022&cCode=1&cino=UKHC010031832022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f88a71a16fedec2d7b5e6b50cd34af39dd305b476d9a3ec7adea720b044edd9b",
+ "fetched_at": "2026-12-28T10:45:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

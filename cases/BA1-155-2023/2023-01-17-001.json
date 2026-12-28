@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/155/2023:2023-01-17-001",
+ "title": "DANISH versus STATE OF UTTARAKHAND",
+ "petitioner": "DANISH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/155/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-01-17",
+ "cnr": "UKHC010010782023",
+ "doc_kind": "order",
+ "order_type": "BA1/155/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY1cCtdINigZoorxy7P3OdQSmyV6kxAWruMx0tkB5lZ1N&caseno=BA1/155/2023&cCode=1&cino=UKHC010010782023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0925f2fd016585ab96d109d030d8c3728299db1badc9c6fb585586ae5ac9966c",
+ "fetched_at": "2026-12-28T10:30:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/48/2023:2023-01-25-002",
+ "title": "SHIVA versus STATE OF UTTARAKHAND",
+ "petitioner": "SHIVA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/48/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-01-25",
+ "cnr": "UKHC010002452023",
+ "doc_kind": "order",
+ "order_type": "BA1/48/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY6m7vNZ7O%2BCjrimPKI%2F7ZJKzc422ZtKTC4LlCwJfzrbN&caseno=BA1/48/2023&cCode=1&cino=UKHC010002452023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a1a0d77bfbe564b997b2e6955a2d1c98c33efd7dff06494ebbb6369db6a0d3a9",
+ "fetched_at": "2026-12-28T10:30:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1798/2022:2022-08-05-001",
+ "title": "MUSHARRAF versus STATE OF UTTARAKHAND",
+ "petitioner": "MUSHARRAF",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1798/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-08-05",
+ "cnr": "UKHC010114642022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1798/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT02zo8GHH3C%2BIZFp18f45515Gk0RqiO3vJu40KY7tRCcC&caseno=BA1/1798/2022&cCode=1&cino=UKHC010114642022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "04bf714121716210b2dd148f0885665029777e4140ba97baad823116a3954bfb",
+ "fetched_at": "2026-12-28T10:36:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

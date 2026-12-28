@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1502/2023:2023-07-04-001",
+ "title": "ASHU versus STATE OF UTTARAKHAND",
+ "petitioner": "ASHU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1502/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-07-04",
+ "cnr": "UKHC010101022023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1502/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY4xXUw6miroE4dJlKAKlyrknzp6KTeH8bwEyWp5Ieyjb&caseno=BA1/1502/2023&cCode=1&cino=UKHC010101022023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fc05fce9b9bd9d8a86957b7e66df2e7b8b14a2bb93dba0ed8c3942786a0f89f7",
+ "fetched_at": "2026-12-28T10:21:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

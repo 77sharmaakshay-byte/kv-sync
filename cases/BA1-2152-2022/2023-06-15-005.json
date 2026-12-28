@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2152/2022:2023-06-15-005",
+ "title": "USMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "USMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2152/2022",
+ "case_type": "BA1",
+ "decision_date": "2023-06-15",
+ "cnr": "UKHC010139102022",
+ "doc_kind": "order",
+ "order_type": "BA1/2152/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0zwk3jKlIUO2zumLAkW6pAgfu51JwAX09t0LFciMgHKg&caseno=BA1/2152/2022&cCode=1&cino=UKHC010139102022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5f96e356c4d669da3251755b66ca0ea77b191a65a28ec0ba31c8186d355679a6",
+ "fetched_at": "2026-12-28T10:34:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

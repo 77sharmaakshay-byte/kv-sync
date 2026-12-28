@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1908/2022:2022-09-20-002",
+ "title": "ARIF versus STATE OF UTTARAKHAND",
+ "petitioner": "ARIF",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1908/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-09-20",
+ "cnr": "UKHC010122852022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1908/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0znOx5mwHbqw2CY%2Bpfx2aqxRQqV77a1xidhH%2B33kYJ99&caseno=BA1/1908/2022&cCode=1&cino=UKHC010122852022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a04f18b0b674851798c5492707e31073bfc12e16d17d15958cd5ff48cc4c3dce",
+ "fetched_at": "2026-12-28T10:35:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

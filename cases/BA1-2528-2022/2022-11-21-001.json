@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2528/2022:2022-11-21-001",
+ "title": "SADDAM versus STATE OF UTTARAKHAND",
+ "petitioner": "SADDAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2528/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-11-21",
+ "cnr": "UKHC010166582022",
+ "doc_kind": "order",
+ "order_type": "BA1/2528/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0xpM%2FK%2Bycx9AdxN9mSqksM%2Bf%2FtEYlxBMzr6CY7witl3O&caseno=BA1/2528/2022&cCode=1&cino=UKHC010166582022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "73ff5c0a304d25563077dba98ba324ff4cc8c27cbdda9fe6be7008aa4360e0c5",
+ "fetched_at": "2026-12-28T10:30:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

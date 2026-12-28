@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/766/2023:2023-05-09-002",
+ "title": "NISHU versus STATE OF UTTARAKHAND",
+ "petitioner": "NISHU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/766/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-05-09",
+ "cnr": "UKHC010049392023",
+ "doc_kind": "order",
+ "order_type": "BA1/766/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY7brqpMNdVl%2BO7yv54%2B08ZHK5wJPdIghNZkOpBFaxspi&caseno=BA1/766/2023&cCode=1&cino=UKHC010049392023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "735592b75d87a55705fd663da693c08862afc0c4c3deca0ef934e0c69642b988",
+ "fetched_at": "2026-12-28T10:26:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

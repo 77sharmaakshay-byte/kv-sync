@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/103/2023:2023-01-12-001",
+ "title": "MAHFOOJ versus STATE OF UTTARAKHAND",
+ "petitioner": "MAHFOOJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/103/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-01-12",
+ "cnr": "UKHC010006882023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/103/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYyda7HuS546W8uB8xMYdMbvgdAir8%2BPPwk6wLPqTx4B1&caseno=BA1/103/2023&cCode=1&cino=UKHC010006882023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d1d99b06971d8dd063f94a02d7b3de069508306df364e35fe4c89b3e20a178f8",
+ "fetched_at": "2026-12-28T10:29:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

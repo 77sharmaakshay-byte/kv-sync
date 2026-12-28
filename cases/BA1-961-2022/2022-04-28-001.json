@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/961/2022:2022-04-28-001",
+ "title": "TALIM versus STATE OF UTTARAKHAND",
+ "petitioner": "TALIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/961/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-04-28",
+ "cnr": "UKHC010053552022",
+ "doc_kind": "order",
+ "order_type": "BA1/961/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT030ThiHAwCpdDMq%2FwML9f12dERTi5tIon1b30cEFpI1V&caseno=BA1/961/2022&cCode=1&cino=UKHC010053552022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6c3d0b5f3c69dd0f7b40399189c93c2b3ff38fd81a324f55b67dfb4141556257",
+ "fetched_at": "2026-12-28T10:41:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

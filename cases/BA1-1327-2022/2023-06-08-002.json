@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1327/2022:2023-06-08-002",
+ "title": "AJEET versus STATE OF UTTARAKHAND",
+ "petitioner": "AJEET",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1327/2022",
+ "case_type": "BA1",
+ "decision_date": "2023-06-08",
+ "cnr": "UKHC010077652022",
+ "doc_kind": "order",
+ "order_type": "BA1/1327/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT030UMyv3B3qvhU4ghdzymUvwHZo3R2yU6BGXysgPoSpk&caseno=BA1/1327/2022&cCode=1&cino=UKHC010077652022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "921e3cf0e15252fa57cd13014b64774579f653e47196772b6f70f1217266718f",
+ "fetched_at": "2026-12-28T10:40:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

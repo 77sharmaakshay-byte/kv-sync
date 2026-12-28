@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/306/2022:2022-03-08-003",
+ "title": "VIJAYPAL versus STATE OF UTTARAKHAND",
+ "petitioner": "VIJAYPAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/306/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-03-08",
+ "cnr": "UKHC010019152022",
+ "doc_kind": "order",
+ "order_type": "BA1/306/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT086f4ga1sNj8Ujn6CaUDynSxA26FqE32fSgAX9yEuMDH&caseno=BA1/306/2022&cCode=1&cino=UKHC010019152022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8cf24929f8d3b24d0e2ecbaa5b296b470493756217d7d6c9162be52a375cdccd",
+ "fetched_at": "2026-12-28T10:45:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

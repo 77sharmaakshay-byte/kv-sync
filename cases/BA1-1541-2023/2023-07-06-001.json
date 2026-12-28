@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1541/2023:2023-07-06-001",
+ "title": "AAKASH versus STATE OF UTTARAKHAND",
+ "petitioner": "AAKASH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1541/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-07-06",
+ "cnr": "UKHC010105202023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1541/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYyU22OPJwLxAEPAAMQrGpzeog4zraDbajuDmIzICs41f&caseno=BA1/1541/2023&cCode=1&cino=UKHC010105202023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "70503a29d28948122dc95fda95cdc6e8aefca18be12ddbc1bb8ed63c6ada1274",
+ "fetched_at": "2026-12-28T10:21:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

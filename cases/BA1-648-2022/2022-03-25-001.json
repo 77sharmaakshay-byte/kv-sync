@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/648/2022:2022-03-25-001",
+ "title": "YASHPAL versus STATE OF UTTARAKHAND",
+ "petitioner": "YASHPAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/648/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-03-25",
+ "cnr": "UKHC010034832022",
+ "doc_kind": "order",
+ "order_type": "BA1/648/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT057jSHubiHq%2FoLOyNyLPiF72OtqBfbZ5Aw8X7m2qM6o7&caseno=BA1/648/2022&cCode=1&cino=UKHC010034832022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "829f7bb5025647aae2bc5cd9aed5947495ce8d56df82d32831d47e6628455b60",
+ "fetched_at": "2026-12-28T10:44:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

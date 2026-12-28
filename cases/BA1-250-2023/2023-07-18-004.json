@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/250/2023:2023-07-18-004",
+ "title": "PRAMOD versus STATE OF UTTARAKHAND",
+ "petitioner": "PRAMOD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/250/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-07-18",
+ "cnr": "UKHC010016012023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/250/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYxLwBTyDW4B1FYPqH709LIf5uurGTL6%2BZ6Bt0JT5AXzt&caseno=BA1/250/2023&cCode=1&cino=UKHC010016012023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "827e6eafdafe9b4569137647b935bb1ecbd5635444e7e7f268b9c15089fa0fdd",
+ "fetched_at": "2026-12-28T10:28:41+00:00",
+ "fetched_by": "fetch_live.py"
+}
