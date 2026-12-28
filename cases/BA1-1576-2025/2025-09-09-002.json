@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1576/2025:2025-09-09-002",
+ "title": "AGAM versus STATE OF UTTARAKHAND",
+ "petitioner": "AGAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1576/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-09-09",
+ "cnr": "UKHC010133942025",
+ "doc_kind": "order",
+ "order_type": "BA1/1576/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm0YZlXBrteXiDd0yvt3KVvH9ppiBzZ2YeBLArSZwHndI&caseno=BA1/1576/2025&cCode=1&cino=UKHC010133942025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dd9a56fb211bcfc213e280fd71cce0492dd20ee002dfe7cbf35fe3815bd1fa96",
+ "fetched_at": "2026-12-28T07:43:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

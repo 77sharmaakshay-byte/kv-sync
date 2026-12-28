@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/456/2023:2023-06-16-001",
+ "title": "PRAVIN KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "PRAVIN KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/456/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-06-16",
+ "cnr": "UKHC010092862023",
+ "doc_kind": "order",
+ "order_type": "ABA/456/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYw3FMCE1BSLgmsLZ0%2FOQEAzZKTqxTk4ip9R35NkVr3gB&caseno=ABA/456/2023&cCode=1&cino=UKHC010092862023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7c2290f06475a771fe7399e2c4e8672273324b6fe75766ad070313b5e24fed18",
+ "fetched_at": "2026-12-28T07:28:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

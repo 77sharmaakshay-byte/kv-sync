@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2131/2025:2025-11-10-001",
+ "title": "MOHIT versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2131/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-11-10",
+ "cnr": "UKHC010175302025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2131/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm7Vlvn4yxmcr%2FBMubvRRY5%2FQms5DOdzMpTv2mh4uaT%2Fm&caseno=BA1/2131/2025&cCode=1&cino=UKHC010175302025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "573b9b9217067c6228277a4369ab71d7f38a3e391a006f1490c22aba37d2cb8a",
+ "fetched_at": "2026-12-28T07:41:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1196/2025:2025-07-09-001",
+ "title": "NEERAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "NEERAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1196/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-07-09",
+ "cnr": "UKHC010103072025",
+ "doc_kind": "order",
+ "order_type": "BA1/1196/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm2O715Y523h1Jk2v%2F0qF5Jlvfo2PlBljWi23PPxBLU1Y&caseno=BA1/1196/2025&cCode=1&cino=UKHC010103072025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "37347947ec679a6bc35679354a85b00e5365d8b50f1bdee5ae290610c4db8629",
+ "fetched_at": "2026-12-28T07:43:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

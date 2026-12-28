@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/480/2025:2025-05-19-003",
+ "title": "SHAHID ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHID ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/480/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-05-19",
+ "cnr": "UKHC010037602025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/480/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4iXQO5MxZnm8E7QMrKBRolx5e1oV1qWmM1lJa4%2BwF0i&caseno=BA1/480/2025&cCode=1&cino=UKHC010037602025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cc874c2171c007fabbf34cda38aa2c9358612ee177c1ef8079ad13834daccbcf",
+ "fetched_at": "2026-12-28T07:49:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

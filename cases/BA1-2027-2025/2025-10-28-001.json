@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2027/2025:2025-10-28-001",
+ "title": "BILAL versus STATE OF UTTARAKHAND",
+ "petitioner": "BILAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2027/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-10-28",
+ "cnr": "UKHC010168192025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2027/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm2g5N3LTy2aGMmLxQlFW7wrOszsv88jp2rsAGqFlLqiI&caseno=BA1/2027/2025&cCode=1&cino=UKHC010168192025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e9dc9088da25c5bf4c9928ac1278403cf2c345c8fa9499366a429609c416a607",
+ "fetched_at": "2026-12-28T07:41:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

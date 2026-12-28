@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/46/2026:2026-02-26-002",
+ "title": "RAHUL versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/46/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-02-26",
+ "cnr": "UKHC010006702026",
+ "doc_kind": "order",
+ "order_type": "BA1/46/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhVGR6SGyqm8bDItKzh4Rld%2FFXWZx86%2BeCg5RAOF2H1m&caseno=BA1/46/2026&cCode=1&cino=UKHC010006702026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "44585cd8b8fd3c1c381d406ec571ecb963f67946bfc6851a99dcb52030b668d6",
+ "fetched_at": "2026-12-28T07:39:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

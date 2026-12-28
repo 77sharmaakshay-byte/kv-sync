@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1010/2025:2025-09-02-005",
+ "title": "MAJID versus STATE OF UTTARAKHAND",
+ "petitioner": "MAJID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1010/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-09-02",
+ "cnr": "UKHC010085142025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1010/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmy4l0hqGE82eNTfs2EQCflX8UlWZ9MBX2f3tylhNh4Ws&caseno=BA1/1010/2025&cCode=1&cino=UKHC010085142025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f6d97ef91dcd18fb85db6e011e961f5896d4885560fa8167c79f88141627af50",
+ "fetched_at": "2026-12-28T07:47:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

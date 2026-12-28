@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/33/2026:2026-01-09-001",
+ "title": "SACHIN versus STATE OF UTTARAKHAND",
+ "petitioner": "SACHIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/33/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-01-09",
+ "cnr": "UKHC010005132026",
+ "doc_kind": "judgment",
+ "order_type": "BA1/33/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqytygxthtyS5LUo%2Bf4N4We7rFfUq0AdXGtvTr1fyzCU&caseno=BA1/33/2026&cCode=1&cino=UKHC010005132026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "23de6c2ecb1c3e8868aa2cda5ee21b30159d92d57147908d143cb4d000a9b7eb",
+ "fetched_at": "2026-12-28T07:41:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

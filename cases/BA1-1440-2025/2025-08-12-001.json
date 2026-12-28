@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1440/2025:2025-08-12-001",
+ "title": "MUNTJIT versus STATE OF UTTARAKHAND",
+ "petitioner": "MUNTJIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1440/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-08-12",
+ "cnr": "UKHC010123522025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1440/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm03UxQMiEHlKStYdywDRsLG56DgSZSIr0m9yG%2BfD59PS&caseno=BA1/1440/2025&cCode=1&cino=UKHC010123522025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1cc859be44e4defcf45282952282325a7ffcf08d31c1cdabac0e73e428ef4e3c",
+ "fetched_at": "2026-12-28T07:43:13+00:00",
+ "fetched_by": "fetch_live.py"
+}

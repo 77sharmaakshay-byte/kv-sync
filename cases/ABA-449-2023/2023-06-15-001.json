@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/449/2023:2023-06-15-001",
+ "title": "GULJAR versus STATE OF UTTARAKHAND",
+ "petitioner": "GULJAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/449/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-06-15",
+ "cnr": "UKHC010091622023",
+ "doc_kind": "order",
+ "order_type": "ABA/449/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY07awrjWTghrVz0i0EAcZ9y%2BPk0FxvtlHXPBP8FHzvV1&caseno=ABA/449/2023&cCode=1&cino=UKHC010091622023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dfba8b610e852ce46ab131c7a2f3f7d2dd408c1a3d6b2ccb56ab0a3979034687",
+ "fetched_at": "2026-12-28T07:29:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

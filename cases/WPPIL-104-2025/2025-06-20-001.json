@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/104/2025:2025-06-20-001",
+ "title": "SAVED versus STATE OF UTTARAKHAND",
+ "petitioner": "SAVED",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/104/2025",
+ "case_type": "WPPIL",
+ "decision_date": "2025-06-20",
+ "cnr": "UKHC010088162025",
+ "doc_kind": "order",
+ "order_type": "WPPIL/104/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmykZB2RsdVzcKzw7kBdTTd2wGE6s0BH4BHP9Zu7ap9iC&caseno=WPPIL/104/2025&cCode=1&cino=UKHC010088162025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "75affeb5419986114daed9f6199845ad604a8f5baa71abad14a8425e23083ac4",
+ "fetched_at": "2026-12-28T07:24:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

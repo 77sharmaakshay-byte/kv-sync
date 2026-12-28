@@ -6,7 +6,7 @@
  "registration_number": "BA1 /996/2026",
  "registration_date": "2026-06-03",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-16",
+ "next_hearing_date": "2026-12-10",
  "decision_date": null,
  "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
  "status": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "HASEEN ALIAS TOTA",
-   "advocate": "GAURAV SINGH"
+   "advocate": "GAURAV SINGH,AMREEN BANO,AMREEN BANO, ,AMREEN BANO"
   }
  ],
  "respondents": [
@@ -40,6 +40,13 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-10",
+   "business_date": "2026-11-16",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -121,6 +128,15 @@
    "order_type": "BA1/996/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQjCPLIfHX%2FVVZYCCQUffbMvMOpZFWdvys3rsNTCRuz1m&caseno=BA1/996/2026&cCode=1&cino=UKHC010097242026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-16",
+   "order_type": "BA1/996/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQjCPLIfHX%2FVVZYCCQUffbMvoRB693RPogPFH9klr4eSI&caseno=BA1/996/2026&cCode=1&cino=UKHC010097242026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

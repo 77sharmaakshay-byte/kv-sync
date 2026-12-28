@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/512/2023:2023-07-05-002",
+ "title": "MAHMOOD versus STATE OF UTTARAKHAND",
+ "petitioner": "MAHMOOD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/512/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-07-05",
+ "cnr": "UKHC010102062023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/512/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY2tDbTueVedYQMMu%2B6pFnCRYmIGCNMIB9zItsJMoWxcr&caseno=ABA/512/2023&cCode=1&cino=UKHC010102062023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "aee944148270d7202cf7bba76c5c1c417193bfdf87d93c6ee22b20fdb7c2bbc4",
+ "fetched_at": "2026-12-28T07:28:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

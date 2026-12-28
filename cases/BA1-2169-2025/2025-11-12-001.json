@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2169/2025:2025-11-12-001",
+ "title": "SOBAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SOBAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2169/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-11-12",
+ "cnr": "UKHC010177982025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2169/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm1vhFLhcOR1JNhVP9rDBsPLUHCI3HBBV4gpuWpfxSXYY&caseno=BA1/2169/2025&cCode=1&cino=UKHC010177982025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fcb37f697e1b5b3d567bf924191beca0b47db338b712e8a08cf398113865ae94",
+ "fetched_at": "2026-12-28T07:40:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

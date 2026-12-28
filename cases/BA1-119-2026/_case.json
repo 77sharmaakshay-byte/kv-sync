@@ -6,10 +6,10 @@
  "registration_number": "BA1 /119/2026",
  "registration_date": "2026-01-20",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-31",
- "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-10-31",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "GAURAV GUPTA ALIAS GOPU",
-   "advocate": "GAURAV SINGH,PANKAJ KULAURA,PANKAJ KULAURA, ,SURAIYA NAAZ,LALIT SHARMA,PANKAJ KULAURA"
+   "advocate": "GAURAV SINGH,SURAIYA NAAZ,SURAIYA NAAZ, ,PANKAJ KULAURA,LALIT SHARMA,SURAIYA NAAZ"
   }
  ],
  "respondents": [
@@ -41,6 +41,13 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-10-31",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
   },
   {
    "hearing_date": "2026-10-30",
@@ -208,6 +215,24 @@
    "order_type": "BA1/119/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgbaVaaLeUfw8yfLSU%2Fxf2mzFcyuNzuWbvQwCmvU0lqf&caseno=BA1/119/2026&cCode=1&cino=UKHC010011912026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-31",
+   "order_type": "BA1/119/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgbaVaaLeUfw8yfLSU%2Fxf2kkRjhd2%2Fxmem3xMK304r3x&caseno=BA1/119/2026&cCode=1&cino=UKHC010011912026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-31",
+   "order_type": "BA1/119/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgbaVaaLeUfw8yfLSU%2Fxf2mfWN6qgtOPqD0e36SqHXgj&caseno=BA1/119/2026&cCode=1&cino=UKHC010011912026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

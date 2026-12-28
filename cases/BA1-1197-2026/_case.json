@@ -6,10 +6,10 @@
  "registration_number": "BA1 /1197/2026",
  "registration_date": "2026-07-08",
  "first_hearing_date": null,
- "next_hearing_date": "2026-10-30",
- "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-10-30",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -43,6 +43,13 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": null,
+   "business_date": "2026-10-30",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
+  },
+  {
    "hearing_date": "2026-11-28",
    "business_date": "2026-10-13",
    "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
@@ -64,15 +71,15 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-09-30",
-   "business_date": null,
+   "hearing_date": "2026-10-01",
+   "business_date": "2026-09-25",
    "purpose": "BAIL MATTERS -98",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-10-01",
-   "business_date": "2026-09-25",
+   "hearing_date": "2026-09-30",
+   "business_date": null,
    "purpose": "BAIL MATTERS -98",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -121,6 +128,15 @@
    "order_type": "BA1/1197/2026",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpEbzF%2F7RtqMdAYluYUlmEdvUWsqlAC4wXitowEgiQfd&caseno=BA1/1197/2026&cCode=1&cino=UKHC010118732026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-10-30",
+   "order_type": "BA1/1197/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpEbzF%2F7RtqMdAYluYUlmEdUuz2YtzVXWmed%2FG%2Byaf5O&caseno=BA1/1197/2026&cCode=1&cino=UKHC010118732026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSS/1128/2022:2022-06-24-001",
+ "title": "AMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSS/1128/2022",
+ "case_type": "WPSS",
+ "decision_date": "2022-06-24",
+ "cnr": "UKHC010085852022",
+ "doc_kind": "judgment",
+ "order_type": "WPSS/1128/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05s%2FmPJkmZ54m7rkqihftce%2BlB3zezhlB36SrMSa2t9S&caseno=WPSS/1128/2022&cCode=1&cino=UKHC010085852022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8d312efd3a726d0477bd986e1e2397aac8edfe17696a334805ab66d259f78389",
+ "fetched_at": "2026-12-28T07:23:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1010/2025:2025-08-11-003",
+ "title": "MAJID versus STATE OF UTTARAKHAND",
+ "petitioner": "MAJID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1010/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-08-11",
+ "cnr": "UKHC010085142025",
+ "doc_kind": "order",
+ "order_type": "BA1/1010/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmy4l0hqGE82eNTfs2EQCflWhGIwuv7ZkcdiJ43BdQmo6&caseno=BA1/1010/2025&cCode=1&cino=UKHC010085142025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "50309f35913f8af8bc56d885a01d1aa1a76c91464ba4272fbaafef21e0a85f7f",
+ "fetched_at": "2026-12-28T07:47:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

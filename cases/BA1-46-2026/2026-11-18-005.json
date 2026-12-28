@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/46/2026:2026-11-18-005",
+ "title": "RAHUL versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/46/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-11-18",
+ "cnr": "UKHC010006702026",
+ "doc_kind": "judgment",
+ "order_type": "BA1/46/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhVGR6SGyqm8bDItKzh4RlftnABOH7Ll9%2FPHMBKjBmjb&caseno=BA1/46/2026&cCode=1&cino=UKHC010006702026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2235a00d1871976768a81100a076affb809151258935ba888eb74950bad77cd3",
+ "fetched_at": "2026-12-28T07:39:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -6,10 +6,10 @@
  "registration_number": "BA1 /1157/2026",
  "registration_date": "2026-07-02",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-06",
- "decision_date": null,
- "case_stage": "BAIL MATTERS -98",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-11-06",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "MUSSARAT ALIAS MOTA",
-   "advocate": "GAURAV SINGH,PIYUSH SAMMAL,PIYUSH SAMMAL, ,SARITA BISHT,PIYUSH SAMMAL"
+   "advocate": "GAURAV SINGH,SARITA BISHT,SARITA BISHT, ,PIYUSH SAMMAL,SARITA BISHT"
   }
  ],
  "respondents": [
@@ -41,6 +41,13 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-06",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
   },
   {
    "hearing_date": null,
@@ -126,6 +133,15 @@
    "order_type": "BA1/1157/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmY4WBcRc0PTID5I%2FtO0Jhexn8CF3qaLyjNFkdULthzM&caseno=BA1/1157/2026&cCode=1&cino=UKHC010113952026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-06",
+   "order_type": "BA1/1157/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmY4WBcRc0PTID5I%2FtO0JhfKB85yQ36LRzJN4sJBDM8d&caseno=BA1/1157/2026&cCode=1&cino=UKHC010113952026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

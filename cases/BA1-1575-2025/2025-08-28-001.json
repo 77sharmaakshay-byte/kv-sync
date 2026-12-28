@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1575/2025:2025-08-28-001",
+ "title": "AGAM versus STATE OF UTTARAKHAND",
+ "petitioner": "AGAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1575/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-08-28",
+ "cnr": "UKHC010133932025",
+ "doc_kind": "order",
+ "order_type": "BA1/1575/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmyZJx7r76cmrOeihyrgVBbeQDwJPP4OvB3F4N95extPz&caseno=BA1/1575/2025&cCode=1&cino=UKHC010133932025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8c95bb62fd1781324766d537ecb1f1fd0caf9dfac356182f6fec3c8d8066b6c6",
+ "fetched_at": "2026-12-28T07:42:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

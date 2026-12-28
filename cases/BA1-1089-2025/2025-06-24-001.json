@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1089/2025:2025-06-24-001",
+ "title": "ANITA versus STATE OF UTTARAKHAND",
+ "petitioner": "ANITA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1089/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-06-24",
+ "cnr": "UKHC010091712025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1089/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmwqJrNWWS%2FWECK1ZtL1Qo5TlzouFDy32SVLZYktjEKDb&caseno=BA1/1089/2025&cCode=1&cino=UKHC010091712025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "20247970a6d122e590363b0fdfdc20a3a1c9911eb41bd3eeb2a818d9b32df6c3",
+ "fetched_at": "2026-12-28T07:44:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

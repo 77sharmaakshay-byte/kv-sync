@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1531/2025:2025-08-25-001",
+ "title": "ARYAN versus STATE OF UTTARAKHAND",
+ "petitioner": "ARYAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1531/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-08-25",
+ "cnr": "UKHC010130762025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1531/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmwYTQjX4qDS3lUrscffLKoAwTLftj7eONtwFaBLV6MyS&caseno=BA1/1531/2025&cCode=1&cino=UKHC010130762025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6705f391125301d9889ed33e18c9e850d6fcb9ac641832330c6f1fc25aab7042",
+ "fetched_at": "2026-12-28T07:45:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

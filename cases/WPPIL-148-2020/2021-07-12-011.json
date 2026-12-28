@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPPIL/148/2020:2021-07-12-011",
+ "title": "SURESH versus STATE OF UTTARAKHAND",
+ "petitioner": "SURESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPPIL/148/2020",
+ "case_type": "WPPIL",
+ "decision_date": "2021-07-12",
+ "cnr": "UKHC010074092020",
+ "doc_kind": "order",
+ "order_type": "WPPIL/148/2020",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIyfVxg0FfSd3qNHBP8oY8IAZPGiI8KyLB5s83hv5C8i&caseno=WPPIL/148/2020&cCode=1&cino=UKHC010074092020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7c5c59ac818db564f61fd6cdbcb5dc485dc2983ddc109ddecfcb2fc870ce8aa2",
+ "fetched_at": "2026-12-28T07:25:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

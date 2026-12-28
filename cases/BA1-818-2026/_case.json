@@ -6,10 +6,10 @@
  "registration_number": "BA1 /818/2026",
  "registration_date": "2026-05-15",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-02",
- "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-11-02",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -41,6 +41,13 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-02",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
   },
   {
    "hearing_date": null,
@@ -210,6 +217,15 @@
    "order_type": "BA1/818/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQt2dj48r3ooqQbqbU%2Fev0glCnv1h6uXYS9mdyVZ6Nzdj&caseno=BA1/818/2026&cCode=1&cino=UKHC010082452026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-02",
+   "order_type": "BA1/818/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQt2dj48r3ooqQbqbU%2Fev0glZ%2BZj0aK2xwfI%2FbLgrePWQ&caseno=BA1/818/2026&cCode=1&cino=UKHC010082452026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

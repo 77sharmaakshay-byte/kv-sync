@@ -6,10 +6,10 @@
  "registration_number": "BA1 /1481/2026",
  "registration_date": "2026-08-25",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-02",
- "decision_date": null,
- "case_stage": "BAIL MATTERS -98",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-11-02",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Alok Mahra",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -48,6 +48,13 @@
   },
   {
    "hearing_date": null,
+   "business_date": "2026-11-02",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
    "business_date": "2026-10-05",
    "purpose": "BAIL MATTERS -98",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
@@ -83,6 +90,15 @@
    "order_type": "BA1/1481/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQopZd0Jx%2FFdRmgQOmZtq%2FIwIHmA6%2Bc40Dhnmc28pn1bo&caseno=BA1/1481/2026&cCode=1&cino=UKHC010152872026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-02",
+   "order_type": "BA1/1481/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQopZd0Jx%2FFdRmgQOmZtq%2FIzoR257NRwn1oWvTklrAFUj&caseno=BA1/1481/2026&cCode=1&cino=UKHC010152872026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

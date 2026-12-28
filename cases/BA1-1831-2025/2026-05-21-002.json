@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1831/2025:2026-05-21-002",
+ "title": "JAID versus STATE OF UTTARAKHAND",
+ "petitioner": "JAID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1831/2025",
+ "case_type": "BA1",
+ "decision_date": "2026-05-21",
+ "cnr": "UKHC010154212025",
+ "doc_kind": "order",
+ "order_type": "BA1/1831/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm26a475YWwch%2BhTrRGug6dVgh5nx8%2FojsXxGCT6WMWtI&caseno=BA1/1831/2025&cCode=1&cino=UKHC010154212025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "02bfc8103b55fd60b185e72c274e348ad58d75fce69c8802b35ae7d401ae5789",
+ "fetched_at": "2026-12-28T07:41:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

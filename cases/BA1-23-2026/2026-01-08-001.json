@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/23/2026:2026-01-08-001",
+ "title": "SAJID versus STATE OF UTTARAKHAND",
+ "petitioner": "SAJID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/23/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-01-08",
+ "cnr": "UKHC010003582026",
+ "doc_kind": "order",
+ "order_type": "BA1/23/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQrA%2BnCJ3Vh%2BlSdgDqN%2BAF7IhyJoxwSkCXrniQe7i7kaQ&caseno=BA1/23/2026&cCode=1&cino=UKHC010003582026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dcbb45a86f974abc65860bc2a4c9f834e4829eb09b7a87fa8ea5d14dab4e583a",
+ "fetched_at": "2026-12-28T07:39:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

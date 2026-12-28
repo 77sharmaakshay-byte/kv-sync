@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/904/2025:2025-08-11-003",
+ "title": "ANIS versus STATE OF UTTARAKHAND",
+ "petitioner": "ANIS",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/904/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-08-11",
+ "cnr": "UKHC010074952025",
+ "doc_kind": "order",
+ "order_type": "BA1/904/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm0IS4Zrm1D7jn94ODGWxzXycy9Zh4sMs370OXLlsr3R1&caseno=BA1/904/2025&cCode=1&cino=UKHC010074952025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "26d9ab6b4671236b079c97344c03552901fc4c891a04578522940ff445b7aed6",
+ "fetched_at": "2026-12-28T07:47:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

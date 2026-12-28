@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2472/2025:2025-12-24-001",
+ "title": "DEEPAK versus STATE OF UTTARAKHAND",
+ "petitioner": "DEEPAK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2472/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-12-24",
+ "cnr": "UKHC010203592025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2472/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4nOsu32HB4nssbrKLymVDq6VCsIY2Cmci9J%2BaaXY0DV&caseno=BA1/2472/2025&cCode=1&cino=UKHC010203592025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "555495db4082cd03f83c7d2ea7a4a88a9ee5f65b2be9c19d4c105c0518bf2c1b",
+ "fetched_at": "2026-12-28T07:40:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1801/2025:2025-09-25-001",
+ "title": "KHURSHEED versus STATE OF UTTARAKHAND",
+ "petitioner": "KHURSHEED",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1801/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-09-25",
+ "cnr": "UKHC010151762025",
+ "doc_kind": "order",
+ "order_type": "BA1/1801/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm%2FqvDnZqEyCd06PO4kPhMz9sGNnkWjwyFNSqrfTk4qt4&caseno=BA1/1801/2025&cCode=1&cino=UKHC010151762025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2851c59d055cf884361d163972e8250d576abc9cf0eaf179d139a9d5269c1aba",
+ "fetched_at": "2026-12-28T07:42:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

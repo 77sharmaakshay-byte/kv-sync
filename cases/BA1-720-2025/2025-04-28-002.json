@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/720/2025:2025-04-28-002",
+ "title": "ALISHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "ALISHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/720/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-04-28",
+ "cnr": "UKHC010056912025",
+ "doc_kind": "order",
+ "order_type": "BA1/720/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm17bt3cLAmOeBhI4LOZGcp3ad1Z9NMgK7EAVHsY1oKSA&caseno=BA1/720/2025&cCode=1&cino=UKHC010056912025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3afd9b43a69e0bb9f53a996841f887b33533357465af9d0a6ea13d9c29e3b720",
+ "fetched_at": "2026-12-28T07:47:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1314/2025:2025-07-25-001",
+ "title": "SONU versus STATE OF UTTARAKHAND",
+ "petitioner": "SONU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1314/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-07-25",
+ "cnr": "UKHC010114062025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1314/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm8HIMNEU5ac%2FDuwQtFJvxHP2QxhetQCBHDSQUx1bd7ce&caseno=BA1/1314/2025&cCode=1&cino=UKHC010114062025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ba5ebda43a4dadc365e6490d7c693b535ef25a0eef11e50628781be714927552",
+ "fetched_at": "2026-12-28T07:44:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

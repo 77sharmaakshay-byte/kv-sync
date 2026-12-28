@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/879/2026:2026-10-26-001",
+ "title": "M/S KALRA TRADERS versus UNION OF INDIA",
+ "petitioner": "M/S KALRA TRADERS",
+ "respondent": "UNION OF INDIA",
+ "case_no": "WPMB/879/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-10-26",
+ "cnr": "UKHC010181492026",
+ "doc_kind": "judgment",
+ "order_type": "WPMB/879/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQphlccCYHC6fUpo%2B1XF0EiO%2BvVnVSAjeazft%2B%2Fr6cYRe&caseno=WPMB/879/2026&cCode=1&cino=UKHC010181492026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0c09c725538c75a2be89767ab45da9310f7448c03dda0b8c8f7b6164d64bfcdc",
+ "fetched_at": "2026-12-28T07:25:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1071/2025:2025-08-11-004",
+ "title": "SHEKHAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SHEKHAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1071/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-08-11",
+ "cnr": "UKHC010089722025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1071/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm0zwvEKQ6FzfM7YtFJWqqytsyBRC14iGtIuTL5xZzZNn&caseno=BA1/1071/2025&cCode=1&cino=UKHC010089722025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "907f49ba9c1797c913d15f857d658167688561ca7c29357554c442dd5194dd90",
+ "fetched_at": "2026-12-28T07:46:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

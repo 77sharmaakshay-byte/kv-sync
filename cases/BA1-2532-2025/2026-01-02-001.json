@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2532/2025:2026-01-02-001",
+ "title": "BARU versus STATE OF UTTARAKHAND",
+ "petitioner": "BARU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2532/2025",
+ "case_type": "BA1",
+ "decision_date": "2026-01-02",
+ "cnr": "UKHC010209692025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2532/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4H3%2BElmUav8nu2eaKFonh3XMAoZR6EGSP35HJG5csQX&caseno=BA1/2532/2025&cCode=1&cino=UKHC010209692025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "56c406e05f7fc019247f7188a83fdb29a32228fc306a6720f0749d37dc034549",
+ "fetched_at": "2026-12-28T07:41:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

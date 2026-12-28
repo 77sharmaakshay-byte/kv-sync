@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/512/2026:2026-05-19-003",
+ "title": "SHAHID versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/512/2026",
+ "case_type": "BA1",
+ "decision_date": "2026-05-19",
+ "cnr": "UKHC010051422026",
+ "doc_kind": "order",
+ "order_type": "BA1/512/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQkFITrKoP9yMAdqE%2B0MMoiwLiuMcMqt%2FP8C%2FHLnLKVZf&caseno=BA1/512/2026&cCode=1&cino=UKHC010051422026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6d75eb9f565a34e134147ed1174a57f406c0cdb1641b086259a5a5162dfc2759",
+ "fetched_at": "2026-12-28T07:36:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

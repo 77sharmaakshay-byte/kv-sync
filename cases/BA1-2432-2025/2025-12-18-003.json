@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2432/2025:2025-12-18-003",
+ "title": "BABAR versus STATE OF UTTARAKHAND",
+ "petitioner": "BABAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2432/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-12-18",
+ "cnr": "UKHC010199752025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2432/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm8pq6We8PCekrWD0FPFa2FqmUo%2FE1cJaLNHo7FqFfIM1&caseno=BA1/2432/2025&cCode=1&cino=UKHC010199752025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0cd25f4e0ef7340ac09d301a092f1afbfff4fe058db4216284b2da03bedaaa42",
+ "fetched_at": "2026-12-28T07:41:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

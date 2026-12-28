@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/413/2025:2025-04-15-002",
+ "title": "SUBHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SUBHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/413/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-04-15",
+ "cnr": "UKHC010031332025",
+ "doc_kind": "order",
+ "order_type": "BA1/413/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5tw16cSmhjXjeUThMOC2HicFDIrLU%2FZNP8054X74nHT&caseno=BA1/413/2025&cCode=1&cino=UKHC010031332025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "da4016aa6475c5c99a2cfccaf2c3cb886061fbe18ff7ffa7e1217dc701ba0f86",
+ "fetched_at": "2026-12-28T07:46:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

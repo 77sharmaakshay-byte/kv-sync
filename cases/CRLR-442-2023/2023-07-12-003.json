@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLR/442/2023:2023-07-12-003",
+ "title": "MS. X versus STATE OF UTTARAKHAND",
+ "petitioner": "MS. X",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLR/442/2023",
+ "case_type": "CRLR",
+ "decision_date": "2023-07-12",
+ "cnr": "UKHC010105872023",
+ "doc_kind": "order",
+ "order_type": "CRLR/442/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY014XhRiD7RNZdgj2vN%2BxS7obMVvlUXaNm%2FQ5emX0PFC&caseno=CRLR/442/2023&cCode=1&cino=UKHC010105872023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0b4698e29856b84402496c6e172241d5b69b6c39e3386c748210c057b084b407",
+ "fetched_at": "2026-12-28T07:28:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

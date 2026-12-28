@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1930/2025:2025-10-14-001",
+ "title": "MINTU versus STATE OF UTTARAKHAND",
+ "petitioner": "MINTU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1930/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-10-14",
+ "cnr": "UKHC010161082025",
+ "doc_kind": "order",
+ "order_type": "BA1/1930/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmyfekCXRTSsEV%2BpGMsbeVB6HKb66iBS53Q0%2BHjPOBtre&caseno=BA1/1930/2025&cCode=1&cino=UKHC010161082025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "06b44bc43873132b658d02c71c84bdd3248a7f8c5b0248be23b6cb536fb082ff",
+ "fetched_at": "2026-12-28T07:42:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

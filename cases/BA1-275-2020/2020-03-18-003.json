@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/275/2020:2020-03-18-003",
+ "title": "AAMIR versus STATE OF UTTARAKHAND",
+ "petitioner": "AAMIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/275/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-03-18",
+ "cnr": "UKHC010019182020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/275/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHvWPDayGYrde2A2SKMXvUYi%2BqkintNygPUY9zHoIRC5&caseno=BA1/275/2020&cCode=1&cino=UKHC010019182020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7e21bc644498e7e2fe3806c9f2cc6bbed8a7090b653245e3e927ee08dedbb702",
+ "fetched_at": "2026-12-28T07:26:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

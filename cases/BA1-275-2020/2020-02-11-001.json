@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/275/2020:2020-02-11-001",
+ "title": "AAMIR versus STATE OF UTTARAKHAND",
+ "petitioner": "AAMIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/275/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-02-11",
+ "cnr": "UKHC010019182020",
+ "doc_kind": "order",
+ "order_type": "BA1/275/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHvWPDayGYrde2A2SKMXvUYX8Efm1kW8dIbmFYS8GxrL&caseno=BA1/275/2020&cCode=1&cino=UKHC010019182020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2ece5cb32e36c15a2d6efc4a2ca4977bdba172664e6c5612facd4737a073b22f",
+ "fetched_at": "2026-12-28T07:26:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

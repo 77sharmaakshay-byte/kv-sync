@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/512/2023:2023-07-03-001",
+ "title": "MAHMOOD versus STATE OF UTTARAKHAND",
+ "petitioner": "MAHMOOD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/512/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-07-03",
+ "cnr": "UKHC010102062023",
+ "doc_kind": "order",
+ "order_type": "ABA/512/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY2tDbTueVedYQMMu%2B6pFnCQyBWBDU%2F41sweNgtY%2FLGxQ&caseno=ABA/512/2023&cCode=1&cino=UKHC010102062023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f2bd183830bf8cb465e941fb665e1681ed7b6beae7240baed1ae36a7f3eef77a",
+ "fetched_at": "2026-12-28T07:28:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

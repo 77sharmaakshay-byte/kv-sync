@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/275/2020:2020-03-11-002",
+ "title": "AAMIR versus STATE OF UTTARAKHAND",
+ "petitioner": "AAMIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/275/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-03-11",
+ "cnr": "UKHC010019182020",
+ "doc_kind": "order",
+ "order_type": "BA1/275/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHvWPDayGYrde2A2SKMXvUZGWUcqAOlxu2s1zrs0LbDJ&caseno=BA1/275/2020&cCode=1&cino=UKHC010019182020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4842b24d1837c6753149e2673d880eb12dee95cc508945dacb399e39bd819231",
+ "fetched_at": "2026-12-28T07:26:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

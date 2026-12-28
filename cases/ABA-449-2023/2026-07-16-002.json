@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/449/2023:2026-07-16-002",
+ "title": "GULJAR versus STATE OF UTTARAKHAND",
+ "petitioner": "GULJAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/449/2023",
+ "case_type": "ABA",
+ "decision_date": "2026-07-16",
+ "cnr": "UKHC010091622023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/449/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY07awrjWTghrVz0i0EAcZ9z07mKUUlo90tP7eY2uHcx2&caseno=ABA/449/2023&cCode=1&cino=UKHC010091622023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0d9d672633c7d8d12f76a035436748978f8411ba71043b28b2b366759802c5d3",
+ "fetched_at": "2026-12-28T07:29:25+00:00",
+ "fetched_by": "fetch_live.py"
+}
