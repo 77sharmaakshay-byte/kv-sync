@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1822/2020:2020-09-24-001",
+ "title": "GULJAR versus STATE OF UTTARAKHAND",
+ "petitioner": "GULJAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1822/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-09-24",
+ "cnr": "UKHC010092832020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1822/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGg3QFFH%2FPnwxUAQHgx7G6G6UuIeVrN69YlJgcbUQfb9&caseno=BA1/1822/2020&cCode=1&cino=UKHC010092832020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "319f5ee2e36c16070cd8b638bf362a95c6ac2c929c69674688e97959ea902cf1",
+ "fetched_at": "2026-12-28T11:37:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

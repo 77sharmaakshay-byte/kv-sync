@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/889/2021:2021-04-12-001",
+ "title": "SANJAY versus STATE OF UTTARAKHAND",
+ "petitioner": "SANJAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/889/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-04-12",
+ "cnr": "UKHC010048772021",
+ "doc_kind": "order",
+ "order_type": "BA1/889/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPTZLeqPHKXKD5lx1j6chcrS7Kithw8%2BQ6ibbVSX%2FIpb&caseno=BA1/889/2021&cCode=1&cino=UKHC010048772021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "53c67d5203e0697f55590bf184865bcb870dd5de9fee9648300ed83b2ac4ac41",
+ "fetched_at": "2026-12-28T11:26:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

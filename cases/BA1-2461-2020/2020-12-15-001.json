@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2461/2020:2020-12-15-001",
+ "title": "TAUFIQ versus STATE OF UTTARAKHAND",
+ "petitioner": "TAUFIQ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2461/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-15",
+ "cnr": "UKHC010130442020",
+ "doc_kind": "order",
+ "order_type": "BA1/2461/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNtcsVf38j8a0J4f2t2YTRw1QD5IAXo0snLzeleIftso&caseno=BA1/2461/2020&cCode=1&cino=UKHC010130442020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "230fb983d8f4b89e3d0fa75e2add7bdb65c236401702b1fb39f60ce999e73996",
+ "fetched_at": "2026-12-28T11:34:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

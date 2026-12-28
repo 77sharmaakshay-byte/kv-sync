@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2488/2020:2020-12-18-001",
+ "title": "BENGAL versus STATE OF UTTARAKHAND",
+ "petitioner": "BENGAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2488/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-18",
+ "cnr": "UKHC010132082020",
+ "doc_kind": "order",
+ "order_type": "BA1/2488/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAaD4zowg%2BzRVUTtoNyxf3f4aFFBKIrtNSTI9PcLFHYt&caseno=BA1/2488/2020&cCode=1&cino=UKHC010132082020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8864284029fe3de3e3c8bb02f1c101e742256bb85245597bc19b00645c5c1b1f",
+ "fetched_at": "2026-12-28T11:33:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1197/2021:2021-06-08-001",
+ "title": "SHUEB versus STATE OF UTTARAKHAND",
+ "petitioner": "SHUEB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1197/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-06-08",
+ "cnr": "UKHC010061362021",
+ "doc_kind": "order",
+ "order_type": "BA1/1197/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkFBpHUpyHEtopZMpwIVrpU4%2Fs0XxzhpoApMTL3MBQzID&caseno=BA1/1197/2021&cCode=1&cino=UKHC010061362021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3231d473d6cc783fee1575c7a3cd13e7f9abd2e2d64045037f6ad339353d3945",
+ "fetched_at": "2026-12-28T11:28:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

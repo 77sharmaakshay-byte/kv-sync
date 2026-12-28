@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1543/2020:2020-09-04-002",
+ "title": "IQBAL versus STATE OF UTTARAKHAND",
+ "petitioner": "IQBAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1543/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-09-04",
+ "cnr": "UKHC010080732020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1543/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDT4mChOxreLjqA3ZnIlZbxgPWHKKUbh0FxHqQaLRcqh&caseno=BA1/1543/2020&cCode=1&cino=UKHC010080732020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4776c35924511c50945486c8d2e1dce86c3af13b31faff3a12a52d5358a531cd",
+ "fetched_at": "2026-12-28T11:40:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

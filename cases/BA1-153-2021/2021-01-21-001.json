@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/153/2021:2021-01-21-001",
+ "title": "BAAJ SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "BAAJ SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/153/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-01-21",
+ "cnr": "UKHC010009292021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/153/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBoGrIazaTu7eU04%2Ba3aZknLtPglc6jIGHhisAPD%2BeEu&caseno=BA1/153/2021&cCode=1&cino=UKHC010009292021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2c91251ff88bac771ac9b7c07d3dc1dbcc6b8c99814c8d490cae7722225397c5",
+ "fetched_at": "2026-12-28T11:33:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

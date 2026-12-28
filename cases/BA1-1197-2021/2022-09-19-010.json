@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1197/2021:2022-09-19-010",
+ "title": "SHUEB versus STATE OF UTTARAKHAND",
+ "petitioner": "SHUEB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1197/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-09-19",
+ "cnr": "UKHC010061362021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1197/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkFBpHUpyHEtopZMpwIVrpU5nyxK0Vcp3eFuZ7EHaxJ1O&caseno=BA1/1197/2021&cCode=1&cino=UKHC010061362021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0f2309a2fd35e1b369de4710314af1dd997eaca50dfe2fb6edcc1c9ab2fc486f",
+ "fetched_at": "2026-12-28T11:28:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

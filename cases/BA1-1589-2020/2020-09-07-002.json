@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1589/2020:2020-09-07-002",
+ "title": "SALMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SALMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1589/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-09-07",
+ "cnr": "UKHC010082512020",
+ "doc_kind": "order",
+ "order_type": "BA1/1589/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIJ1m6MCQAM1S2LmoBQEnFTffTYX3jy6ilUTSn9Bz53E&caseno=BA1/1589/2020&cCode=1&cino=UKHC010082512020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "54d196ec2d2cbf79f79b77ac2e288084abb3984df93d426de42371d6136337b1",
+ "fetched_at": "2026-12-28T11:40:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

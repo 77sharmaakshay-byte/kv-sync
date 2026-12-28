@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2090/2020:2020-11-05-002",
+ "title": "TANVEER versus STATE OF UTTARAKHAND",
+ "petitioner": "TANVEER",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2090/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-11-05",
+ "cnr": "UKHC010106852020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2090/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNy7sfOmtW5MdYLSLlqEcGLSn4iKiyFRFGtSYztTqmmH&caseno=BA1/2090/2020&cCode=1&cino=UKHC010106852020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9750b453ee45c002ef063b5b5091943a0312946d7c46e1165a308eb16b8239e8",
+ "fetched_at": "2026-12-28T11:32:54+00:00",
+ "fetched_by": "fetch_live.py"
+}

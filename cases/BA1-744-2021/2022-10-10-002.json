@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/744/2021:2022-10-10-002",
+ "title": "MEENA versus STATE OF UTTARAKHAND",
+ "petitioner": "MEENA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/744/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-10-10",
+ "cnr": "UKHC010040822021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/744/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkAu8exk4ekuh5vFFzzpJx0S8rC1PF7C%2FLz6YzhwKVGiD&caseno=BA1/744/2021&cCode=1&cino=UKHC010040822021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7fdb14a199a099b06eebca32199e5ac052832a3bad98174509d9de18c9e9b38e",
+ "fetched_at": "2026-12-28T11:28:13+00:00",
+ "fetched_by": "fetch_live.py"
+}

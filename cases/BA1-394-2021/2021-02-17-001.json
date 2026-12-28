@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/394/2021:2021-02-17-001",
+ "title": "SATTAR versus STATE OF UTTARAKHNAD",
+ "petitioner": "SATTAR",
+ "respondent": "STATE OF UTTARAKHNAD",
+ "case_no": "BA1/394/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-02-17",
+ "cnr": "UKHC010020582021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/394/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkL4NmzCQJZpojL9DWmPskjWdNbgvVXyXZG5sdn2tQEj6&caseno=BA1/394/2021&cCode=1&cino=UKHC010020582021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6c47d642e60c40f6adf8259582c78a5bfdb3cf625057766e9886977862983e4a",
+ "fetched_at": "2026-12-28T11:31:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

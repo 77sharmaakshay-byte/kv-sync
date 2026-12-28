@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/123/2022:2022-01-21-001",
+ "title": "PRAVEEN versus STATE OF UTTARAKHAND",
+ "petitioner": "PRAVEEN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/123/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-01-21",
+ "cnr": "UKHC010010912022",
+ "doc_kind": "order",
+ "order_type": "BA1/123/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04uJ%2BQhXBWwKDc2IxrKO%2BQlp7cPpflZ5Csr1QtUkAOuh&caseno=BA1/123/2022&cCode=1&cino=UKHC010010912022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d463cbf6b7139ae9d3c98d20fa7c248254701b2dc36f4ff42a74411b44358502",
+ "fetched_at": "2026-12-28T11:17:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

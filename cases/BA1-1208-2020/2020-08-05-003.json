@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1208/2020:2020-08-05-003",
+ "title": "AMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1208/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-08-05",
+ "cnr": "UKHC010064592020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1208/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPwAJ1EhSgJPmgzX4enICve6tLykVepHV5nKDiI8SzGF&caseno=BA1/1208/2020&cCode=1&cino=UKHC010064592020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e0f2d2ab792406e19356de38b43dc5cbf898d91df5bba5e279ad7a5eb807311e",
+ "fetched_at": "2026-12-28T11:41:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

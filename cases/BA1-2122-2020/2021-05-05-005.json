@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2122/2020:2021-05-05-005",
+ "title": "FAHIM versus STATE OF UTTARAKHAND",
+ "petitioner": "FAHIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2122/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-05-05",
+ "cnr": "UKHC010109402020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2122/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjB6gGHl0xKK%2F%2FDpLpvB0wPPTz5SFX5iJ65GQ71NDoc8G&caseno=BA1/2122/2020&cCode=1&cino=UKHC010109402020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fad3af89594d5e44b64a94282ed60d8ab6eef7af938bb0e67c052b22191272cf",
+ "fetched_at": "2026-12-28T11:36:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

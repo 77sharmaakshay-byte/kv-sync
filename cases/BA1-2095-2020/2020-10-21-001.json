@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2095/2020:2020-10-21-001",
+ "title": "ROHIT versus STATE OF UTTARAKHAND",
+ "petitioner": "ROHIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2095/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-10-21",
+ "cnr": "UKHC010106232020",
+ "doc_kind": "order",
+ "order_type": "BA1/2095/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjImfj2zOfm3fpu9BZtHYV2qvaAD8EC7XOD2u0%2BMLwI65&caseno=BA1/2095/2020&cCode=1&cino=UKHC010106232020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d96766515f2283bd51d5fa060fb27c5df13fe2e25a8efde8ce52c5839c002161",
+ "fetched_at": "2026-12-28T11:32:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

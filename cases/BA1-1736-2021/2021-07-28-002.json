@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1736/2021:2021-07-28-002",
+ "title": "SADDAM versus STATE OF UTTARAKHAND",
+ "petitioner": "SADDAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1736/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-07-28",
+ "cnr": "UKHC010080732021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1736/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNGcTJkQujbeRkqsfex9aBfm7amVMKM9cHyD8xaS3UgD&caseno=BA1/1736/2021&cCode=1&cino=UKHC010080732021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4bdc770b54785644a2b845e64c34c92c014c6247ca4bf673525bb6217bb9c1cc",
+ "fetched_at": "2026-12-28T11:24:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

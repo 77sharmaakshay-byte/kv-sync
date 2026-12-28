@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/3143/2021:2022-03-09-003",
+ "title": "NARESH versus STATE OF UTTARAKHAND",
+ "petitioner": "NARESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/3143/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-03-09",
+ "cnr": "UKHC010155382021",
+ "doc_kind": "order",
+ "order_type": "BA1/3143/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPspYYPbjZMI9Fha45p9GSaidoITAMpCnjU0klVRhbs4&caseno=BA1/3143/2021&cCode=1&cino=UKHC010155382021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "12914575202681507bf9b1dda4855f2d52046656cfb83afc205d75763dcf901f",
+ "fetched_at": "2026-12-28T11:18:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1214/2020:2020-07-21-001",
+ "title": "ARSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "ARSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1214/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-21",
+ "cnr": "UKHC010064802020",
+ "doc_kind": "order",
+ "order_type": "BA1/1214/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNMY6%2FGKFTKurMiRrFqslZaxp1uPIZ4rrP1RJ0VKx%2FGO&caseno=BA1/1214/2020&cCode=1&cino=UKHC010064802020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "be2ce197036a7a1ecfbcf62ed5608b7e8b67b6af146451f843f59cbca63c4e7c",
+ "fetched_at": "2026-12-28T11:41:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

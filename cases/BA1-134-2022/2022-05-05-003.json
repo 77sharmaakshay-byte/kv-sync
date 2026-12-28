@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/134/2022:2022-05-05-003",
+ "title": "TAYYAB versus STATE OF UTTARAKHAND",
+ "petitioner": "TAYYAB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/134/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-05-05",
+ "cnr": "UKHC010011472022",
+ "doc_kind": "order",
+ "order_type": "BA1/134/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT048mumul3Hw2j2fwWtv%2BHDz%2FohHNxkvTlrGY%2FqkgP0j0&caseno=BA1/134/2022&cCode=1&cino=UKHC010011472022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "dd966cf25c4049760db5a4ef48a265f14aea206b57b5487d9b727e1c755948c1",
+ "fetched_at": "2026-12-28T11:17:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

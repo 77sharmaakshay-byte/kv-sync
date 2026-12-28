@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2033/2020:2020-10-19-001",
+ "title": "JISHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "JISHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2033/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-10-19",
+ "cnr": "UKHC010104802020",
+ "doc_kind": "order",
+ "order_type": "BA1/2033/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGxlSK3jGgguOlhk6ckj%2Bwa%2Boe9blLDDE1ACFJ%2FWA%2FZp&caseno=BA1/2033/2020&cCode=1&cino=UKHC010104802020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0f283362f642d59206cd6795f8a8dcb9d305ed7f1f52050d66c0a1893ba60c98",
+ "fetched_at": "2026-12-28T11:35:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

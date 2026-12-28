@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/20/2021:2022-04-29-018",
+ "title": "SAHAJAD versus STATE OF UTTARAKHAND",
+ "petitioner": "SAHAJAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/20/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-04-29",
+ "cnr": "UKHC010001142021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/20/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGbSKT9Qk9GXha4gCZBL2P2%2FVMmFijuzFLOEn1pZMiGg&caseno=BA1/20/2021&cCode=1&cino=UKHC010001142021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "86fdd2d18665444692e8b1696ae115312cc6a1d6cfd10e10cc1eb00fa4979af0",
+ "fetched_at": "2026-12-28T11:31:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

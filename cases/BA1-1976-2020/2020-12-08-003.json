@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1976/2020:2020-12-08-003",
+ "title": "FIROZ versus STATE OF UTTARAKHAND",
+ "petitioner": "FIROZ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1976/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-08",
+ "cnr": "UKHC010101572020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1976/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAr8YUF2Vd3011ZZ5EhEhCw61rY4AzuJe5vVz3Di40bG&caseno=BA1/1976/2020&cCode=1&cino=UKHC010101572020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5dda70147269fb8443250cb84a71ea9191a56bdc660747150eb239abc9d13744",
+ "fetched_at": "2026-12-28T11:37:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

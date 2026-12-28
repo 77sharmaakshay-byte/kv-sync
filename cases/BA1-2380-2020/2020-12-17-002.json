@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2380/2020:2020-12-17-002",
+ "title": "AMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2380/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-17",
+ "cnr": "UKHC010124542020",
+ "doc_kind": "order",
+ "order_type": "BA1/2380/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPjz8dWM5Lhhjk2HnAxWcVqMU1hhJ7Hlwsw3RJYMNeuP&caseno=BA1/2380/2020&cCode=1&cino=UKHC010124542020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0cd312852884b570b21c42c7cd70ba8beec7d2de42dab28fa332af56de6570b4",
+ "fetched_at": "2026-12-28T11:34:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

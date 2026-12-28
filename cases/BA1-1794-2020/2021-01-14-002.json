@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1794/2020:2021-01-14-002",
+ "title": "PRINCE versus STATE OF UTTARAKHAND",
+ "petitioner": "PRINCE",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1794/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-01-14",
+ "cnr": "UKHC010091032020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1794/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBSchBhUeBLqXWKmKTKId41AAOSgkWgOpAaKr7aWaUKQ&caseno=BA1/1794/2020&cCode=1&cino=UKHC010091032020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "15d5631caa71fd5258ad60eda4e45adee444a2ebadcf60dbe0f70a143d0f7d4d",
+ "fetched_at": "2026-12-28T11:38:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2035/2020:2021-03-04-003",
+ "title": "SAJID versus STATE OF UTTARAKHAND",
+ "petitioner": "SAJID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2035/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-03-04",
+ "cnr": "UKHC010104832020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2035/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPecMqw8aUmbkltJvRGIHY4pbekzvR8wkVcEZndD22bv&caseno=BA1/2035/2020&cCode=1&cino=UKHC010104832020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a1e73a9dfe41addc58b62ba85f10ebe3fa4b27041533a925c31602e968b7ee89",
+ "fetched_at": "2026-12-28T11:37:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1999/2021:2021-09-07-002",
+ "title": "SACHIN versus STATE OF UTTARAKHAND",
+ "petitioner": "SACHIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1999/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-09-07",
+ "cnr": "UKHC010092982021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1999/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJKFJ8V%2FrxcwberzyKwH8uDMEvHiv8z4tkmreqiVUlKw&caseno=BA1/1999/2021&cCode=1&cino=UKHC010092982021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2711269be7bf8bbd0136ec1b48b5547e2223586be8b3eb49214d4cfbb044e26d",
+ "fetched_at": "2026-12-28T11:23:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

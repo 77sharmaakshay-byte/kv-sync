@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2481/2020:2020-12-18-002",
+ "title": "VISHAL versus STATE OF UTTARAKHAND",
+ "petitioner": "VISHAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2481/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-18",
+ "cnr": "UKHC010131872020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2481/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjI3x1MXnaAdEubJuVCAF9qxgsA1I3KYObeOxD1gbx52U&caseno=BA1/2481/2020&cCode=1&cino=UKHC010131872020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9d0b9c189d19348b28cf82f6ce0cad85354b5cf4751414e296a63112dce564b5",
+ "fetched_at": "2026-12-28T11:32:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

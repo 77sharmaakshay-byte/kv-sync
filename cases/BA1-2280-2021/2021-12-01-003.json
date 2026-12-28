@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2280/2021:2021-12-01-003",
+ "title": "SHAHJAD versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHJAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2280/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-12-01",
+ "cnr": "UKHC010106972021",
+ "doc_kind": "order",
+ "order_type": "BA1/2280/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIeL0k8QNcr92iWuHz0NyhPkE2r0oDEMaFHWT1gG4HXt&caseno=BA1/2280/2021&cCode=1&cino=UKHC010106972021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "624e3b5bf19551e35c3626250e65affbe0971f4a7475d15af78c21ee0c6cd93f",
+ "fetched_at": "2026-12-28T11:22:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

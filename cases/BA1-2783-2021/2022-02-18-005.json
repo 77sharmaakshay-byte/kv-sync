@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2783/2021:2022-02-18-005",
+ "title": "MASOOM versus STATE OF UTTARAKHAND",
+ "petitioner": "MASOOM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2783/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-02-18",
+ "cnr": "UKHC010135962021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2783/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGgz0JtbZxKRNPcwAkkJIhv0dBMGXp2wckhnFr5Oxphb&caseno=BA1/2783/2021&cCode=1&cino=UKHC010135962021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b6665eb9d0116b917928e0ea29d29f338fc582619acae7c560758f56c464c2ee",
+ "fetched_at": "2026-12-28T11:21:10+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/3221/2021:2021-12-16-001",
+ "title": "SHAHRUKH versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHRUKH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/3221/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-12-16",
+ "cnr": "UKHC010158552021",
+ "doc_kind": "order",
+ "order_type": "BA1/3221/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkItwwBskhcvHi%2FjTF8PyV5OJKiwnfE3cCpWauQYYveFj&caseno=BA1/3221/2021&cCode=1&cino=UKHC010158552021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "878d9365761b68a6e837196361dafc7722dfd4178c6fac52b52ffd69974ea2a7",
+ "fetched_at": "2026-12-28T11:18:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

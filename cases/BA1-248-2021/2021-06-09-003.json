@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/248/2021:2021-06-09-003",
+ "title": "MOHIT versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/248/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-06-09",
+ "cnr": "UKHC010013952021",
+ "doc_kind": "order",
+ "order_type": "BA1/248/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkIF%2FH%2BTlfIMkcMjL7neuGNOc7h%2BSDAaEGBN71mEUfyRE&caseno=BA1/248/2021&cCode=1&cino=UKHC010013952021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b16dcf5feeac265a9cdb6728c7cb546b60b62ae286d8010b7fc8df875b499842",
+ "fetched_at": "2026-12-28T11:32:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1964/2021:2021-08-05-001",
+ "title": "MANISH KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "MANISH KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1964/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-05",
+ "cnr": "UKHC010091612021",
+ "doc_kind": "order",
+ "order_type": "BA1/1964/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkKS9nsHH0I2387F7WjvlaqgAlYeUw2KvsMk%2BWzluYnXN&caseno=BA1/1964/2021&cCode=1&cino=UKHC010091612021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "eda1ea48865a385e80b68a38cbd97736eace81f9165e5c2f5641ca58fb726892",
+ "fetched_at": "2026-12-28T11:25:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

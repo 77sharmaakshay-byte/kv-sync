@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1527/2020:2020-08-28-001",
+ "title": "WAJIJD versus STATE OF UTTARAKHAND",
+ "petitioner": "WAJIJD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1527/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-08-28",
+ "cnr": "UKHC010079882020",
+ "doc_kind": "order",
+ "order_type": "BA1/1527/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHskRA2sU%2FzORiwx9DZbZ3X8J2y3wGq0ur%2FVtTj%2B9IrL&caseno=BA1/1527/2020&cCode=1&cino=UKHC010079882020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "981fd6b4cbf1f16160a42fd7b72ff5d4ee2d1a12f732ece3428aaf66bb024e84",
+ "fetched_at": "2026-12-28T11:40:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

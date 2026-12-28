@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/24/2022:2022-01-06-001",
+ "title": "RASHID versus STATE OF UTTARAKHAND",
+ "petitioner": "RASHID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/24/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-01-06",
+ "cnr": "UKHC010001862022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/24/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT091aIf3XEI5mE%2BBzeiEj23S1SdQpbZUKiiUbIXL7hOZV&caseno=BA1/24/2022&cCode=1&cino=UKHC010001862022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "489e6ca5e2f60ce59db89ea74c1ad0478eca0fa11f98b81f982c9ade3297dc7e",
+ "fetched_at": "2026-12-28T11:18:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

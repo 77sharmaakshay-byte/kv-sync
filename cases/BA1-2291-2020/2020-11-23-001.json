@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2291/2020:2020-11-23-001",
+ "title": "SURESH versus STATE OF UTTARAKHAND",
+ "petitioner": "SURESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2291/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-11-23",
+ "cnr": "UKHC010118412020",
+ "doc_kind": "order",
+ "order_type": "BA1/2291/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPzIBNgmrMvLrRcN%2BVJf68TszX7J6AKfVLcMCfpmVmlb&caseno=BA1/2291/2020&cCode=1&cino=UKHC010118412020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "95b69aaa671349e1b5389ff453cda9b7cf09bc569e52c4129096d9d1a484de05",
+ "fetched_at": "2026-12-28T11:32:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

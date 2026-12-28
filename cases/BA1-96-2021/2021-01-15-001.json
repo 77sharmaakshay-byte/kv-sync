@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/96/2021:2021-01-15-001",
+ "title": "TASLIM versus STATE OF UTTARKHAND",
+ "petitioner": "TASLIM",
+ "respondent": "STATE OF UTTARKHAND",
+ "case_no": "BA1/96/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-01-15",
+ "cnr": "UKHC010006462021",
+ "doc_kind": "order",
+ "order_type": "BA1/96/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkO%2FEhJaB4l2PB1Tjs1TWcXcmKVQ3BGRAqSG94wkAdrgE&caseno=BA1/96/2021&cCode=1&cino=UKHC010006462021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "202dcb46839aae1eb10ea7be705cef02e268911235d6888a991d313c84df9721",
+ "fetched_at": "2026-12-28T11:31:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

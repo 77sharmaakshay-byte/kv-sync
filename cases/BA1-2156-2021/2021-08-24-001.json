@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2156/2021:2021-08-24-001",
+ "title": "RAMNIWAS versus STATE OF UTTARAKHAND",
+ "petitioner": "RAMNIWAS",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2156/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-24",
+ "cnr": "UKHC010100612021",
+ "doc_kind": "order",
+ "order_type": "BA1/2156/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkHjrV5JqNgVrMSAbzuSu7CAuSAFY2tsGOOE2AzOo8ioL&caseno=BA1/2156/2021&cCode=1&cino=UKHC010100612021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7511b6103f68e75e309eb429d94e372244074f492c04495c1e6e85274f241e0c",
+ "fetched_at": "2026-12-28T11:23:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

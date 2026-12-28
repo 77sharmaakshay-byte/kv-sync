@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2373/2020:2020-12-04-001",
+ "title": "AABAD versus STATE OF UTTARAKHAND",
+ "petitioner": "AABAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2373/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-04",
+ "cnr": "UKHC010124472020",
+ "doc_kind": "order",
+ "order_type": "BA1/2373/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHIUlSoJGbRECvOLZtMCBgmWvKqHloz7iHJyI%2Fla97GC&caseno=BA1/2373/2020&cCode=1&cino=UKHC010124472020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6a7123556817df281d43a676741d6e4a1fec7c59bba50d374a89c0afc9230051",
+ "fetched_at": "2026-12-28T11:34:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

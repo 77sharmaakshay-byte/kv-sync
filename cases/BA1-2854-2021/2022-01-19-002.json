@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2854/2021:2022-01-19-002",
+ "title": "AKBAR versus STATE OF UTTARAKHAND",
+ "petitioner": "AKBAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2854/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-01-19",
+ "cnr": "UKHC010140322021",
+ "doc_kind": "order",
+ "order_type": "BA1/2854/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBZOxR%2BjZQI539ELRk0Ewvr%2BpYe3HAS0BP2KYbme7OEf&caseno=BA1/2854/2021&cCode=1&cino=UKHC010140322021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6e603b7df47fbe2009c6ac432df63a937118a5155776c813a2f5b4cc46a56407",
+ "fetched_at": "2026-12-28T11:20:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1815/2021:2021-09-10-002",
+ "title": "RAFIQ versus STATE OF UTTARAKHAND",
+ "petitioner": "RAFIQ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1815/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-09-10",
+ "cnr": "UKHC010084612021",
+ "doc_kind": "order",
+ "order_type": "BA1/1815/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkL1fPWlQkCrrG3e9n1OsNki6qgFqf1AOG1TnSjJTxUTo&caseno=BA1/1815/2021&cCode=1&cino=UKHC010084612021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "52c98ab014bae369633c23b2b1837644b0a3158d11fedf5a06222ad35e0d2486",
+ "fetched_at": "2026-12-28T11:24:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

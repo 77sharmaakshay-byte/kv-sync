@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2430/2020:2020-12-09-001",
+ "title": "MANISH KUMAR versus STATE OF UTTARKAHAND",
+ "petitioner": "MANISH KUMAR",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "BA1/2430/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-09",
+ "cnr": "UKHC010127672020",
+ "doc_kind": "order",
+ "order_type": "BA1/2430/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjOafzeuBA%2FEsR93chX2B81bon%2B1%2FgQvmvNdCCiU0vCkU&caseno=BA1/2430/2020&cCode=1&cino=UKHC010127672020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cb2c1dc229cfa58676b90c5b81ef166e948a17bff7ee134bec8fd8882a79cfc9",
+ "fetched_at": "2026-12-28T11:34:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

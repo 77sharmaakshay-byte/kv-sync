@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1111/2021:2021-06-30-002",
+ "title": "VISHAL KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VISHAL KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1111/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-06-30",
+ "cnr": "UKHC010058722021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1111/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkF2xeasEXrTivcu1cEzCmzIvQoQyyEg8CZ374BEvMRLa&caseno=BA1/1111/2021&cCode=1&cino=UKHC010058722021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cc45bc7047d406bd25ffe715ab9fb520c540e035103f80675dc985611b43126c",
+ "fetched_at": "2026-12-28T11:29:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

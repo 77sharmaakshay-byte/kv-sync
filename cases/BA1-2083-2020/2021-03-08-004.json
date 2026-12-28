@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2083/2020:2021-03-08-004",
+ "title": "LAKHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "LAKHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2083/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-03-08",
+ "cnr": "UKHC010106912020",
+ "doc_kind": "order",
+ "order_type": "BA1/2083/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAt70X6K50YIFTCihThK9FXGYq64NZH%2BaB%2FuhluQwVjo&caseno=BA1/2083/2020&cCode=1&cino=UKHC010106912020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4d5135eb40fe976fd98109d501d09ce42d4f016134bf9a8c323d40d4db1b7cf8",
+ "fetched_at": "2026-12-28T11:35:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

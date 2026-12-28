@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1976/2020:2020-11-02-002",
+ "title": "FIROZ versus STATE OF UTTARAKHAND",
+ "petitioner": "FIROZ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1976/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-11-02",
+ "cnr": "UKHC010101572020",
+ "doc_kind": "order",
+ "order_type": "BA1/1976/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAr8YUF2Vd3011ZZ5EhEhCybIGJboNLALauNGShyhuLb&caseno=BA1/1976/2020&cCode=1&cino=UKHC010101572020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0d441d5c867ae0feb3131f5b64f641eec5c32a45863d0ec8f9ad4cb98ee93447",
+ "fetched_at": "2026-12-28T11:37:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/357/2021:2022-04-29-009",
+ "title": "PARVEZ versus STATE OF UTTARAKHAND",
+ "petitioner": "PARVEZ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/357/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-04-29",
+ "cnr": "UKHC010019362021",
+ "doc_kind": "order",
+ "order_type": "BA1/357/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkMIQKxFsL44DRMm1n7b3xSdA1U%2Fuj0nPQlgG9ELKaIF0&caseno=BA1/357/2021&cCode=1&cino=UKHC010019362021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "269e076cc5eb1a563a275f40410b3cc14a3b6d41c41ea2b603071a1d56b8dace",
+ "fetched_at": "2026-12-28T11:30:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

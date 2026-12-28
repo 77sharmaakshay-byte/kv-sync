@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2600/2021:2021-12-07-002",
+ "title": "SHAHNAWAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHNAWAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2600/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-12-07",
+ "cnr": "UKHC010124792021",
+ "doc_kind": "order",
+ "order_type": "BA1/2600/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJilp%2F7SebWJpSJfvfWXYSbmsFuwibiqxXbe6Gk%2B8D9d&caseno=BA1/2600/2021&cCode=1&cino=UKHC010124792021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ce57b6b76f4d668370a9fd601e5d0628866f6b08b48549896c54ce23c0c7d3d5",
+ "fetched_at": "2026-12-28T11:21:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

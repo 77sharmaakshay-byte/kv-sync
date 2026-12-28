@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1529/2020:2020-08-28-001",
+ "title": "AJIT versus STATE OF UTTARAKHAND",
+ "petitioner": "AJIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1529/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-08-28",
+ "cnr": "UKHC010079932020",
+ "doc_kind": "order",
+ "order_type": "BA1/1529/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjN4YPGnIJ4HQofp%2BRREVPxlK2J4mvX5TyL9lmFbvlSwJ&caseno=BA1/1529/2020&cCode=1&cino=UKHC010079932020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "892405e0c540b938e5d0cef33dd804a7611efaeaf697554d2f68a66b148e9526",
+ "fetched_at": "2026-12-28T11:36:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

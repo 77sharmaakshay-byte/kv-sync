@@ -1,0 +1,84 @@
+{
+ "cnr_number": "UKHC010003822022",
+ "case_type": "",
+ "filing_number": "BA1 /175/2022",
+ "filing_date": "2022-01-10",
+ "registration_number": "BA1 /47/2022",
+ "registration_date": "2022-01-10",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2023-06-12",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Vivek Bharti Sharma",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "AMANDEEP SAXENA",
+   "advocate": "GAURAV SINGH"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "363,366(A),376(2)(N),376(3)"
+  },
+  {
+   "act": "Protection of Children from Sexual Offences Act, 2012 (Act No. 32 of 2012)",
+   "sections": "3(Ka)/4,5 (tha)/6"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2022-01-11",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-06-12",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Vivek Bharti Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2022-01-11",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2022-01-11",
+   "order_type": "BA1/47/2022",
+   "judge": "Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2BXLWyYJ0MHA8wc379oOdLNV%2BiorTYi6YPyS2RlB5kcb&caseno=BA1/47/2022&cCode=1&cino=UKHC010003822022&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-06-12",
+   "order_type": "BA1/47/2022",
+   "judge": "Hon'ble Mr. Justice Vivek Bharti Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0%2BXLWyYJ0MHA8wc379oOdLPyemcA63QAEBpv0j8KRdVa&caseno=BA1/47/2022&cCode=1&cino=UKHC010003822022&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

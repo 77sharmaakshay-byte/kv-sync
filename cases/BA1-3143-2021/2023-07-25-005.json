@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/3143/2021:2023-07-25-005",
+ "title": "NARESH versus STATE OF UTTARAKHAND",
+ "petitioner": "NARESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/3143/2021",
+ "case_type": "BA1",
+ "decision_date": "2023-07-25",
+ "cnr": "UKHC010155382021",
+ "doc_kind": "order",
+ "order_type": "BA1/3143/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPspYYPbjZMI9Fha45p9GSaOu9JrSLBcf6lhq4lJcHR2&caseno=BA1/3143/2021&cCode=1&cino=UKHC010155382021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9538bc1475345d07941b5dcea0880ff5f7b51809cf9acede1ddc675c5e464e68",
+ "fetched_at": "2026-12-28T11:19:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

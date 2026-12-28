@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2783/2021:2022-02-03-004",
+ "title": "MASOOM versus STATE OF UTTARAKHAND",
+ "petitioner": "MASOOM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2783/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-02-03",
+ "cnr": "UKHC010135962021",
+ "doc_kind": "order",
+ "order_type": "BA1/2783/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGgz0JtbZxKRNPcwAkkJIhv5BgHrxmsbYRZCIs6Y3H4T&caseno=BA1/2783/2021&cCode=1&cino=UKHC010135962021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "21dfbd4a27002f6f75e4c2dfd53a6d469b48e243e1b03a56a82cc0703008bebb",
+ "fetched_at": "2026-12-28T11:21:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

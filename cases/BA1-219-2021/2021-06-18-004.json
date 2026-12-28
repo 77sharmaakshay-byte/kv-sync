@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/219/2021:2021-06-18-004",
+ "title": "IMRAN versus STATE OF UTTARAKHAND",
+ "petitioner": "IMRAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/219/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-06-18",
+ "cnr": "UKHC010012302021",
+ "doc_kind": "order",
+ "order_type": "BA1/219/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBlJ2y7x6PafgaBQYH35Y0vw7ImePhC37l4Etx9k0r%2B3&caseno=BA1/219/2021&cCode=1&cino=UKHC010012302021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "702a93ed105a6760224ad8ff964dadc8a6d97deb010d79ee0e24842219f9d6ac",
+ "fetched_at": "2026-12-28T11:30:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

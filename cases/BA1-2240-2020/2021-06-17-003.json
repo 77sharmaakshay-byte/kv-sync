@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2240/2020:2021-06-17-003",
+ "title": "BRIJESH versus STATE OF UTTARAKHAND",
+ "petitioner": "BRIJESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2240/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-06-17",
+ "cnr": "UKHC010116032020",
+ "doc_kind": "order",
+ "order_type": "BA1/2240/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjOEKdsIpJpth376IGH0ekWQVDKLeoXPEdu07tmTyjT1h&caseno=BA1/2240/2020&cCode=1&cino=UKHC010116032020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f95018c604c237cfd881f3640cccb39ed95cb1bf1e44257339a9f75a176e20ca",
+ "fetched_at": "2026-12-28T11:35:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

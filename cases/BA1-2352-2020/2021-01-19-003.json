@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2352/2020:2021-01-19-003",
+ "title": "ISMILE versus STATE OF UTTARAKHAND",
+ "petitioner": "ISMILE",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2352/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-01-19",
+ "cnr": "UKHC010122242020",
+ "doc_kind": "order",
+ "order_type": "BA1/2352/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGcsga%2BhHOKyGfFx%2FqP6M0LuYFEH09YtnrC2VupPBEc%2F&caseno=BA1/2352/2020&cCode=1&cino=UKHC010122242020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "67ef887f3ef71b7c82f654559c943af43f62603229a39550275210bc410431a3",
+ "fetched_at": "2026-12-28T11:33:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

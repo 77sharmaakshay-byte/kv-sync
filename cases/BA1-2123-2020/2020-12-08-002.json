@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2123/2020:2020-12-08-002",
+ "title": "JYOTSNA versus STATE OF UTTARAKHAND",
+ "petitioner": "JYOTSNA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2123/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-08",
+ "cnr": "UKHC010109392020",
+ "doc_kind": "order",
+ "order_type": "BA1/2123/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKuZyjf4xv60ZtvdT%2B3%2Bo6CPP%2FXdMzrTe0%2BmBTrKFi1O&caseno=BA1/2123/2020&cCode=1&cino=UKHC010109392020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cfedac478d14efcc50d3124e8290db01ee47da0d600de4f5133e72fc778786c9",
+ "fetched_at": "2026-12-28T11:34:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

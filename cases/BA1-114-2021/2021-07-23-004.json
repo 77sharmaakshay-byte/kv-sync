@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/114/2021:2021-07-23-004",
+ "title": "SUMIT KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SUMIT KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/114/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-07-23",
+ "cnr": "UKHC010006992021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/114/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGbwfZybhWsvHRYVJJSBDEySxhACytBspzdbvmEoubyB&caseno=BA1/114/2021&cCode=1&cino=UKHC010006992021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4c22952a1227ccc4d6fe16ccfe051773c50819764d256f939999ac0a8025a71b",
+ "fetched_at": "2026-12-28T11:29:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

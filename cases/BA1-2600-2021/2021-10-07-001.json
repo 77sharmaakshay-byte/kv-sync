@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2600/2021:2021-10-07-001",
+ "title": "SHAHNAWAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHNAWAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2600/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-10-07",
+ "cnr": "UKHC010124792021",
+ "doc_kind": "order",
+ "order_type": "BA1/2600/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJilp%2F7SebWJpSJfvfWXYSY2v2adwAkKdbuEHpyA6SS9&caseno=BA1/2600/2021&cCode=1&cino=UKHC010124792021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c9145e7bfcee8f711aad68ceef4d2fb5b2a213e113b2adc5d3b929dd788856e4",
+ "fetched_at": "2026-12-28T11:21:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

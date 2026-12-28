@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1522/2021:2021-08-06-002",
+ "title": "HASHIM versus STATE OF UTTARAKHND",
+ "petitioner": "HASHIM",
+ "respondent": "STATE OF UTTARAKHND",
+ "case_no": "BA1/1522/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-06",
+ "cnr": "UKHC010072002021",
+ "doc_kind": "order",
+ "order_type": "BA1/1522/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkExHLnd9fPxvrBQslhqmBkTVgFviqNgKALUJNK8uS4W3&caseno=BA1/1522/2021&cCode=1&cino=UKHC010072002021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8698aab081334f65b5c9cb29eebecd446dedd0da0876c9678cf322b492df0975",
+ "fetched_at": "2026-12-28T11:27:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

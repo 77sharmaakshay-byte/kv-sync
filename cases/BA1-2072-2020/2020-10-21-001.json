@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2072/2020:2020-10-21-001",
+ "title": "BABLOO versus STATE OF UTTARAKHAND",
+ "petitioner": "BABLOO",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2072/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-10-21",
+ "cnr": "UKHC010106462020",
+ "doc_kind": "order",
+ "order_type": "BA1/2072/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjH%2BSSgxm7%2Fe%2FP2HBoajTBkS23g5bR2eaf7mlxMwkA01q&caseno=BA1/2072/2020&cCode=1&cino=UKHC010106462020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8f3f2c1264ae4880feb1f69123f4e8461b16bdac597d6f88e7becc30d32f7a12",
+ "fetched_at": "2026-12-28T11:36:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

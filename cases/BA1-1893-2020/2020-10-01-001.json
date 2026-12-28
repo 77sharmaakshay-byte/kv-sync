@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1893/2020:2020-10-01-001",
+ "title": "KHADIM versus STATE OF UTTARAKHAND",
+ "petitioner": "KHADIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1893/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-10-01",
+ "cnr": "UKHC010096942020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1893/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAaAhIlMQaNzce6nb1CmkYsqrIp8ZS9eYRZJrRuxJVdU&caseno=BA1/1893/2020&cCode=1&cino=UKHC010096942020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a193ccf8757d305f9e420ccc375430a7166311256d76ef0c48f2a2438215e88a",
+ "fetched_at": "2026-12-28T11:34:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

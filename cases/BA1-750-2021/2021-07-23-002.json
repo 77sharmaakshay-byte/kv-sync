@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/750/2021:2021-07-23-002",
+ "title": "TAUHID versus STATE OF UTTARAKHAND",
+ "petitioner": "TAUHID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/750/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-07-23",
+ "cnr": "UKHC010040752021",
+ "doc_kind": "order",
+ "order_type": "BA1/750/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkO8UKuLou1HL0wrhCYZSkCxogrTY9kdgT8Zg3eJG8kYo&caseno=BA1/750/2021&cCode=1&cino=UKHC010040752021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e286b18c75dde72914528e59b0378255566d3dfc8bc436318152da4196e31317",
+ "fetched_at": "2026-12-28T11:27:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

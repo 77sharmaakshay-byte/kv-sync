@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2279/2021:2021-09-06-001",
+ "title": "MUKARRAM versus STATE OF UTTARAKHAND",
+ "petitioner": "MUKARRAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2279/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-09-06",
+ "cnr": "UKHC010106982021",
+ "doc_kind": "order",
+ "order_type": "BA1/2279/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkOCAI3wUDrIfMGsUeBf%2FW%2B25pNSLlxJFK24EVG9uvsp0&caseno=BA1/2279/2021&cCode=1&cino=UKHC010106982021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "93f22a97368ae601038582d9c8e297daa178122125f3ed3eb6b3052c85fb400b",
+ "fetched_at": "2026-12-28T11:24:10+00:00",
+ "fetched_by": "fetch_live.py"
+}

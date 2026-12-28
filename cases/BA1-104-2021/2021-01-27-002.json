@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/104/2021:2021-01-27-002",
+ "title": "ANEES versus STATE OF UTTARAKHAND",
+ "petitioner": "ANEES",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/104/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-01-27",
+ "cnr": "UKHC010006622021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/104/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNb92stmd2EZV0RmvM%2BIPQq5%2Bl8h6g5LE0elChbl275O&caseno=BA1/104/2021&cCode=1&cino=UKHC010006622021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "30023e2884e92a906695bb9e1d296eee60fb2fcb54b377a259c8f7fc829fd605",
+ "fetched_at": "2026-12-28T11:33:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

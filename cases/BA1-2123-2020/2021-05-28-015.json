@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2123/2020:2021-05-28-015",
+ "title": "JYOTSNA versus STATE OF UTTARAKHAND",
+ "petitioner": "JYOTSNA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2123/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-05-28",
+ "cnr": "UKHC010109392020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2123/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKuZyjf4xv60ZtvdT%2B3%2Bo6D2dUsY1Ps5ChKEge3Q%2F026&caseno=BA1/2123/2020&cCode=1&cino=UKHC010109392020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7f5ca44eab22e5ce344ac79869ae539805b03017b88524e856f205e535685423",
+ "fetched_at": "2026-12-28T11:34:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2487/2020:2020-12-18-001",
+ "title": "MEHBOOB versus STATE OF UTTARAKHAND",
+ "petitioner": "MEHBOOB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2487/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-18",
+ "cnr": "UKHC010132112020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2487/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDCSv9JwpErvLAzfP18TWP3eDsmjz4NFO%2F3smdb54SzM&caseno=BA1/2487/2020&cCode=1&cino=UKHC010132112020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2e1d83899747f67a2bf2aafae70494824423c85fc951f6061604dd374835bdde",
+ "fetched_at": "2026-12-28T11:30:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

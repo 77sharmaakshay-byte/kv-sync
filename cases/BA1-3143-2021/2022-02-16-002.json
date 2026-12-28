@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/3143/2021:2022-02-16-002",
+ "title": "NARESH versus STATE OF UTTARAKHAND",
+ "petitioner": "NARESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/3143/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-02-16",
+ "cnr": "UKHC010155382021",
+ "doc_kind": "order",
+ "order_type": "BA1/3143/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPspYYPbjZMI9Fha45p9GSY9Ifpz6zXrEmihOTHbs4av&caseno=BA1/3143/2021&cCode=1&cino=UKHC010155382021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f0c130a8fd38ff60e9dd82098f5472c9bc357ca4224a4a94248ef8cbc832da87",
+ "fetched_at": "2026-12-28T11:18:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2350/2020:2020-12-01-001",
+ "title": "SALMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SALMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2350/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-01",
+ "cnr": "UKHC010122212020",
+ "doc_kind": "order",
+ "order_type": "BA1/2350/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjE7nK438B5gRwC2lvvO3um%2F5ghNhMakiee8ItiiCaxyl&caseno=BA1/2350/2020&cCode=1&cino=UKHC010122212020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e837449fc8569c5ad73faf73134333d7e2f89580b4bee5adbb29cb90feeca38b",
+ "fetched_at": "2026-12-28T11:35:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

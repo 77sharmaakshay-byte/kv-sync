@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1168/2020:2020-07-22-002",
+ "title": "RAHUL versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1168/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-22",
+ "cnr": "UKHC010063382020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1168/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNdD1eMB3x4VZs4oKkrFDlz1pMqbzxSESk3LjLZJb9Nx&caseno=BA1/1168/2020&cCode=1&cino=UKHC010063382020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "57a442d455570147c1bbe2d536a6e8b8e97c1ab06f02e0344afff0c94bdee804",
+ "fetched_at": "2026-12-28T11:38:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

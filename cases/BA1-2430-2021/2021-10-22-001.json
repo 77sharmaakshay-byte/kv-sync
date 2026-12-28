@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2430/2021:2021-10-22-001",
+ "title": "MAJID versus STATE OF UTTARAKHAND",
+ "petitioner": "MAJID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2430/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-10-22",
+ "cnr": "UKHC010115582021",
+ "doc_kind": "order",
+ "order_type": "BA1/2430/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGMYVk94PgeBi1fuu3Q3CVj52NloepJcXRQLF3rXXr6N&caseno=BA1/2430/2021&cCode=1&cino=UKHC010115582021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "80430adbe9219d3e6756ffdaf6866a0a944eab916acbd99ab87f00a180f2e650",
+ "fetched_at": "2026-12-28T11:22:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

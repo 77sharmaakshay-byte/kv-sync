@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/799/2021:2021-05-06-002",
+ "title": "BILAL versus STATE OF UTTARAKHAND",
+ "petitioner": "BILAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/799/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-05-06",
+ "cnr": "UKHC010043682021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/799/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkM3W7S8E3IKYoc%2BXmpCK1ibsF4I69B3CZN%2FM2wYhgtNQ&caseno=BA1/799/2021&cCode=1&cino=UKHC010043682021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "22783144d98a57472fc6bc320f6ee478ecb200a06099bcfb57ce06bca10b017b",
+ "fetched_at": "2026-12-28T11:30:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

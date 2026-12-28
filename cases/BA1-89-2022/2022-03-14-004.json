@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/89/2022:2022-03-14-004",
+ "title": "ISTKAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ISTKAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/89/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-03-14",
+ "cnr": "UKHC010008832022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/89/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05MRLSgygDG3s0pOxtKRm7%2BxTQp6Z42XFxDC0sVNnrd4&caseno=BA1/89/2022&cCode=1&cino=UKHC010008832022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a16f8e08368fae4b58f4d5df8bcf1bbec9f5c1a582ac0e3486feb3e2df2dfc21",
+ "fetched_at": "2026-12-28T11:17:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

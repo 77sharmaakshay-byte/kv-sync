@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/102/2021:2021-01-22-002",
+ "title": "PAWAN versus STATE OF UTTARKAHAND",
+ "petitioner": "PAWAN",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "BA1/102/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-01-22",
+ "cnr": "UKHC010006432021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/102/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNk8DwARW%2FDWEv6gDpV%2Fw1H%2FBGqetnmYM7bCzPP72cZC&caseno=BA1/102/2021&cCode=1&cino=UKHC010006432021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e141903eb089a2e02b50020abb0ed29dceacc15266822bd61f5ae5461cb620cb",
+ "fetched_at": "2026-12-28T11:29:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1328/2021:2021-06-17-001",
+ "title": "SONU versus STATE OF UTTARAKHAND",
+ "petitioner": "SONU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1328/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-06-17",
+ "cnr": "UKHC010065812021",
+ "doc_kind": "order",
+ "order_type": "BA1/1328/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkF7QYre9EfzeIE4VhJqV7tLBlDoETAW9Jx2KFfKyu2q1&caseno=BA1/1328/2021&cCode=1&cino=UKHC010065812021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d59ce52b190757577239e2da2277a975c2055e1c597be03010ee58fc588d3779",
+ "fetched_at": "2026-12-28T11:25:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

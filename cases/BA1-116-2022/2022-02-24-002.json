@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/116/2022:2022-02-24-002",
+ "title": "IKHLAQ versus STATE OF UTTARAKHAND",
+ "petitioner": "IKHLAQ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/116/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-02-24",
+ "cnr": "UKHC010010592022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/116/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05KwplYQ3MweWLCzskNmfYTFmLcQi2DTNrpaKvUPTSOf&caseno=BA1/116/2022&cCode=1&cino=UKHC010010592022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3ef3cf1ecdc9b9cf97522cbb806c1bcf31fe3c8402ffbf65851672241d23f0d3",
+ "fetched_at": "2026-12-28T11:17:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

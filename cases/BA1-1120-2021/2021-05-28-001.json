@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1120/2021:2021-05-28-001",
+ "title": "KARAN versus STATE OF UTTARAKHAND",
+ "petitioner": "KARAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1120/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-05-28",
+ "cnr": "UKHC010059252021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1120/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNB5rwaRHKw9RplYw0GmtZ9IqCqBgC8aOPruQzUAOVwe&caseno=BA1/1120/2021&cCode=1&cino=UKHC010059252021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "82578e9b7faa0cda426f0b002bd4d07bdbaeceda89ef0d743f1291a4e30fc6c2",
+ "fetched_at": "2026-12-28T11:25:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

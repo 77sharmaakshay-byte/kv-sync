@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1332/2021:2021-06-17-001",
+ "title": "DILSHER versus STATE OF UTTARAKHAND",
+ "petitioner": "DILSHER",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1332/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-06-17",
+ "cnr": "UKHC010065822021",
+ "doc_kind": "order",
+ "order_type": "BA1/1332/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNVCBUryPBVXkoOFDe9%2FY12gCc44ZjXwNhdXZ60mNQeM&caseno=BA1/1332/2021&cCode=1&cino=UKHC010065822021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cc4b48bf531dc0440ae5a217ed3e89e60314516b347ae2ec0d4db35d5c6dec09",
+ "fetched_at": "2026-12-28T11:28:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

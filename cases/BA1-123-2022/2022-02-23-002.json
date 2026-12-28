@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/123/2022:2022-02-23-002",
+ "title": "PRAVEEN versus STATE OF UTTARAKHAND",
+ "petitioner": "PRAVEEN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/123/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-02-23",
+ "cnr": "UKHC010010912022",
+ "doc_kind": "judgment",
+ "order_type": "BA1/123/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT04uJ%2BQhXBWwKDc2IxrKO%2BQklbf4n6%2BFaePlGh6XhOTve&caseno=BA1/123/2022&cCode=1&cino=UKHC010010912022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fa1247bc7c1eafad80dd5d0278fdd6b360e03f21f80ad2bde4457fc51ae89c5b",
+ "fetched_at": "2026-12-28T11:17:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

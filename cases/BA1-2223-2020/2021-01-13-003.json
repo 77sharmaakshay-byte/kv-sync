@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2223/2020:2021-01-13-003",
+ "title": "AKASH versus STATE OF UTTARKAHAND",
+ "petitioner": "AKASH",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "BA1/2223/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-01-13",
+ "cnr": "UKHC010114602020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2223/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjH08MZN4qkAQ6IxlE8OUgSp50T2YDxXMzZxaSUY62dB5&caseno=BA1/2223/2020&cCode=1&cino=UKHC010114602020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "97722fec0c99c9047f140a0a4c8e0da05ec5af58ed0df50a6652cf555d6c3d46",
+ "fetched_at": "2026-12-28T11:32:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

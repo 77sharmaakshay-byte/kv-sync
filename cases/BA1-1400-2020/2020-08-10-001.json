@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1400/2020:2020-08-10-001",
+ "title": "NAVED versus STATE OF UTTARAKHAND",
+ "petitioner": "NAVED",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1400/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-08-10",
+ "cnr": "UKHC010073352020",
+ "doc_kind": "order",
+ "order_type": "BA1/1400/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjOH76LUUrfzFTi0ZEr0nqAvqhZJtSAeFqa6rI2DagixK&caseno=BA1/1400/2020&cCode=1&cino=UKHC010073352020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1c97174a8cfd9133e3f71f36344b32e4388f65bbf22c53e53720102acee8ab1e",
+ "fetched_at": "2026-12-28T11:37:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

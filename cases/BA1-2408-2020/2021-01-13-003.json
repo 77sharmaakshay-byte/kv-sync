@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2408/2020:2021-01-13-003",
+ "title": "SAHIB versus STATE OF UTTARKAHAND",
+ "petitioner": "SAHIB",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "BA1/2408/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-01-13",
+ "cnr": "UKHC010126652020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2408/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHO3cv9rA%2B1VgbYHK2nh161j8TLqjCFoTshl4SccRt1B&caseno=BA1/2408/2020&cCode=1&cino=UKHC010126652020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ce402dd5dcd25279c8070aa200db8d14594de005275af3972c027283517455fb",
+ "fetched_at": "2026-12-28T11:32:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

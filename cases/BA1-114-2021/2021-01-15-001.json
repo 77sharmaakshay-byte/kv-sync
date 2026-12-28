@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/114/2021:2021-01-15-001",
+ "title": "SUMIT KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SUMIT KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/114/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-01-15",
+ "cnr": "UKHC010006992021",
+ "doc_kind": "order",
+ "order_type": "BA1/114/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGbwfZybhWsvHRYVJJSBDEwVveAXvObDlgcdzL8dSTxW&caseno=BA1/114/2021&cCode=1&cino=UKHC010006992021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a514f4cda501d4b9ef23670a76e2c31d68ed59c6e9b9e5c9222e1a3bf86f3446",
+ "fetched_at": "2026-12-28T11:29:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

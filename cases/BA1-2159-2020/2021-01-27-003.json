@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2159/2020:2021-01-27-003",
+ "title": "FAISAL versus STATE OF UTTARAKHAND",
+ "petitioner": "FAISAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2159/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-01-27",
+ "cnr": "UKHC010111192020",
+ "doc_kind": "order",
+ "order_type": "BA1/2159/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjE2q6U9zW88FOjQkrlrjz2z2SsiSgSxOMSY81Ht735Sx&caseno=BA1/2159/2020&cCode=1&cino=UKHC010111192020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b879d386dcd8134955e3e9a9a678c5a921811197552cc203f471ba3fe2db1b9e",
+ "fetched_at": "2026-12-28T11:36:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2369/2020:2020-12-03-001",
+ "title": "TALIB versus STATE OF UTTARAKHAND",
+ "petitioner": "TALIB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2369/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-03",
+ "cnr": "UKHC010123812020",
+ "doc_kind": "order",
+ "order_type": "BA1/2369/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMSfLgLNpUjjZR9Wb0m80iF%2B2CxVbM6LxO2I910VEE7w&caseno=BA1/2369/2020&cCode=1&cino=UKHC010123812020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fca4c8479dfd583d4f63a9474c65531e23513bd88e0990489ad0896cb65384e3",
+ "fetched_at": "2026-12-28T11:31:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

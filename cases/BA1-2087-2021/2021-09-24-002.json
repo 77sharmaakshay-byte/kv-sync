@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2087/2021:2021-09-24-002",
+ "title": "PAPPU versus STATE OF UTTARAKHAND",
+ "petitioner": "PAPPU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2087/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-09-24",
+ "cnr": "UKHC010097252021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2087/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGdxSXjqf1kX5le5HRaprHwC7pxWAeDVXxGCmn5ETL%2FB&caseno=BA1/2087/2021&cCode=1&cino=UKHC010097252021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c4ffe21a598242f9ede917848d2ee4863d84c5093775672a8b469eb63b5b9072",
+ "fetched_at": "2026-12-28T11:23:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/357/2021:2021-02-12-001",
+ "title": "PARVEZ versus STATE OF UTTARAKHAND",
+ "petitioner": "PARVEZ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/357/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-02-12",
+ "cnr": "UKHC010019362021",
+ "doc_kind": "order",
+ "order_type": "BA1/357/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkMIQKxFsL44DRMm1n7b3xSdAr67LufwiVRk2P30vdsU%2B&caseno=BA1/357/2021&cCode=1&cino=UKHC010019362021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4fceee051238895a97d69a0a4756f76da902a5c4d1adaafe89eee715b615709b",
+ "fetched_at": "2026-12-28T11:29:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/122/2022:2022-01-21-001",
+ "title": "ABHISHEK PAL versus STATE OF UTTARAKHAND",
+ "petitioner": "ABHISHEK PAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/122/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-01-21",
+ "cnr": "UKHC010010892022",
+ "doc_kind": "order",
+ "order_type": "BA1/122/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0xUcmlCRdfluIkZVT84bT9lYFp2mzUCM8SuRCQSdt3GV&caseno=BA1/122/2022&cCode=1&cino=UKHC010010892022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "35760347242e9264e84cf72bd74b84a1f26dd19c2064c541873531ae14c0fbf8",
+ "fetched_at": "2026-12-28T11:17:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

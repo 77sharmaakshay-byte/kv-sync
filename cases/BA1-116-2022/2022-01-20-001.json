@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/116/2022:2022-01-20-001",
+ "title": "IKHLAQ versus STATE OF UTTARAKHAND",
+ "petitioner": "IKHLAQ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/116/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-01-20",
+ "cnr": "UKHC010010592022",
+ "doc_kind": "order",
+ "order_type": "BA1/116/2022",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05KwplYQ3MweWLCzskNmfYQIj%2FZWIdbmyF2ZkYk52VoV&caseno=BA1/116/2022&cCode=1&cino=UKHC010010592022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "67a0576cab7f6ba32f03fa2234801cc1c3e740fc8adb5bfeace2fcb1dcaf0b1e",
+ "fetched_at": "2026-12-28T11:17:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

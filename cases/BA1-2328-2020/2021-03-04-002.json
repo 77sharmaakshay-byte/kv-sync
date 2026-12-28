@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2328/2020:2021-03-04-002",
+ "title": "RAJAT versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJAT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2328/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-03-04",
+ "cnr": "UKHC010121262020",
+ "doc_kind": "order",
+ "order_type": "BA1/2328/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIfXhYWPHAFN1oePsd3VdK5SIbuz4SUEtEqmIYlv9rkj&caseno=BA1/2328/2020&cCode=1&cino=UKHC010121262020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a7c0c94607e6d05593eacc28e753c57c20ec2bbded7ba8575a614c7701a9cf3c",
+ "fetched_at": "2026-12-28T11:35:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

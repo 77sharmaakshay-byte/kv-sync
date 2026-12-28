@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/53/2021:2021-01-19-002",
+ "title": "AMAN versus STATE OF UTTARKAHAND",
+ "petitioner": "AMAN",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "BA1/53/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-01-19",
+ "cnr": "UKHC010003622021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/53/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkLUnxbykoeNgDEWNBfZW05CfCq8LPWkbr0KhfM1N8ZX4&caseno=BA1/53/2021&cCode=1&cino=UKHC010003622021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ef96b1551e014ebb7a98ef4fd44fd700d6de2bd28858778d4f1a45fc6c5faf80",
+ "fetched_at": "2026-12-28T11:33:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

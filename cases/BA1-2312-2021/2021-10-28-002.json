@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2312/2021:2021-10-28-002",
+ "title": "GURMEET versus STATE OF UTTARAKHAND",
+ "petitioner": "GURMEET",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2312/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-10-28",
+ "cnr": "UKHC010108322021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2312/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkB%2FlXpgg9QyacXeo%2FQ17k1QEeg27FE87BF%2B8JTO0WmMY&caseno=BA1/2312/2021&cCode=1&cino=UKHC010108322021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "82c0c2ca892014668182b2392141465bf6e910a9263adc125b56121c28834da1",
+ "fetched_at": "2026-12-28T11:24:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

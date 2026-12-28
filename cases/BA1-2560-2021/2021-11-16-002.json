@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2560/2021:2021-11-16-002",
+ "title": "ABHISHEK versus STATE OF UTTARAKHAND",
+ "petitioner": "ABHISHEK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2560/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-11-16",
+ "cnr": "UKHC010122862021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2560/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPOmJ%2B%2FiSWCqKjiv%2Bv%2FRazImiuIgVayMvIa5l9wkag%2B%2B&caseno=BA1/2560/2021&cCode=1&cino=UKHC010122862021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b65085f9001b5bd4594ce8e6e3ccfb8531bdf9e633479ee1db1473b83fa16f46",
+ "fetched_at": "2026-12-28T11:21:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

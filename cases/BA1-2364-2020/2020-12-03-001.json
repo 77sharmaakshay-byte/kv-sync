@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2364/2020:2020-12-03-001",
+ "title": "MANOJ versus STATE OF UTTARAKHAND",
+ "petitioner": "MANOJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2364/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-03",
+ "cnr": "UKHC010123012020",
+ "doc_kind": "order",
+ "order_type": "BA1/2363/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjD403BKPnTu3MZfZZz1ocQF2yoXLHwzQEFzCYnDKiHH9&caseno=BA1/2364/2020&cCode=1&cino=UKHC010123012020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "97e3ea23508b29a19310ecc70e6aa5f064d02264c65f743868c89abaf32fdb32",
+ "fetched_at": "2026-12-28T11:33:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

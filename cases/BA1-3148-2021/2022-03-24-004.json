@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/3148/2021:2022-03-24-004",
+ "title": "AJAY versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/3148/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-03-24",
+ "cnr": "UKHC010155422021",
+ "doc_kind": "order",
+ "order_type": "BA1/3148/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDkuUPsdOrlxOTwwhPHk%2FpPe71TCPfKJWdH4E60dLyBW&caseno=BA1/3148/2021&cCode=1&cino=UKHC010155422021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0ad276a6cf8ecf107237a2d4b08966fd94677237b9103137478eedde2bc32277",
+ "fetched_at": "2026-12-28T11:18:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

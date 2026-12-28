@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2090/2020:2020-10-21-001",
+ "title": "TANVEER versus STATE OF UTTARAKHAND",
+ "petitioner": "TANVEER",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2090/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-10-21",
+ "cnr": "UKHC010106852020",
+ "doc_kind": "order",
+ "order_type": "BA1/2090/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNy7sfOmtW5MdYLSLlqEcGJKMJtb5NYtwaMspNKyg8r8&caseno=BA1/2090/2020&cCode=1&cino=UKHC010106852020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1e9d5e6493dfd15945462ddec321004f84c28295438ce6c276c450ee5daa19b3",
+ "fetched_at": "2026-12-28T11:32:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2420/2021:2021-10-25-002",
+ "title": "TELURAM versus STATE OF UTTARAKHAND",
+ "petitioner": "TELURAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2420/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-10-25",
+ "cnr": "UKHC010115502021",
+ "doc_kind": "order",
+ "order_type": "BA1/2420/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkOQQ66B7ZiBjK5CebMMuEu7EieWJyyhKlYOlGOJSdNgS&caseno=BA1/2420/2021&cCode=1&cino=UKHC010115502021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1ae9ca6464c6fd9377b8534471b103f8591b9e275e31b2702cf7d90dc10f756c",
+ "fetched_at": "2026-12-28T11:22:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

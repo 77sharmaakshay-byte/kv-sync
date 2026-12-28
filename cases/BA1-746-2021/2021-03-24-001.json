@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/746/2021:2021-03-24-001",
+ "title": "ADIL versus STATE OF UTTARAKHAND",
+ "petitioner": "ADIL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/746/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-03-24",
+ "cnr": "UKHC010040792021",
+ "doc_kind": "order",
+ "order_type": "BA1/746/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkDcaLWtT8Y8x0GKGLBuqifwyMpcAtFR1NRXq%2FSy92%2BNr&caseno=BA1/746/2021&cCode=1&cino=UKHC010040792021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e300fce76e78d6b417b781579ed838765267a711196c730919a66147b0620d6b",
+ "fetched_at": "2026-12-28T11:30:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

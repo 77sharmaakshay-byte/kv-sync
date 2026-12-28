@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2223/2020:2020-11-06-001",
+ "title": "AKASH versus STATE OF UTTARKAHAND",
+ "petitioner": "AKASH",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "BA1/2223/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-11-06",
+ "cnr": "UKHC010114602020",
+ "doc_kind": "order",
+ "order_type": "BA1/2223/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjH08MZN4qkAQ6IxlE8OUgSrIojJ7fqT7ggxBgOufnxWz&caseno=BA1/2223/2020&cCode=1&cino=UKHC010114602020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f97b441932c4ceb8f6809cdca9076d9664250b3afb064d8ddbdc9447f1bbc3e6",
+ "fetched_at": "2026-12-28T11:32:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

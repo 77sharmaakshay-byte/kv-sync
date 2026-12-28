@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/89/2022:2022-02-04-002",
+ "title": "ISTKAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ISTKAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/89/2022",
+ "case_type": "BA1",
+ "decision_date": "2022-02-04",
+ "cnr": "UKHC010008832022",
+ "doc_kind": "order",
+ "order_type": "BA1/89/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05MRLSgygDG3s0pOxtKRm79gz2nwwAZZc%2FiBtPXEyH5v&caseno=BA1/89/2022&cCode=1&cino=UKHC010008832022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "50af4c2cec5fbd0bfa370ceadf0b68a6b07fed4596d4f02ea84a7a99b889d5b6",
+ "fetched_at": "2026-12-28T11:17:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

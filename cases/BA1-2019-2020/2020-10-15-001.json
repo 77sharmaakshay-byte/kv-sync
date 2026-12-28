@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2019/2020:2020-10-15-001",
+ "title": "AJAY SHARMA versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY SHARMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2019/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-10-15",
+ "cnr": "UKHC010103492020",
+ "doc_kind": "order",
+ "order_type": "BA1/2019/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjE95U9ow50%2BXmT0Z9FbzYzwUkrTtPgduLrhT6501%2B9sl&caseno=BA1/2019/2020&cCode=1&cino=UKHC010103492020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f0b453e4343aad8abd06b75a35f26fad0db28e42ddb8698dac60e72e1f71e68e",
+ "fetched_at": "2026-12-28T11:37:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

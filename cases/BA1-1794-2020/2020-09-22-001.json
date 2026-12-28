@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1794/2020:2020-09-22-001",
+ "title": "PRINCE versus STATE OF UTTARAKHAND",
+ "petitioner": "PRINCE",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1794/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-09-22",
+ "cnr": "UKHC010091032020",
+ "doc_kind": "order",
+ "order_type": "BA1/1794/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBSchBhUeBLqXWKmKTKId410yEuVYcaiMUSONZ9H7wKt&caseno=BA1/1794/2020&cCode=1&cino=UKHC010091032020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "21ba00bf9a61e0f8988be7e4ef7265426fe4eb541a52cc7d8af8fa17eb5d4330",
+ "fetched_at": "2026-12-28T11:38:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

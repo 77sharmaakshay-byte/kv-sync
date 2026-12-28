@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1314/2020:2020-12-01-002",
+ "title": "MANOJ ALIAS MONTI versus STATE OF UTTARAKHAND",
+ "petitioner": "MANOJ ALIAS MONTI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1314/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-01",
+ "cnr": "UKHC010069482020",
+ "doc_kind": "order",
+ "order_type": "BA1/1314/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKhLDQyjZvRuYShAGNXIpeKT88nP7mh9bdQto6MJKG0e&caseno=BA1/1314/2020&cCode=1&cino=UKHC010069482020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e7b4da280b23ca664d8c329c43dad52d4e4ef57db340a1992216edef8babc01d",
+ "fetched_at": "2026-12-28T11:41:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

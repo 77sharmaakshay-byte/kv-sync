@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/3132/2021:2021-12-13-001",
+ "title": "SATISH versus STATE OF UTTARAKHAND",
+ "petitioner": "SATISH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/3132/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-12-13",
+ "cnr": "UKHC010154912021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/3132/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNYPLyB5qPUQbx8ChI4ST8iJ3YBDQ1nW1nD9jzoiUPRP&caseno=BA1/3132/2021&cCode=1&cino=UKHC010154912021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a74ac92a15aa79d9311c5440008ea55ccf5609b71663bb176fc2a9f9c57f5c16",
+ "fetched_at": "2026-12-28T11:18:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

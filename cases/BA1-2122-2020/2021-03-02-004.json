@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2122/2020:2021-03-02-004",
+ "title": "FAHIM versus STATE OF UTTARAKHAND",
+ "petitioner": "FAHIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2122/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-03-02",
+ "cnr": "UKHC010109402020",
+ "doc_kind": "order",
+ "order_type": "BA1/2122/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjB6gGHl0xKK%2F%2FDpLpvB0wPMa%2F8NcVwTuihjCj7iYj2qN&caseno=BA1/2122/2020&cCode=1&cino=UKHC010109402020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ff910c2a2e17ce6b2e7e32cdeb93969e5d28bea40cbef1f9602cc166b93a9c42",
+ "fetched_at": "2026-12-28T11:36:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2034/2020:2020-10-19-001",
+ "title": "IKRAR versus STATE OF UTTARAKHAND",
+ "petitioner": "IKRAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2034/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-10-19",
+ "cnr": "UKHC010104842020",
+ "doc_kind": "order",
+ "order_type": "BA1/2034/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjBWqzFQde1AKy1mUgwmJQM3p7k8E7uRxd5BZDMi5SgNY&caseno=BA1/2034/2020&cCode=1&cino=UKHC010104842020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bd2858a78942af6e50550945fce47845e0e25a1a597893c804f564fe3760e4ad",
+ "fetched_at": "2026-12-28T11:33:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

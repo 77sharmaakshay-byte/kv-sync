@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1340/2021:2021-07-24-002",
+ "title": "INAM versus STATE OF UTTARAKHAND",
+ "petitioner": "INAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1340/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-07-24",
+ "cnr": "UKHC010065992021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1340/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkD6qGTAYFby661%2BVysmwxd5M1ID7w5zgCJaGQfJ7dpiF&caseno=BA1/1340/2021&cCode=1&cino=UKHC010065992021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "33ae30a6173e0e7a177a7e4f2537338b06eddf6ba510fb518ef811c55e509916",
+ "fetched_at": "2026-12-28T11:25:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

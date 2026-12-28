@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2433/2021:2021-11-12-002",
+ "title": "ANKIT versus STATE OF UTTARAKHAND",
+ "petitioner": "ANKIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2433/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-11-12",
+ "cnr": "UKHC010116342021",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2433/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkCz1yrEYiWDALvfLc0Z733osegQ%2Fdt9ZSj%2ByeJbc4Ykl&caseno=BA1/2433/2021&cCode=1&cino=UKHC010116342021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2d825ad9263af3c675ea85be53f6df980b6ff95814a1bdd3be4b90354e9d8347",
+ "fetched_at": "2026-12-28T11:22:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

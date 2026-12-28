@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1591/2020:2020-09-01-001",
+ "title": "SALMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SALMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1591/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-09-01",
+ "cnr": "UKHC010082522020",
+ "doc_kind": "order",
+ "order_type": "BA1/1591/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKzgqIXfTDpGWghSJhPhLs75xfrHfvs%2BHVA3%2B6BD4V0h&caseno=BA1/1591/2020&cCode=1&cino=UKHC010082522020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "493bf9162929bd81d973550bb9689b6203ac9af70f8d6f3a2261d96f9d528a2e",
+ "fetched_at": "2026-12-28T11:35:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2783/2021:2022-01-19-003",
+ "title": "MASOOM versus STATE OF UTTARAKHAND",
+ "petitioner": "MASOOM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2783/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-01-19",
+ "cnr": "UKHC010135962021",
+ "doc_kind": "order",
+ "order_type": "BA1/2783/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkGgz0JtbZxKRNPcwAkkJIhtaDdyxBclkDpfRHR%2B85lCF&caseno=BA1/2783/2021&cCode=1&cino=UKHC010135962021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7e73b7928135cdcad26581b82b2ab675501561ef2e941c1c7bbb6394d89fe5e9",
+ "fetched_at": "2026-12-28T11:21:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/803/2021:2022-03-14-006",
+ "title": "ANKIT versus STATE OF UTTARAKHAND",
+ "petitioner": "ANKIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/803/2021",
+ "case_type": "BA1",
+ "decision_date": "2022-03-14",
+ "cnr": "UKHC010043792021",
+ "doc_kind": "order",
+ "order_type": "BA1/803/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkOPNWDqw4oyNMopGb8vAQDwTdB9r8H9FzvrCOeEqWaYD&caseno=BA1/803/2021&cCode=1&cino=UKHC010043792021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5ca18ec6d264c348a145b2683335aa6426ac50d038df310972987eec0e6e1e93",
+ "fetched_at": "2026-12-28T11:27:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

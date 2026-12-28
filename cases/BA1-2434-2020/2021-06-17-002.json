@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2434/2020:2021-06-17-002",
+ "title": "AKASH versus STATE OF UTTARAKHAND",
+ "petitioner": "AKASH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2434/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-06-17",
+ "cnr": "UKHC010127982020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2434/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGKhQay%2FHL3tyvVtynvYQ8ok26W7KVoneSsxnKp7QA8n&caseno=BA1/2434/2020&cCode=1&cino=UKHC010127982020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "655dbbd2937f2cc4aea6e47e3cd125817409d607a9850b092419144be32cede0",
+ "fetched_at": "2026-12-28T11:34:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

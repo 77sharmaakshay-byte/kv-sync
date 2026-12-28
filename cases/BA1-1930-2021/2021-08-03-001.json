@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1930/2021:2021-08-03-001",
+ "title": "USMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "USMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1930/2021",
+ "case_type": "BA1",
+ "decision_date": "2021-08-03",
+ "cnr": "UKHC010089632021",
+ "doc_kind": "order",
+ "order_type": "BA1/1930/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkOuwxsF4RUijq0iU7FEQ4Q8UfCdLUPcWvAFGegL%2F59UI&caseno=BA1/1930/2021&cCode=1&cino=UKHC010089632021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "31859633e478455b47350270e7e2857beba4ef8b24ead14af88fcaf417512495",
+ "fetched_at": "2026-12-28T11:23:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

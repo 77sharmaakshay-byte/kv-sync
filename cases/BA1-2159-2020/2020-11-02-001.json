@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2159/2020:2020-11-02-001",
+ "title": "FAISAL versus STATE OF UTTARAKHAND",
+ "petitioner": "FAISAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2159/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-11-02",
+ "cnr": "UKHC010111192020",
+ "doc_kind": "order",
+ "order_type": "BA1/2159/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjE2q6U9zW88FOjQkrlrjz2xUhEOkrMRllXYZNSQjmChD&caseno=BA1/2159/2020&cCode=1&cino=UKHC010111192020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8df05aa6dcff83ed5c756ca9f66162ee0dc725617f445b34c354429ab0961c65",
+ "fetched_at": "2026-12-28T11:35:59+00:00",
+ "fetched_by": "fetch_live.py"
+}
