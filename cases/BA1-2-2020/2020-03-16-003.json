@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2/2020:2020-03-16-003",
+ "title": "ANEES versus STATE OF UTTARAKHAND",
+ "petitioner": "ANEES",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-03-16",
+ "cnr": "UKHC010000072020",
+ "doc_kind": "order",
+ "order_type": "BA1/2/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjLK%2FboCHx7nnMJRLj75wrZesID5d8GolWLKGJpzbyWEi&caseno=BA1/2/2020&cCode=1&cino=UKHC010000072020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1adee88518c87365fa59611d0454e2a7180c5c14a147766057cde44e52e8f556",
+ "fetched_at": "2026-12-28T21:36:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

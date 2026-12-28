@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2273/2019:2019-10-21-001",
+ "title": "VINAY versus STATE OF UTTARAKHAND",
+ "petitioner": "VINAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2273/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-10-21",
+ "cnr": "UKHC010171432019",
+ "doc_kind": "order",
+ "order_type": "BA1/2273/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7EhA6Fnt14YIgNQeLbrdDpE08BKGlspRkYeUZSHEtAV&caseno=BA1/2273/2019&cCode=1&cino=UKHC010171432019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a76349012ed05aabbd05504e51cdb8fb02016e73aecbfbf08769d8e6cac005f8",
+ "fetched_at": "2026-12-28T21:38:40+00:00",
+ "fetched_by": "fetch_live.py"
+}

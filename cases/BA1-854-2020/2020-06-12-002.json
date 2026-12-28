@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/854/2020:2020-06-12-002",
+ "title": "REKHA versus STATE OF UTTARAKHAND",
+ "petitioner": "REKHA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/854/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-12",
+ "cnr": "UKHC010049752020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/854/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAY8SaSIP318CZYVCnR3gch2DAwnf8i3oVGDxUSqVaRU&caseno=BA1/854/2020&cCode=1&cino=UKHC010049752020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ad0b536f0b76c5073a53e311310a2de26872112c8e39885a46a2c9890e3e32f6",
+ "fetched_at": "2026-12-28T21:31:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

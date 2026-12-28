@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/970/2020:2020-06-25-002",
+ "title": "FURKAN versus STATE OF UTTARAKHAND",
+ "petitioner": "FURKAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/970/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-25",
+ "cnr": "UKHC010053472020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/970/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjEl8cGc%2B0UKKrgTZHY%2B3RU0zbYrJ%2BadFBtHkiKlEARlm&caseno=BA1/970/2020&cCode=1&cino=UKHC010053472020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e174c3b282adf2fc5333f3fdf9093a31296c73f5fe099fd99a9f752689e3db1b",
+ "fetched_at": "2026-12-28T21:30:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

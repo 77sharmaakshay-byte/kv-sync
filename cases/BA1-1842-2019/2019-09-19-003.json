@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1842/2019:2019-09-19-003",
+ "title": "RASHID versus STATE OF UTTARAKHAND",
+ "petitioner": "RASHID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1842/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-09-19",
+ "cnr": "UKHC010135442019",
+ "doc_kind": "order",
+ "order_type": "BA1/1842/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFxCrSr7Zx8UBm%2FgXEOFOakNOiY1IQHwqE2qja5rVH4VP&caseno=BA1/1842/2019&cCode=1&cino=UKHC010135442019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0d95923594f7b8a391d0fe69ffc2a72a960173ba6e193cbbc035dd045cac9e3d",
+ "fetched_at": "2026-12-28T21:39:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

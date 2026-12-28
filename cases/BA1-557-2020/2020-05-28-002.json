@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/557/2020:2020-05-28-002",
+ "title": "JAIRAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "JAIRAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/557/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-05-28",
+ "cnr": "UKHC010038852020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/557/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjCzUN1mT5OyNDtQsssou72SW523NMoz2MhqouhZmsIE9&caseno=BA1/557/2020&cCode=1&cino=UKHC010038852020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6f0d12f40ab086e7967d12ccc280b98249d0d06964d65e3875a8e11ded852196",
+ "fetched_at": "2026-12-28T21:33:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

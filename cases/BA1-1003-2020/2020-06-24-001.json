@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1003/2020:2020-06-24-001",
+ "title": "SURAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "SURAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1003/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-24",
+ "cnr": "UKHC010054912020",
+ "doc_kind": "order",
+ "order_type": "BA1/1003/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIWxId50DXJyOaFlxNgItCnnmz1rbsAkNQ2lCG2VzCCR&caseno=BA1/1003/2020&cCode=1&cino=UKHC010054912020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "01e659a28ae4b0798bd4054af650ebc2d15a9832e979213cfa8d347d181d1877",
+ "fetched_at": "2026-12-28T21:30:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

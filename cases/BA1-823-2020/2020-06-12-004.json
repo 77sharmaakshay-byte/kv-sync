@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/823/2020:2020-06-12-004",
+ "title": "SURAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "SURAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/823/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-12",
+ "cnr": "UKHC010048572020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/823/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHrH5zYbmG3QSv2a0%2BrvC3gQGkc6pz0GQLJBacJMZcCU&caseno=BA1/823/2020&cCode=1&cino=UKHC010048572020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "568d2bea405de7bde05934fe2760015a758f5f4e554a9fff137dbdd7077b9657",
+ "fetched_at": "2026-12-28T21:32:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

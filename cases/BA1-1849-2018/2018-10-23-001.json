@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1849/2018:2018-10-23-001",
+ "title": "GANGARAM versus STATE OF UTTARAKHAND",
+ "petitioner": "GANGARAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1849/2018",
+ "case_type": "BA1",
+ "decision_date": "2018-10-23",
+ "cnr": "UKHC010169272018",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1849/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL3HYjPE9ZfIvFBwC4SiaqoJHr9OJ8EYTzIoPtW9tSaQS&caseno=BA1/1849/2018&cCode=1&cino=UKHC010169272018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "be4b1b3806cb4a9d982dcd400b381ea33596b13e0524bfcff2d67908e30efb4a",
+ "fetched_at": "2026-12-28T21:51:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

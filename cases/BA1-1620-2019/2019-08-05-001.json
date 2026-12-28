@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1620/2019:2019-08-05-001",
+ "title": "JAIPAL versus STATE OF UTTARAKHAND",
+ "petitioner": "JAIPAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1620/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-08-05",
+ "cnr": "UKHC010116602019",
+ "doc_kind": "order",
+ "order_type": "BA1/1620/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF2EN%2FdH4K%2BPJbwoiQH9rOGQ4IYSbffk%2BPdLHqPVNpPZX&caseno=BA1/1620/2019&cCode=1&cino=UKHC010116602019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "741efcec831583d6085a359daacc0b8dda1203e514c38342650ca5539c313c73",
+ "fetched_at": "2026-12-28T21:42:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

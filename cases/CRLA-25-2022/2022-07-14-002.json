@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/25/2022:2022-07-14-002",
+ "title": "ANIL versus STATE OF UTTARAKHAND",
+ "petitioner": "ANIL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "CRLA/25/2022",
+ "case_type": "CRLA",
+ "decision_date": "2022-07-14",
+ "cnr": "UKHC010008992022",
+ "doc_kind": "order",
+ "order_type": "CRLA/25/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "FOR FINAL HEARING -40",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT02rWFnLLUSuWtu4LPY2WSLbjF2wNv1z%2B5LKdgaG3ZW24&caseno=CRLA/25/2022&cCode=1&cino=UKHC010008992022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "384bbef56fc4723f27f807b22446d71f2d874cb08b6095943eb2f28b944e2e49",
+ "fetched_at": "2026-12-28T21:58:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

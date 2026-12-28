@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/288/2020:2020-02-12-001",
+ "title": "GOPAL versus STATE OF UTTARAKHAND",
+ "petitioner": "GOPAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/288/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-02-12",
+ "cnr": "UKHC010019832020",
+ "doc_kind": "order",
+ "order_type": "BA1/288/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMr%2ByVuUFFK2d%2FddR%2Fey78f%2BddnLw1mow5zYn%2FMBrGVx&caseno=BA1/288/2020&cCode=1&cino=UKHC010019832020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2ecec2aba79c099dcdb591dc1ee14e80f788e22bf1129b4dde5c156894c92396",
+ "fetched_at": "2026-12-28T21:34:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

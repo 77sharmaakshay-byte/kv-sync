@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/446/2020:2020-03-03-002",
+ "title": "MONU KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "MONU KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/446/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-03-03",
+ "cnr": "UKHC010030792020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/446/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHdD24qffmEU3nvZXBDyjTip3pyDQOXgdQ6Ql6G1rcll&caseno=BA1/446/2020&cCode=1&cino=UKHC010030792020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4ed60fdc3338785f1c01245221f126a17811935421c922cc7e14362427e2299c",
+ "fetched_at": "2026-12-28T21:34:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

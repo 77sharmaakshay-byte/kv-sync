@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2097/2019:2019-10-22-002",
+ "title": "AMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2097/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-10-22",
+ "cnr": "UKHC010157082019",
+ "doc_kind": "order",
+ "order_type": "BA1/2097/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF9LEhbALs5Tt8Lhj70NFaTeYeU5dz%2BuamCthNKFS3xV4&caseno=BA1/2097/2019&cCode=1&cino=UKHC010157082019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "60667af6979ce06e2fd3f012de6a4a69a86fcf991c2129e8c43ac8cde0aa9861",
+ "fetched_at": "2026-12-28T21:38:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

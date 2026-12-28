@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1509/2019:2019-07-17-002",
+ "title": "SUNIL versus STATE OF UTTARAKHAND",
+ "petitioner": "SUNIL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1509/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-07-17",
+ "cnr": "UKHC010107482019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1509/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF5vaJ9NkQJr52aGLaGj1YqEjHBSGQoZNSN1N15RvcdfJ&caseno=BA1/1509/2019&cCode=1&cino=UKHC010107482019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d5a0fe847de7122e2ecb251ca95671673363389180dac43095dddbbd7109293c",
+ "fetched_at": "2026-12-28T21:41:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

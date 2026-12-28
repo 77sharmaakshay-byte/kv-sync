@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2323/2019:2019-10-23-001",
+ "title": "SARFRAZ versus STATE OF UTTARAKHAND",
+ "petitioner": "SARFRAZ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2323/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-10-23",
+ "cnr": "UKHC010173552019",
+ "doc_kind": "order",
+ "order_type": "BA1/2323/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF20JlIc%2BrHc3I0wL4PtVbDpW7%2FNvFhBGtacXmxqNjNOG&caseno=BA1/2323/2019&cCode=1&cino=UKHC010173552019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "460c1454257e8a21ac4a6019eaf55764f5d01b856cb8b0e66e080aea7f19e70d",
+ "fetched_at": "2026-12-28T21:39:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

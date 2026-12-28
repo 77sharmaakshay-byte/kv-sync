@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/783/2019:2019-04-10-003",
+ "title": "DEEPAK versus STATE OF UTTARAKHAND",
+ "petitioner": "DEEPAK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/783/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-04-10",
+ "cnr": "UKHC010052162019",
+ "doc_kind": "order",
+ "order_type": "BA1/783/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF5L4JGnzreDP%2Ffa8eaWu9a4EH7fNVhVTmG5QKQoV4n0B&caseno=BA1/783/2019&cCode=1&cino=UKHC010052162019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "181fd8e61ec06a368747132496440898c0ed8337096d1856b985b89adf7f29da",
+ "fetched_at": "2026-12-28T21:45:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

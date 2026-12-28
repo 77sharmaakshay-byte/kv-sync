@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1620/2019:2020-07-23-003",
+ "title": "JAIPAL versus STATE OF UTTARAKHAND",
+ "petitioner": "JAIPAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1620/2019",
+ "case_type": "BA1",
+ "decision_date": "2020-07-23",
+ "cnr": "UKHC010116602019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1620/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF2EN%2FdH4K%2BPJbwoiQH9rOGQKWQA43u8lcED0nf1Z2Zvs&caseno=BA1/1620/2019&cCode=1&cino=UKHC010116602019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "34a4c5cb1263d2ce4abfe747dc5a9d676f4ea1fe6261b440bb416ea4fdb63723",
+ "fetched_at": "2026-12-28T21:42:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

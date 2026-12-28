@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/464/2020:2020-03-03-001",
+ "title": "ARJUN versus STATE OF UTTARAKHAND",
+ "petitioner": "ARJUN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/464/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-03-03",
+ "cnr": "UKHC010031912020",
+ "doc_kind": "order",
+ "order_type": "BA1/464/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAL0H2dD8yQ5eWavSa5NOHo5hk3fnwd9Q08T86ngWUpU&caseno=BA1/464/2020&cCode=1&cino=UKHC010031912020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0e47ef477b462c205aa80ef8ced4f7174ec8e217a68243db52ff8ab2954981a2",
+ "fetched_at": "2026-12-28T21:33:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

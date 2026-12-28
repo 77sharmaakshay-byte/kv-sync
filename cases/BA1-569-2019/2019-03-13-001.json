@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/569/2019:2019-03-13-001",
+ "title": "AJAY versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/569/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-03-13",
+ "cnr": "UKHC010034852019",
+ "doc_kind": "order",
+ "order_type": "BA1/569/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF3uiym4ImrXU2Ok2MXKACTfptjyM2ERJkOVZIz20Nkoh&caseno=BA1/569/2019&cCode=1&cino=UKHC010034852019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ee4c1b88c5487d6ef9c5507638a543613481c576b73843e3db072f8c9851e174",
+ "fetched_at": "2026-12-28T21:46:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2322/2019:2019-10-23-001",
+ "title": "TAJ ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "TAJ ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2322/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-10-23",
+ "cnr": "UKHC010173612019",
+ "doc_kind": "order",
+ "order_type": "BA1/2322/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFygoPfPp6XzXrG8r9mahomDniw9pKlAS1i7n2QijMUCp&caseno=BA1/2322/2019&cCode=1&cino=UKHC010173612019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "77d9cdd29e238f255ab3dd2104f4bdf81a376cb93c17b23a884e09227246eb98",
+ "fetched_at": "2026-12-28T21:38:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

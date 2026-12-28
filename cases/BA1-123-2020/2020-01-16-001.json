@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/123/2020:2020-01-16-001",
+ "title": "DHEERAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "DHEERAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/123/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-01-16",
+ "cnr": "UKHC010009182020",
+ "doc_kind": "order",
+ "order_type": "BA1/123/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjM6VkYtvOKXkzyr43k7xwJr804kd19ZS%2F7QybAi2I7i3&caseno=BA1/123/2020&cCode=1&cino=UKHC010009182020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c519d64b6448bc97c4af725470dbf045ab0c9cfb82e2bbe9eeb8c82ad847c0cd",
+ "fetched_at": "2026-12-28T21:36:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

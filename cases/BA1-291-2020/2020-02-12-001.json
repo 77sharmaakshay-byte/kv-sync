@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/291/2020:2020-02-12-001",
+ "title": "RAKESH versus STATE OF UTTARAKHAND",
+ "petitioner": "RAKESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/291/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-02-12",
+ "cnr": "UKHC010019852020",
+ "doc_kind": "order",
+ "order_type": "BA1/291/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjE0KjKpjlYYjrSoVydgFPqvrtCfOEM7uX1A6PGxrVFrC&caseno=BA1/291/2020&cCode=1&cino=UKHC010019852020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "18c32345491164b9c39f353472aa3779ada53b5b2541eb79624db60842d94aa6",
+ "fetched_at": "2026-12-28T21:35:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

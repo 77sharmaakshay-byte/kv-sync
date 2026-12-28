@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2512/2019:2020-03-06-003",
+ "title": "SANTLESH versus STATE OF UTTARAKHAND",
+ "petitioner": "SANTLESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2512/2019",
+ "case_type": "BA1",
+ "decision_date": "2020-03-06",
+ "cnr": "UKHC010186982019",
+ "doc_kind": "order",
+ "order_type": "BA1/2512/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF31xKUyPB9CER6sv633qb5qnNfNXCgMnUCncMJhKSlL0&caseno=BA1/2512/2019&cCode=1&cino=UKHC010186982019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "90c819e35b764ab2a67200efe541efd438bb6169293924fc848a99274a5709ae",
+ "fetched_at": "2026-12-28T21:37:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

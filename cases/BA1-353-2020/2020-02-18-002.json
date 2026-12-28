@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/353/2020:2020-02-18-002",
+ "title": "GURVINDER versus STATE OF UTTARAKHAND",
+ "petitioner": "GURVINDER",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/353/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-02-18",
+ "cnr": "UKHC010023832020",
+ "doc_kind": "order",
+ "order_type": "BA1/353/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAeVwNloUnXHeQC%2F0H%2By0GhPs94XlGnvMZn1AyC2aPDv&caseno=BA1/353/2020&cCode=1&cino=UKHC010023832020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "871f327a9f4b17500075016fac335c236085c955e3a0ec40716f18dc31782849",
+ "fetched_at": "2026-12-28T21:35:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

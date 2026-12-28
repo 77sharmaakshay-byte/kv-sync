@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1705/2019:2019-08-07-001",
+ "title": "RAIS versus STATE OF UTTARAKHAND",
+ "petitioner": "RAIS",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1705/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-08-07",
+ "cnr": "UKHC010123782019",
+ "doc_kind": "order",
+ "order_type": "BA1/1705/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF9XrPrkfE9ZAx%2FBg5S5N2%2BICReAlgXjY8bdqphYJxyUa&caseno=BA1/1705/2019&cCode=1&cino=UKHC010123782019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "43cc6046f82de21a8daf4aeb0ac3f06c0d2872d0cbd3afb2e00f906f9d9d4a8b",
+ "fetched_at": "2026-12-28T21:41:24+00:00",
+ "fetched_by": "fetch_live.py"
+}

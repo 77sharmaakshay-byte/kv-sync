@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/414/2019:2019-03-06-003",
+ "title": "ANKIT versus STATE OF UTTARAKHAND",
+ "petitioner": "ANKIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/414/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-03-06",
+ "cnr": "UKHC010026062019",
+ "doc_kind": "order",
+ "order_type": "BA1/414/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF%2FCjHxIw6M5B6PDyyRTjg7UN2ij78O42RGnTDVwoAEOD&caseno=BA1/414/2019&cCode=1&cino=UKHC010026062019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4f3ec570d93281827e53022de4dbee715564a5b36ee73de076f6e855c6a7be0e",
+ "fetched_at": "2026-12-28T21:47:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

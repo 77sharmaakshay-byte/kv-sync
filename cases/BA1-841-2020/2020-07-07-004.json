@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/841/2020:2020-07-07-004",
+ "title": "RAHIL versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHIL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/841/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-07",
+ "cnr": "UKHC010049472020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/841/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMXYU%2Fjj2yc1fyz59om%2FfygfQ64%2BC3I%2BrNTo6IqCBv6Q&caseno=BA1/841/2020&cCode=1&cino=UKHC010049472020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "378b8c4bd7a697f0fda7f1da3c37d6d07e8534a6c540e1dc45d8e4188336ab43",
+ "fetched_at": "2026-12-28T21:32:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

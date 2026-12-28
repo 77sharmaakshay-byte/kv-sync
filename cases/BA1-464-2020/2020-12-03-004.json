@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/464/2020:2020-12-03-004",
+ "title": "ARJUN versus STATE OF UTTARAKHAND",
+ "petitioner": "ARJUN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/464/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-12-03",
+ "cnr": "UKHC010031912020",
+ "doc_kind": "order",
+ "order_type": "BA1/464/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAL0H2dD8yQ5eWavSa5NOHqJ5A2KhqZZnUTqHCOZ%2F7Ot&caseno=BA1/464/2020&cCode=1&cino=UKHC010031912020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e89a410e20993ddca5380a061a24325ce39b44c8d9b5a11c4f1c55b17c65f8c1",
+ "fetched_at": "2026-12-28T21:33:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

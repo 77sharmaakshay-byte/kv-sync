@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/576/2020:2020-05-06-002",
+ "title": "MEHERAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "MEHERAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/576/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-05-06",
+ "cnr": "UKHC010039952020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/576/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGzYYIrx5qrs87hJ65GUrvxwDoIp8CP5bw0beA2IgPaC&caseno=BA1/576/2020&cCode=1&cino=UKHC010039952020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0869dc44615a7f2773d3e63d3ee9ec7c0813cd060814dbd850d8d6cc3e37e1c5",
+ "fetched_at": "2026-12-28T21:33:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

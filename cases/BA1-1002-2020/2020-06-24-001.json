@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1002/2020:2020-06-24-001",
+ "title": "RAJAN versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1002/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-24",
+ "cnr": "UKHC010054752020",
+ "doc_kind": "order",
+ "order_type": "BA1/1002/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPkGNU%2FakHyc2GY0YAiQ7ZAAwkVeSLIx8E1weZhEYAKU&caseno=BA1/1002/2020&cCode=1&cino=UKHC010054752020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3452cceb0bea5e6dd393c456e531a0e2c546e8423ebcb0daf3e34d5cb5bf865f",
+ "fetched_at": "2026-12-28T21:30:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

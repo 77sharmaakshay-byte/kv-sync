@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1253/2019:2019-06-18-001",
+ "title": "ANUJ versus STATE OF UTTARAKHAND",
+ "petitioner": "ANUJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1253/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-06-18",
+ "cnr": "UKHC010089412019",
+ "doc_kind": "order",
+ "order_type": "BA1/1253/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF9Sbf%2FKNKCiYKkjr5CaS73gOTQ87TB%2F8%2BqhyAsQn6Q1D&caseno=BA1/1253/2019&cCode=1&cino=UKHC010089412019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ef91839528a992422990f207efdb809d25f454b19ddec838d8a633ac795a1ed2",
+ "fetched_at": "2026-12-28T21:43:13+00:00",
+ "fetched_by": "fetch_live.py"
+}

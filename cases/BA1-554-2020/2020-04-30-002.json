@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/554/2020:2020-04-30-002",
+ "title": "PARVASH versus STATE OF UTTARAKHAND",
+ "petitioner": "PARVASH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/554/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-04-30",
+ "cnr": "UKHC010038802020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/554/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJC%2BZtEtK2Qy9Ti5iSz%2Ft4rroHp5JjPWckwBCpATpWhy&caseno=BA1/554/2020&cCode=1&cino=UKHC010038802020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d54d2109e8366745b5a3829c27881d300a437322d8141491c5ea15bc112cc08e",
+ "fetched_at": "2026-12-28T21:33:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

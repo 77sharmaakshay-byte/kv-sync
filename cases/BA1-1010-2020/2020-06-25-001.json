@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1010/2020:2020-06-25-001",
+ "title": "KHATOON versus STATE OF UTTARAKHAND",
+ "petitioner": "KHATOON",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1010/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-25",
+ "cnr": "UKHC010055572020",
+ "doc_kind": "order",
+ "order_type": "BA1/1010/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjKbg08BCHPYYfwXa1ovsXdbVDQ2s3jwjX5cisJxp%2BXmV&caseno=BA1/1010/2020&cCode=1&cino=UKHC010055572020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0d4bb98d45293a2dd98891acd2e5521a56aa15993f4610cb902d354c493fb2b1",
+ "fetched_at": "2026-12-28T21:30:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

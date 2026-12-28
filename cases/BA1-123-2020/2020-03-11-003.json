@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/123/2020:2020-03-11-003",
+ "title": "DHEERAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "DHEERAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/123/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-03-11",
+ "cnr": "UKHC010009182020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/123/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjM6VkYtvOKXkzyr43k7xwJogXkVtLwOB72vsa%2Fbq3h6X&caseno=BA1/123/2020&cCode=1&cino=UKHC010009182020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1fddaba38523db2137b61525b4b29405d09fa1ba73766a3abbf4227b8e11be95",
+ "fetched_at": "2026-12-28T21:36:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/864/2020:2020-06-10-001",
+ "title": "IRSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "IRSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/864/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-10",
+ "cnr": "UKHC010050022020",
+ "doc_kind": "order",
+ "order_type": "BA1/864/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjCzxTDWQuuwCHJl8LCtNz3Dys5tpqT8jiiPYrg%2BQU3bd&caseno=BA1/864/2020&cCode=1&cino=UKHC010050022020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a06e741e49903124d3f8a50b1fe33145ce702d6c7362be1014728bad39165c6d",
+ "fetched_at": "2026-12-28T21:31:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

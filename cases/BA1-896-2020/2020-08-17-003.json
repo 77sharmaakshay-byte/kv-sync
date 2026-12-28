@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/896/2020:2020-08-17-003",
+ "title": "MANJIT versus STATE OF UTTARAKHAND",
+ "petitioner": "MANJIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/896/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-08-17",
+ "cnr": "UKHC010050982020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/896/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNwmaiwRzcewwCgDm5VYO6V236k13mlTKcWS1MMrOYbw&caseno=BA1/896/2020&cCode=1&cino=UKHC010050982020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c2456c23434d4b59b124a9daf2f80c83264923817393d7371985a9ac8a401396",
+ "fetched_at": "2026-12-28T21:31:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

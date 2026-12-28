@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1812/2019:2019-08-27-002",
+ "title": "WASIM versus STATE OF UTTARAKHAND",
+ "petitioner": "WASIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1812/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-08-27",
+ "cnr": "UKHC010132442019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1812/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF78BJKXNG3siAnHlV6epu09drDTExzkizTnGhFuyOG6W&caseno=BA1/1812/2019&cCode=1&cino=UKHC010132442019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2a805270a5d5131762b0cae1b42fd2ad89308cdda82743e2c8c98b20c642e2ae",
+ "fetched_at": "2026-12-28T21:39:49+00:00",
+ "fetched_by": "fetch_live.py"
+}

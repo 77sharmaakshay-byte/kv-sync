@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/610/2019:2019-07-29-004",
+ "title": "SAHARANA versus STATE OF UTTARAKHAND",
+ "petitioner": "SAHARANA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/610/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-07-29",
+ "cnr": "UKHC010038352019",
+ "doc_kind": "order",
+ "order_type": "BA1/610/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFyanw4somfdLqj2WI5Ga7wuhLk9s60ArAeX2TRM2QyK0&caseno=BA1/610/2019&cCode=1&cino=UKHC010038352019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b9444bbfe66e509a5564aa7d6e05b7a1c7800b96266552d7c051a63bb76436cc",
+ "fetched_at": "2026-12-28T21:46:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

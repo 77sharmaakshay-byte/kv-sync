@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/558/2020:2020-05-28-002",
+ "title": "KAKA versus STATE OF UTTARAKHAND",
+ "petitioner": "KAKA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/558/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-05-28",
+ "cnr": "UKHC010038862020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/558/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjFNCT%2FLlUd%2FdtzazuBnnj1HnaoXkw4WLjdXE7wvBooQD&caseno=BA1/558/2020&cCode=1&cino=UKHC010038862020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5821757eaf36ea23a98d709f7c6ffe8004549ca28980bd5d3ae9f0bc2639fec5",
+ "fetched_at": "2026-12-28T21:34:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

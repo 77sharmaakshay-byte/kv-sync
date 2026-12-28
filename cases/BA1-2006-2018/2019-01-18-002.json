@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2006/2018:2019-01-18-002",
+ "title": "TOFIQ versus STATE OF UTTARAKHAND",
+ "petitioner": "TOFIQ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2006/2018",
+ "case_type": "BA1",
+ "decision_date": "2019-01-18",
+ "cnr": "UKHC010180782018",
+ "doc_kind": "order",
+ "order_type": "BA1/2006/2018",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL1vk8SEorRKkEfiXhrrYjy5WhNu8EMB9YDHAHSmq%2BIfA&caseno=BA1/2006/2018&cCode=1&cino=UKHC010180782018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b518302e5ddad9f713ac665b17da3d756307604bd432ad3e1c5c3786636857c1",
+ "fetched_at": "2026-12-28T21:52:16+00:00",
+ "fetched_by": "fetch_live.py"
+}

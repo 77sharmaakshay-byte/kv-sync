@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2599/2019:2019-12-06-002",
+ "title": "MONISH versus STATE OF UTTARAKHAND",
+ "petitioner": "MONISH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2599/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-12-06",
+ "cnr": "UKHC010191862019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2599/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF%2BmWE5cIGyGaQlF6Iaf8wcu3j%2BqcWp2VTbX%2FGMpGIerE&caseno=BA1/2599/2019&cCode=1&cino=UKHC010191862019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "863ce8c412673876cec619a1433151088d51ba558d8aa52c77d802be63b7a8a2",
+ "fetched_at": "2026-12-28T21:36:51+00:00",
+ "fetched_by": "fetch_live.py"
+}

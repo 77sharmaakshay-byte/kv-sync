@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/125/2020:2020-01-16-001",
+ "title": "SAALEEM versus STATE OF UTTARAKHAND",
+ "petitioner": "SAALEEM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/125/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-01-16",
+ "cnr": "UKHC010009222020",
+ "doc_kind": "order",
+ "order_type": "BA1/125/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJP8hTcN0cBMvn2EzzA4YpnYroX3X5f31xu9w2LvSS01&caseno=BA1/125/2020&cCode=1&cino=UKHC010009222020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d56852631561cffffad230011d5db6354100bf74f9c99c90f9d39d7287e8667b",
+ "fetched_at": "2026-12-28T21:35:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

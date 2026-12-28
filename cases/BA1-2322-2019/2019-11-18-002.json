@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2322/2019:2019-11-18-002",
+ "title": "TAJ ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "TAJ ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2322/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-11-18",
+ "cnr": "UKHC010173612019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2322/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFygoPfPp6XzXrG8r9mahomAQzZFmeKSx85smlPbPnvYV&caseno=BA1/2322/2019&cCode=1&cino=UKHC010173612019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fecfa0a2bae8e86f11f738506debc91ae2934677fb1de4a5b8091b25d59be055",
+ "fetched_at": "2026-12-28T21:38:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

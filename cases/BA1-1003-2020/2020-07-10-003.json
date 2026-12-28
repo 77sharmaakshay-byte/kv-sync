@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1003/2020:2020-07-10-003",
+ "title": "SURAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "SURAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1003/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-10",
+ "cnr": "UKHC010054912020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1003/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjIWxId50DXJyOaFlxNgItCm09fewG3xlIO%2FatnnMpuvE&caseno=BA1/1003/2020&cCode=1&cino=UKHC010054912020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2fd01799207b79c73d2105becc15af3e7da3fdd8821abf2c809b759f57871c53",
+ "fetched_at": "2026-12-28T21:30:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

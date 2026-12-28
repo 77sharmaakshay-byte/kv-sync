@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2213/2018:2019-06-20-007",
+ "title": "ALISHER versus STATE OF UTTARAKHAND",
+ "petitioner": "ALISHER",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2213/2018",
+ "case_type": "BA1",
+ "decision_date": "2019-06-20",
+ "cnr": "UKHC010192922018",
+ "doc_kind": "order",
+ "order_type": "BA1/2213/2018",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL9xrGM4YoAXGF74OmPDNWq9kXIODYL5furHGGreBnYKk&caseno=BA1/2213/2018&cCode=1&cino=UKHC010192922018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9ac25345aea62675ecb07bed48852a27eeb88844af30a8911af7995c447a2b71",
+ "fetched_at": "2026-12-28T21:49:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

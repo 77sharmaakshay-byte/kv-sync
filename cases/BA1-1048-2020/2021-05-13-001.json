@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1048/2020:2021-05-13-001",
+ "title": "SULTAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SULTAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1048/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-05-13",
+ "cnr": "UKHC010056982020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1048/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjMcFwuJi8XpX8te3hPk1Zr%2FBADqGWNv51%2FpByvBjsvPo&caseno=BA1/1048/2020&cCode=1&cino=UKHC010056982020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e48044196178e2ecbcc33334f44ec96851c4ddf465309402728eb8a9252199c6",
+ "fetched_at": "2026-12-28T21:30:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/577/2020:2020-05-27-003",
+ "title": "NAEEM versus STATE OF UTTARAKHAND",
+ "petitioner": "NAEEM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/577/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-05-27",
+ "cnr": "UKHC010039992020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/577/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAVdRgzMdI%2BeilTpbzGjE4XEKd1sk%2FBNhX4OgUgLjJML&caseno=BA1/577/2020&cCode=1&cino=UKHC010039992020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e068fd39aa24c5088fc971777c4f69f81d43fd59c19eee110034b426995d65bb",
+ "fetched_at": "2026-12-28T21:33:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

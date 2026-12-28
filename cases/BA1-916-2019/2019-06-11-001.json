@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/916/2019:2019-06-11-001",
+ "title": "MOHIT versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/916/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-06-11",
+ "cnr": "UKHC010062682019",
+ "doc_kind": "order",
+ "order_type": "BA1/916/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF2v4BVg%2Bc7U30MhdoUP76QY%2FXUnYCxuO005t5gulQKVJ&caseno=BA1/916/2019&cCode=1&cino=UKHC010062682019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "afbe1162344cfb1786de61456411cbdc773d7d6f75a9a3381e672a27bd489a9b",
+ "fetched_at": "2026-12-28T21:46:57+00:00",
+ "fetched_by": "fetch_live.py"
+}

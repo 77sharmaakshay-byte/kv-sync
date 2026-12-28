@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/123/2020:2020-02-11-002",
+ "title": "DHEERAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "DHEERAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/123/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-02-11",
+ "cnr": "UKHC010009182020",
+ "doc_kind": "order",
+ "order_type": "BA1/123/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjM6VkYtvOKXkzyr43k7xwJpmqdtPH2xleYBqoaX09Dvx&caseno=BA1/123/2020&cCode=1&cino=UKHC010009182020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9a167c9d06f16286d605e9540c0b0295d6c30b7546bad97ee346cc263db908a8",
+ "fetched_at": "2026-12-28T21:36:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

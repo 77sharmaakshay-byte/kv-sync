@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/928/2020:2020-07-01-002",
+ "title": "SHUBHAM versus STATE OF UTTARAKHAND",
+ "petitioner": "SHUBHAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/928/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-01",
+ "cnr": "UKHC010051702020",
+ "doc_kind": "order",
+ "order_type": "BA1/928/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAxoWmS6Vyyfaxf0O0QlOwuCPMKAqzhjfR9g65R9hP9J&caseno=BA1/928/2020&cCode=1&cino=UKHC010051702020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9bd5e88ce16da6f5ef990c22347baaada88107c57d1fc06fb768bdc8b8a875ed",
+ "fetched_at": "2026-12-28T21:31:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

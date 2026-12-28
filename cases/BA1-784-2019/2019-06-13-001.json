@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/784/2019:2019-06-13-001",
+ "title": "RAJESH versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJESH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/784/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-06-13",
+ "cnr": "UKHC010052142019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/784/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF87Q8nSQ4cz817Wu8MuCu4kumCN7dijPLMMAorI5REzk&caseno=BA1/784/2019&cCode=1&cino=UKHC010052142019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "58b9310dc3e413af86b82d7fef1257306f5256b4712221eb771823cb3114c518",
+ "fetched_at": "2026-12-28T21:45:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

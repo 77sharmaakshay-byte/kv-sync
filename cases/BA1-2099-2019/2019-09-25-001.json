@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2099/2019:2019-09-25-001",
+ "title": "SEEMA versus STATE OF UTTARAKHAND",
+ "petitioner": "SEEMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2099/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-09-25",
+ "cnr": "UKHC010157112019",
+ "doc_kind": "order",
+ "order_type": "BA1/2099/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF73CJuSdYqd9WrZuOAkE99%2FVQpSb2zdtSo8ThzfhmK%2Bf&caseno=BA1/2099/2019&cCode=1&cino=UKHC010157112019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "72caded6f02d5d22f7bfae930072c8394f550cbcc9c8ca078bec570b3c6a3184",
+ "fetched_at": "2026-12-28T21:39:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

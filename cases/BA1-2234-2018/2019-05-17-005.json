@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2234/2018:2019-05-17-005",
+ "title": "IKRAR versus STATE OF UTTARAKHAND",
+ "petitioner": "IKRAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2234/2018",
+ "case_type": "BA1",
+ "decision_date": "2019-05-17",
+ "cnr": "UKHC010193932018",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2234/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL5DLwvx2sGcUVZnjMn8TgU9ErQj%2FuKGGey2ycQiC0u1e&caseno=BA1/2234/2018&cCode=1&cino=UKHC010193932018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "19302cb8648d993f50dd011b18d0a9d3ce0853d8bb5938e38f2b645b641b9086",
+ "fetched_at": "2026-12-28T21:49:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1611/2019:2019-08-09-004",
+ "title": "SHAKIB versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAKIB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1611/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-08-09",
+ "cnr": "UKHC010116102019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1611/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF%2FowV5uUQGyaeSOOcGlCGIAQqVmjVnh%2FBDSOxUKe5SYB&caseno=BA1/1611/2019&cCode=1&cino=UKHC010116102019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5ed659e41d87753542e3b7867eefbe95ad8b8d9bd2663a6bdfe2ab3673ce7d1a",
+ "fetched_at": "2026-12-28T21:41:35+00:00",
+ "fetched_by": "fetch_live.py"
+}

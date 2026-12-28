@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/167/2020:2021-05-20-002",
+ "title": "MAHTAB versus STATE OF UTTARAKHAND",
+ "petitioner": "MAHTAB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/167/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-05-20",
+ "cnr": "UKHC010011822020",
+ "doc_kind": "order",
+ "order_type": "BA1/167/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNSjR4t3Yu5KIDtL6e7guAJuOCIdipIAZjLIjx8xZhG3&caseno=BA1/167/2020&cCode=1&cino=UKHC010011822020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6372ebcd085c1cdb93c19300cdc88700eaec9bb08e57f2ecb61fe7fabf6ad692",
+ "fetched_at": "2026-12-28T21:35:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

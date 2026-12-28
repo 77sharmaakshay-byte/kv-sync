@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2385/2018:2018-12-19-001",
+ "title": "LUCKY versus STATE OF UTTARAKHAND",
+ "petitioner": "LUCKY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2385/2018",
+ "case_type": "BA1",
+ "decision_date": "2018-12-19",
+ "cnr": "UKHC010203542018",
+ "doc_kind": "order",
+ "order_type": "BA1/2385/2018",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL9b1PJqu8HGMcdP7h2ow3R6RSXIz77XE7dwJozN8ZekR&caseno=BA1/2385/2018&cCode=1&cino=UKHC010203542018&state_code=15&court_code=1&&appFlag=",
+ "sha256": "596dc58c7e5bda15aec6a90db36a018ed9e6be0964762c8d50cff2438e3806ff",
+ "fetched_at": "2026-12-28T21:48:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

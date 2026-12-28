@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/728/2020:2020-05-20-001",
+ "title": "MAYA versus STATE OF UTTARAKHAND",
+ "petitioner": "MAYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/728/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-05-20",
+ "cnr": "UKHC010045802020",
+ "doc_kind": "order",
+ "order_type": "BA1/728/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjHgpeojr2NYd%2FtcXg%2FhBm6rkjylvQ%2FcdeSu166ziUoqi&caseno=BA1/728/2020&cCode=1&cino=UKHC010045802020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8365da989215ae91ad55565bf381862f205944d51522523a1abd8b8ebd849e91",
+ "fetched_at": "2026-12-28T21:32:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

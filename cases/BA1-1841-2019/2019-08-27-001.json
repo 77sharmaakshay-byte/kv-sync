@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1841/2019:2019-08-27-001",
+ "title": "SHAMIM versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAMIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1841/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-08-27",
+ "cnr": "UKHC010135432019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1841/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF%2FrVDZtCj6GjkLVdHNONWC%2BFaEC5%2BJ1FGlgZY5qgl6Ul&caseno=BA1/1841/2019&cCode=1&cino=UKHC010135432019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "641b7f13a76edaddb4a1fbb9807c89b0c4082298d6e5bf605ff0b7b6cafe87ac",
+ "fetched_at": "2026-12-28T21:41:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

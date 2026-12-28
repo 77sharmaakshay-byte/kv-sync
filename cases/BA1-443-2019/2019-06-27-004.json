@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/443/2019:2019-06-27-004",
+ "title": "SONU versus STATE OF UTTARAKHAND",
+ "petitioner": "SONU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/443/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-06-27",
+ "cnr": "UKHC010028002019",
+ "doc_kind": "order",
+ "order_type": "BA1/443/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFwqCYimxi5KuVfrSwMrqUNu2l47X5pV6nQvPIuI8oiDC&caseno=BA1/443/2019&cCode=1&cino=UKHC010028002019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9a482670e49ec209298cc24c0ba8a7ae8c48a7ad36cb176123a071c635890913",
+ "fetched_at": "2026-12-28T21:48:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

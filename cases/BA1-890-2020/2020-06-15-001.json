@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/890/2020:2020-06-15-001",
+ "title": "JUNAID versus STATE OF UTTARAKHAND",
+ "petitioner": "JUNAID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/890/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-15",
+ "cnr": "UKHC010051082020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/890/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjGRNCN%2BFdkbQh%2FnSYlOct6ZgSDjQN0mcVc1CZGrU1aPP&caseno=BA1/890/2020&cCode=1&cino=UKHC010051082020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a1d288dd69703fdf3ac3deae4b80394e822dc51d7e23e932a0bfa8a90edb4c4a",
+ "fetched_at": "2026-12-28T21:31:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

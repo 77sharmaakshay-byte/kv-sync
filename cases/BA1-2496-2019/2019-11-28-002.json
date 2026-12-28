@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2496/2019:2019-11-28-002",
+ "title": "SACHIN versus STATE OF UTTARAKHAND",
+ "petitioner": "SACHIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2496/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-11-28",
+ "cnr": "UKHC010185922019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2496/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFxIhgP6UnMJGxXjqLI4MA1DDZwuEnOF64fQ3%2FhzDndwC&caseno=BA1/2496/2019&cCode=1&cino=UKHC010185922019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a09c6e05baca721cd820b35c8d80a261bbc72a9b0cf25186102df63066376b38",
+ "fetched_at": "2026-12-28T21:37:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

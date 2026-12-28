@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2323/2019:2019-11-06-002",
+ "title": "SARFRAZ versus STATE OF UTTARAKHAND",
+ "petitioner": "SARFRAZ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2323/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-11-06",
+ "cnr": "UKHC010173552019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2323/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF20JlIc%2BrHc3I0wL4PtVbDogn7yHmWzhN7GeIdp82ASx&caseno=BA1/2323/2019&cCode=1&cino=UKHC010173552019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8aacb65e88569fc5350183e040940ba6d047ba484fea9d1df7dd1404aea2410d",
+ "fetched_at": "2026-12-28T21:39:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

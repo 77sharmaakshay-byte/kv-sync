@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/445/2020:2020-07-09-005",
+ "title": "NAUSHAD versus STATE OF UTTARAKHAND",
+ "petitioner": "NAUSHAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/445/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-09",
+ "cnr": "UKHC010030762020",
+ "doc_kind": "order",
+ "order_type": "BA1/445/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjFrAmUbxT1hGGDj%2FN8ontyVEGSdCmS7kqtt1WW40bk4e&caseno=BA1/445/2020&cCode=1&cino=UKHC010030762020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0a2587d567bd6105dda9475ab5d36a962a65738999c0ce240b12a394a89a5a1c",
+ "fetched_at": "2026-12-28T21:33:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

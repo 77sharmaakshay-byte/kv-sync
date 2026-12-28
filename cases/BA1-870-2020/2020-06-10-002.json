@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/870/2020:2020-06-10-002",
+ "title": "FURKAN versus STATE OF UTTARAKHAND",
+ "petitioner": "FURKAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/870/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-10",
+ "cnr": "UKHC010050042020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/870/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjByGTWPvZtgdb46tx6SmugZ0j%2Bx80tZ9ufAkMui6Y5rq&caseno=BA1/870/2020&cCode=1&cino=UKHC010050042020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b665b2d574ae2c397ae5b98a6952857add0d634835668794d876210ba020c019",
+ "fetched_at": "2026-12-28T21:31:37+00:00",
+ "fetched_by": "fetch_live.py"
+}

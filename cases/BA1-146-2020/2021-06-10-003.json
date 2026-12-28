@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/146/2020:2021-06-10-003",
+ "title": "SACHIN versus STATE OF UTTARAKHAND",
+ "petitioner": "SACHIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/146/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-06-10",
+ "cnr": "UKHC010010482020",
+ "doc_kind": "order",
+ "order_type": "BA1/146/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjN1YrpuA9ICV37l0FBzTLaJ3eDTBj%2BwGKJ0LakxXTUPX&caseno=BA1/146/2020&cCode=1&cino=UKHC010010482020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "93ad9e52ce4087762716cc063e91e1e0d13bb7d99af18d46432a5951a4f86214",
+ "fetched_at": "2026-12-28T21:35:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

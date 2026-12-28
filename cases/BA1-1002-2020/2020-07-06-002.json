@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1002/2020:2020-07-06-002",
+ "title": "RAJAN versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1002/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-06",
+ "cnr": "UKHC010054752020",
+ "doc_kind": "order",
+ "order_type": "BA1/1002/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjPkGNU%2FakHyc2GY0YAiQ7ZDSTvQ4e5eVUCuSxuZfZy5u&caseno=BA1/1002/2020&cCode=1&cino=UKHC010054752020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "db67fa970a574c4b48c95de2aae0c9e2647613e4478fb7a62ec39461bfd68394",
+ "fetched_at": "2026-12-28T21:30:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

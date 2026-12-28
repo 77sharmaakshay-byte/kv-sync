@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/167/2020:2020-01-21-001",
+ "title": "MAHTAB versus STATE OF UTTARAKHAND",
+ "petitioner": "MAHTAB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/167/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-01-21",
+ "cnr": "UKHC010011822020",
+ "doc_kind": "order",
+ "order_type": "BA1/167/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNSjR4t3Yu5KIDtL6e7guALUgm0Mdl%2FODya7g%2BE3%2BCQH&caseno=BA1/167/2020&cCode=1&cino=UKHC010011822020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6719845b46eea7a281118319ca4f8ee17b6a1d89cd890d0efdbe378d2bbba196",
+ "fetched_at": "2026-12-28T21:35:17+00:00",
+ "fetched_by": "fetch_live.py"
+}

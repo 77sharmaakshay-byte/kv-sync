@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/844/2020:2020-06-08-001",
+ "title": "AJAM versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/844/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-06-08",
+ "cnr": "UKHC010049462020",
+ "doc_kind": "order",
+ "order_type": "BA1/844/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjFyYEvg3UzQh9QiPcxIqozzCA6AOqTMj0bsQMCecPqfH&caseno=BA1/844/2020&cCode=1&cino=UKHC010049462020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c805872c607ea80bbf26a0a91c9256a3fc7738f5e73408f33683e33e48729691",
+ "fetched_at": "2026-12-28T21:31:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

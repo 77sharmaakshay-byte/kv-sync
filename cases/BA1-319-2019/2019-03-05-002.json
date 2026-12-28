@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/319/2019:2019-03-05-002",
+ "title": "JISHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "JISHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/319/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-03-05",
+ "cnr": "UKHC010020462019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/319/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF4YPJC8KJvyjDRKqSf0Px16HF49C3TxSt2z7XKQfBF1Z&caseno=BA1/319/2019&cCode=1&cino=UKHC010020462019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b3f1df7c61b02cdd91e03bd385df5cd776e4c4a02adfe2efb97922a342963d21",
+ "fetched_at": "2026-12-28T21:47:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/611/2020:2021-06-11-001",
+ "title": "ROBIN versus STATE OF UTTARAKHAND",
+ "petitioner": "ROBIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/611/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-06-11",
+ "cnr": "UKHC010042902020",
+ "doc_kind": "order",
+ "order_type": "BA1/611/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjOoy6vrd3I4NBw4jWALbRA1Z3BuRodBbF8Dg02K7dQfB&caseno=BA1/611/2020&cCode=1&cino=UKHC010042902020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6d5362837ca0b1ce284e9d5660d991b26bd793e22c3a0714678c00f16b3f59df",
+ "fetched_at": "2026-12-28T21:33:23+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2416/2019:2019-12-16-003",
+ "title": "IKRAM versus STATE OF UTTARAKHAND",
+ "petitioner": "IKRAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2416/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-12-16",
+ "cnr": "UKHC010181282019",
+ "doc_kind": "order",
+ "order_type": "BA1/2416/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFzJYXtdsXcthW%2BqsEh%2Boc%2Fji7F55Ri5o%2FWhsROS4MkF8&caseno=BA1/2416/2019&cCode=1&cino=UKHC010181282019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2b3de71e9931b756b004b917fa27e8ab5db1d10047c457427864fd92f271b9c0",
+ "fetched_at": "2026-12-28T21:38:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

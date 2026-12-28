@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/876/2020:2020-07-13-007",
+ "title": "SANDEEP versus STATE OF UTTARAKHAND",
+ "petitioner": "SANDEEP",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/876/2020",
+ "case_type": "BA1",
+ "decision_date": "2020-07-13",
+ "cnr": "UKHC010050592020",
+ "doc_kind": "order",
+ "order_type": "BA1/876/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjAIQZilmxJilBxXugP8t7q1LKm4ObmUd2Iw9MFd1Po10&caseno=BA1/876/2020&cCode=1&cino=UKHC010050592020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e3372e776b50739c8d8f025eb2c8698c9ee670aa1b07dd1319c6162662fce48a",
+ "fetched_at": "2026-12-28T21:31:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

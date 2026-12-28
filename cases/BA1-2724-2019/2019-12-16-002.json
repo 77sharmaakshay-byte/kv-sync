@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2724/2019:2019-12-16-002",
+ "title": "AFJAL versus STATE OF UTTARAKHAND",
+ "petitioner": "AFJAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2724/2019",
+ "case_type": "BA1",
+ "decision_date": "2019-12-16",
+ "cnr": "UKHC010199122019",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2724/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF6dVsvfFrlVDORF6pxcvYEx0AS7HgXgj4X5eaU9i3Edy&caseno=BA1/2724/2019&cCode=1&cino=UKHC010199122019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2ee42161312dd72983de5ef6979eecb647bdbcbe2a133d0afd034b0cd8b663aa",
+ "fetched_at": "2026-12-28T21:37:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

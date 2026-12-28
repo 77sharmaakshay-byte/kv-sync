@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/968/2020:2021-05-10-002",
+ "title": "RISHIPAL versus STATE OF UTTARAKHAND",
+ "petitioner": "RISHIPAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/968/2020",
+ "case_type": "BA1",
+ "decision_date": "2021-05-10",
+ "cnr": "UKHC010053452020",
+ "doc_kind": "judgment",
+ "order_type": "BA1/968/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjN67x3NAhtqJ%2BFXPGkoAUCOZxyj6zw6p06YiyWJmUyfs&caseno=BA1/968/2020&cCode=1&cino=UKHC010053452020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c969b5af85cae50c04ac3060914941a16af0a314b2e4c1e0352344ed8e969243",
+ "fetched_at": "2026-12-28T21:30:47+00:00",
+ "fetched_by": "fetch_live.py"
+}
