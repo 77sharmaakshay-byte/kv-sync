@@ -1,0 +1,191 @@
+{
+ "auto": true,
+ "free": true,
+ "badge": "Machine vishleshan · shabdon se",
+ "vishay": {
+  "shreni": "Criminal",
+  "vishay": "Orders ke shabdon se",
+  "upvishay": "convict, complain, done, trap",
+  "mudde": [],
+  "aur": []
+ },
+ "shabd": [
+  "convict",
+  "complain",
+  "done",
+  "trap",
+  "bribe",
+  "demand"
+ ],
+ "similar": [
+  {
+   "id": 12332,
+   "side": "bad",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "M.O. SHAMSUDHIN versus STATE OF KERALA.",
+   "cite": "1995 INSC 197 · 21.03.1995",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A M.Q. SHAMSUDHIN v. STATE OF KERALA. MARCH 21, 1995 B (M.M. PUNCHHI AND K. JAYACHANDRA REDDY, JJ.]. Indian Evidence Act, 1872-Secs. ll<t (b) and 133-accomplice-Vn-corroborated testimonr-Acceptance of-Guarded approach of Court-Held, though his evidence could be relied upon, the facts and circumstances con- ._] C viction not illegal-Hence, upheld. D Corroboration of Accomplice-Need for-In the nature of supporting evid…”"
+  },
+  {
+   "id": 38049,
+   "side": "good",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "M SAMBASIVA RAO versus THE STATE OF ANDHRA PRADESH",
+   "cite": "2025 INSC 868 · 17.07.2025",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“M Sambasiva Rao v. The State of Andhra Pradesh the demand made to the complainant by the appellant. This does not satisfy the requirement that in trap cases where after a complaint is received, independent witnesses of the trap team are also required to confirm the demand made by the accused personally, which has not been done in the present case. Thus, the procedure of the trap case itself from the very inceptual st…”"
+  },
+  {
+   "id": 283123,
+   "side": "other",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Supreme Court",
+   "tag": "Nateeja ? · shabdon se mila",
+   "verified": false,
+   "title": "DMAI versus ",
+   "cite": "Crl.A. No.-000553-000553 - 1991 · 21.03.1995 · [\"REDDY,K. JAYACHANDRA (J)\"]",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: record mein nahi.",
+   "quote": "“http://JUDIS.NIC.IN SUPREME COURT OF INDIA Page 5 of 14 reason to reject the evidence of P. W. 1 who is the main witness regarding the demand of bribe and the acceptance of the same by A-2 on behalf of A-1 as directed by A-1.Learned counsel, however, submitted that there is no corroboration to the evidence of P.W.1 who is in the nature of an accomplice regarding the demand. 11. Since this is an argument which is freq…”"
+  },
+  {
+   "id": 37132,
+   "side": "good",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "MIR MUSTAFA ALI HASMI  versus THE STATE OF A.P.",
+   "cite": "2024 INSC 503 · 10.07.2024",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“Mir Mustafa Ali Hasmi v. The State of A.P. on the evidence of the complainant, PW-2 and DySP whereas the complainant and PW-2 being close friends, it can safely be assumed that PW-2 was an interested witness - No satisfactory evidence on record to establish that the appellant had actually handled the tainted currency notes as claimed by the complainant - No justification for the DySP to have straight away register th…”"
+  },
+  {
+   "id": 29458,
+   "side": "good",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Supreme Court",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "SELVARAJ versus STATE OF KARNATAKA",
+   "cite": "2015 INSC 580 · 18.08.2015",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“SELVARAJ V. STATE OF KARNATAKA (Criminal Appeal No.1172 of 2008) AUGUST 18, 2015 [H.L. DATTU, CJI, ARUN MISHRA AND AMITAVA ROY, JJ.) A B Prevention of Corruption Act, 1947 - s. 5(1)(d) - c Allegation of demand of illegal gratification against public servant-appellant - Trap laid and tainted money recovered from the possession of the appellant - However, death of complainant befC?re tt1e commencement of the trial -Acq…”"
+  },
+  {
+   "id": 28502,
+   "side": "bad",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "STATE OF PUNJAB versus MADAN MOHAN LAL VERMA",
+   "cite": "2013 INSC 530 · 12.08.2013",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“A STATE OF PUNJAB B v. MADAN MOHAN LAL VERMA (Criminal Appeal No. 2052 of 2010) AUGUST 12, 2013 (DR. B.S. CHAUHAN AND S.A. BOBDE, JJ.] PREVENTION OF CORRUPTION ACT, 1988: ss. 7 and 13(1)(d) read with s.13(2) - Conviction by trial C court, set aside by High Court - Held: Demand of illegal gratification is sine qua non for constituting an offence under the Act - Meie recovery of tainted money is not sufficient to convi…”"
+  },
+  {
+   "id": 29869,
+   "side": "bad",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Supreme Court",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "D. VELAYUTHAM versus STATE REP. BY INSPECTOR OF POLICE, SALEM TOWN, CHENNAI",
+   "cite": "2015 INSC 191 · 10.03.2015",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“[2015J 6-s'.c.R. 361 - D. VELAYUTHAM v. STATE REP. BY INSPECTOR OF POLICE, SALEM TOWN, CHENNAI A (Criminal Appeal No.787 Of 2011) B MARCH 10, 2015 [DIPAK MISRA AND VIKRAMAJIT SEN, JJ.] Prevention of Corruption Act, 1988- s. 13(1)(d) rw 13(2) - Penal Code, 1860 - s. 1208 - /llegal gratification - Trap C case - Multiple demanders in common bribe demand - Show cause notice against complainant for payment of excise duty …”"
+  },
+  {
+   "id": 82743,
+   "side": "good",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "CRLA/31/2006 of GANGA RAM PETWAL Vs STATE",
+   "cite": "CRLA/31/2006 · 12.05.2009",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“10. Learned counsel for the accused/appellant contended that the evidence of trap is not reliable and the conviction cannot be based on such evidence of the accused/appellant. Learned counsel for the accused/appellant contended that there is no evidence on record to establish the date, time and place for giving and taking the bribe. Learned counsel for the accused/appellant contended that there is no evidence on reco…”"
+  },
+  {
+   "id": 245946,
+   "side": "bad",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "BA1/1595/2023 of OM PRAKASH Vs STATE OF UTTARAKHAND",
+   "cite": "BA1/1595/2023 · 20.06.2024",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“State of Uttarakhand ...Respondent Present:- Mr. Lalit Sharma, Advocate for the applicant. Ms. Manisha Rana Singh, A.G.A. for the State. Hon'ble Ravindra Maithani, J. (Oral) Applicant is in judicial custody in Case Crime/FIR No. 05 of 2023, under Section 7 of the Prevention of Corruption Act, 1988, Police Station Vigilance Sector, District Dehradun. He has sought his release on bail. 2. Heard learned counsel for the …”"
+  },
+  {
+   "id": 86013,
+   "side": "other",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Nainital HC",
+   "tag": "Nipataara · shabdon se mila",
+   "verified": false,
+   "title": "BA2/61/2010 of YASHWANT SINGH RAWAT Vs STATE OF UTTARAKHAND",
+   "cite": "BA2/61/2010 · 11.06.2010",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Nipataara.",
+   "quote": "“formalities for conducting the trap, as provided under the Act, were also been carried out. Learned counsel for the applicant argued that the applicant has been falsely implicated. It was further submitted that the disputed cheque was already handed over to the complainant on 18.12.2009 as is clear from its receipt, hence there was no occasion for the applicant to demand the bribe of Rs.10,000/- in lieu of that chequ…”"
+  },
+  {
+   "id": 254133,
+   "side": "bad",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "C482/811/2022 of YASHBIR SINGH BISHT Vs STATE OF UTTARAKHAND",
+   "cite": "C482/811/2022 · 13.08.2025",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“2 reached the counter No.4 to obtain the registration certificate of commercial vehicle, the employee posted there namely Monu had asked a sum of Rs.6,000/-, however, he was told that the complainant has already deposited the prescribed fees of Rs.4200/-, however, the said employee Monu had informed that if he wanted registration certificate, he had to pay a sum of Rs.6,000/-, the said employee called the complainant…”"
+  },
+  {
+   "id": 235589,
+   "side": "good",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "BA1/717/2024 of NIPIN BINDAL Vs CENTRAL BUREAU OF INVESTIGATION CBI",
+   "cite": "BA1/717/2024 · 22.05.2024",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“2 complainant called the applicant and the applicant required the complainant to visit the office at 04:30 p.m. It is argued that when subsequently trap was laid, the co-accused was arrested with the money. It is argued that even the telephonic conversation allegedly done by the applicant is not recorded; it is not clear as to whether the applicant was speaking to the complainant or not; there is no voice record as s…”"
+  },
+  {
+   "id": 86814,
+   "side": "bad",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Nainital HC",
+   "tag": "Khilaf · shabdon se mila",
+   "verified": false,
+   "title": "BA1/18/2010 of MAHIPAL SINGH BASEDA Vs STATE OF UTTARAKHAND",
+   "cite": "BA1/18/2010 · 29.03.2010",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Khilaf.",
+   "quote": "“101 Kms to 107 Kms was done by the aforesaid complainant as contractor. Learned counsel for the accused/applicant argued that the applicant is an innocent person and has falsely been implicated in the case. He further argued that the trap was not organized as per rules. He also submitted that the I.O. has submitted the charge sheet in this case and now there is no chance of tampering with the evidence. Contrary to ab…”"
+  },
+  {
+   "id": 297397,
+   "side": "good",
+   "q": "(\"convict\" AND \"complain\") OR (\"convict\" AND \"done\") OR (\"convict\" AND \"trap\") OR (\"convict\" AND \"bribe\") OR (\"complain\" AND \"done\") OR (\"complain\" AND \"trap\") OR (\"complain\" AND \"bribe\") OR (\"done\" AND \"trap\") OR (\"done\" AND \"bribe\") OR (\"trap\" AND \"bribe\")",
+   "court": "Nainital HC",
+   "tag": "Paksh mein · shabdon se mila",
+   "verified": false,
+   "title": "ANKUSH KUMAR versus STATE OF UTTARAKHAND",
+   "cite": "BA1/1068/2026 · 22.09.2026 · [\"Hon'ble Mr. Justice Rakesh Thapliyal\"]",
+   "why": "Is case ke orders ke khaas shabd (convict, complain, done, trap, bribe) isi faisle ke paragraph mein. Court ka nateeja: Paksh mein.",
+   "quote": "“against the complainant which is nothing but out of malice. In addition to this, he submits that there is no independent or corroborative proof of demand of the bribe which is a condition precedent to establish an offence punishable under Section 7 of the Prevention of Corruption Act. Apart from this, it is submitted that the guidelines formulated for pre-trap preparation have not been followed and is completely bypa…”"
+  }
+ ],
+ "disclaimer": "Is case ke orders mein vishay saaf nahi likha (zyaadatar tareekh / kaam-kaaj). Ye faisle orders ke khaas shabdon se mile hain, isliye milaan kamzor ho sakta hai — advocate jaanch lein. Quote faisle ka asli paragraph hai. Behtar nateeje ke liye Khoj mein case ki baat likhein."
+}
