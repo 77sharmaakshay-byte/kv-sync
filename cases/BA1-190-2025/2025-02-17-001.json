@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/190/2025:2025-02-17-001",
+ "title": "NITIN versus STATE OF UTTARAKHAND",
+ "petitioner": "NITIN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/190/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-02-17",
+ "cnr": "UKHC010012782025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/190/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmwlUDg94mrkVrkQUBS3ELMhyeNbjVjfUi1HAEltXJ7lI&caseno=BA1/190/2025&cCode=1&cino=UKHC010012782025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "67fe62184a639b6122848ad140479d51bec224d67dd46febc33cf64467bef2a4",
+ "fetched_at": "2026-12-28T07:59:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

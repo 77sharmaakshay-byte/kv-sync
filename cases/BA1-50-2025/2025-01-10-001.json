@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/50/2025:2025-01-10-001",
+ "title": "RIHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "RIHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/50/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-01-10",
+ "cnr": "UKHC010005152025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/50/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm1vOnVq2Kc%2FGS0sarvdloDyWNzvlrJL%2FevRYTb2mOeF%2F&caseno=BA1/50/2025&cCode=1&cino=UKHC010005152025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "965c086cb36a2832dc5821e2a71f0fc9361013981767ae8a466a89080e5fe69f",
+ "fetched_at": "2026-12-28T08:00:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

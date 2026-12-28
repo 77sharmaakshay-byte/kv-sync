@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2120/2024:2025-05-05-003",
+ "title": "AMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2120/2024",
+ "case_type": "BA1",
+ "decision_date": "2025-05-05",
+ "cnr": "UKHC010176162024",
+ "doc_kind": "order",
+ "order_type": "BA1/2120/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcPssvuvss0nlzO6KGhG%2BK3Vy1YZz1jFUN%2FvcOjJzN2S3&caseno=BA1/2120/2024&cCode=1&cino=UKHC010176162024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2b75f09aae3ac918580cd1ae8644601fb64156dc2fa41f4b716099a309e76213",
+ "fetched_at": "2026-12-28T08:03:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

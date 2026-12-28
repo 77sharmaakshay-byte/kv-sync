@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/239/2025:2025-03-18-002",
+ "title": "SAHWAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SAHWAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/239/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-03-18",
+ "cnr": "UKHC010014382025",
+ "doc_kind": "order",
+ "order_type": "BA1/239/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm%2Byr2E9Lir9Mtah4dHo1zycAYszMHYSMhecs2Ew7huLR&caseno=BA1/239/2025&cCode=1&cino=UKHC010014382025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8117044f2824dbd300f52cbc2f3fdd298b5e05aa888283e27abe07571b661fce",
+ "fetched_at": "2026-12-28T07:59:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

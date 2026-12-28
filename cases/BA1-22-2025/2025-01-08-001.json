@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/22/2025:2025-01-08-001",
+ "title": "SUSHIL versus STATE OF UTTARAKHAND",
+ "petitioner": "SUSHIL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/22/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-01-08",
+ "cnr": "UKHC010002152025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/22/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm%2FDParyekl2CPUhMhxacpYGWXMCgVMAxuY4QDwintdD6&caseno=BA1/22/2025&cCode=1&cino=UKHC010002152025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a49b24b818b90487ad037a1164dbf527db5ac77484e5466d58a22bc6112b2ccf",
+ "fetched_at": "2026-12-28T08:00:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

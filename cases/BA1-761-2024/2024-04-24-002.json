@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/761/2024:2024-04-24-002",
+ "title": "TEJPAL versus STATE OF UTTARAKHAND",
+ "petitioner": "TEJPAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/761/2024",
+ "case_type": "BA1",
+ "decision_date": "2024-04-24",
+ "cnr": "UKHC010058782024",
+ "doc_kind": "order",
+ "order_type": "BA1/761/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcFCB3U64gV5znJzHe9suEcPX8b13pAfzFHArc5gLy4E9&caseno=BA1/761/2024&cCode=1&cino=UKHC010058782024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9fefbc9c344dd96eda94532f1dc266620ddb633b842e066dbe05860ff8d87b14",
+ "fetched_at": "2026-12-28T08:12:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2275/2023:2023-10-18-001",
+ "title": "RUSTAM versus STATE OF UTTARAKHAND",
+ "petitioner": "RUSTAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2275/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-10-18",
+ "cnr": "UKHC010169592023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/2275/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY2F%2FCvKyPRW0aqqjYMeYvqyPiyBJlZPhAz7QIwDh2ZjH&caseno=BA1/2275/2023&cCode=1&cino=UKHC010169592023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8afb6ebfdd764a24af2a22a844297024809318d20bce3e248665ac41ec69244d",
+ "fetched_at": "2026-12-28T08:20:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

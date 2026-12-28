@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1841/2023:2023-12-11-002",
+ "title": "IMRAN versus STATE OF UTTARAKHAND",
+ "petitioner": "IMRAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1841/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-12-11",
+ "cnr": "UKHC010132962023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1841/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYy65glmOx0v%2BdfK3g4vIWWKcYhMB6yGHF2V0hJFFaLTF&caseno=BA1/1841/2023&cCode=1&cino=UKHC010132962023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "710bfda13c6f2e8f5d329372fbe526184a9e17448b46fb9d3c40cb8405edee0b",
+ "fetched_at": "2026-12-28T08:22:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2053/2023:2023-09-21-001",
+ "title": "SALMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SALMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2053/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-09-21",
+ "cnr": "UKHC010152582023",
+ "doc_kind": "order",
+ "order_type": "BA1/2053/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYwU9Gsbbx64YjEVWSHWJOc5xg4aXHls0hIOfL%2BVX9yuK&caseno=BA1/2053/2023&cCode=1&cino=UKHC010152582023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a85d3c9d92cc5c4d71630c7e321133b02578bf09cce9d32f3a90526af641c20b",
+ "fetched_at": "2026-12-28T08:22:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/2789/2023:2023-12-29-001",
+ "title": "SONU versus STATE OF UTTARAKHAND",
+ "petitioner": "SONU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/2789/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-12-29",
+ "cnr": "UKHC010207602023",
+ "doc_kind": "order",
+ "order_type": "BA1/2789/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY5YZdttrBR8gzIBt9%2BnUMFdMBhqmugTCgDq2jIdfjvCA&caseno=BA1/2789/2023&cCode=1&cino=UKHC010207602023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c7b87ac47b4a30f6a0178c19c3f995fcce2cfcb4afdeaa816426c29e86b29ece",
+ "fetched_at": "2026-12-28T08:20:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

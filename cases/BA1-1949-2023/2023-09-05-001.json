@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1949/2023:2023-09-05-001",
+ "title": "JUBER versus STATE OF UTTARAKHAND",
+ "petitioner": "JUBER",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1949/2023",
+ "case_type": "BA1",
+ "decision_date": "2023-09-05",
+ "cnr": "UKHC010142042023",
+ "doc_kind": "judgment",
+ "order_type": "BA1/1949/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY69cQ2bV1Q36gKWfLj4luTeZAdGJZDPPzLkcfNKozSIL&caseno=BA1/1949/2023&cCode=1&cino=UKHC010142042023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "db88c03968c77db78e074f1b63baa6c9a577feb6f24a30de6e31c6ea9e9e1110",
+ "fetched_at": "2026-12-28T08:21:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

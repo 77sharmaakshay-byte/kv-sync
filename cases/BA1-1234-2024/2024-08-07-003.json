@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1234/2024:2024-08-07-003",
+ "title": "RAMESH NATH versus STATE OF UTTARAKHAND",
+ "petitioner": "RAMESH NATH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1234/2024",
+ "case_type": "BA1",
+ "decision_date": "2024-08-07",
+ "cnr": "UKHC010097692024",
+ "doc_kind": "order",
+ "order_type": "BA1/1234/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcL3MvwYibjDBpfUzOuTJXxvuAK3jlTAyo5656uvHc7Q2&caseno=BA1/1234/2024&cCode=1&cino=UKHC010097692024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "603c239f55f15f8a0356737ec26f107eb0e0a4c9a3f1d1ac99f443cf1f6cb134",
+ "fetched_at": "2026-12-28T08:11:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

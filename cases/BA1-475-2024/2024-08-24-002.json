@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/475/2024:2024-08-24-002",
+ "title": "FARMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "FARMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/475/2024",
+ "case_type": "BA1",
+ "decision_date": "2024-08-24",
+ "cnr": "UKHC010037042024",
+ "doc_kind": "order",
+ "order_type": "BA1/475/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcDe4BVEiwHNMSRrC9PIaPZy4wouCeUR1sQ8lv3CRQT7V&caseno=BA1/475/2024&cCode=1&cino=UKHC010037042024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a8e488bc9fd384d52d8732489b032a21a9bb949eb6d3ae146f3729e2c295fe14",
+ "fetched_at": "2026-12-28T08:14:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

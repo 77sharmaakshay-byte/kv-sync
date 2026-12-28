@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/55/2025:2025-01-10-001",
+ "title": "SHADAB versus STATE OF UTTARAKHAND",
+ "petitioner": "SHADAB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/55/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-01-10",
+ "cnr": "UKHC010005282025",
+ "doc_kind": "judgment",
+ "order_type": "BA1/55/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm%2Bjf7gmXFMMphYXBa52WFJOegt2Kr06q0ddRX6E5ACXp&caseno=BA1/55/2025&cCode=1&cino=UKHC010005282025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6682c68540a3ac4eec812fc1de488c733d7d4a41997a514d47b2f4133753dfde",
+ "fetched_at": "2026-12-28T08:00:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

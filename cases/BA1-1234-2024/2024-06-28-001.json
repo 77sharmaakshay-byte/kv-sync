@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1234/2024:2024-06-28-001",
+ "title": "RAMESH NATH versus STATE OF UTTARAKHAND",
+ "petitioner": "RAMESH NATH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1234/2024",
+ "case_type": "BA1",
+ "decision_date": "2024-06-28",
+ "cnr": "UKHC010097692024",
+ "doc_kind": "order",
+ "order_type": "BA1/1234/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcL3MvwYibjDBpfUzOuTJXxtDMxJDZB3rbKcugqjlS912&caseno=BA1/1234/2024&cCode=1&cino=UKHC010097692024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "97abe06d66715e665fbe8c8117999fa9d4dced7fac8d0cde6ad160664ff44515",
+ "fetched_at": "2026-12-28T08:11:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

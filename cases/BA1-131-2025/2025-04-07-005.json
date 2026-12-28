@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/131/2025:2025-04-07-005",
+ "title": "TALIB versus STATE OF UTTARAKHAND",
+ "petitioner": "TALIB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/131/2025",
+ "case_type": "BA1",
+ "decision_date": "2025-04-07",
+ "cnr": "UKHC010009562025",
+ "doc_kind": "order",
+ "order_type": "BA1/131/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm6V6ws2wuu7zKpEZ6RXUjBNe48c7mfvu%2B2KsSh6nVLX6&caseno=BA1/131/2025&cCode=1&cino=UKHC010009562025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "27bb9874f2f2f543e70a8b2261d768028f71cd5be13788669244b3bdb4577ef3",
+ "fetched_at": "2026-12-28T08:00:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

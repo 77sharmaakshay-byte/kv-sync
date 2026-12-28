@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA1/1104/2024:2024-06-13-001",
+ "title": "SADIK versus STATE OF UTTARAKHAND",
+ "petitioner": "SADIK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA1/1104/2024",
+ "case_type": "BA1",
+ "decision_date": "2024-06-13",
+ "cnr": "UKHC010086402024",
+ "doc_kind": "order",
+ "order_type": "BA1/1104/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcIfEQhI2jugwUBcKeaKvgqjckTUZAzGbkelURqkZd3OG&caseno=BA1/1104/2024&cCode=1&cino=UKHC010086402024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "620f08ae4c30d56ae39fbe2201d90e3909ac577cc703d1654bb6bc947d5a2cc5",
+ "fetched_at": "2026-12-28T08:10:42+00:00",
+ "fetched_by": "fetch_live.py"
+}
