@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/636/2023:2023-08-04-001",
+ "title": "VASEEM versus STATE OF UTTARAKHAND",
+ "petitioner": "VASEEM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/636/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-08-04",
+ "cnr": "UKHC010124522023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/636/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BhfmmCYIMRTQVKoQ0QAzDU7cK8FxH8CUwCz2DCjTyEl&caseno=ABA/636/2023&cCode=1&cino=UKHC010124522023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e978944871245ff5c1a681632a59b3086d252b7fd344d1f8d1960c211faa7bfb",
+ "fetched_at": "2026-12-29T10:11:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

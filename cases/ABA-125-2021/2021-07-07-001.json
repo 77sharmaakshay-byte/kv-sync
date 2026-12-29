@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/125/2021:2021-07-07-001",
+ "title": "SHABBIR versus STATE OF UTTARAKHAND",
+ "petitioner": "SHABBIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/125/2021",
+ "case_type": "ABA",
+ "decision_date": "2021-07-07",
+ "cnr": "UKHC010076172021",
+ "doc_kind": "judgment",
+ "order_type": "ABA/125/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkARul%2BXSbQL6%2BQ9YqcX5E7DwhlnWHn%2F6M26uhY6gDsjS&caseno=ABA/125/2021&cCode=1&cino=UKHC010076172021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ed49a5df1304e7134a55ad1c85edeca2238e93fbdb5c4ee74fa6685927b86b0c",
+ "fetched_at": "2026-12-29T10:11:42+00:00",
+ "fetched_by": "fetch_live.py"
+}

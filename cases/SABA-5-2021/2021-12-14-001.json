@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SABA/5/2021:2021-12-14-001",
+ "title": "SANJAY VASHISHTH versus STATE OF UTTARAKHAND",
+ "petitioner": "SANJAY VASHISHTH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SABA/5/2021",
+ "case_type": "SABA",
+ "decision_date": "2021-12-14",
+ "cnr": "UKHC010152602021",
+ "doc_kind": "judgment",
+ "order_type": "SABA/5/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkAKHzDBhdTZ6QhWtwBsRYx4f95fbR3u1v6tkuMNrtMkn&caseno=SABA/5/2021&cCode=1&cino=UKHC010152602021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3948c8033db5baf6612e5f37832bb7df423a8d4be6d8d8f0620e24de2a43ebe1",
+ "fetched_at": "2026-12-29T10:13:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1022/2023:2023-11-09-001",
+ "title": "RIYAZ versus STATE OF UTTARAKHAND",
+ "petitioner": "RIYAZ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1022/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-11-09",
+ "cnr": "UKHC010182642023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1022/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY4xJkWvWEsVDUn%2Ft3wA%2BgdSWjEJ6Fb%2B%2B94RRauJlDG%2BD&caseno=ABA/1022/2023&cCode=1&cino=UKHC010182642023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "bb678c7b682bbac29f7517f61d88729a6adffcb92a34b86fc24bca64e57ee8cc",
+ "fetched_at": "2026-12-29T10:06:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

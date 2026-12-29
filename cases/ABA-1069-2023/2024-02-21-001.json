@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1069/2023:2024-02-21-001",
+ "title": "ADNAN versus STATE OF UTTARAKHAND",
+ "petitioner": "ADNAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1069/2023",
+ "case_type": "ABA",
+ "decision_date": "2024-02-21",
+ "cnr": "UKHC010189022023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1069/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzgq11nB2cmwOuZH2EPAi5yt6AvcdORN%2F90MJVb1Mv9y&caseno=ABA/1069/2023&cCode=1&cino=UKHC010189022023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "42f9ff15fc6110ee9763090613a6a52d9e134e21409277525ba9470c2418f568",
+ "fetched_at": "2026-12-29T10:06:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

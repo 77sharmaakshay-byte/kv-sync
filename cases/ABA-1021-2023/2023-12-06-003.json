@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1021/2023:2023-12-06-003",
+ "title": "MOMINA versus STATE OF UTTARAKHAND",
+ "petitioner": "MOMINA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1021/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-12-06",
+ "cnr": "UKHC010182632023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1021/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY7YhWDf96TulIZ%2BEyxOb4P8bp8O06t4HS%2ByynQgtaMWQ&caseno=ABA/1021/2023&cCode=1&cino=UKHC010182632023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1c7bf6659393f38ae65f108040b4dfa4d72bf3f8a3eac06d5e20a882ead86b3d",
+ "fetched_at": "2026-12-29T10:09:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

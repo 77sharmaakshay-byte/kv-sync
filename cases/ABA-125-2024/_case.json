@@ -1,0 +1,75 @@
+{
+ "cnr_number": "UKHC010018012024",
+ "case_type": "ABA",
+ "filing_number": "ABA /999/2024",
+ "filing_date": "2024-02-14",
+ "registration_number": "ABA /125/2024",
+ "registration_date": "2024-02-14",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2024-02-16",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "TOFIK",
+   "advocate": "GAURAV SINGH"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "379,411,414,34"
+  },
+  {
+   "act": "Code of Criminal Procedure, 1973 (Act No. 2 of 1974)",
+   "sections": "41/102"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2024-02-15",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-02-16",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-02-15",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2024-02-16",
+   "order_type": "ABA/125/2024",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcDsp7xhf1NTm9cxxpJFfdKBqPJl5wUihY5kF8oYuLpBc&caseno=ABA/125/2024&cCode=1&cino=UKHC010018012024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

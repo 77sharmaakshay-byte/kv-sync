@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SABA/43/2025:2026-01-09-004",
+ "title": "KHALID versus STATE OF UTTARAKHAND",
+ "petitioner": "KHALID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SABA/43/2025",
+ "case_type": "SABA",
+ "decision_date": "2026-01-09",
+ "cnr": "UKHC010148202025",
+ "doc_kind": "judgment",
+ "order_type": "SABA/43/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm0ON4TWoJgCZDcDNC2SLoTI0HAENF9LtEoQOPHoej3DW&caseno=SABA/43/2025&cCode=1&cino=UKHC010148202025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "714c2e1bf362c75fa522dec405165960b697528133a858496ee9eef805b6d6a4",
+ "fetched_at": "2026-12-29T10:15:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

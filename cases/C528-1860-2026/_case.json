@@ -6,7 +6,7 @@
  "registration_number": "C528 /1860/2026",
  "registration_date": "2026-08-19",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-14",
+ "next_hearing_date": "2027-02-15",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
@@ -43,15 +43,22 @@
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
+   "hearing_date": "2027-02-15",
+   "business_date": "2026-12-14",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
    "hearing_date": null,
-   "business_date": null,
+   "business_date": "2026-09-23",
    "purpose": "PERSONAL APPEARANCE -4",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": null,
-   "business_date": "2026-09-23",
+   "business_date": null,
    "purpose": "PERSONAL APPEARANCE -4",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -72,14 +79,14 @@
   },
   {
    "hearing_date": "2026-09-10",
-   "business_date": "2026-08-21",
+   "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
    "hearing_date": "2026-09-10",
-   "business_date": null,
+   "business_date": "2026-08-21",
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -109,6 +116,15 @@
    "order_type": "C528/1860/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQivjVdwKGfjU5hYyjZv4omTn%2B7rB%2FQfkJiaY4ing6eVz&caseno=C528/1860/2026&cCode=1&cino=UKHC010149172026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-14",
+   "order_type": "C528/1860/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQivjVdwKGfjU5hYyjZv4omQHHh8HzCGHUv6pHYFm%2BNht&caseno=C528/1860/2026&cCode=1&cino=UKHC010149172026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

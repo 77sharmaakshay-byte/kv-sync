@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1156/2023:2023-12-28-001",
+ "title": "SANAVVAR versus STATE OF UTTARAKHAND",
+ "petitioner": "SANAVVAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1156/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-12-28",
+ "cnr": "UKHC010206812023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1156/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY4gWK6V%2BEeDP37FDGFZrwU6ACKFwf%2FYmNC0ttiTF1ljn&caseno=ABA/1156/2023&cCode=1&cino=UKHC010206812023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c28863c5283adc42e10bad9d1e3845cda4de992f8e9c2191b651a7298e3d6fa5",
+ "fetched_at": "2026-12-29T10:07:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

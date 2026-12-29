@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SABA/2/2026:2026-01-06-001",
+ "title": "JULFUKAR versus STATE OF UTTARAKHAND",
+ "petitioner": "JULFUKAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "SABA/2/2026",
+ "case_type": "SABA",
+ "decision_date": "2026-01-06",
+ "cnr": "UKHC010001352026",
+ "doc_kind": "judgment",
+ "order_type": "SABA/2/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQkZCc5TOjaypyZ8fm7OHhykxaFTg2JOfUrLwNs99AikM&caseno=SABA/2/2026&cCode=1&cino=UKHC010001352026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "12d91f16bc51b839890fd21fee1ce4a435676c48da978c8498a737709375bd2e",
+ "fetched_at": "2026-12-29T10:12:27+00:00",
+ "fetched_by": "fetch_live.py"
+}

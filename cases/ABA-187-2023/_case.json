@@ -1,0 +1,80 @@
+{
+ "cnr_number": "UKHC010043222023",
+ "case_type": "ABA",
+ "filing_number": "ABA /2416/2023",
+ "filing_date": "2023-03-22",
+ "registration_number": "ABA /187/2023",
+ "registration_date": "2023-03-22",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2023-06-15",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Kumar Verma",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "YURAJ SINGH",
+   "advocate": "GAURAV SINGH"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "406"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2023-03-23",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-06-15",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2023-06-15",
+   "business_date": "2023-03-23",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2023-03-23",
+   "order_type": "ABA/187/2023",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzAm6A7h%2BiPj5Ds1biFkyzH8jnz%2Bxyo4zNBIaKSG6u8V&caseno=ABA/187/2023&cCode=1&cino=UKHC010043222023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-06-15",
+   "order_type": "ABA/187/2023",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzAm6A7h%2BiPj5Ds1biFkyzGXVhXbJOHRJdj9UpJ1sJyb&caseno=ABA/187/2023&cCode=1&cino=UKHC010043222023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

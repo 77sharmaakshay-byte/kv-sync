@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/66/2020:2020-12-17-001",
+ "title": "MEHARBAN versus STATE OF UTTARKHAND",
+ "petitioner": "MEHARBAN",
+ "respondent": "STATE OF UTTARKHAND",
+ "case_no": "ABA/66/2020",
+ "case_type": "ABA",
+ "decision_date": "2020-12-17",
+ "cnr": "UKHC010131702020",
+ "doc_kind": "judgment",
+ "order_type": "ABA/66/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjNkfvI1I82HjSMsFcxFrJlK4Y6bW6vSoy66sJCKyuCrA&caseno=ABA/66/2020&cCode=1&cino=UKHC010131702020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4cc57f70f58ecf7662043574dfbef334b87179102914d4864da0839ae67d1dfb",
+ "fetched_at": "2026-12-29T10:13:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

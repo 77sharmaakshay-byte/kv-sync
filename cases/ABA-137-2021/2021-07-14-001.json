@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/137/2021:2021-07-14-001",
+ "title": "ARIF versus STATE OF UTTARAKHAND",
+ "petitioner": "ARIF",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/137/2021",
+ "case_type": "ABA",
+ "decision_date": "2021-07-14",
+ "cnr": "UKHC010079612021",
+ "doc_kind": "order",
+ "order_type": "ABA/137/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkET128WYmM7Wl7ur6kIYMTbhU3FSaKsnCtxqZhO3OTiI&caseno=ABA/137/2021&cCode=1&cino=UKHC010079612021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4e902a158df14a562dca683519b236a2afbe671fdddbe878306f70cbad0e21b5",
+ "fetched_at": "2026-12-29T10:11:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

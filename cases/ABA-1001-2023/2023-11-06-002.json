@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1001/2023:2023-11-06-002",
+ "title": "MOHD. ASHU versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD. ASHU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1001/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-11-06",
+ "cnr": "UKHC010178902023",
+ "doc_kind": "order",
+ "order_type": "ABA/1001/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY2CmEOZU6UpF3ZU40YSKiR8fqhFwpKJ2ThjN3qbuSSlB&caseno=ABA/1001/2023&cCode=1&cino=UKHC010178902023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "be33abdd8209e5729ec2a895d7ffc273b998d1df8dc6be634790aa811a9df20d",
+ "fetched_at": "2026-12-29T10:06:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

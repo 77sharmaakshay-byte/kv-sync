@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/25/2021:2021-02-04-001",
+ "title": "SATTAR versus STATE OF UTTARKAHAND",
+ "petitioner": "SATTAR",
+ "respondent": "STATE OF UTTARKAHAND",
+ "case_no": "ABA/25/2021",
+ "case_type": "ABA",
+ "decision_date": "2021-02-04",
+ "cnr": "UKHC010015212021",
+ "doc_kind": "judgment",
+ "order_type": "ABA/25/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBZCoCqgVlkzu5amTB8Y4vw%2FKjLqL6n%2B7h4Qiv%2BCsrPt&caseno=ABA/25/2021&cCode=1&cino=UKHC010015212021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "63115c422c66d682000baa144002f4dd651cbf9ec8e4b7c5257003f1ab964ed9",
+ "fetched_at": "2026-12-29T10:13:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

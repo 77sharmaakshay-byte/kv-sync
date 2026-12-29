@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/926/2023:2023-10-10-001",
+ "title": "MAHRUBA versus STATE OF UTTARAKHAND",
+ "petitioner": "MAHRUBA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/926/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-10-10",
+ "cnr": "UKHC010163522023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/926/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2FK3aU9Z937JhGZNI93QSUowfmBJ14Aar31W7oJDggXA&caseno=ABA/926/2023&cCode=1&cino=UKHC010163522023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3b6fea45899a78c2eb317d3135ceb1efa2382bce5c44fea37281d5c209b2af09",
+ "fetched_at": "2026-12-29T10:07:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

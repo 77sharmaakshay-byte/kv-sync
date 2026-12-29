@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1081/2023:2024-04-02-003",
+ "title": "AMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "AMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1081/2023",
+ "case_type": "ABA",
+ "decision_date": "2024-04-02",
+ "cnr": "UKHC010192012023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1081/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYyQBEwuuKQdiUgR2mMvWzlmJtSCoMsAOkxRgu3pGtQPC&caseno=ABA/1081/2023&cCode=1&cino=UKHC010192012023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "aaf8dcde953bf0da322bf511bb05e95ac0f132f315fc3ead3658a7d9a958da01",
+ "fetched_at": "2026-12-29T10:08:20+00:00",
+ "fetched_by": "fetch_live.py"
+}

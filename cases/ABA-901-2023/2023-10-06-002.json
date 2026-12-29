@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/901/2023:2023-10-06-002",
+ "title": "YUSUF versus STATE OF UTTARAKHAND",
+ "petitioner": "YUSUF",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/901/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-10-06",
+ "cnr": "UKHC010160592023",
+ "doc_kind": "order",
+ "order_type": "ABA/901/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY9Jro3%2F2DSe9YneZ9BYchPXHAs0UqvUHz9w%2BBjY4pu8I&caseno=ABA/901/2023&cCode=1&cino=UKHC010160592023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f3610762671afd6c3ca51148ab1fdb5865986e4d0e5e7cabb968bc322fc81a35",
+ "fetched_at": "2026-12-29T10:07:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/74/2022:2022-04-21-001",
+ "title": "ANKIT versus STATE OF UTTARAKHAND",
+ "petitioner": "ANKIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/74/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-04-21",
+ "cnr": "UKHC010048762022",
+ "doc_kind": "order",
+ "order_type": "ABA/74/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT06W4aiS7MLLqWXACSBHH6KNrT8nCsuzYrWjtgKSgtNN7&caseno=ABA/74/2022&cCode=1&cino=UKHC010048762022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f0dbf4c96dbc1df1717f0154368e14cc6faf045ccd75ff8d31a839708cdb4baf",
+ "fetched_at": "2026-12-29T10:11:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1163/2023:2023-12-29-001",
+ "title": "NOOR ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "NOOR ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1163/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-12-29",
+ "cnr": "UKHC010207912023",
+ "doc_kind": "order",
+ "order_type": "ABA/1163/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8zJfAEByieUEJ%2BmP8e46%2BikV948Li7wRzMDxtGCfq1f&caseno=ABA/1163/2023&cCode=1&cino=UKHC010207912023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0a24afe3451275b85367fe6211068e89f39ac3cdb85f026c98a9f91b64760765",
+ "fetched_at": "2026-12-29T10:05:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

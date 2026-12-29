@@ -1,0 +1,20 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/19/2019:2019-02-19-001",
+ "title": "RUSTAM versus STATE OF UTTARAKHAND",
+ "petitioner": "RUSTAM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/19/2019",
+ "case_type": "ABA",
+ "decision_date": "2019-02-19",
+ "cnr": "UKHC010021542019",
+ "doc_kind": "judgment",
+ "order_type": "ABA/19/2019",
+ "judges": null,
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF7XKkQgjYYR2z7HGL664GvoR1VurCBB1ZOGuqwDXT0Ki&caseno=ABA/19/2019&cCode=1&cino=UKHC010021542019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "25b24adbad7156a7af188797bc68af954ec798244d8088bfc40cbed8898f4d65",
+ "fetched_at": "2026-12-29T10:14:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

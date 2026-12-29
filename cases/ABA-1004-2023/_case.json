@@ -1,0 +1,80 @@
+{
+ "cnr_number": "UKHC010180052023",
+ "case_type": "ABA",
+ "filing_number": "ABA /9979/2023",
+ "filing_date": "2023-11-06",
+ "registration_number": "ABA /1004/2023",
+ "registration_date": "2023-11-06",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2023-12-18",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "RAHUL CHOUDHARY",
+   "advocate": "GAURAV SINGH"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "323,427,452,504,506"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2023-11-07",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-12-18",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2023-12-18",
+   "business_date": "2023-11-07",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2023-11-07",
+   "order_type": "ABA/1004/2023",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY6XGtrNr1%2B1fpZoVtthboSvrTBtc0azrIF4Py9Bdp4%2BS&caseno=ABA/1004/2023&cCode=1&cino=UKHC010180052023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-12-18",
+   "order_type": "ABA/1004/2023",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY6XGtrNr1%2B1fpZoVtthboSudk1fYgQFdY%2B4UivOM%2Bq5T&caseno=ABA/1004/2023&cCode=1&cino=UKHC010180052023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

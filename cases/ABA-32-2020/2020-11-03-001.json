@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/32/2020:2020-11-03-001",
+ "title": "IRFAN versus STATE OF UTTARAKHAND",
+ "petitioner": "IRFAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/32/2020",
+ "case_type": "ABA",
+ "decision_date": "2020-11-03",
+ "cnr": "UKHC010112012020",
+ "doc_kind": "judgment",
+ "order_type": "ABA/32/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjONHf6zBbZlSsfmHk5A3D56sa8b9KouWuxnQcldViLRl&caseno=ABA/32/2020&cCode=1&cino=UKHC010112012020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "13329ccd7821e106f0e0aa3f33b0e37344d98d273df0c7d55e4ea96aa9bf4694",
+ "fetched_at": "2026-12-29T10:14:06+00:00",
+ "fetched_by": "fetch_live.py"
+}

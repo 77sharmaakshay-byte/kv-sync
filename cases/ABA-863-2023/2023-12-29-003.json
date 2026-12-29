@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/863/2023:2023-12-29-003",
+ "title": "MOHD. BABAR versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD. BABAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/863/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-12-29",
+ "cnr": "UKHC010156402023",
+ "doc_kind": "order",
+ "order_type": "ABA/863/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY2rjBlNAK911YPPlM9eFKMnTOCfA7s3YXxcR166uXfxs&caseno=ABA/863/2023&cCode=1&cino=UKHC010156402023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ae6da251ce7da5e5dec12e9ec00976e5d30347f2688e30daf4b30c72668bd85b",
+ "fetched_at": "2026-12-29T10:10:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/43/2020:2020-11-26-001",
+ "title": "MURTAJA versus STATE OF UTTARAKHAND",
+ "petitioner": "MURTAJA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/43/2020",
+ "case_type": "ABA",
+ "decision_date": "2020-11-26",
+ "cnr": "UKHC010120592020",
+ "doc_kind": "judgment",
+ "order_type": "ABA/43/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDHy68zDE3rPweAtnVRwrI7ar44T46%2F%2BOy1YKMJH8gSs&caseno=ABA/43/2020&cCode=1&cino=UKHC010120592020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "70959f96eba74791e68e27f199bce3a2b785d9def28fafc8719daf58c7a6d1b9",
+ "fetched_at": "2026-12-29T10:12:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/963/2023:2023-10-19-002",
+ "title": "PRAVEJ versus STATE OF UTTARAKHAND",
+ "petitioner": "PRAVEJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/963/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-10-19",
+ "cnr": "UKHC010171172023",
+ "doc_kind": "order",
+ "order_type": "ABA/963/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY9GPblprOef60VK6Qx%2FMLNcIKKM0mLVGXmehRRqTUgYN&caseno=ABA/963/2023&cCode=1&cino=UKHC010171172023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c4d3c5aa726a9c3296d6dafe3cccd9b2b07d78ddcac1813fbdd1c4ec9305e63f",
+ "fetched_at": "2026-12-29T10:07:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

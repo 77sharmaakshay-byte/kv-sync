@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/24/2022:2022-02-08-001",
+ "title": "BHUSHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "BHUSHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/24/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-02-08",
+ "cnr": "UKHC010016672022",
+ "doc_kind": "order",
+ "order_type": "ABA/24/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0x%2BW1DYlptsDtYO7pNM6dkzMqYaGng3NOxsI3OzCrydo&caseno=ABA/24/2022&cCode=1&cino=UKHC010016672022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "945c596bd3ed83c81ad3de1b5497419aa9b24189f0c626f65e1f94b104b99148",
+ "fetched_at": "2026-12-29T10:13:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

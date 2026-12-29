@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/156/2022:2023-08-24-012",
+ "title": "RESHAMA versus STATE OF UTTARAKHAND",
+ "petitioner": "RESHAMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/156/2022",
+ "case_type": "ABA",
+ "decision_date": "2023-08-24",
+ "cnr": "UKHC010100002022",
+ "doc_kind": "order",
+ "order_type": "ABA/156/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT00UCUxk3Z0LeY88uHmIfvjbvL5kGPgbB9jElcC%2FaCrwK&caseno=ABA/156/2022&cCode=1&cino=UKHC010100002022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f3bfb18313c99a610e21e689c03a6205c23e1e16dea3d39217c73e8c781a2788",
+ "fetched_at": "2026-12-29T10:11:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

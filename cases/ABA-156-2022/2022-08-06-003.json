@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/156/2022:2022-08-06-003",
+ "title": "RESHAMA versus STATE OF UTTARAKHAND",
+ "petitioner": "RESHAMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/156/2022",
+ "case_type": "ABA",
+ "decision_date": "2022-08-06",
+ "cnr": "UKHC010100002022",
+ "doc_kind": "order",
+ "order_type": "ABA/156/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT00UCUxk3Z0LeY88uHmIfvjYIaIogs7GaQiPoVjPW8QrS&caseno=ABA/156/2022&cCode=1&cino=UKHC010100002022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "097f06a12bbf2ecaa4dfb6a4d5a02a719949f488876e612e62106ed4ecd938c4",
+ "fetched_at": "2026-12-29T10:11:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

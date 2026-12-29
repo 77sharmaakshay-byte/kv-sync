@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/1114/2019:2019-05-28-004",
+ "title": "NISHA MATHUR versus MEDICAL COUNCIL OF INDIA",
+ "petitioner": "NISHA MATHUR",
+ "respondent": "MEDICAL COUNCIL OF INDIA",
+ "case_no": "WPMS/1114/2019",
+ "case_type": "WPMS",
+ "decision_date": "2019-05-28",
+ "cnr": "UKHC010058742019",
+ "doc_kind": "order",
+ "order_type": "WPMS/1114/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFxPgon%2FwxdZJRiyRRbVSGCx7aiKOm1Enl%2FPJ%2FlsEMCI%2F&caseno=WPMS/1114/2019&cCode=1&cino=UKHC010058742019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2ec36ec2106446b3de8fc1480f491bec6ef3797a503554e54ee4626fce6dcd9a",
+ "fetched_at": "2026-12-29T10:28:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

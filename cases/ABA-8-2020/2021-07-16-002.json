@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/8/2020:2021-07-16-002",
+ "title": "ISRAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ISRAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/8/2020",
+ "case_type": "ABA",
+ "decision_date": "2021-07-16",
+ "cnr": "UKHC010088222020",
+ "doc_kind": "judgment",
+ "order_type": "ABA/8/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjLwwh6olvujOW4qA5x66dh7wJarq4qj2mplok%2FhRHhWR&caseno=ABA/8/2020&cCode=1&cino=UKHC010088222020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b6ab1408ac53d320458f750fa789aefed7f7d0ff0d9982d7c9ae51e5a452c779",
+ "fetched_at": "2026-12-29T10:12:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

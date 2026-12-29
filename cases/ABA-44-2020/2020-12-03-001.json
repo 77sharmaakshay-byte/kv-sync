@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/44/2020:2020-12-03-001",
+ "title": "PRINCE RAJ TYAGI versus STATE OF UTTARAKHAND",
+ "petitioner": "PRINCE RAJ TYAGI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/44/2020",
+ "case_type": "ABA",
+ "decision_date": "2020-12-03",
+ "cnr": "UKHC010123032020",
+ "doc_kind": "judgment",
+ "order_type": "ABA/44/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjL8eQJ%2F%2F7RI4G6WSYHZHCAao0cIu6LR5il%2BJ5jjiBiCS&caseno=ABA/44/2020&cCode=1&cino=UKHC010123032020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ff7157b29156acf9ef2340151d9dddcecbf81931e854e8d36dd6e24acbea53da",
+ "fetched_at": "2026-12-29T10:12:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

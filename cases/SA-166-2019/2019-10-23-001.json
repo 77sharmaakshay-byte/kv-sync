@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SA/166/2019:2019-10-23-001",
+ "title": "RAJBALA versus KANTARAM",
+ "petitioner": "RAJBALA",
+ "respondent": "KANTARAM",
+ "case_no": "SA/166/2019",
+ "case_type": "SA",
+ "decision_date": "2019-10-23",
+ "cnr": "UKHC010169982019",
+ "doc_kind": "judgment",
+ "order_type": "SA/166/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF5mLVg8EnkfPU%2BjSfguHNuglduTp03Bsl1SceVmW5Cjy&caseno=SA/166/2019&cCode=1&cino=UKHC010169982019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8aaeb4d7ae69bb3cab8f53943d7a1e1dd3c3c03200fcb20330f7bd206932eb78",
+ "fetched_at": "2026-12-29T10:24:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

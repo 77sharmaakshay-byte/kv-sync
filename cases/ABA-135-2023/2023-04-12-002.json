@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/135/2023:2023-04-12-002",
+ "title": "JAHANGIR versus STATE OF UTTARAKHAND",
+ "petitioner": "JAHANGIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/135/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-04-12",
+ "cnr": "UKHC010035712023",
+ "doc_kind": "order",
+ "order_type": "ABA/135/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY6vgoQek5XxshIa6tQIMk%2FRTyHEPzeWBF7oLCbAvmqtU&caseno=ABA/135/2023&cCode=1&cino=UKHC010035712023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9f9b34172392f1e4c6d6e1eff5a7c78e6b5ac4193d6773cde766e537bd005010",
+ "fetched_at": "2026-12-29T10:10:46+00:00",
+ "fetched_by": "fetch_live.py"
+}

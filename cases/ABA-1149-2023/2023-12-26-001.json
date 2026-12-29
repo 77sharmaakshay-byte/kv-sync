@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1149/2023:2023-12-26-001",
+ "title": "TAHIR versus STATE OF UTTARAKHAND",
+ "petitioner": "TAHIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1149/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-12-26",
+ "cnr": "UKHC010204792023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1149/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY31S2X3OfuxuUk85dIfpUwvHlOwpcOuraG%2FyNHpFELPv&caseno=ABA/1149/2023&cCode=1&cino=UKHC010204792023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5c4b627eac184442a194ec43930d0086248f144e1d23bfedb81158a8c81a5358",
+ "fetched_at": "2026-12-29T10:05:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

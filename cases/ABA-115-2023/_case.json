@@ -1,0 +1,80 @@
+{
+ "cnr_number": "UKHC010033492023",
+ "case_type": "ABA",
+ "filing_number": "ABA /1893/2023",
+ "filing_date": "2023-03-02",
+ "registration_number": "ABA /115/2023",
+ "registration_date": "2023-03-02",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2023-04-24",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "RAIS HAIDER",
+   "advocate": "GAURAV SINGH"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND THROUGH SECRETARY HOME, CIVIL SECRETARIAT, DEHRADUN",
+   "advocate": "G.A.,"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "506"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2023-03-03",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2023-04-24",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2023-06-17",
+   "business_date": "2023-03-03",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2023-03-03",
+   "order_type": "ABA/115/2023",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BV65YGijXyCFOVXlTjfZPoFGD1vkNNVju8QVKGOgY58&caseno=ABA/115/2023&cCode=1&cino=UKHC010033492023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-04-24",
+   "order_type": "ABA/115/2023",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BV65YGijXyCFOVXlTjfZPoq%2FxHe%2FZ1pH5DpcHPy3bT4&caseno=ABA/115/2023&cCode=1&cino=UKHC010033492023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

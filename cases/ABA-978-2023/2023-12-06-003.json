@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/978/2023:2023-12-06-003",
+ "title": "NADEEM ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "NADEEM ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/978/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-12-06",
+ "cnr": "UKHC010173992023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/978/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYwbJXdKtUdnryarQ5amL0z1FUdaraW2wTunNavZTIz0N&caseno=ABA/978/2023&cCode=1&cino=UKHC010173992023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "932d2c503d88c397015bb6c9fd8d5b7264aa85525710fb40772a5803600e8158",
+ "fetched_at": "2026-12-29T10:09:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

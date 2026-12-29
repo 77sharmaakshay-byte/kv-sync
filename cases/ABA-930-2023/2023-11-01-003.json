@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/930/2023:2023-11-01-003",
+ "title": "MOHIT KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHIT KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/930/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-11-01",
+ "cnr": "UKHC010164532023",
+ "doc_kind": "order",
+ "order_type": "ABA/930/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8vYoMqMyCgfvyOC64%2FYNKjl3PGeAirNHNh%2FsZ2sBliW&caseno=ABA/930/2023&cCode=1&cino=UKHC010164532023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "196d14f67e28822a46942ca0b9ee01c0e444b371356569df05afd54d45ef7cf8",
+ "fetched_at": "2026-12-29T10:07:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

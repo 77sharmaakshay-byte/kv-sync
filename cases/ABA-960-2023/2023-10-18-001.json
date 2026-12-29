@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/960/2023:2023-10-18-001",
+ "title": "SALEEM versus STATE OF UTTARAKHAND",
+ "petitioner": "SALEEM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/960/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-10-18",
+ "cnr": "UKHC010169752023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/960/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY8et8WojPQDCBLFkdmeh3SVic3Pm%2Bkt4Qg4yfz9yZ2CE&caseno=ABA/960/2023&cCode=1&cino=UKHC010169752023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "47c020be207bfd6041f3c03cdb27f6801e02fc429880a90fe2553e2f6fbf8093",
+ "fetched_at": "2026-12-29T10:06:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/978/2023:2023-10-30-001",
+ "title": "NADEEM ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "NADEEM ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/978/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-10-30",
+ "cnr": "UKHC010173992023",
+ "doc_kind": "order",
+ "order_type": "ABA/978/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYwbJXdKtUdnryarQ5amL0z25J57PiyAD8gAxR8U41kUf&caseno=ABA/978/2023&cCode=1&cino=UKHC010173992023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fe23594a93b45985e637babd7fb75fa557925c80f0fa1d69be5ecb981db8d60d",
+ "fetched_at": "2026-12-29T10:09:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

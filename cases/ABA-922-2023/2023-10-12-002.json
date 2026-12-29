@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/922/2023:2023-10-12-002",
+ "title": "MUNTYAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "MUNTYAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/922/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-10-12",
+ "cnr": "UKHC010162982023",
+ "doc_kind": "judgment",
+ "order_type": "ABA/922/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYxIC18tJhXszmlVwGsgYFvPvNT%2Fm%2Bkclu%2B48WwwS8WjH&caseno=ABA/922/2023&cCode=1&cino=UKHC010162982023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cc0f547e7da6baf505d1c6d958b439b4b2c952cc02ba72c33b5f911732da5f8d",
+ "fetched_at": "2026-12-29T10:10:04+00:00",
+ "fetched_by": "fetch_live.py"
+}

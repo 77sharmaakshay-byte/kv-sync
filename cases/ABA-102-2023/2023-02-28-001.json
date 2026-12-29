@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/102/2023:2023-02-28-001",
+ "title": "RAJKUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "RAJKUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/102/2023",
+ "case_type": "ABA",
+ "decision_date": "2023-02-28",
+ "cnr": "UKHC010030962023",
+ "doc_kind": "order",
+ "order_type": "ABA/102/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzBV1hLsa%2FtS8LVFzN2lHLK6gknBnMxsLdGptY1r3c33&caseno=ABA/102/2023&cCode=1&cino=UKHC010030962023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c4fbb7c2b79b34d68f10af66fa549a9532abefebc77c43f0506ba1e6a1aaa12c",
+ "fetched_at": "2026-12-29T10:12:57+00:00",
+ "fetched_by": "fetch_live.py"
+}
