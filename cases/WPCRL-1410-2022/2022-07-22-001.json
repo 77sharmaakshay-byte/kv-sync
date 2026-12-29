@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1410/2022:2022-07-22-001",
+ "title": "SARMAD versus STATE OF UTTARAKHAND TROUGH SSP HARIDWAR",
+ "petitioner": "SARMAD",
+ "respondent": "STATE OF UTTARAKHAND TROUGH SSP HARIDWAR",
+ "case_no": "WPCRL/1410/2022",
+ "case_type": "WPCRL",
+ "decision_date": "2022-07-22",
+ "cnr": "UKHC010105002022",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1410/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT05e%2B7BC4hCpxVK57S5sGKRjMmU8O5CcK%2FigkAzBdvP%2FB&caseno=WPCRL/1410/2022&cCode=1&cino=UKHC010105002022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "44ae7be7a2250db80bff2eabcfaad3541d317e36e414717045845efdf2ffd6fa",
+ "fetched_at": "2026-12-29T07:58:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1345/2021:2022-03-31-002",
+ "title": "SANJANA versus STATE OF UTTARAKHAND",
+ "petitioner": "SANJANA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1345/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2022-03-31",
+ "cnr": "UKHC010089542021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/1345/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkAoULAXdRac9aNmAVPjGJGoe8ANV6%2Fc3F97TaXOs16S3&caseno=WPCRL/1345/2021&cCode=1&cino=UKHC010089542021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b7034c01b521c5ee969f1402dcbae14b812bb60d40f8884f8275e21690270925",
+ "fetched_at": "2026-12-29T08:09:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

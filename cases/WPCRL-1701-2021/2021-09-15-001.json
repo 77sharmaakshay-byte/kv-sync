@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1701/2021:2021-09-15-001",
+ "title": "SHAUKEEN versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAUKEEN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1701/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2021-09-15",
+ "cnr": "UKHC010111102021",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/1701/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkFs9SBDbiuTKaiMdOpdf0OlnlP4NbOtwYBwQwtISbSKj&caseno=WPCRL/1701/2021&cCode=1&cino=UKHC010111102021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0b4e75b370fbb9b5041b4189ab2b7983980a94581883ba75a172f61210bc755f",
+ "fetched_at": "2026-12-29T08:06:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

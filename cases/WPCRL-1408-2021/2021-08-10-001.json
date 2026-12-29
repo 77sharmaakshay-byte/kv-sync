@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1408/2021:2021-08-10-001",
+ "title": "NIBHA versus STATE OF UTTARAKHAND",
+ "petitioner": "NIBHA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1408/2021",
+ "case_type": "WPCRL",
+ "decision_date": "2021-08-10",
+ "cnr": "UKHC010093482021",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1408/2021",
+ "judges": [
+  "Hon'ble Mr. Raghvendra Singh Chauhan,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkJXi15mUS7AcxbSxW1w6rLVkvxgNsVkE4OLVhGnTdkxq&caseno=WPCRL/1408/2021&cCode=1&cino=UKHC010093482021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "283ac0df211719033cbfbd110cb8832b4530719b58a4977444aaa0ed33dc0dfb",
+ "fetched_at": "2026-12-29T08:07:10+00:00",
+ "fetched_by": "fetch_live.py"
+}

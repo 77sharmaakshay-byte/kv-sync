@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/300/2025:2025-07-02-002",
+ "title": "ADNAN versus STATE OF UTTARAKHAND",
+ "petitioner": "ADNAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/300/2025",
+ "case_type": "WPCRL",
+ "decision_date": "2025-07-02",
+ "cnr": "UKHC010047592025",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/300/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmw7uAKUPTDl2eQhgkyntQGMihky9fuQPj4PznVPSGVTc&caseno=WPCRL/300/2025&cCode=1&cino=UKHC010047592025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3d3b627b75a4310db565fe274e05cbdbec4dd68ad103f7d73266c4206a53de6d",
+ "fetched_at": "2026-12-29T07:45:49+00:00",
+ "fetched_by": "fetch_live.py"
+}
