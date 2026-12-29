@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C482/333/2021:2021-03-01-001",
+ "title": "SEEBUL versus STATE OF UTTARAKHAND",
+ "petitioner": "SEEBUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "C482/333/2021",
+ "case_type": "C482",
+ "decision_date": "2021-03-01",
+ "cnr": "UKHC010026032021",
+ "doc_kind": "judgment",
+ "order_type": "C482/333/2021",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkPhkSX1CP%2BP0GBJYioEyD5136vv5h72xA%2B4jSdMsrCkJ&caseno=C482/333/2021&cCode=1&cino=UKHC010026032021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b5cec4927f2f2d69212a494399822cfde45cc86b6ca3daa74f3483fd839b8f4d",
+ "fetched_at": "2026-12-29T01:03:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

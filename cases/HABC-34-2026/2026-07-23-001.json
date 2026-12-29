@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:HABC/34/2026:2026-07-23-001",
+ "title": "YAKUB versus STATE OF UTTARAKHAND",
+ "petitioner": "YAKUB",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "HABC/34/2026",
+ "case_type": "HABC",
+ "decision_date": "2026-07-23",
+ "cnr": "UKHC010126252026",
+ "doc_kind": "order",
+ "order_type": "HABC/34/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQtU4nUysR03vcLJhclHmqB2j8FZJVnL3EpVEPXY8QxWV&caseno=HABC/34/2026&cCode=1&cino=UKHC010126252026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "14ba549d69e0e2d3422834c70065a848b6d24301f524d036f4cd56a6895e1f1d",
+ "fetched_at": "2026-12-29T00:46:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

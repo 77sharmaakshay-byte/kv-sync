@@ -6,10 +6,10 @@
  "registration_number": "HABC /32/2026",
  "registration_date": "2026-07-08",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-05",
- "decision_date": null,
- "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -257",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-11-18",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Ravindra Maithani , Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
@@ -59,6 +59,20 @@
    "hearing_date": "2026-07-09",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-18",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-11-18",
+   "business_date": "2026-11-05",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -257",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
@@ -115,6 +129,24 @@
    "order_type": "HABC/32/2026",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnwGXQSp0o%2FIf2FkO9A9R0rjBhRzzZM2XPXAQb9CnXiA&caseno=HABC/32/2026&cCode=1&cino=UKHC010118672026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-05",
+   "order_type": "HABC/32/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnwGXQSp0o%2FIf2FkO9A9R0p%2BhjbmQ5SUO5F2lvOAODoq&caseno=HABC/32/2026&cCode=1&cino=UKHC010118672026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-18",
+   "order_type": "HABC/32/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnwGXQSp0o%2FIf2FkO9A9R0paPJUQJT7Ocmo1q70EDtpq&caseno=HABC/32/2026&cCode=1&cino=UKHC010118672026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""
