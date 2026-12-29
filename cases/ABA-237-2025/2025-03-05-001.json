@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/237/2025:2025-03-05-001",
+ "title": "RAHEES versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHEES",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/237/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-03-05",
+ "cnr": "UKHC010028732025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/237/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm16zlJGXRAjD5pjppoUKCdfgVzjfaJu7c4EktT3W2v79&caseno=ABA/237/2025&cCode=1&cino=UKHC010028732025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8e1e8282a4e7a3ce0c8c7c10e6b6ecc398b187eae895d16b573576d18769b146",
+ "fetched_at": "2026-12-29T08:48:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

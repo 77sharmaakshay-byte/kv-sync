@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/256/2025:2025-04-24-004",
+ "title": "AKASH KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "AKASH KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/256/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-04-24",
+ "cnr": "UKHC010031272025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/256/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzd9KgpGUD%2FjU2XA79qEF%2Fj5YiWKe8O7DH%2Fd4udY1Xrz&caseno=ABA/256/2025&cCode=1&cino=UKHC010031272025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "eb502f9244510248f6118a9777ee9d286b2867aea7e7d58a393c0a5852b3ad20",
+ "fetched_at": "2026-12-29T08:50:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

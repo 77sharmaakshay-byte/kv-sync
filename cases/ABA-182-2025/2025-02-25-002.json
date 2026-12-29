@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/182/2025:2025-02-25-002",
+ "title": "ABHISHEK versus STATE OF UTTARAKHAND",
+ "petitioner": "ABHISHEK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/182/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-02-25",
+ "cnr": "UKHC010021652025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/182/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmwQdH9lWYSJOvWCK%2FehdsrIPDpr%2Bd%2B2XpfJAtiRs%2BJNz&caseno=ABA/182/2025&cCode=1&cino=UKHC010021652025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "63d4124c097a46785fc897189dd9d30d3c6ebb4787bc95bc358db826f1bd9033",
+ "fetched_at": "2026-12-29T08:49:43+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/935/2025:2025-08-18-001",
+ "title": "AJAY versus STATE OF UTTARAKHAND",
+ "petitioner": "AJAY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/935/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-08-18",
+ "cnr": "UKHC010125742025",
+ "doc_kind": "order",
+ "order_type": "ABA/935/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmz%2BD67LB3b2GgV6h%2BIjToGSHlKubnFyvuuWTVVPNyxMK&caseno=ABA/935/2025&cCode=1&cino=UKHC010125742025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "99412364faa221adb5520c16e1d66cc7c6583773a84cd5ba5cec1b5cb250b974",
+ "fetched_at": "2026-12-29T08:44:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

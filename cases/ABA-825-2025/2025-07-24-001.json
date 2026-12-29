@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/825/2025:2025-07-24-001",
+ "title": "SHAHJAD versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHJAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/825/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-07-24",
+ "cnr": "UKHC010113062025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/825/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm6BscrgQfPZOMIjC2OwICML4uS0Sjq8l4xblEGOxaxUr&caseno=ABA/825/2025&cCode=1&cino=UKHC010113062025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6d2ce6689f506694a579503fadfbb88304c31ca5f1db91af21dd7b7e3065e8e0",
+ "fetched_at": "2026-12-29T08:45:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/233/2026:2026-06-18-001",
+ "title": "SHAHID versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/233/2026",
+ "case_type": "ABA",
+ "decision_date": "2026-06-18",
+ "cnr": "UKHC010106662026",
+ "doc_kind": "judgment",
+ "order_type": "ABA/233/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmKy%2BMMwgBpFncTMEtgsP6baAco2ZIQ0gx45p2qTaySq&caseno=ABA/233/2026&cCode=1&cino=UKHC010106662026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9afe50ad0c03b5fd6dd8c0453710c7c6f25ef60fa3953ee1515cd220adbdd30a",
+ "fetched_at": "2026-12-29T08:41:56+00:00",
+ "fetched_by": "fetch_live.py"
+}

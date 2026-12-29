@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/721/2025:2026-03-09-008",
+ "title": "ATEEQ AHMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "ATEEQ AHMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/721/2025",
+ "case_type": "ABA",
+ "decision_date": "2026-03-09",
+ "cnr": "UKHC010097002025",
+ "doc_kind": "order",
+ "order_type": "ABA/721/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmx6LZIfjpNFksKrLG%2Fk1aWxKLbCYUHp7EbMn0%2BG6kDE5&caseno=ABA/721/2025&cCode=1&cino=UKHC010097002025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "abb99aa2c3f1b2ee327fc2304665e84cb78e29926bcd982d20d7a40aabcef69e",
+ "fetched_at": "2026-12-29T08:46:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

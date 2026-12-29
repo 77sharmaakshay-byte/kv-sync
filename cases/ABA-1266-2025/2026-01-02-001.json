@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1266/2025:2026-01-02-001",
+ "title": "AASMOHAMMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "AASMOHAMMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1266/2025",
+ "case_type": "ABA",
+ "decision_date": "2026-01-02",
+ "cnr": "UKHC010202402025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1266/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm8b50sAV9hZxVxLSccuAgvGi6saN4IycKa1cUt8tk8Cr&caseno=ABA/1266/2025&cCode=1&cino=UKHC010202402025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f133eac8fea603dea7dd53668785d6a42bfeabfd29f68d77dbc8f72ac637659b",
+ "fetched_at": "2026-12-29T08:42:12+00:00",
+ "fetched_by": "fetch_live.py"
+}

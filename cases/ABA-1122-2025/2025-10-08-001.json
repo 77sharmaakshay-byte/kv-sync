@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1122/2025:2025-10-08-001",
+ "title": "VINOD KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "VINOD KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1122/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-10-08",
+ "cnr": "UKHC010156462025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1122/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm3NNbQZmf%2Fr%2B%2Bd9TPNkHXeadjRoU%2Fmma3n5CwPxNQRYN&caseno=ABA/1122/2025&cCode=1&cino=UKHC010156462025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "175d1fd433a63862480df0d40fde3169eae0d89555c330c227a2862914108c3b",
+ "fetched_at": "2026-12-29T08:43:41+00:00",
+ "fetched_by": "fetch_live.py"
+}

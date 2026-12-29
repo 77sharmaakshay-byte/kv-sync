@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1172/2025:2025-10-30-001",
+ "title": "BASIR versus STATE OF UTTARAKHAND",
+ "petitioner": "BASIR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1172/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-10-30",
+ "cnr": "UKHC010162862025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1172/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm7sm7RxzAPFwy%2Bbco2WWCVr1uAplySANj%2F0O2I5JsiuH&caseno=ABA/1172/2025&cCode=1&cino=UKHC010162862025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "63c74d2b4816dddbc3605fbeefab5b3a35fb1db0c463f238b03acaf2a6f6a3a1",
+ "fetched_at": "2026-12-29T08:43:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

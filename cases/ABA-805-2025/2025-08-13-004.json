@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/805/2025:2025-08-13-004",
+ "title": "SAVITA versus STATE OF UTTARAKHAND",
+ "petitioner": "SAVITA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/805/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-08-13",
+ "cnr": "UKHC010108842025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/805/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm52IwrWMLZbObn%2Bc7ZCNPGHI9jgC5sPP4HsXqZVKB%2BN9&caseno=ABA/805/2025&cCode=1&cino=UKHC010108842025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a03ee37b254f965e26cccd29a8c5b07390241e7fd5a6d875b06ea353e4ef0022",
+ "fetched_at": "2026-12-29T08:47:30+00:00",
+ "fetched_by": "fetch_live.py"
+}

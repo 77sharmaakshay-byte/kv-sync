@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1120/2025:2025-10-08-001",
+ "title": "MUJAHID HASAN versus STATE OF UTTARAKHAND",
+ "petitioner": "MUJAHID HASAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1120/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-10-08",
+ "cnr": "UKHC010156422025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1120/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm6HE1y195f2wDbY0q56tAnQZoWTzqlyDEtz9emtdg7jn&caseno=ABA/1120/2025&cCode=1&cino=UKHC010156422025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a2cf95085cfa390a0ba645c9a2a5131676a541eff73c88c4b3680eab791bc891",
+ "fetched_at": "2026-12-29T08:42:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

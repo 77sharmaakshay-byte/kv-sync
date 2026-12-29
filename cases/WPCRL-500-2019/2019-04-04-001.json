@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/500/2019:2019-04-04-001",
+ "title": "NURU ALIAS NOORHASAN versus STATE OF UTTARAKHAND",
+ "petitioner": "NURU ALIAS NOORHASAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/500/2019",
+ "case_type": "WPCRL",
+ "decision_date": "2019-04-04",
+ "cnr": "UKHC010048742019",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/500/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF8vbbDkMv8Yygx8Olw10C8tr457ECqUZadpNGsO7gey2&caseno=WPCRL/500/2019&cCode=1&cino=UKHC010048742019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9353ac88941b6d4ef23093115ab301960e11db318a0530a0f8eff5f197a9701d",
+ "fetched_at": "2026-12-29T08:38:00+00:00",
+ "fetched_by": "fetch_live.py"
+}

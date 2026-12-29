@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1033/2025:2025-09-19-002",
+ "title": "FARMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "FARMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1033/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-09-19",
+ "cnr": "UKHC010142342025",
+ "doc_kind": "order",
+ "order_type": "ABA/1033/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm646JqvTWR2EjvQts2QkPV1Ai0xtgCgfaflD2QL9MEj%2B&caseno=ABA/1033/2025&cCode=1&cino=UKHC010142342025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d5ccfdea876b602deda9f546346f157bbcc1bf1054d4366be63c2cac33fc162c",
+ "fetched_at": "2026-12-29T08:43:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

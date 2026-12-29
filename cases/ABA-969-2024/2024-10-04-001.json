@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/969/2024:2024-10-04-001",
+ "title": "USAN versus STATE OF UTTARAKHAND",
+ "petitioner": "USAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/969/2024",
+ "case_type": "ABA",
+ "decision_date": "2024-10-04",
+ "cnr": "UKHC010157762024",
+ "doc_kind": "judgment",
+ "order_type": "ABA/969/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Vivek Bharti Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcGI7q9o92xH3Ex7J5LeaSqqaw2Kin9ok4TtQOTUAXOPs&caseno=ABA/969/2024&cCode=1&cino=UKHC010157762024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "450b75464ad19a3212227e0c0033c2b559b8d9e0628cec5cfaae64b5bca34b62",
+ "fetched_at": "2026-12-29T08:51:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

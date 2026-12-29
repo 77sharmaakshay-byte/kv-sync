@@ -1,0 +1,96 @@
+{
+ "cnr_number": "UKHC010207362024",
+ "case_type": "ABA",
+ "filing_number": "ABA /11025/2024",
+ "filing_date": "2024-12-30",
+ "registration_number": "ABA /1320/2024",
+ "registration_date": "2024-12-30",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2025-03-17",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Kumar Verma",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "PREM KUMARI",
+   "advocate": "GAURAV SINGH"
+  },
+  {
+   "name": "SACHIN CHAWLA",
+   "advocate": ""
+  },
+  {
+   "name": "RAGHAV CHAWLA",
+   "advocate": ""
+  },
+  {
+   "name": "UMESH KUMAR",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "420,467,468,471"
+  },
+  {
+   "act": "Bharatiya Nyaya Sanhita",
+   "sections": "115(2),351(2)"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2025-01-02",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-03-17",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2025-03-17",
+   "business_date": "2025-01-02",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2025-01-02",
+   "order_type": "ABA/1320/2024",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcOgA%2BI9pW7HuoIB4xBLg1TAMmQRRJwlvjUn%2BUgLv%2Flg4&caseno=ABA/1320/2024&cCode=1&cino=UKHC010207362024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-03-17",
+   "order_type": "ABA/1320/2024",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcOgA%2BI9pW7HuoIB4xBLg1TC%2BFQyVtfPy8kE01LL6PbAs&caseno=ABA/1320/2024&cCode=1&cino=UKHC010207362024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

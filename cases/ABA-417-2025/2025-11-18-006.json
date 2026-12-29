@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/417/2025:2025-11-18-006",
+ "title": "AZAD ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "AZAD ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/417/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-11-18",
+ "cnr": "UKHC010056112025",
+ "doc_kind": "order",
+ "order_type": "ABA/417/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzxG1vp6xaJhXwQAfz405SXnJA0icCop1i2GwNY11kmc&caseno=ABA/417/2025&cCode=1&cino=UKHC010056112025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "50ef617201d18b9060ad0e9bdec4ca0b54020def0eb645ce966361a3d952eef4",
+ "fetched_at": "2026-12-29T08:48:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

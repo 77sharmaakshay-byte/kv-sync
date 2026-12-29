@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/131/2025:2025-02-20-002",
+ "title": "HAMEED versus STATE OF UTTARAKHAND",
+ "petitioner": "HAMEED",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/131/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-02-20",
+ "cnr": "UKHC010012802025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/131/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmy9JkAZvqtneBg8mns7nlvB3he1hiFCu0769jfNoYz2s&caseno=ABA/131/2025&cCode=1&cino=UKHC010012802025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6f4c29a57218d3465c769c39274a6c6eb18c8bb35ae1b5b4dcc2f9204bbc0324",
+ "fetched_at": "2026-12-29T08:50:03+00:00",
+ "fetched_by": "fetch_live.py"
+}

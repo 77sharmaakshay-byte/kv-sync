@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/722/2025:2025-07-09-001",
+ "title": "RIYAJUL versus STATE OF UTTARAKHAND",
+ "petitioner": "RIYAJUL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/722/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-07-09",
+ "cnr": "UKHC010097012025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/722/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm34Ig4XKGjMXh%2ByeE0ui75TdSj7yn7dhV4QebqpoOPLH&caseno=ABA/722/2025&cCode=1&cino=UKHC010097012025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9ed5aa8b0f5684602832839840f02db784e6865907a6df25930744e62a1371f2",
+ "fetched_at": "2026-12-29T08:47:53+00:00",
+ "fetched_by": "fetch_live.py"
+}

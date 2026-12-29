@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/805/2025:2025-07-29-002",
+ "title": "SAVITA versus STATE OF UTTARAKHAND",
+ "petitioner": "SAVITA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/805/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-07-29",
+ "cnr": "UKHC010108842025",
+ "doc_kind": "order",
+ "order_type": "ABA/805/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm52IwrWMLZbObn%2Bc7ZCNPGEX%2BCkf%2F1QxM8bgR1T7sgXR&caseno=ABA/805/2025&cCode=1&cino=UKHC010108842025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f87f41e9b7ac0344dcd13c70348aebf2bbb952bba592f2340a13034596612eae",
+ "fetched_at": "2026-12-29T08:47:28+00:00",
+ "fetched_by": "fetch_live.py"
+}

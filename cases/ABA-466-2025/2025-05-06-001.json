@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/466/2025:2025-05-06-001",
+ "title": "AKBAR versus STATE OF UTTARAKHAND",
+ "petitioner": "AKBAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/466/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-05-06",
+ "cnr": "UKHC010062652025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/466/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm3nLQDKRIA%2FLiuzO3xwE2Kc4UNWImst8Pmls7suwk9Ni&caseno=ABA/466/2025&cCode=1&cino=UKHC010062652025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "513c832cef8eb074f21d11556cfd504e415daaacb86c375bdece8eb8a17ad5d9",
+ "fetched_at": "2026-12-29T08:48:10+00:00",
+ "fetched_by": "fetch_live.py"
+}

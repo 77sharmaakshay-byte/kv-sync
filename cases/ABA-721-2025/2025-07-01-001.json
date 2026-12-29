@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/721/2025:2025-07-01-001",
+ "title": "ATEEQ AHMAD versus STATE OF UTTARAKHAND",
+ "petitioner": "ATEEQ AHMAD",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/721/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-07-01",
+ "cnr": "UKHC010097002025",
+ "doc_kind": "order",
+ "order_type": "ABA/721/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmx6LZIfjpNFksKrLG%2Fk1aWwvpoy9oFYyHQGy0KoGsq%2F%2B&caseno=ABA/721/2025&cCode=1&cino=UKHC010097002025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "cd4100def1d600eeb3531885383777e76a4ff14afc2fa323ed0d15fbbac00607",
+ "fetched_at": "2026-12-29T08:46:52+00:00",
+ "fetched_by": "fetch_live.py"
+}

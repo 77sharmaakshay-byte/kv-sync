@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/646/2025:2025-06-16-001",
+ "title": "AFJAL versus STATE OF UTTARAKHAND",
+ "petitioner": "AFJAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/646/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-06-16",
+ "cnr": "UKHC010084242025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/646/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm8qzLCQHnKbvr7gJV%2Bwcqo2gPueOOtMhp7ugnjcfst2J&caseno=ABA/646/2025&cCode=1&cino=UKHC010084242025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "912b8c0123bc39ef9b77ebc6ca7e4337733118266578e96bbbff694e87d513f1",
+ "fetched_at": "2026-12-29T08:48:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1029/2025:2025-09-23-002",
+ "title": "INTZAR versus STATE OF UTTARAKHAND",
+ "petitioner": "INTZAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1029/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-09-23",
+ "cnr": "UKHC010141942025",
+ "doc_kind": "order",
+ "order_type": "ABA/1029/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5CWxwaQJq0w4ydBngGEoW%2Fizlpxgqe9CPyKBHWXpr1P&caseno=ABA/1029/2025&cCode=1&cino=UKHC010141942025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1a1c594cd996a16654d3b81cc1c8fc5e468a6ab309fab19acc9b4d4c7ce37f65",
+ "fetched_at": "2026-12-29T08:46:07+00:00",
+ "fetched_by": "fetch_live.py"
+}

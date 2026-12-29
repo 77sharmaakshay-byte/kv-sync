@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/978/2025:2025-08-27-001",
+ "title": "ALISHER versus STATE OF UTTARAKHAND",
+ "petitioner": "ALISHER",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/978/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-08-27",
+ "cnr": "UKHC010132622025",
+ "doc_kind": "order",
+ "order_type": "ABA/978/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm3oC0v%2BLuPxn1Q5%2FOG%2BBUC3rWo2eLX0BqQ0Z%2FIP14f2g&caseno=ABA/978/2025&cCode=1&cino=UKHC010132622025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b857fb19289a8e661a0d80af1e83806d1c305e47182cc033d1c8956074ea82bb",
+ "fetched_at": "2026-12-29T08:43:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

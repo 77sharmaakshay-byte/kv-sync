@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/123/2025:2025-02-14-001",
+ "title": "MUNNA versus STATE OF UTTARAKHAND",
+ "petitioner": "MUNNA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/123/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-02-14",
+ "cnr": "UKHC010010932025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/123/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm6BIRPjMVy51owx4eF7eh4zqfFG%2BAIecLaOexSlWUa1a&caseno=ABA/123/2025&cCode=1&cino=UKHC010010932025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "0eea3c173dde62282620eeea977accad8ac54473d4e49a4051ba0453d0b63b46",
+ "fetched_at": "2026-12-29T08:49:32+00:00",
+ "fetched_by": "fetch_live.py"
+}

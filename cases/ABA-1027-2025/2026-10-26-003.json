@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1027/2025:2026-10-26-003",
+ "title": "ANKIT KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ANKIT KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1027/2025",
+ "case_type": "ABA",
+ "decision_date": "2026-10-26",
+ "cnr": "UKHC010141342025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1027/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4RZHWa4wUn5VJr6KyxFtbNSbq6DyDt5EL2tEiy5Ix3J&caseno=ABA/1027/2025&cCode=1&cino=UKHC010141342025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ae98b60bcc017e924f2f95b8ccbbd03fd131e3386a922354d6872c53df56185e",
+ "fetched_at": "2026-12-29T08:43:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

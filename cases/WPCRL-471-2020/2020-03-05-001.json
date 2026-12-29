@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/471/2020:2020-03-05-001",
+ "title": "FARUKH versus STATE OF UTTARAKHAND",
+ "petitioner": "FARUKH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/471/2020",
+ "case_type": "WPCRL",
+ "decision_date": "2020-03-05",
+ "cnr": "UKHC010034462020",
+ "doc_kind": "order",
+ "order_type": "WPCRL/471/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Lok Pal Singh"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjDozxg5QZ9xSHptAzUCZqmJEbdWO1BVAqqXikU6LG8K5&caseno=WPCRL/471/2020&cCode=1&cino=UKHC010034462020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5895ec9e1273f695d92a1b488e4bc53090792c228069814445597eac67ef41a9",
+ "fetched_at": "2026-12-29T08:34:48+00:00",
+ "fetched_by": "fetch_live.py"
+}

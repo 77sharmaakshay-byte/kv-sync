@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/267/2025:2025-03-12-001",
+ "title": "AADIL versus STATE OF UTTARAKHAND",
+ "petitioner": "AADIL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/267/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-03-12",
+ "cnr": "UKHC010033482025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/267/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4J5gTjt5c4Z%2F9pMVzn7pCz2BkpJGWFvqCnPk2jWQKu0&caseno=ABA/267/2025&cCode=1&cino=UKHC010033482025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "f45583e4ef51171a1199fd1309afbb34bf2b89235d81a4358d836207b8863deb",
+ "fetched_at": "2026-12-29T08:48:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

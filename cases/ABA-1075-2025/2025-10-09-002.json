@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/1075/2025:2025-10-09-002",
+ "title": "SHAUKAT versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAUKAT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/1075/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-10-09",
+ "cnr": "UKHC010148322025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/1075/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5Mn3zXaLBA%2BNsN03Gp4RzXzoxuaAZZ9CUauzZOxmjUy&caseno=ABA/1075/2025&cCode=1&cino=UKHC010148322025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "79128a062856f7996cdecc33d05363fc375a85ca2fcc89ca8700ca232ea1dc5e",
+ "fetched_at": "2026-12-29T08:45:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

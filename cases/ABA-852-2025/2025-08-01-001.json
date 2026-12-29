@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/852/2025:2025-08-01-001",
+ "title": "ANKUSH versus STATE OF UTTARAKHAND",
+ "petitioner": "ANKUSH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/852/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-08-01",
+ "cnr": "UKHC010117442025",
+ "doc_kind": "order",
+ "order_type": "ABA/852/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm%2FL%2BaGce03Jl8XZKQLv7UG2pp%2BStQFybj21NCYmDWI2r&caseno=ABA/852/2025&cCode=1&cino=UKHC010117442025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b2e33faf4741a785296a9a47fcabeea24ffb0f326f3f4cb408665c1aaf602af2",
+ "fetched_at": "2026-12-29T08:44:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

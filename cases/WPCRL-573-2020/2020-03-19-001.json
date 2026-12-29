@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/573/2020:2020-03-19-001",
+ "title": "ROSHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "ROSHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/573/2020",
+ "case_type": "WPCRL",
+ "decision_date": "2020-03-19",
+ "cnr": "UKHC010041182020",
+ "doc_kind": "order",
+ "order_type": "WPCRL/573/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjFzdMB42D1jyHG5xiHotboapCdEgA28tzeepFSz1sBsp&caseno=WPCRL/573/2020&cCode=1&cino=UKHC010041182020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "3c01d3221be7c482a1d3daf369ad7939208c5f7249499b080dcbed9ef89c8bfe",
+ "fetched_at": "2026-12-29T08:35:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

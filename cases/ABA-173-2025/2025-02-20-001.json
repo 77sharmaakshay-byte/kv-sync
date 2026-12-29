@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/173/2025:2025-02-20-001",
+ "title": "JONI versus STATE OF UTTARAKHAND",
+ "petitioner": "JONI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/173/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-02-20",
+ "cnr": "UKHC010020382025",
+ "doc_kind": "order",
+ "order_type": "ABA/173/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmybH6Eicu%2BB61Lali0vJO0Klqxe9MRMnfra5HYtr1vZI&caseno=ABA/173/2025&cCode=1&cino=UKHC010020382025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b631815984023d157111674624a6290abb595664ffdb1ba19c37e6f7ba5fd9d3",
+ "fetched_at": "2026-12-29T08:49:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

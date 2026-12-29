@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/333/2026:2026-08-13-001",
+ "title": "AJEEM versus STATE OF UTTARAKHAND",
+ "petitioner": "AJEEM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/333/2026",
+ "case_type": "ABA",
+ "decision_date": "2026-08-13",
+ "cnr": "UKHC010140252026",
+ "doc_kind": "order",
+ "order_type": "ABA/333/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "FRESH CASES FOR ADMISSION -3",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQqx55dUCaNoDit08i6ty35lHzTJePGLfbruG1rsTAXwH&caseno=ABA/333/2026&cCode=1&cino=UKHC010140252026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ef900e8ba820e01c4c5a16e3bb9ed55df86317e5a899f4320082e05fa929a01d",
+ "fetched_at": "2026-12-29T08:43:21+00:00",
+ "fetched_by": "fetch_live.py"
+}

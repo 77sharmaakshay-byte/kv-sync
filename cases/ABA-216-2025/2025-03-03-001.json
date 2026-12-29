@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/216/2025:2025-03-03-001",
+ "title": "ALKA versus STATE OF UTTARAKHAND",
+ "petitioner": "ALKA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/216/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-03-03",
+ "cnr": "UKHC010026302025",
+ "doc_kind": "order",
+ "order_type": "ABA/216/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm6s%2FCWF7oRXS8lSHZMhZy5FNSBwroiQI8S9zzZ8iistP&caseno=ABA/216/2025&cCode=1&cino=UKHC010026302025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "9749a7eeebb1dd91671edc90ec9ead444228903f51fec17026cfd082b1896193",
+ "fetched_at": "2026-12-29T08:48:25+00:00",
+ "fetched_by": "fetch_live.py"
+}

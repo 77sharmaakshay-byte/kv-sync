@@ -6,10 +6,10 @@
  "registration_number": "ABA /387/2026",
  "registration_date": "2026-09-16",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-28",
- "decision_date": null,
- "case_stage": "ORDERS ON APPLICATIONS -22",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-12-16",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -24,7 +24,7 @@
  ],
  "respondents": [
   {
-   "name": "STATE OF UTTARAKHAND",
+   "name": "STATE OF UTTARAKHAND   Advocate- NIRANJAN BHATT (COUNSEL FOR COMPLAINANT) 1123",
    "advocate": ""
   }
  ],
@@ -44,6 +44,27 @@
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-16",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-12-16",
+   "business_date": "2026-12-05",
+   "purpose": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-05",
+   "business_date": "2026-11-28",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -92,6 +113,24 @@
    "order_type": "ABA/387/2026",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsQpH%2B3lZVd9IZycD71chjQwFugSBOMuIlkgJqQE%2FWcI&caseno=ABA/387/2026&cCode=1&cino=UKHC010164472026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-05",
+   "order_type": "ABA/387/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsQpH%2B3lZVd9IZycD71chjQ503DCjwUV%2F38Qt63dLmNz&caseno=ABA/387/2026&cCode=1&cino=UKHC010164472026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-16",
+   "order_type": "ABA/387/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQsQpH%2B3lZVd9IZycD71chjSq7I3dEjzkFiIlekrnX6wK&caseno=ABA/387/2026&cCode=1&cino=UKHC010164472026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/756/2025:2025-07-07-001",
+ "title": "AMIT KUMAR versus STATE OF UTTARAKHAND",
+ "petitioner": "AMIT KUMAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/756/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-07-07",
+ "cnr": "UKHC010101612025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/756/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm31hkKzlH%2F2QQJhDvYT%2B6l5IqijFV5hScoiauYhXxZlN&caseno=ABA/756/2025&cCode=1&cino=UKHC010101612025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2f8a71f5d311d8b4c5a27075c93ad6a0860f190c4dec74c74c2c85cbbb7622ae",
+ "fetched_at": "2026-12-29T08:47:39+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/156/2025:2025-02-17-001",
+ "title": "AIJAJ versus STATE OF UTTARAKHAND",
+ "petitioner": "AIJAJ",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/156/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-02-17",
+ "cnr": "UKHC010016312025",
+ "doc_kind": "judgment",
+ "order_type": "ABA/156/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm5jeAJ01VHT8U83GCb%2BWZnyh0ADjY3x3DubMPSulP%2BYg&caseno=ABA/156/2025&cCode=1&cino=UKHC010016312025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7aec25052ab10249d2ce6d08212307f1c4f85f79673270312aece38aae33a3ad",
+ "fetched_at": "2026-12-29T08:50:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

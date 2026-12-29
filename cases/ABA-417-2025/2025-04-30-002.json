@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/417/2025:2025-04-30-002",
+ "title": "AZAD ALI versus STATE OF UTTARAKHAND",
+ "petitioner": "AZAD ALI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/417/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-04-30",
+ "cnr": "UKHC010056112025",
+ "doc_kind": "order",
+ "order_type": "ABA/417/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmzxG1vp6xaJhXwQAfz405SWl3FupOEZBos%2FB54tlqFOo&caseno=ABA/417/2025&cCode=1&cino=UKHC010056112025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "fad8688da4258519898dbb364740dfaf077e7ec4e3c2ddde8a943ffdb2b93678",
+ "fetched_at": "2026-12-29T08:48:18+00:00",
+ "fetched_by": "fetch_live.py"
+}

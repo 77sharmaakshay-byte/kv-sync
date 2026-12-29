@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/200/2025:2025-03-03-002",
+ "title": "SHAHRUKH versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAHRUKH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/200/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-03-03",
+ "cnr": "UKHC010023402025",
+ "doc_kind": "order",
+ "order_type": "ABA/200/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm8hRFCcKJi1mn%2BOrMjuMMKttdMmYroOsXsd27ttxBR1W&caseno=ABA/200/2025&cCode=1&cino=UKHC010023402025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ebf0aac9d1c836d9b757125b2cda03e40ae17aef1a536d6e08a3627e86df2448",
+ "fetched_at": "2026-12-29T08:49:31+00:00",
+ "fetched_by": "fetch_live.py"
+}

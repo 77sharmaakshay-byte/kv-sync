@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/90/2025:2025-10-15-006",
+ "title": "MOHD ARIF versus STATE OF UTTARAKHAND",
+ "petitioner": "MOHD ARIF",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/90/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-10-15",
+ "cnr": "UKHC010009202025",
+ "doc_kind": "order",
+ "order_type": "ABA/90/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmwTJ%2BXlsf6twdAK%2BVuh2Fmhy9Kn3E%2BBp3yblsWCpve%2Fs&caseno=ABA/90/2025&cCode=1&cino=UKHC010009202025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "1e0c5929bc83885d1946672c469d75987ab4a6daf63a8d49b84be1db7ba258cf",
+ "fetched_at": "2026-12-29T08:50:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

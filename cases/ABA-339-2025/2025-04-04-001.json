@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/339/2025:2025-04-04-001",
+ "title": "BABAN versus STATE OF UTTARAKHAND",
+ "petitioner": "BABAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/339/2025",
+ "case_type": "ABA",
+ "decision_date": "2025-04-04",
+ "cnr": "UKHC010045492025",
+ "doc_kind": "order",
+ "order_type": "ABA/339/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4x88kBgujcdw89OiGOMrBxNM0uuCxpu3M7VNTx6HwVA&caseno=ABA/339/2025&cCode=1&cino=UKHC010045492025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "87903323557520b74dc47dda49ad411744136caf93fa686c3a78f232ce9e82cf",
+ "fetched_at": "2026-12-29T08:48:45+00:00",
+ "fetched_by": "fetch_live.py"
+}

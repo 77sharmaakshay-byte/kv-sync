@@ -1,0 +1,84 @@
+{
+ "cnr_number": "UKHC010204622026",
+ "case_type": "ABA",
+ "filing_number": "ABA /9907/2026",
+ "filing_date": "2026-11-17",
+ "registration_number": "ABA /470/2026",
+ "registration_date": "2026-11-17",
+ "first_hearing_date": null,
+ "next_hearing_date": null,
+ "decision_date": "2026-11-27",
+ "case_stage": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "bench_type": "Single Bench",
+ "court_number_and_judge": "",
+ "court_name": "",
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "SUSHEEL CHAUDHARY",
+   "advocate": "GAURAV SINGH"
+  },
+  {
+   "name": "SHIVA CHAUDHARY",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Indian Penal Code, 1860 (Act No. 45 of 1860)",
+   "sections": "392,342,452,354,323,504,506,427"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2026-11-19",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-11-27",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2026-11-27",
+   "business_date": "2026-11-19",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2026-11-19",
+   "order_type": "ABA/470/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnd17lOLhGxLYr%2F45lAmGbQCpv3dYGSmUp3dJuDoRV58&caseno=ABA/470/2026&cCode=1&cino=UKHC010204622026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-11-27",
+   "order_type": "ABA/470/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQnd17lOLhGxLYr%2F45lAmGbSPdCwh7noeUJWfm31uezD0&caseno=ABA/470/2026&cCode=1&cino=UKHC010204622026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
+}

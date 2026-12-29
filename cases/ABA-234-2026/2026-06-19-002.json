@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/234/2026:2026-06-19-002",
+ "title": "ARMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "ARMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/234/2026",
+ "case_type": "ABA",
+ "decision_date": "2026-06-19",
+ "cnr": "UKHC010106672026",
+ "doc_kind": "judgment",
+ "order_type": "ABA/234/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQmbhD0h5wEn0DWn5oKg7LNSL33SAwpGE7V4k5F006sPO&caseno=ABA/234/2026&cCode=1&cino=UKHC010106672026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "d24bae00e0de18f0e141d730b37dbfb8702f296cd97bc20cb27071e2885d5292",
+ "fetched_at": "2026-12-29T08:43:38+00:00",
+ "fetched_by": "fetch_live.py"
+}

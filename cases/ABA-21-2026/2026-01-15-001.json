@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ABA/21/2026:2026-01-15-001",
+ "title": "JAVED versus STATE OF UTTARAKHAND",
+ "petitioner": "JAVED",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "ABA/21/2026",
+ "case_type": "ABA",
+ "decision_date": "2026-01-15",
+ "cnr": "UKHC010010112026",
+ "doc_kind": "judgment",
+ "order_type": "ABA/21/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQhoq0CjxF1djDQs7ey%2BiUvoOXTJ5EAMYZ4Cm8PvJqvXQ&caseno=ABA/21/2026&cCode=1&cino=UKHC010010112026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "8228edd6312f195b9f7fc1db7330de56a43187e70636d752a5a44b3716b8d756",
+ "fetched_at": "2026-12-29T08:42:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

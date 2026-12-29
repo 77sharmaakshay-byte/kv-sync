@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/2028/2019:2021-08-25-003",
+ "title": "ROBIN versus STATE OF UTTARKHAND",
+ "petitioner": "ROBIN",
+ "respondent": "STATE OF UTTARKHAND",
+ "case_no": "WPCRL/2028/2019",
+ "case_type": "WPCRL",
+ "decision_date": "2021-08-25",
+ "cnr": "UKHC010185962019",
+ "doc_kind": "judgment",
+ "order_type": "WPCRL/2028/2019",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF%2BdeeBcFL7YdJsjTak73Uakw48j4bt7ySiUNQV7ifOsx&caseno=WPCRL/2028/2019&cCode=1&cino=UKHC010185962019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "7cc5ff12a547b970207fea52932925172fa6a98f3767daf75a8e85d06a1dc812",
+ "fetched_at": "2026-12-29T08:39:17+00:00",
+ "fetched_by": "fetch_live.py"
+}
