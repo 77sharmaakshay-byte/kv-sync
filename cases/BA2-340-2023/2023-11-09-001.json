@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/340/2023:2023-11-09-001",
+ "title": "RIHAN versus STATE OF UTTARAKHAND",
+ "petitioner": "RIHAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/340/2023",
+ "case_type": "BA2",
+ "decision_date": "2023-11-09",
+ "cnr": "UKHC010182162023",
+ "doc_kind": "order",
+ "order_type": "BA2/340/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY6b6R4xjqYD9XB70WRY16umqt0oO5P9FZ95EqJMGlPNz&caseno=BA2/340/2023&cCode=1&cino=UKHC010182162023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "96d8662378e9da8a3ff60c576275d1715ae5910d1b08c8e51fbf94837c867999",
+ "fetched_at": "2026-12-29T06:25:58+00:00",
+ "fetched_by": "fetch_live.py"
+}

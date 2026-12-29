@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/27/2023:2023-01-16-001",
+ "title": "ABISHEK versus STATE OF UTTARAKHAND",
+ "petitioner": "ABISHEK",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/27/2023",
+ "case_type": "BA2",
+ "decision_date": "2023-01-16",
+ "cnr": "UKHC010010592023",
+ "doc_kind": "order",
+ "order_type": "BA2/27/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY0xpxa3vAlbWwbaqVX2szPpQZzE%2BKRWAyEnei3DW3Nga&caseno=BA2/27/2023&cCode=1&cino=UKHC010010592023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2924f41bd83bc34c9aba540fcc60905e6aa8e69d267227557cc49093c19d0e45",
+ "fetched_at": "2026-12-29T06:26:08+00:00",
+ "fetched_by": "fetch_live.py"
+}

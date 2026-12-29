@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/11/2020:2020-02-28-001",
+ "title": "SHAUKEEN versus STATE OF UTTARAKHAND",
+ "petitioner": "SHAUKEEN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/11/2020",
+ "case_type": "BA2",
+ "decision_date": "2020-02-28",
+ "cnr": "UKHC010029582020",
+ "doc_kind": "judgment",
+ "order_type": "BA2/11/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjD0j2OwFVA6dGNhSL2qxvNmvN3x%2FpjXGPXfjnx1WKj60&caseno=BA2/11/2020&cCode=1&cino=UKHC010029582020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "97bd3b4323276ef94d9cf165343cf7609a0f42468ec3115b6c46e642df5f897d",
+ "fetched_at": "2026-12-29T06:26:01+00:00",
+ "fetched_by": "fetch_live.py"
+}

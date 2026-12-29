@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/31/2025:2025-02-21-001",
+ "title": "SUMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "SUMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/31/2025",
+ "case_type": "BA2",
+ "decision_date": "2025-02-21",
+ "cnr": "UKHC010018152025",
+ "doc_kind": "order",
+ "order_type": "BA2/31/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm%2B1rf0dK5dKbshPQzwFwLt0WiAx4rD0kfu2hz4pIn4%2Bv&caseno=BA2/31/2025&cCode=1&cino=UKHC010018152025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "387fae80255906bcfec149e802bfbbda1f594c4f1ec06a28b37af34f806fcc13",
+ "fetched_at": "2026-12-29T06:23:10+00:00",
+ "fetched_by": "fetch_live.py"
+}

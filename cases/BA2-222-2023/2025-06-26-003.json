@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/222/2023:2025-06-26-003",
+ "title": "RAHUL SHARMA versus STATE OF UTTARAKHAND",
+ "petitioner": "RAHUL SHARMA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/222/2023",
+ "case_type": "BA2",
+ "decision_date": "2025-06-26",
+ "cnr": "UKHC010112962023",
+ "doc_kind": "judgment",
+ "order_type": "BA2/222/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY9szqzveM%2BGvcKrm86AsSPsWeA0Z8YxwF%2F31YNcRUXIq&caseno=BA2/222/2023&cCode=1&cino=UKHC010112962023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "5609c5476fdc276d5a60c09100364fb2fd25d73784b96e4899e39397c53f48df",
+ "fetched_at": "2026-12-29T06:25:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/123/2026:2026-08-31-002",
+ "title": "ROHIT RANA versus STATE OF UTTARAKHAND",
+ "petitioner": "ROHIT RANA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/123/2026",
+ "case_type": "BA2",
+ "decision_date": "2026-08-31",
+ "cnr": "UKHC010136882026",
+ "doc_kind": "order",
+ "order_type": "BA2/123/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Alok Mahra"
+ ],
+ "case_status": "BAIL MATTERS -98",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQggamVq5w1rlMFrwBjB68N4dvHXb1fx%2BTHVj2mEnk63m&caseno=BA2/123/2026&cCode=1&cino=UKHC010136882026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "b025c00464c1fe7017163906ce628fbdf818eeeaaa813d9fbdc770ceb3f6953a",
+ "fetched_at": "2026-12-29T06:23:29+00:00",
+ "fetched_by": "fetch_live.py"
+}

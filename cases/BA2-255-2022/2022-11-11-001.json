@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/255/2022:2022-11-11-001",
+ "title": "SUMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "SUMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/255/2022",
+ "case_type": "BA2",
+ "decision_date": "2022-11-11",
+ "cnr": "UKHC010162352022",
+ "doc_kind": "judgment",
+ "order_type": "BA2/255/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Sanjaya Kumar Mishra"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT06FtG2RT1Wy2U53FJmkfsc0MaXtIvLA2lMkofGYHwjSC&caseno=BA2/255/2022&cCode=1&cino=UKHC010162352022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c84068c8f1e27ea0a50b271b0c4c32dbb9f03799599d92e4ee4270d7d47ebfc6",
+ "fetched_at": "2026-12-29T06:25:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

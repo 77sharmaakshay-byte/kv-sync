@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/10/2020:2020-02-28-001",
+ "title": "AMAR SINGH versus STATE OF UTTARAKHAND",
+ "petitioner": "AMAR SINGH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/10/2020",
+ "case_type": "BA2",
+ "decision_date": "2020-02-28",
+ "cnr": "UKHC010029562020",
+ "doc_kind": "order",
+ "order_type": "BA2/10/2020",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjD6z71k2hkXoE9X5Pi6rMmY8DpXuEMd7z857EFbHsFm4&caseno=BA2/10/2020&cCode=1&cino=UKHC010029562020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "547bafac4799b0ce91c04d92620a413f8e0cb325c43f458e35d0708344acfbc2",
+ "fetched_at": "2026-12-29T06:27:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/132/2022:2022-06-10-001",
+ "title": "ASHU versus STATE OF UTTARAKHAND",
+ "petitioner": "ASHU",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/132/2022",
+ "case_type": "BA2",
+ "decision_date": "2022-06-10",
+ "cnr": "UKHC010074722022",
+ "doc_kind": "judgment",
+ "order_type": "BA2/132/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0yyf4dSxu0l2XNqdRL%2Bk5QqTmDhD%2Bx9u7Zoxcto3Q0E0&caseno=BA2/132/2022&cCode=1&cino=UKHC010074722022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6c5fae43d45af58431f6cc6d51b3b913abe818dd1297e4b40e830e1a9f9ca454",
+ "fetched_at": "2026-12-29T06:25:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

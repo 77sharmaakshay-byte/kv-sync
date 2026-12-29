@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1791/2025:2025-12-31-001",
+ "title": "SALMAN versus STATE OF UTTARAKHAND",
+ "petitioner": "SALMAN",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1791/2025",
+ "case_type": "WPCRL",
+ "decision_date": "2025-12-31",
+ "cnr": "UKHC010209802025",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1791/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ashish Naithani"
+ ],
+ "case_status": "ORDER MATTERS -17",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxbMbElnqC2MHUCoIjwWslkNAOF8iyVHtdPJoueEO70Z&caseno=WPCRL/1791/2025&cCode=1&cino=UKHC010209802025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e171cf3ed7b0a7896456db3acd55d0d4cb8b05eec483d196ac2ed7a23e8b69d8",
+ "fetched_at": "2026-12-29T06:39:47+00:00",
+ "fetched_by": "fetch_live.py"
+}

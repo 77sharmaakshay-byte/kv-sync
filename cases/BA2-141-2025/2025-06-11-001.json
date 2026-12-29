@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/141/2025:2025-06-11-001",
+ "title": "CHANDPAL versus STATE OF UTTARAKHAND",
+ "petitioner": "CHANDPAL",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/141/2025",
+ "case_type": "BA2",
+ "decision_date": "2025-06-11",
+ "cnr": "UKHC010081822025",
+ "doc_kind": "order",
+ "order_type": "BA2/141/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm9IEPsy83HKFukCWUdYg%2FHORogwB4xBQRnyeecce7UIO&caseno=BA2/141/2025&cCode=1&cino=UKHC010081822025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2917d96cec76fa3b0feadcc758ac95706500597d382c88faebc72455c48e2f2e",
+ "fetched_at": "2026-12-29T06:22:33+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/31/2025:2025-03-03-002",
+ "title": "SUMIT versus STATE OF UTTARAKHAND",
+ "petitioner": "SUMIT",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/31/2025",
+ "case_type": "BA2",
+ "decision_date": "2025-03-03",
+ "cnr": "UKHC010018152025",
+ "doc_kind": "order",
+ "order_type": "BA2/31/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm%2B1rf0dK5dKbshPQzwFwLt2JIrsOO6FWV%2B1q14s4wf0x&caseno=BA2/31/2025&cCode=1&cino=UKHC010018152025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "436760a23c8166b2a4445a622e583db08b97eb67858bda0923f2a4abc10454b6",
+ "fetched_at": "2026-12-29T06:23:11+00:00",
+ "fetched_by": "fetch_live.py"
+}

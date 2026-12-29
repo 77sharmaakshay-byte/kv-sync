@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/220/2023:2023-12-18-004",
+ "title": "SAJID versus STATE OF UTTARAKHAND",
+ "petitioner": "SAJID",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/220/2023",
+ "case_type": "BA2",
+ "decision_date": "2023-12-18",
+ "cnr": "UKHC010111912023",
+ "doc_kind": "order",
+ "order_type": "BA2/220/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY53HMDdNIadTnfBSYcELgnJK9IL0Vk10ZJj00MI3pRyo&caseno=BA2/220/2023&cCode=1&cino=UKHC010111912023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "979ef84d4682463367210ff8f7952e50df8c80356ac56d323168d24ae2da6e74",
+ "fetched_at": "2026-12-29T06:26:09+00:00",
+ "fetched_by": "fetch_live.py"
+}

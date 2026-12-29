@@ -6,10 +6,10 @@
  "registration_number": "WPCRL /2266/2026",
  "registration_date": "2026-11-03",
  "first_hearing_date": null,
- "next_hearing_date": "2026-11-16",
- "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-12-08",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "MOHD SADAB",
-   "advocate": "GAURAV SINGH"
+   "advocate": "GAURAV SINGH,PRADEEP KUMAR CHAUHAN,PRADEEP KUMAR CHAUHAN, ,PRADEEP KUMAR CHAUHAN"
   },
   {
    "name": "USMAN",
@@ -61,7 +61,7 @@
   },
   {
    "name": "NAGMA",
-   "advocate": ""
+   "advocate": "NAVEEN SINGH MER"
   }
  ],
  "acts": [
@@ -80,11 +80,44 @@
   },
   {
    "hearing_date": null,
+   "business_date": "2026-12-08",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2027-02-18",
+   "business_date": "2026-11-16",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
    "business_date": "2026-11-05",
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-11-16",
+   "order_type": "WPCRL/2266/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQuxEt7uDlm824UBnESBebeDfGoYxVlXCEyb3t%2Ff2Cc07&caseno=WPCRL/2266/2026&cCode=1&cino=UKHC010199562026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-08",
+   "order_type": "WPCRL/2266/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQuxEt7uDlm824UBnESBebeD2pTGyIo%2FTvzpU8RMRLTHm&caseno=WPCRL/2266/2026&cCode=1&cino=UKHC010199562026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

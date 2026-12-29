@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/8/2025:2025-05-14-004",
+ "title": "SUNNY versus STATE OF UTTARAKHAND",
+ "petitioner": "SUNNY",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/8/2025",
+ "case_type": "BA2",
+ "decision_date": "2025-05-14",
+ "cnr": "UKHC010003892025",
+ "doc_kind": "judgment",
+ "order_type": "BA2/8/2025",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm81gazQ0U1XS2bA%2BnVOUlmeqtz4jOkJ8UroDXfu%2BnpT1&caseno=BA2/8/2025&cCode=1&cino=UKHC010003892025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "acd2b7e3625629ed60a4f1aeb9055cc970c8dafb5ec148e22af3a6f6d81c1474",
+ "fetched_at": "2026-12-29T06:23:22+00:00",
+ "fetched_by": "fetch_live.py"
+}

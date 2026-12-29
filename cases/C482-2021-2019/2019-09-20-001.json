@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:C482/2021/2019:2019-09-20-001",
+ "title": "DANISH versus STATE OF UTTARAKHAND",
+ "petitioner": "DANISH",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "C482/2021/2019",
+ "case_type": "C482",
+ "decision_date": "2019-09-20",
+ "cnr": "UKHC010152892019",
+ "doc_kind": "order",
+ "order_type": "C482/2021/2019",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFyRfo%2FXhPUdOqtwGKgNlGAgAcidyAkMwIikTKIDUYMzS&caseno=C482/2021/2019&cCode=1&cino=UKHC010152892019&state_code=15&court_code=1&&appFlag=",
+ "sha256": "731ec9b7b6ca385ba0cff768385fd4141371afd2ba38b09b05d52394419ff73e",
+ "fetched_at": "2026-12-29T06:16:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

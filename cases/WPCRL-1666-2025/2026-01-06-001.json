@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPCRL/1666/2025:2026-01-06-001",
+ "title": "ALIM versus STATE OF UTTARAKHAND",
+ "petitioner": "ALIM",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPCRL/1666/2025",
+ "case_type": "WPCRL",
+ "decision_date": "2026-01-06",
+ "cnr": "UKHC010197602025",
+ "doc_kind": "order",
+ "order_type": "WPCRL/1666/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm6w3OKuyRZmQRTsXsy%2Fdb%2FzgmEjBlw18TPlNiFNDNOeU&caseno=WPCRL/1666/2025&cCode=1&cino=UKHC010197602025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "4e754be03a615abb6506c390dae012e8e359852f071f97070bd1cf8c2b6f150e",
+ "fetched_at": "2026-12-29T06:40:02+00:00",
+ "fetched_by": "fetch_live.py"
+}

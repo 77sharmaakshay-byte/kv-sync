@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/104/2020:2020-10-09-002",
+ "title": "RAVI versus STATE OF UTTARAKHAND",
+ "petitioner": "RAVI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/104/2020",
+ "case_type": "BA2",
+ "decision_date": "2020-10-09",
+ "cnr": "UKHC010093442020",
+ "doc_kind": "order",
+ "order_type": "BA2/104/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjFBk0jpi%2BXFNqxXZAH9pJ%2BiRvlCPg2lr4%2F7%2B71viNkb6&caseno=BA2/104/2020&cCode=1&cino=UKHC010093442020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "aec8cdf4984e696cb53088f5e3a012389a1585850df5f5177a9421ad69138bfc",
+ "fetched_at": "2026-12-29T06:28:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

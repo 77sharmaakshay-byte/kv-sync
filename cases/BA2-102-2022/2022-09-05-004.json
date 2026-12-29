@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/102/2022:2022-09-05-004",
+ "title": "KRISHNA versus STATE OF UTTARAKHAND",
+ "petitioner": "KRISHNA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/102/2022",
+ "case_type": "BA2",
+ "decision_date": "2022-09-05",
+ "cnr": "UKHC010053282022",
+ "doc_kind": "judgment",
+ "order_type": "BA2/102/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0wQbd5O5vk1E47c6cmnH3mHQ3UqLif3E20S%2Bu3wCI9Nk&caseno=BA2/102/2022&cCode=1&cino=UKHC010053282022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "c73a8433bb111d319b326202472d159e5a13f7400cb1981d3827160eb9f078df",
+ "fetched_at": "2026-12-29T06:27:15+00:00",
+ "fetched_by": "fetch_live.py"
+}

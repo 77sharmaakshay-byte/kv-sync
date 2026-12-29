@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:BA2/192/2024:2024-08-24-004",
+ "title": "ISTKAR versus STATE OF UTTARAKHAND",
+ "petitioner": "ISTKAR",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "BA2/192/2024",
+ "case_type": "BA2",
+ "decision_date": "2024-08-24",
+ "cnr": "UKHC010103122024",
+ "doc_kind": "order",
+ "order_type": "BA2/192/2024",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKOgCcG7S39trr0ChVdfDOmIgbducaaJQIZlI0ea%2BGGh&caseno=BA2/192/2024&cCode=1&cino=UKHC010103122024&state_code=15&court_code=1&&appFlag=",
+ "sha256": "deefbb12dc88bd0b725f9d22e14a2be3a4614e913a16200fccf22266c977e99c",
+ "fetched_at": "2026-12-29T06:23:39+00:00",
+ "fetched_by": "fetch_live.py"
+}
