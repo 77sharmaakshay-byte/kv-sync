@@ -1,24 +1,1319 @@
 {
  "cnr_number": "UKHC010000512007",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1008779/2007",
+ "filing_date": "2007-06-08",
+ "registration_number": "WPMS /573/2007",
+ "registration_date": "2007-06-08",
+ "first_hearing_date": "2015-03-20",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2025-09-22",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "SMT. HEMA DEVI(Legal Heir)",
+   "advocate": "GANESH KANDPAL,B D PANDE,B D PANDE, B N MOLEKHI,B D PANDE"
+  },
+  {
+   "name": "NANDAN SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "PURAN SINGH RAWAT",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND THROUGH COLLECTOR NAINITAL.",
+   "advocate": "C.S.C.,"
+  },
+  {
+   "name": "GRAM SABHA AWALAKOTE",
+   "advocate": ""
+  },
+  {
+   "name": "SRI MAHESH CHANDRA",
+   "advocate": ""
+  },
+  {
+   "name": "SRI TIKA RAM",
+   "advocate": ""
+  },
+  {
+   "name": "SRI NAVIN CHANDRA",
+   "advocate": ""
+  },
+  {
+   "name": "SRI SANJAI KUMAR",
+   "advocate": ""
+  },
+  {
+   "name": "SRI NARAYAN SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "SMT. PARVATI DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "SMT. RADHA DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "SMT. CHANDRA DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "SMT. KAMLA DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "SMT. KALPANA DEVI",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 227 of the Constituion of India",
+   "sections": "227"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2019-10-23",
+   "business_date": null,
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-09-22",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2025-09-22",
+   "business_date": "2025-09-19",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-09-19",
+   "business_date": "2025-08-21",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-08-21",
+   "business_date": "2025-07-24",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-07-24",
+   "business_date": "2025-07-18",
+   "purpose": "OLD MATTERS -55",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-07-18",
+   "business_date": "2025-06-19",
+   "purpose": "OLD MATTERS -55",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-06-19",
+   "business_date": "2025-04-25",
+   "purpose": "OLD MATTERS -55",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-04-25",
+   "business_date": "2025-02-28",
+   "purpose": "OLD MATTERS -55",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-02-28",
+   "business_date": "2024-12-04",
+   "purpose": "OLD MATTERS -55",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-12-04",
+   "business_date": "2024-11-11",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-11-11",
+   "business_date": "2024-10-16",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-10-16",
+   "business_date": "2024-10-04",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-10-04",
+   "business_date": "2024-10-01",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-10-01",
+   "business_date": "2024-09-02",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-09-02",
+   "business_date": "2024-08-12",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-08-12",
+   "business_date": "2024-08-05",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-08-05",
+   "business_date": "2024-07-29",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-07-29",
+   "business_date": "2024-07-22",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-07-22",
+   "business_date": "2024-07-15",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-07-15",
+   "business_date": "2024-07-08",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-07-08",
+   "business_date": "2024-07-01",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-07-01",
+   "business_date": "2024-06-24",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-06-24",
+   "business_date": "2024-06-20",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-06-20",
+   "business_date": "2024-06-12",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-06-12",
+   "business_date": "2024-06-10",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-06-10",
+   "business_date": "2024-06-07",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-06-06",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-06-05",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-06-04",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-06-03",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-05-24",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-05-22",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-05-22",
+   "business_date": "2024-05-21",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-05-21",
+   "business_date": "2024-05-16",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-05-16",
+   "business_date": "2024-03-06",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-03-06",
+   "business_date": "2024-02-23",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-02-23",
+   "business_date": "2024-02-14",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-02-14",
+   "business_date": "2023-12-08",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-12-04",
+   "business_date": "2023-11-01",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-11-01",
+   "business_date": "2023-10-09",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-10-09",
+   "business_date": "2023-09-21",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-09-21",
+   "business_date": "2023-09-12",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-09-12",
+   "business_date": "2023-09-05",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-09-05",
+   "business_date": "2023-09-04",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-09-04",
+   "business_date": "2023-09-01",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-09-01",
+   "business_date": "2023-08-29",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-08-29",
+   "business_date": "2023-03-24",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-03-24",
+   "business_date": "2023-03-07",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-03-07",
+   "business_date": "2023-02-21",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-02-21",
+   "business_date": "2022-10-11",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-10-11",
+   "business_date": "2022-08-06",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-08-06",
+   "business_date": "2022-07-05",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-07-05",
+   "business_date": "2022-06-27",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-06-27",
+   "business_date": "2022-06-15",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2022-03-31",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2022-01-05",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2022-01-06",
+   "business_date": "2021-12-16",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-12-16",
+   "business_date": "2021-12-09",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-12-09",
+   "business_date": "2021-12-07",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-12-07",
+   "business_date": "2021-11-30",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-11-30",
+   "business_date": "2021-11-24",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-11-24",
+   "business_date": "2021-11-15",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-11-15",
+   "business_date": "2021-10-21",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-09-27",
+   "business_date": "2021-09-02",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-04-15",
+   "business_date": "2021-04-06",
+   "purpose": "OLD MATTERS -253",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-04-08",
+   "business_date": "2021-03-08",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2021-01-11",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-01-11",
+   "business_date": "2020-12-31",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-12-31",
+   "business_date": "2020-12-16",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-12-07",
+   "business_date": "2020-11-06",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-11-06",
+   "business_date": "2020-10-28",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-10-20",
+   "business_date": "2020-10-01",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-03-19",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-03-17",
+   "business_date": "2020-02-27",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-10-23",
+   "business_date": "2019-09-13",
+   "purpose": "Restored",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-09-13",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-08-07",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-06-20",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": null,
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-06-17",
+   "business_date": "2019-05-23",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-05-20",
+   "business_date": "2019-05-09",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-05-06",
+   "business_date": "2019-05-01",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-05-01",
+   "business_date": "2019-03-13",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-10-22",
+   "business_date": "2018-07-04",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-07-04",
+   "business_date": "2018-06-27",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-06-27",
+   "business_date": "2018-04-25",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-04-25",
+   "business_date": "2018-03-14",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-03-14",
+   "business_date": "2018-02-22",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-02-22",
+   "business_date": "2018-02-19",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-02-19",
+   "business_date": "2018-01-10",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2018-01-10",
+   "business_date": "2017-12-27",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-12-27",
+   "business_date": "2017-12-12",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-12-12",
+   "business_date": "2017-11-22",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-11-22",
+   "business_date": "2017-11-09",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-11-09",
+   "business_date": "2017-10-09",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-10-09",
+   "business_date": "2017-08-29",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-08-29",
+   "business_date": "2017-08-24",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-08-24",
+   "business_date": "2017-08-22",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-08-22",
+   "business_date": "2017-07-13",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2017-07-13",
+   "business_date": "2015-05-19",
+   "purpose": "FOR FURTHER DICTATION -242",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-05-19",
+   "business_date": "2015-05-11",
+   "purpose": "FOR FURTHER DICTATION -242",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-05-11",
+   "business_date": "2015-05-11",
+   "purpose": "FOR FURTHER DICTATION -242",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-05-11",
+   "business_date": "2015-05-06",
+   "purpose": "FOR FURTHER DICTATION -242",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-05-06",
+   "business_date": "2015-04-24",
+   "purpose": "FOR FURTHER DICTATION -242",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-04-24",
+   "business_date": "2015-04-17",
+   "purpose": "FOR FURTHER DICTATION -242",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-04-17",
+   "business_date": "2015-04-08",
+   "purpose": "FOR FURTHER DICTATION -242",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-04-08",
+   "business_date": "2015-04-06",
+   "purpose": "FOR FURTHER DICTATION -242",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-04-06",
+   "business_date": "2015-03-31",
+   "purpose": "FOR FURTHER DICTATION -242",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-03-31",
+   "business_date": "2015-03-25",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-03-25",
+   "business_date": "2015-03-20",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-03-20",
+   "business_date": "2009-11-18",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-11-05",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-06-16",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-06-19",
+   "purpose": "FOR ADMISSION ( WRIT PETITION TOP ) -95",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-06-12",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2017-11-09",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice V. K. Bist",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQhKDQXyRetE3d9%2FwXuBrG7m&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-02-19",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice V. K. Bist",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQiZpn1%2FMXGyOzL8IXqh6dJg&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2018-03-14",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice V. K. Bist",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQgRf1B1qC2Y1%2B7xh%2F%2BBXSxa&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-05-01",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQhowg6xdENR4YfNEJEF0FXE&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-05-09",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQj9SqMX1izYmX03XM%2Fm0%2Ftz&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-06-20",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQh35uAzgddkb03LjFWBxppS&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-05-23",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQhI7zziT4PoKxAaAm8bDXBh&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-02-27",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQgvSenY5Wbc1ziuxJ3AyiGl&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-03-19",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQi3Cj7V2U4aqrY0ThRTzttU&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-03-19",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQhdqehBzMZtVx3nm3kWXH31&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-10-01",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQgw3N7as36WKe70SpqWrV89&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-12-16",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQh0T5PG6lt7S7%2BfM%2FFS6roz&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-12-16",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjWy%2BXFWuSohwqNpypZaSY3&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-01-11",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjKQlwB1un%2BpRIGq%2F928YLN&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-03-08",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQiRFLCmXAqNHvnWtvgBHDX0&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-04-06",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjg4c5iGcEInYLBhtgyN8w6&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-09-02",
+   "order_type": "WPMS/573/2007",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQgQ5JdO%2BwtE4ywza8%2BeRDc4&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-10-21",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjczX0%2FkAc0JrXNRS8YCU4A&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-11-15",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQiKFf9yqKmYWip%2F4H7htvuF&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-11-24",
+   "order_type": "WPMS/573/2007",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQiz4ehER9qCApumrM6%2FOUEE&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-12-07",
+   "order_type": "WPMS/573/2007",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQiojC7BVAW%2B%2F6o6kkuiMqhN&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-12-09",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQgsO67tR6BOa6s%2BFsOOLsym&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-12-16",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQhx9zyRbGCtbQFV7Hl7hkn6&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-06-15",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQgNYQUxI5XOXF%2BnDtij717n&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2022-06-27",
+   "order_type": "WPMS/573/2007",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQgmU6ClbVOVfhBeaksqyRB2&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-02-21",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjHeAKh7wRZwmTGw7pfVWYy&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-09-01",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjLtG9%2FcJLMt4Oz%2FOUenr%2F%2B&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-08-29",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQi2MqB9tfZF9NyaarAZXB%2Be&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-09-04",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQhsrpZFQhNeDywrFs82jmVO&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-09-12",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQg5iqINusR%2BaQHuULMnw7Il&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-10-09",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQhC%2BjrqSD6wPcVsh6uDx7tQ&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-11-01",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQj%2F6LXawqDDikq8jbH8ZuuR&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-02-14",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjV%2FDy4dElMYxzQhJ0166p9&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-02-23",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQioO541ojRQtxDlPQQV1UQa&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-06-10",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQgwSBI3FLNjnblOu%2FdY9Tg%2B&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-06-12",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQi45G60%2BL6Ey3gJJDgTQGpk&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-06-07",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjsppM927ZQB0gu1cWXLGMF&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-05-16",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQhrJoU2yr5pFU%2BP%2FBdW8oeq&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-10-01",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQhNNXaF1FXzwBvk%2BeEqJK76&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-10-16",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjwLEoDeDXlQw5X8VX8t1ga&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-10-04",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjPjpz8Y8efBAyjLQsNUi3l&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-11-11",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQjSszyQtUzN5wCvlvGW3Srs&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-06-19",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQirEvBZLEQyEGWR62OvFHWo&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-07-18",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQiQO2DR1RqF%2B0vwsK3F9EuU&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-09-19",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQiJYvLBKqAXB%2FyMQGKe0NXz&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-09-22",
+   "order_type": "WPMS/573/2007",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=%2BbhrBWC3rS8i5ZPCS6REeJhl0RnnXwCjuN3E5tChzQh6G5%2FUjVtqREaw07O2Zdpz&caseno=WPMS/573/2007&cCode=1&cino=UKHC010000512007&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

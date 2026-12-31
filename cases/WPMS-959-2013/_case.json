@@ -1,24 +1,156 @@
 {
  "cnr_number": "UKHC010001202013",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1004384/2013",
+ "filing_date": "2013-05-07",
+ "registration_number": "WPMS /959/2013",
+ "registration_date": "2013-05-07",
+ "first_hearing_date": "2015-12-03",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2020-12-03",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "Nathal",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND THROUGH COLLECTOR HARIDWAR   Advocate- ,C.S.C. 1123",
+   "advocate": ""
+  },
+  {
+   "name": "DISTRICT DEPUTY DIRECTOR OF CONSOLIDATION",
+   "advocate": ""
+  },
+  {
+   "name": "SETTLEMENT OFFICER",
+   "advocate": ""
+  },
+  {
+   "name": "GRAM SABHA",
+   "advocate": "ANJALI BHARGAVA"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 227 of the Constituion of India",
+   "sections": "227"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2020-12-03",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-12-03",
+   "business_date": "2020-12-02",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-12-01",
+   "business_date": "2020-11-24",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-11-23",
+   "business_date": "2020-11-02",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-11-02",
+   "business_date": "2020-10-15",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-10-16",
+   "business_date": "2020-10-09",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-12-03",
+   "business_date": "2013-05-08",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2013-05-08",
+   "order_type": "WPMS/959/2013",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIe%2BF5oxDEb%2FDmubw7D0uOjoH0Xm%2F%2FXKu7ePOl6EnTBIG&caseno=WPMS/959/2013&cCode=1&cino=UKHC010001202013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-10-09",
+   "order_type": "WPMS/959/2013",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIe%2BF5oxDEb%2FDmubw7D0uOjqCdcfBDQxXiu3tWjpWUy3p&caseno=WPMS/959/2013&cCode=1&cino=UKHC010001202013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-10-15",
+   "order_type": "WPMS/959/2013",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIe%2BF5oxDEb%2FDmubw7D0uOjqEwteGTM2UVXnMgGxeGn63&caseno=WPMS/959/2013&cCode=1&cino=UKHC010001202013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-11-02",
+   "order_type": "WPMS/959/2013",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIe%2BF5oxDEb%2FDmubw7D0uOjqMB5d5Kn5qgQR7Y5NJTK7R&caseno=WPMS/959/2013&cCode=1&cino=UKHC010001202013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-11-24",
+   "order_type": "WPMS/959/2013",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIe%2BF5oxDEb%2FDmubw7D0uOjrmYQ6p655uSjdF50gjjAvr&caseno=WPMS/959/2013&cCode=1&cino=UKHC010001202013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-12-02",
+   "order_type": "WPMS/959/2013",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIe%2BF5oxDEb%2FDmubw7D0uOjqrTLzraeiRImM0fAHlwsVS&caseno=WPMS/959/2013&cCode=1&cino=UKHC010001202013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
