@@ -1,24 +1,49 @@
 {
  "cnr_number": "UKHC010131762017",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPCRL",
+ "filing_number": "WPCRL /1017840/2017",
+ "filing_date": "2017-12-18",
+ "registration_number": "WPCRL /2043/2017",
+ "registration_date": "2017-12-18",
+ "first_hearing_date": "2017-12-19",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2017-12-19",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Rajiv Sharma",
+ "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "Smt. Kneez Fatima Alias Anita AND ANOTHER",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "Senior Superintendent Of Police, U.s. Nagar AND OTHERS   Advocate- G.A. 1123",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2017-12-19",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2017-12-19",
+   "business_date": "2017-12-19",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
  "orders": []
 }
