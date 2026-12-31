@@ -1,24 +1,64 @@
 {
  "cnr_number": "UKHC010120332020",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /5632/2020",
+ "filing_date": "2020-11-25",
+ "registration_number": "WPMS /2233/2020",
+ "registration_date": "2020-11-25",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2020-11-26",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "SUNIT MATHUR",
+   "advocate": "ABHISHEK VERMA"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "UNION BANK OF INDIA",
+   "advocate": "MONIKA PANT"
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2020-11-26",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-11-26",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2020-11-26",
+   "order_type": "WPMS/2233/2020",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjB28IWwVL%2BlkPWSO8NGscaO1JDiBHfPN%2BJYrcoUQjY8l&caseno=WPMS/2233/2020&cCode=1&cino=UKHC010120332020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

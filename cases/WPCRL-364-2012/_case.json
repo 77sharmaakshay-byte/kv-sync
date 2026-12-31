@@ -1,24 +1,102 @@
 {
  "cnr_number": "UKHC010028982012",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPCRL",
+ "filing_number": "WPCRL /1006722/2012",
+ "filing_date": "2012-05-01",
+ "registration_number": "WPCRL /364/2012",
+ "registration_date": "2012-05-01",
+ "first_hearing_date": "2012-12-04",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2012-12-04",
  "case_stage": "",
- "status": "",
+ "status": "Case disposed",
  "coram": "",
- "bench_type": "",
+ "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "SMT. MANU GUPTA AND ANR",
+   "advocate": ""
+  },
+  {
+   "name": "SMT. MANU GUPTA",
+   "advocate": ""
+  },
+  {
+   "name": "HARVINDER SINGH",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND AND ORS",
+   "advocate": ""
+  },
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "SENIOR SUPERINTENDENT OF POLICE",
+   "advocate": ""
+  },
+  {
+   "name": "SHRI MAHENDER MOHAN",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2012-12-04",
+   "business_date": "2012-12-04",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-12-04",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-12-03",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-05-02",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2012-05-02",
+   "order_type": "WPCRL/364/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrNcEf9LUX2%2FNUMjrVrJC570qTQOmQQ%2Brxyo50QvJFTEI&caseno=WPCRL/364/2012&cCode=1&cino=UKHC010028982012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-12-04",
+   "order_type": "WPCRL/364/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrNcEf9LUX2%2FNUMjrVrJC573O%2BBWE4QcISLAy9sDAQ4Ta&caseno=WPCRL/364/2012&cCode=1&cino=UKHC010028982012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

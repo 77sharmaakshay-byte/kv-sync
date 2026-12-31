@@ -1,24 +1,107 @@
 {
  "cnr_number": "UKHC010044782019",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPCRL",
+ "filing_number": "WPCRL /2058/2019",
+ "filing_date": "2019-03-28",
+ "registration_number": "WPCRL /477/2019",
+ "registration_date": "2019-03-28",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2019-06-25",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Singh , Hon'ble Mr. Justice Ravindra Maithani",
+ "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "MONI DEVI ALIAS  MEHNAZ",
+   "advocate": ""
+  },
+  {
+   "name": "DEVENDRA SAINI",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "SENIOR SUPERINTENDENT OF POLICE UDHAM SINGH NAGR AT RUDRAPUR",
+   "advocate": ""
+  },
+  {
+   "name": "STATION HOUSE OFFICER POLICE STATION KASHIPUR DISTRICT UDHAM SINGH NAGAR",
+   "advocate": "G.A."
+  },
+  {
+   "name": "STATION HOSUE OFFICER POLICE STATION MALLITAL NAINITAL",
+   "advocate": "G.A."
+  },
+  {
+   "name": "SMT. SHAYRA BEGUM",
+   "advocate": ""
+  },
+  {
+   "name": "FAEEM",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2019-03-29",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-06-25",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2019-05-22",
+   "business_date": "2019-04-24",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2019-05-03",
+   "business_date": "2019-03-29",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2019-03-29",
+   "order_type": "WPCRL/477/2019",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia,Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFzFk0as67BdcJ217VGvnAUpqcJ%2F1InYYCLZ4vYGPN2vT&caseno=WPCRL/477/2019&cCode=1&cino=UKHC010044782019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-06-25",
+   "order_type": "WPCRL/477/2019",
+   "judge": "Hon'ble Mr. Justice Alok Singh,Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhFzFk0as67BdcJ217VGvnAUrJ%2Bx%2BiENck%2BmulFOAfsBNa&caseno=WPCRL/477/2019&cCode=1&cino=UKHC010044782019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

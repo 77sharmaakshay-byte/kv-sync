@@ -1,24 +1,59 @@
 {
  "cnr_number": "UKHC010139942018",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "filing_number": "BA1 /1013792/2018",
+ "filing_date": "2018-08-27",
+ "registration_number": "BA1 /1526/2018",
+ "registration_date": "2018-08-27",
+ "first_hearing_date": "2018-08-28",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2018-08-28",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sudhanshu Dhulia",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "Satish Giri",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "State Of Uttarakhand   Advocate- G.A 1123",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2018-08-28",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2018-08-28",
+   "business_date": "2018-08-28",
+   "purpose": "BAIL ORDER MATTERS (AFTER FRESH) -254",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2018-08-28",
+   "order_type": "BA1/1526/2018",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=7yYHzYY%2BHBdF9fmx9reGL9Qq4i7DxPy1vHkBDcojbiQ2i8k7pfq8RNb35g6TKvbl&caseno=BA1/1526/2018&cCode=1&cino=UKHC010139942018&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
