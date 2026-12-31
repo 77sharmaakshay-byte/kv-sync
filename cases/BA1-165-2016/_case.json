@@ -1,24 +1,119 @@
 {
  "cnr_number": "UKHC010122642016",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "filing_number": "BA1 /1000968/2016",
+ "filing_date": "2016-01-27",
+ "registration_number": "BA1 /165/2016",
+ "registration_date": "2016-01-27",
+ "first_hearing_date": "2016-06-16",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2016-06-16",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sudhanshu Dhulia",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "Kaleem AND ANOTHER",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "State Of Uttarakhand   Advocate- G.A. 1123",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2016-06-16",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-06-16",
+   "business_date": "2016-06-16",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-06-16",
+   "business_date": "2016-04-25",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-04-25",
+   "business_date": "2016-04-01",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-04-01",
+   "business_date": "2016-03-21",
+   "purpose": "ORDERS ON APPLICATIONS -24",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-03-21",
+   "business_date": "2016-03-02",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-03-02",
+   "business_date": "2016-02-02",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-02-02",
+   "business_date": "2016-01-28",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2016-01-28",
+   "order_type": "BA1/165/2016",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBSUMu30DSiIV%2FSUi9179%2FguR3Q%2BY4%2FnzIHz5KqiRhY2v&caseno=BA1/165/2016&cCode=1&cino=UKHC010122642016&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2016-02-02",
+   "order_type": "BA1/165/2016",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBSUMu30DSiIV%2FSUi9179%2Fgu7MyEwjgL0525siEDSvpPk&caseno=BA1/165/2016&cCode=1&cino=UKHC010122642016&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2016-06-16",
+   "order_type": "BA1/165/2016",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBSUMu30DSiIV%2FSUi9179%2FgvXBeraaY3xSee12RmlUkvO&caseno=BA1/165/2016&cCode=1&cino=UKHC010122642016&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

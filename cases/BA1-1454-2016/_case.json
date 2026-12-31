@@ -1,24 +1,73 @@
 {
  "cnr_number": "UKHC010150482016",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "filing_number": "BA1 /1012558/2016",
+ "filing_date": "2016-10-17",
+ "registration_number": "BA1 /1454/2016",
+ "registration_date": "2016-10-17",
+ "first_hearing_date": "2016-11-29",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2016-11-29",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice U. C. Dhyani",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "Irshad Ahmad",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "State Of Uttarakhand   Advocate- G.A. 1123",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2016-11-29",
+   "business_date": "2016-11-29",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2016-11-29",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-11-29",
+   "business_date": "2016-11-19",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-11-19",
+   "business_date": "2016-10-18",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2016-11-29",
+   "order_type": "BA1/1454/2016",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBQsd9jCdhINJe%2FzLEjLCgIIq4mZpPPZwdrGfyuzuDs%2FU&caseno=BA1/1454/2016&cCode=1&cino=UKHC010150482016&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

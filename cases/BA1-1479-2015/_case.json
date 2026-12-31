@@ -1,24 +1,100 @@
 {
  "cnr_number": "UKHC010082202015",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "filing_number": "BA1 /1014987/2015",
+ "filing_date": "2015-12-16",
+ "registration_number": "BA1 /1479/2015",
+ "registration_date": "2015-12-16",
+ "first_hearing_date": "2016-01-18",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2016-01-18",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice V. K. Bist",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "Satnam Singh",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "State Of Uttarakhand   Advocate- G.A. 1123",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2016-01-18",
+   "business_date": "2016-01-18",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2016-01-18",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice V. K. Bist",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-01-18",
+   "business_date": "2015-12-21",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-12-21",
+   "business_date": "2015-12-17",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2015-12-17",
+   "order_type": "BA1/1479/2015",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQBlG8qlbib%2FeK3f%2FEwr8wBd7ta7XR7c0To53REm%2BrDW&caseno=BA1/1479/2015&cCode=1&cino=UKHC010082202015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-12-17",
+   "order_type": "BA1/1479/2015",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQBlG8qlbib%2FeK3f%2FEwr8wDhcxKwmQS6Gajpis1ZsBg8&caseno=BA1/1479/2015&cCode=1&cino=UKHC010082202015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2015-12-21",
+   "order_type": "BA1/1479/2015",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQBlG8qlbib%2FeK3f%2FEwr8wD0mtln5h0lwjBN%2BP3J0%2BVM&caseno=BA1/1479/2015&cCode=1&cino=UKHC010082202015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2016-01-18",
+   "order_type": "BA1/1479/2015",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWQBlG8qlbib%2FeK3f%2FEwr8wBghiSn%2B61RWE1%2BgkZpwfAB&caseno=BA1/1479/2015&cCode=1&cino=UKHC010082202015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
