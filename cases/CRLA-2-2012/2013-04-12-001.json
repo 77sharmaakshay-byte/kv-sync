@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:CRLA/2/2012:2013-04-12-001",
+ "title": "JEEWAN SINGH CHILWAL versus STATE",
+ "petitioner": "JEEWAN SINGH CHILWAL",
+ "respondent": "STATE",
+ "case_no": "CRLA/2/2012",
+ "case_type": "CRLA",
+ "decision_date": "2013-04-12",
+ "cnr": "UKHC010091512012",
+ "doc_kind": "order",
+ "order_type": "CRLA/2/2012",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrL40BnDNqkIG%2BWhLaCG1ku0n8pcHqBz2Q6MJPpJyzumO&caseno=CRLA/2/2012&cCode=1&cino=UKHC010091512012&state_code=15&court_code=1&&appFlag=",
+ "sha256": "6a96f38174338d15036002d4678408a65ea4c10ab727e471370e4a402029961d",
+ "fetched_at": "2026-12-31T20:07:36+00:00",
+ "fetched_by": "fetch_live.py"
+}

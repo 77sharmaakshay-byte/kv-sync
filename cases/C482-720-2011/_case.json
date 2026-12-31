@@ -1,24 +1,59 @@
 {
  "cnr_number": "UKHC010036982011",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "filing_number": "C482 /1003005/2011",
+ "filing_date": "2011-08-09",
+ "registration_number": "C482 /720/2011",
+ "registration_date": "2011-08-09",
+ "first_hearing_date": "2011-08-10",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2011-08-10",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Prafulla C. Pant",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "AFZAAL AND ORS",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND AND ANR",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2011-08-10",
+   "business_date": "2011-08-10",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2011-08-10",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Prafulla C. Pant",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2011-08-10",
+   "order_type": "C482/720/2011",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=tOv3RvsyWSlaFotc2bMYofGK5zZ0mWhwpMN0%2BwfLffM54IlgafRcMi%2FdPQOufYoc&caseno=C482/720/2011&cCode=1&cino=UKHC010036982011&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

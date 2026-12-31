@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2626/2026:2026-09-03-001",
+ "title": "DEVBHOOMI COLLEGE OF EDUCATION versus SOBAN SINGH JEENA UNIVERSITY ALMORA",
+ "petitioner": "DEVBHOOMI COLLEGE OF EDUCATION",
+ "respondent": "SOBAN SINGH JEENA UNIVERSITY ALMORA",
+ "case_no": "WPMS/2626/2026",
+ "case_type": "WPMS",
+ "decision_date": "2026-09-03",
+ "cnr": "UKHC010152532026",
+ "doc_kind": "order",
+ "order_type": "WPMS/2626/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQgfgFSBX0YDRnbBXzavFfUjvSeURpGwuPuw6EeD5MiDh&caseno=WPMS/2626/2026&cCode=1&cino=UKHC010152532026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "604264f476d3a7bfecfec7241e62c9a41e87c50f8b331c41bc6130aebb071dde",
+ "fetched_at": "2026-12-31T20:39:14+00:00",
+ "fetched_by": "fetch_live.py"
+}

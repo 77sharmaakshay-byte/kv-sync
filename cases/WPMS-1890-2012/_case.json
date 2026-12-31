@@ -1,24 +1,102 @@
 {
  "cnr_number": "UKHC010071032012",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1008422/2012",
+ "filing_date": "2012-09-06",
+ "registration_number": "WPMS /1890/2012",
+ "registration_date": "2012-09-06",
+ "first_hearing_date": "2012-10-12",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2012-10-12",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sudhanshu Dhulia",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "M/S RAIS AHMAD and SONS and ANR.",
+   "advocate": ""
+  },
+  {
+   "name": "M/S RAIS AHMAD and SONS",
+   "advocate": ""
+  },
+  {
+   "name": "SHRI RAIS AHMAD",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND and ORS.",
+   "advocate": ""
+  },
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "KRISHI UTTPADAN MANDI SAMITI",
+   "advocate": ""
+  },
+  {
+   "name": "KRISHI UTTPADAN MANDI SAMITI",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2012-10-12",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2012-10-12",
+   "business_date": "2012-10-12",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-11",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-07",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2012-09-07",
+   "order_type": "WPMS/1890/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrGfsgR9FNK5hPh263V5ECYfUOcQM5RNzF3KXBxqU6pXI&caseno=WPMS/1890/2012&cCode=1&cino=UKHC010071032012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2012-10-12",
+   "order_type": "WPMS/1890/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrGfsgR9FNK5hPh263V5ECYcQBAKacxdM8WKz51SEPyIL&caseno=WPMS/1890/2012&cCode=1&cino=UKHC010071032012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
