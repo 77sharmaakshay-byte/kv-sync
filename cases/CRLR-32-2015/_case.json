@@ -1,24 +1,121 @@
 {
  "cnr_number": "UKHC010027652015",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "CRLR",
+ "filing_number": "CRLR /1001432/2015",
+ "filing_date": "2015-02-03",
+ "registration_number": "CRLR /32/2015",
+ "registration_date": "2015-02-03",
+ "first_hearing_date": "2015-02-25",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2019-07-12",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Sri Narayan Singh Dhanik, J.",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "Sukhvinder Singh",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "State Of Uttarakhand   Advocate- G.A. 1123",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2020-12-11",
+   "purpose": "Disposed",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-11-28",
+   "purpose": "Disposed",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-11-27",
+   "purpose": "Disposed",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-07-12",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-01-20",
+   "business_date": "2015-03-04",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-03-04",
+   "business_date": "2015-02-25",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2015-02-25",
+   "business_date": "2015-02-04",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2019-07-12",
+   "order_type": "CRLR/32/2015",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWVMuSItl9nSmaofRLtecLsRv0vszhOwhRimGZGaFfLT7&caseno=CRLR/32/2015&cCode=1&cino=UKHC010027652015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2019-07-12",
+   "order_type": "CRLR/32/2015",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWVMuSItl9nSmaofRLtecLsTOARKEccS55SKVZ%2FAj4qRf&caseno=CRLR/32/2015&cCode=1&cino=UKHC010027652015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-11-27",
+   "order_type": "CRLR/32/2015",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWVMuSItl9nSmaofRLtecLsQibC0z1wix4rjk7SNG2sPY&caseno=CRLR/32/2015&cCode=1&cino=UKHC010027652015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-12-11",
+   "order_type": "CRLR/32/2015",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWVMuSItl9nSmaofRLtecLsTCFAqkukmm92ZTGOcAxMdz&caseno=CRLR/32/2015&cCode=1&cino=UKHC010027652015&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

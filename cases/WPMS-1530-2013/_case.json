@@ -1,24 +1,140 @@
 {
  "cnr_number": "UKHC010088672013",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1006704/2013",
+ "filing_date": "2013-07-05",
+ "registration_number": "WPMS /1530/2013",
+ "registration_date": "2013-07-05",
+ "first_hearing_date": "2016-09-05",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2016-09-05",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sudhanshu Dhulia",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "Smt Prakasho Devi",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "State Of Uttarakhand AND OTHERS   Advocate- MANISH ARORA,PARIKSHIT SAINI,C.S.C. 1123",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2016-09-05",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-09-05",
+   "business_date": "2016-09-05",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-09-05",
+   "business_date": "2016-09-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-08-29",
+   "business_date": "2016-08-27",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-07-15",
+   "business_date": "2016-07-15",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2016-07-15",
+   "purpose": "Restored",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-08-10",
+   "business_date": "2016-07-15",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-07-15",
+   "business_date": "2014-10-09",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2014-10-09",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-07-15",
+   "business_date": "2013-07-08",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-07-08",
+   "business_date": "2013-07-08",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2014-10-09",
+   "order_type": "WPMS/1530/2013",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIQDTqHu1F1f74bTLD8BHW60KRjY7T1P%2F0dV4Iibi0loV&caseno=WPMS/1530/2013&cCode=1&cino=UKHC010088672013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2016-07-15",
+   "order_type": "WPMS/1530/2013",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIQDTqHu1F1f74bTLD8BHW62dwzwS3Lp0trqHz86Q952f&caseno=WPMS/1530/2013&cCode=1&cino=UKHC010088672013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2016-09-05",
+   "order_type": "WPMS/1530/2013",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIQDTqHu1F1f74bTLD8BHW60mppMwG5OqHPjp0O87%2F8b%2F&caseno=WPMS/1530/2013&cCode=1&cino=UKHC010088672013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

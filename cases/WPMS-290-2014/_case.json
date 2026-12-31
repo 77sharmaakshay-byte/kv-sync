@@ -1,24 +1,98 @@
 {
  "cnr_number": "UKHC010038592014",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1001286/2014",
+ "filing_date": "2014-02-15",
+ "registration_number": "WPMS /290/2014",
+ "registration_date": "2014-02-15",
+ "first_hearing_date": "2014-04-18",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2014-04-18",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Alok Singh",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "Star Land Inter College",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "District Magistrate Dehradun AND OTHERS   Advocate- SANGEETA  BHARDWAJ,SMT. SANGEETA BHARDWAJ ,C.S.C 1123",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2014-04-18",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Alok Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-04-18",
+   "business_date": "2014-04-18",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-04-18",
+   "business_date": "2014-03-31",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-04-21",
+   "business_date": "2014-02-19",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2014-02-19",
+   "business_date": "2014-02-17",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2014-02-17",
+   "order_type": "WPMS/290/2014",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobLkdsgd5OjoEOv5R2QismL1kPxw1qCgh0RwPXimet8Lj&caseno=WPMS/290/2014&cCode=1&cino=UKHC010038592014&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-03-31",
+   "order_type": "WPMS/290/2014",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobLkdsgd5OjoEOv5R2QismL1DiI08PhyUc%2FyIEi%2BJ1Qxx&caseno=WPMS/290/2014&cCode=1&cino=UKHC010038592014&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-04-18",
+   "order_type": "WPMS/290/2014",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=rurp2s9NenG%2FUBCOr0vobLkdsgd5OjoEOv5R2QismL1LjPcU9cyAECueR6uexpxm&caseno=WPMS/290/2014&cCode=1&cino=UKHC010038592014&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

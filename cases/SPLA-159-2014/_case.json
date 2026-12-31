@@ -1,24 +1,63 @@
 {
  "cnr_number": "UKHC010079502014",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "SPLA",
+ "filing_number": "SPLA /1012108/2014",
+ "filing_date": "2014-11-13",
+ "registration_number": "SPLA /159/2014",
+ "registration_date": "2014-11-13",
+ "first_hearing_date": "2016-11-17",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2016-11-17",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Rajiv Sharma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "Sukhraj Singh",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "Imran   Advocate- SARVESH AGARWAL,PULAK AGARWAL, BHARAT TEWARI, 1123",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
+ "history": [
+  {
+   "hearing_date": "2016-11-17",
+   "business_date": "2016-11-17",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2016-11-17",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-11-17",
+   "business_date": "2016-10-21",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2016-10-21",
+   "business_date": "2014-11-14",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
  "orders": []
 }
