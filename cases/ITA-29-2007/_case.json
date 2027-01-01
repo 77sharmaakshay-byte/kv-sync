@@ -1,24 +1,84 @@
 {
  "cnr_number": "UKHC010030332007",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "ITA",
+ "filing_number": "ITA /1005129/2007",
+ "filing_date": "2007-02-22",
+ "registration_number": "ITA /29/2007",
+ "registration_date": "2007-02-22",
+ "first_hearing_date": "2007-09-13",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2007-09-13",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice P. C. Verma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "COMMISSIONER OF INCOME TAX DEHRADUN",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "MCDERMOTT INTERNATIONAL INC",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2007-09-13",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice P. C. Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2007-09-13",
+   "business_date": "2007-09-13",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-09-11",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-09-06",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-08-10",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-06-21",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2007-05-14",
+   "purpose": "FOR ORDER (DEFECTIVE MATTERS) -70",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
  "orders": []
 }

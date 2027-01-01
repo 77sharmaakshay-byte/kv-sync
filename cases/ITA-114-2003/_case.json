@@ -1,24 +1,105 @@
 {
  "cnr_number": "UKHC010091572003",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "ITA",
+ "filing_number": "ITA /1003971/2003",
+ "filing_date": "2003-10-01",
+ "registration_number": "ITA /114/2003",
+ "registration_date": "2003-10-01",
+ "first_hearing_date": "2006-11-04",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2006-11-04",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice P. C. Verma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "COMMISSIONER OF INCOME TAX and ANR.",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "M/S ROCK WATER C/,O ARTHUR ANDERSON and CO.",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2006-11-04",
+   "business_date": "2006-11-04",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-11-04",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice P. C. Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-09-26",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-08-10",
+   "purpose": "FOR ORDER--- UNDER CHAPTER 12 RULE 4 -10",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-08-01",
+   "purpose": "FOR ORDER--- UNDER CHAPTER 12 RULE 4 -10",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-06-12",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-05-18",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-05-01",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-03-22",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
  "orders": []
 }

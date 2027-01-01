@@ -1,24 +1,82 @@
 {
  "cnr_number": "UKHC010038752010",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1007040/2010",
+ "filing_date": "2010-11-09",
+ "registration_number": "WPMS /1891/2010",
+ "registration_date": "2010-11-09",
+ "first_hearing_date": "2010-11-29",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2010-11-29",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice B. S. Verma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "M/S SIME DARBY ENGINEERING SDN BHD",
+   "advocate": ""
+  },
+  {
+   "name": "M/S SIME DARBY ENGINEERING SDN BHD",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "UNION OF INDIA and OTHERS",
+   "advocate": ""
+  },
+  {
+   "name": "UNION OF INDIA",
+   "advocate": ""
+  },
+  {
+   "name": "ASSISTANT DIRECTOR OF INCOME TAX",
+   "advocate": ""
+  },
+  {
+   "name": "DEPUTY DIRECTOR OF INCOME TAX",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2010-11-29",
+   "business_date": "2010-11-29",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-11-29",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice B. S. Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-11-10",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2010-11-29",
+   "order_type": "WPMS/1891/2010",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdEHS%2FWlJkHmsrVxCcHhHgyAMbzVoeS3ubzixGds61gX0&caseno=WPMS/1891/2010&cCode=1&cino=UKHC010038752010&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
