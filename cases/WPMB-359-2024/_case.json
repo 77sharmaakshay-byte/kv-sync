@@ -6,7 +6,7 @@
  "registration_number": "WPMB /359/2024",
  "registration_date": "2024-08-28",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-18",
+ "next_hearing_date": "2027-02-05",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
@@ -59,6 +59,20 @@
   }
  ],
  "history": [
+  {
+   "hearing_date": "2027-02-05",
+   "business_date": "2026-12-22",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-18",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
   {
    "hearing_date": null,
    "business_date": "2026-12-03",

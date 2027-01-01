@@ -6,9 +6,9 @@
  "registration_number": "WPCRL /920/2025",
  "registration_date": "2025-08-22",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-17",
+ "next_hearing_date": null,
  "decision_date": null,
- "case_stage": "AFTER FRESH MATTERS -128",
+ "case_stage": "JUST AFTER FRESH MATTERS -252",
  "status": "",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
@@ -48,6 +48,20 @@
    "business_date": null,
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-22",
+   "purpose": "JUST AFTER FRESH MATTERS -252",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-17",
+   "purpose": "AFTER FRESH MATTERS -128",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
@@ -285,6 +299,24 @@
    "order_type": "WPCRL/920/2025",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxE2%2Fhvks5H5zJpqMbb9KP6zvZTZKhQKDVaOzXTbr%2FuM&caseno=WPCRL/920/2025&cCode=1&cino=UKHC010131822025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-16",
+   "order_type": "WPCRL/920/2025",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxE2%2Fhvks5H5zJpqMbb9KP7JFl3cYb2wTfZAJj98ywr7&caseno=WPCRL/920/2025&cCode=1&cino=UKHC010131822025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-22",
+   "order_type": "WPCRL/920/2025",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxE2%2Fhvks5H5zJpqMbb9KP4Yh5rowS7AJqNnv5wJasVZ&caseno=WPCRL/920/2025&cCode=1&cino=UKHC010131822025&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

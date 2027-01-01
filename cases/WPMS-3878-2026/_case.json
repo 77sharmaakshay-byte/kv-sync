@@ -6,9 +6,9 @@
  "registration_number": "WPMS /3878/2026",
  "registration_date": "2026-12-15",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-17",
+ "next_hearing_date": "2027-02-04",
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "JUST AFTER FRESH MATTERS -252",
  "status": "",
  "coram": "Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Single Bench",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "KRISHNA KUMAR SHARMA",
-   "advocate": "LALIT BELWAL,ABHILASHA BELWAL,ABHILASHA BELWAL, ,HARSHIT SHARMA,ASHISH BELWAL,ABHILASHA BELWAL"
+   "advocate": "LALIT BELWAL,HARSHIT SHARMA,HARSHIT SHARMA, ,ABHILASHA BELWAL,ASHISH BELWAL,HARSHIT SHARMA"
   },
   {
    "name": "BEENA SHARMA",
@@ -45,15 +45,15 @@
   },
   {
    "name": "SUNIL KUMAR AGARWAL",
-   "advocate": ""
+   "advocate": "BHUPENDRA SINGH BHANDARI,RAJESH S NAGARKOTI"
   },
   {
    "name": "ABHISHEK GARG",
-   "advocate": ""
+   "advocate": "V S MAHARA,RAJESH S NAGARKOTI"
   },
   {
    "name": "ASHISH GARG",
-   "advocate": ""
+   "advocate": "BHUPENDRA SINGH BHANDARI,V S MAHARA"
   }
  ],
  "acts": [
@@ -69,7 +69,40 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Pankaj Purohit",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-04",
+   "business_date": "2026-12-22",
+   "purpose": "JUST AFTER FRESH MATTERS -252",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-22",
+   "business_date": "2026-12-17",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-17",
+   "order_type": "WPMS/3878/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQk7aQ9LDj%2FU%2Boz4IS0KRCzG%2FjMaK9ek7zMdoG9uBmZS0&caseno=WPMS/3878/2026&cCode=1&cino=UKHC010223672026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-22",
+   "order_type": "WPMS/3878/2026",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQk7aQ9LDj%2FU%2Boz4IS0KRCzF9ERnXGOxyqwLLc7gVV2qh&caseno=WPMS/3878/2026&cCode=1&cino=UKHC010223672026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

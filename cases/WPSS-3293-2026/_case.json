@@ -6,11 +6,11 @@
  "registration_number": "WPSS /3293/2026",
  "registration_date": "2026-12-16",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-18",
+ "next_hearing_date": null,
  "decision_date": null,
- "case_stage": "FRESH CASES AS DEFECTIVE -236",
+ "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
- "coram": "Registrar (Judicial)",
+ "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "GAGAN GUNWANT",
-   "advocate": "C K SHARMA,C S KARGETI,C S KARGETI, ,NITIN TEWARI,C S KARGETI"
+   "advocate": "C K SHARMA,NITIN TEWARI,NITIN TEWARI, ,C S KARGETI,NITIN TEWARI"
   }
  ],
  "respondents": [
@@ -53,7 +53,31 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-22",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-18",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-22",
+   "order_type": "WPSS/3293/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvmp3Fk%2F3ZmXutMS92tjbhhhV2AXqYtmMg3uXWd0pTKa&caseno=WPSS/3293/2026&cCode=1&cino=UKHC010225272026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

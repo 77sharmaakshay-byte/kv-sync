@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:ARBAP/10/2016:2017-06-08-002",
+ "title": "Lalit Kumar Jain versus M/s Shivalick Drugs",
+ "petitioner": "Lalit Kumar Jain",
+ "respondent": "M/s Shivalick Drugs",
+ "case_no": "ARBAP/10/2016",
+ "case_type": "ARBAP",
+ "decision_date": "2017-06-08",
+ "cnr": "UKHC010016922016",
+ "doc_kind": "order",
+ "order_type": "ARBAP/10/2016",
+ "judges": [
+  "Hon'ble Mr. Justice Sudhanshu Dhulia"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBfCodN7DVjYAIuuT16TJKluHBIuNR2E9tFJ5caYLWCsG&caseno=ARBAP/10/2016&cCode=1&cino=UKHC010016922016&state_code=15&court_code=1&&appFlag=",
+ "sha256": "302e7681adb3a89e1d14db65770c46c2301956b246916d793307f3f202ca9cc4",
+ "fetched_at": "2027-01-01T13:34:26+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -6,10 +6,10 @@
  "registration_number": "AO /169/2016",
  "registration_date": "2016-03-22",
  "first_hearing_date": "2017-03-28",
- "next_hearing_date": "2026-12-18",
- "decision_date": null,
- "case_stage": "DIRECTIONS MATTERS -101",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-12-18",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Subhash Upadhyay",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
@@ -57,21 +57,28 @@
  "history": [
   {
    "hearing_date": null,
+   "business_date": "2026-12-18",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
    "business_date": "2026-12-12",
    "purpose": "ORDER MATTERS -17",
    "judge": "Daily Lok Adalat",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-12-12",
-   "business_date": "2026-12-04",
+   "hearing_date": "2026-12-18",
+   "business_date": null,
    "purpose": "DIRECTIONS MATTERS -101",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "cause_list_type": "DAILY CAUSE LIST"
   },
   {
-   "hearing_date": "2026-12-18",
-   "business_date": null,
+   "hearing_date": "2026-12-12",
+   "business_date": "2026-12-04",
    "purpose": "DIRECTIONS MATTERS -101",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "cause_list_type": "DAILY CAUSE LIST"
@@ -559,6 +566,15 @@
    "order_type": "AO/169/2016",
    "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBTZMQAIus8OYB5JcGFaXh1K%2Bl1D55dqgEm%2F9XrcSGY%2FN&caseno=AO/169/2016&cCode=1&cino=UKHC010009072016&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-18",
+   "order_type": "AO/169/2016",
+   "judge": "Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=VJ9D%2BsSI7ocW23V1pomRBTZMQAIus8OYB5JcGFaXh1JfoJk2oZf1y2QDLl%2FlQQXT&caseno=AO/169/2016&cCode=1&cino=UKHC010009072016&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

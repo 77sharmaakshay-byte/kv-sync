@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/1051/2026:2026-12-18-001",
+ "title": "MOHD. NASIMSAIFI versus CANARA BANK",
+ "petitioner": "MOHD. NASIMSAIFI",
+ "respondent": "CANARA BANK",
+ "case_no": "WPMB/1051/2026",
+ "case_type": "WPMB",
+ "decision_date": "2026-12-18",
+ "cnr": "UKHC010223082026",
+ "doc_kind": "order",
+ "order_type": "WPMB/1051/2026",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQtimQvqRi6ZS2MYzbY%2FXyeCMB07mPVutio81oYqeJqdD&caseno=WPMB/1051/2026&cCode=1&cino=UKHC010223082026&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2e45fe0f89affe310caded1635718d2fb19b27c2ca27cccb48ae40ad8adbf6ea",
+ "fetched_at": "2027-01-01T13:32:34+00:00",
+ "fetched_by": "fetch_live.py"
+}

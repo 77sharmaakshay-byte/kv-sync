@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMB/907/2025:2025-11-04-002",
+ "title": "DR ANUBHA versus HNB UTTARAKHAND MEDICAL EDUCATION UNIVERSITY",
+ "petitioner": "DR ANUBHA",
+ "respondent": "HNB UTTARAKHAND MEDICAL EDUCATION UNIVERSITY",
+ "case_no": "WPMB/907/2025",
+ "case_type": "WPMB",
+ "decision_date": "2025-11-04",
+ "cnr": "UKHC010168032025",
+ "doc_kind": "judgment",
+ "order_type": "WPMB/907/2025",
+ "judges": [
+  "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4hVAKeOrBWPcx%2FIflxGjEy5r32uz9fFvcSQq5WNFXtr&caseno=WPMB/907/2025&cCode=1&cino=UKHC010168032025&state_code=15&court_code=1&&appFlag=",
+ "sha256": "2de25c49d3db3566dfd33a191ff5301c20381dee10604cc54e9d62c09c42fcd2",
+ "fetched_at": "2027-01-01T13:31:59+00:00",
+ "fetched_by": "fetch_live.py"
+}

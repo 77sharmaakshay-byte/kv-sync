@@ -1,24 +1,74 @@
 {
  "cnr_number": "UKHC010037992012",
  "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "filing_number": "BA1 /1000748/2012",
+ "filing_date": "2012-09-06",
+ "registration_number": "BA1 /1081/2012",
+ "registration_date": "2012-09-06",
+ "first_hearing_date": "2012-09-25",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2012-09-25",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Prafulla C. Pant",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "DEVENDRA KUMAR JAIN",
+   "advocate": ""
+  },
+  {
+   "name": "DEVENDRA KUMAR JAIN",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "C.B.I.",
+   "advocate": ""
+  },
+  {
+   "name": "C.B.I.",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-25",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-25",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Prafulla C. Pant",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-07",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2012-09-25",
+   "order_type": "BA1/1081/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrOgKevSJcaxH79QMfzq8RCtB2w3VYsBDIqYkZPR50pwa&caseno=BA1/1081/2012&cCode=1&cino=UKHC010037992012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

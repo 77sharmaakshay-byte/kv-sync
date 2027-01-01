@@ -6,10 +6,10 @@
  "registration_number": "SPA /432/2026",
  "registration_date": "2026-10-05",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-18",
- "decision_date": null,
- "case_stage": "Time Barred (Fresh Cases) -247",
- "status": "",
+ "next_hearing_date": null,
+ "decision_date": "2026-12-18",
+ "case_stage": "",
+ "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Rakesh Thapliyal , Hon'ble Mr. Justice Pankaj Purohit",
  "bench_type": "Division Bench",
  "court_number_and_judge": "",
@@ -45,6 +45,13 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-18",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
   },
   {
    "hearing_date": null,

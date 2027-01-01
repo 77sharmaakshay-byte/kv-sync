@@ -6,11 +6,11 @@
  "registration_number": "WPMS /3786/2026",
  "registration_date": "2026-12-07",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-21",
+ "next_hearing_date": "2026-12-23",
  "decision_date": null,
  "case_stage": "ADMISSION MATTERS -25",
  "status": "",
- "coram": "Hon'ble Mr. Justice Ravindra Maithani",
+ "coram": "Hon'ble Mr. Justice Siddhartha Sah",
  "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
@@ -25,7 +25,7 @@
  "respondents": [
   {
    "name": "NAGAR NIGAM NEAR DOON HOSPITAL",
-   "advocate": "ASHISH JOSHI"
+   "advocate": "ASHISH JOSHI,"
   }
  ],
  "acts": [
@@ -41,6 +41,13 @@
    "purpose": "FRESH CASES AS DEFECTIVE -236",
    "judge": "Registrar (Judicial)",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-12-23",
+   "business_date": "2026-12-21",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "cause_list_type": "DAILY CAUSE LIST II"
   },
   {
    "hearing_date": "2026-12-21",
@@ -63,6 +70,15 @@
    "order_type": "WPMS/3786/2026",
    "judge": "Hon'ble Mr. Justice Ravindra Maithani",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpBt83VbSfIg9E2gD2OQkPSiX6c7L%2BQ4HJ%2BpnAgfjUWy&caseno=WPMS/3786/2026&cCode=1&cino=UKHC010218312026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-21",
+   "order_type": "WPMS/3786/2026",
+   "judge": "Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQpBt83VbSfIg9E2gD2OQkPRZtnXQqXAonPUjLPC5rlRg&caseno=WPMS/3786/2026&cCode=1&cino=UKHC010218312026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

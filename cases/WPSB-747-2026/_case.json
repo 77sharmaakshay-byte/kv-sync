@@ -6,7 +6,7 @@
  "registration_number": "WPSB /747/2026",
  "registration_date": "2026-11-30",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-21",
+ "next_hearing_date": null,
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
@@ -48,6 +48,13 @@
   },
   {
    "hearing_date": null,
+   "business_date": "2026-12-23",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
    "business_date": "2026-12-08",
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "",
@@ -76,6 +83,15 @@
    "order_type": "WPSB/747/2026",
    "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Subhash Upadhyay",
    "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQuDSOlnshEL3cEphVFGwBZM749ZyloSttOYpK5e6NTDN&caseno=WPSB/747/2026&cCode=1&cino=UKHC010213212026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-12-23",
+   "order_type": "WPSB/747/2026",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani,Hon'ble Mr. Justice Siddhartha Sah",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQuDSOlnshEL3cEphVFGwBZOpeGjUMSoN3Fukth7cOxvN&caseno=WPSB/747/2026&cCode=1&cino=UKHC010213212026&state_code=15&court_code=1&&appFlag=",
    "pdf_bytes": null,
    "order_text": "",
    "neutral_citation": ""

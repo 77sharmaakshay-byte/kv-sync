@@ -6,7 +6,7 @@
  "registration_number": "WPMB /380/2024",
  "registration_date": "2024-09-03",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-18",
+ "next_hearing_date": "2027-02-05",
  "decision_date": null,
  "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
@@ -19,7 +19,7 @@
  "petitioners": [
   {
    "name": "PANKAJ AGARWAL",
-   "advocate": "SANDEEP TIWARI,PIYUSH TIWARI,PIYUSH TIWARI, ,PARITOSH DALAKOTI,PIYUSH TIWARI"
+   "advocate": "SANDEEP TIWARI,PARITOSH DALAKOTI,PARITOSH DALAKOTI, ,PIYUSH TIWARI,PARITOSH DALAKOTI"
   }
  ],
  "respondents": [
@@ -63,6 +63,20 @@
    "hearing_date": "2024-09-04",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-05",
+   "business_date": "2026-12-22",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-18",
+   "purpose": "ORDERS ON APPLICATIONS -22",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },
