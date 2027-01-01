@@ -1,24 +1,87 @@
 {
  "cnr_number": "UKHC010016102009",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPCRL",
+ "filing_number": "WPCRL /1005140/2009",
+ "filing_date": "2009-06-09",
+ "registration_number": "WPCRL /504/2009",
+ "registration_date": "2009-06-09",
+ "first_hearing_date": "2009-06-10",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2009-06-10",
  "case_stage": "",
- "status": "",
+ "status": "Case disposed",
  "coram": "",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "ZULFKAR and OTHERS",
+   "advocate": ""
+  },
+  {
+   "name": "ZULFKAR",
+   "advocate": ""
+  },
+  {
+   "name": "SMT SHABANA",
+   "advocate": ""
+  },
+  {
+   "name": "BABU KHAN",
+   "advocate": ""
+  },
+  {
+   "name": "SMT AFROZI",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE and OTHERS",
+   "advocate": ""
+  },
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "STATION OFFICER",
+   "advocate": ""
+  },
+  {
+   "name": "SHAINA PRAVEEN",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2009-06-10",
+   "business_date": "2009-06-10",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-06-10",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2009-06-10",
+   "order_type": "WPCRL/504/2009",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=MGXjNlhHc3b4Zkl4Zse2fkCSLoFRgI7Jib0lcO8obZt%2FB2J1J4c9vrUKo5Q2XZ4A&caseno=WPCRL/504/2009&cCode=1&cino=UKHC010016102009&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

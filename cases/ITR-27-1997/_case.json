@@ -1,24 +1,56 @@
 {
  "cnr_number": "UKHC010253862003",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "ITR",
+ "filing_number": "ITR /1001824/1997",
+ "filing_date": "2003-03-31",
+ "registration_number": "ITR /27/1997",
+ "registration_date": "2003-03-31",
+ "first_hearing_date": "2006-11-02",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2006-11-02",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice P. C. Verma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "OTHER",
+ "petitioners": [
+  {
+   "name": "COMMISSIONER OF INCOME TAX MEERUT",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "E.W.MELECHUK",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
+ "history": [
+  {
+   "hearing_date": "2006-11-02",
+   "business_date": "2006-11-02",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-11-02",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice P. C. Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-11-01",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
  "orders": []
 }

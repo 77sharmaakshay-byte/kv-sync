@@ -1,24 +1,174 @@
 {
  "cnr_number": "UKHC010008092013",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1003557/2013",
+ "filing_date": "2013-04-11",
+ "registration_number": "WPMS /804/2013",
+ "registration_date": "2013-04-11",
+ "first_hearing_date": "2014-07-31",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2020-11-21",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "SHRI MANSA RAM",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "SH.BAL KISHAN DAS GUPTA   Advocate- S K GUPTA 1123",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 227 of the Constituion of India",
+   "sections": "227"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2020-11-21",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-10-27",
+   "business_date": "2020-10-13",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-10-12",
+   "business_date": "2020-09-30",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-03-13",
+   "business_date": "2020-02-28",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-01-10",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-05-23",
+   "purpose": "REMANDED MATTERS -262",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-03-14",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2015-06-19",
+   "business_date": "2014-08-20",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2014-08-20",
+   "business_date": "2014-07-31",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2014-07-31",
+   "business_date": "2013-04-12",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "WEEKLY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2013-04-12",
+   "order_type": "WPMS/804/2013",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIUamSsVGIMyhxjrlMz%2F5VAJc1SDJXtxiXS8sWGqaQeU4&caseno=WPMS/804/2013&cCode=1&cino=UKHC010008092013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2013-04-12",
+   "order_type": "WPMS/804/2013",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIUamSsVGIMyhxjrlMz%2F5VAKE0p7Sm8pvLN8v%2BgQNhVOu&caseno=WPMS/804/2013&cCode=1&cino=UKHC010008092013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-07-31",
+   "order_type": "WPMS/804/2013",
+   "judge": "Hon'ble Mr. Justice U. C. Dhyani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIUamSsVGIMyhxjrlMz%2F5VAJFZS8hfAu926tACaj7E%2FKq&caseno=WPMS/804/2013&cCode=1&cino=UKHC010008092013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2014-08-20",
+   "order_type": "WPMS/804/2013",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIUamSsVGIMyhxjrlMz%2F5VAIcCvH%2FWulQahZd5KrKKgbJ&caseno=WPMS/804/2013&cCode=1&cino=UKHC010008092013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-09-30",
+   "order_type": "WPMS/804/2013",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIUamSsVGIMyhxjrlMz%2F5VAJX0hQre5dcgc%2BbCMxZRw7T&caseno=WPMS/804/2013&cCode=1&cino=UKHC010008092013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-10-13",
+   "order_type": "WPMS/804/2013",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIUamSsVGIMyhxjrlMz%2F5VAJuAafYkw7bH%2B0ejQYmPq4t&caseno=WPMS/804/2013&cCode=1&cino=UKHC010008092013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-11-21",
+   "order_type": "WPMS/804/2013",
+   "judge": "Hon'ble Mr. Justice Sharad Kumar Sharma",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=1AvGiyCPy5U8nXAXtVtaIUamSsVGIMyhxjrlMz%2F5VAJBQuMeNaOLducmdxJUkhbz&caseno=WPMS/804/2013&cCode=1&cino=UKHC010008092013&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
