@@ -1,71 +1,24 @@
 {
  "cnr_number": "UKHC010037532017",
- "case_type": "AO",
- "filing_number": "AO /1016427/2017",
- "filing_date": "2017-11-20",
- "registration_number": "AO /624/2017",
- "registration_date": "2017-11-20",
- "first_hearing_date": "2018-09-24",
- "next_hearing_date": "2018-09-24",
+ "case_type": "",
+ "filing_number": "",
+ "filing_date": null,
+ "registration_number": "",
+ "registration_date": null,
+ "first_hearing_date": null,
+ "next_hearing_date": null,
  "decision_date": null,
- "case_stage": "FRESH CASES FOR ADMISSION -3",
+ "case_stage": "",
  "status": "",
  "coram": "",
- "bench_type": "Single Bench",
+ "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "UTTARAKHAND",
- "district": "Pauri Garhwal",
- "petitioners": [
-  {
-   "name": "UTTARAKHAND TRANSPORT CORPORATION",
-   "advocate": "ASHISH JOSHI"
-  }
- ],
- "respondents": [
-  {
-   "name": "VINOD SINGH",
-   "advocate": ""
-  },
-  {
-   "name": "SMT. DEVESWARI DEVI",
-   "advocate": ""
-  },
-  {
-   "name": "GOVING SINGH",
-   "advocate": ""
-  },
-  {
-   "name": "M/S CHARU STEEL LIMITED",
-   "advocate": ""
-  },
-  {
-   "name": "ALI HUSSAIN",
-   "advocate": ""
-  },
-  {
-   "name": "THE ORIENTAL INSURANCE CO. LTD.",
-   "advocate": "PRABHAT PANDE"
-  },
-  {
-   "name": "MUKESH KUMAR",
-   "advocate": ""
-  }
- ],
- "acts": [
-  {
-   "act": "06-AN APPEAL U/S 173 OF MOTOR VEHICLES ACT, 1988.",
-   "sections": "OTHER"
-  }
- ],
- "history": [
-  {
-   "hearing_date": "2018-09-24",
-   "business_date": "2017-12-01",
-   "purpose": "FRESH CASES FOR ADMISSION -3",
-   "judge": "",
-   "cause_list_type": ""
-  }
- ],
+ "state": "",
+ "district": "",
+ "petitioners": [],
+ "respondents": [],
+ "acts": [],
+ "history": [],
  "orders": []
 }

@@ -6,7 +6,7 @@
  "registration_number": "AO /463/2026",
  "registration_date": "2026-12-17",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-21",
+ "next_hearing_date": "2027-02-26",
  "decision_date": null,
  "case_stage": "FRESH CASES FOR ADMISSION -3",
  "status": "",
@@ -53,7 +53,24 @@
    "purpose": "FRESH CASES FOR ADMISSION -3",
    "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
    "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-26",
+   "business_date": "2026-12-21",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "cause_list_type": "DAILY CAUSE LIST"
   }
  ],
- "orders": []
+ "orders": [
+  {
+   "order_date": "2026-12-21",
+   "order_type": "AO/463/2026",
+   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQvaJsWH5MmyJO07lR%2FX%2FRaX9UtQLhI85xm0ykM4%2Bz2gI&caseno=AO/463/2026&cCode=1&cino=UKHC010226452026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
