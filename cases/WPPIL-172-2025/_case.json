@@ -1,24 +1,223 @@
 {
  "cnr_number": "UKHC010131782025",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPPIL",
+ "filing_number": "WPCRL /6710/2025",
+ "filing_date": "2025-08-22",
+ "registration_number": "WPPIL /172/2025",
+ "registration_date": "2025-08-22",
  "first_hearing_date": null,
  "next_hearing_date": null,
  "decision_date": null,
- "case_stage": "",
+ "case_stage": "ADMISSION MATTERS -25",
  "status": "",
- "coram": "",
- "bench_type": "",
+ "coram": "Hon'ble Shri Justice Manoj Kumar Gupta , Hon'ble Mr. Justice Subhash Upadhyay",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "SURENDRA KUMAR",
+   "advocate": "PRABHA NAITHANI,AVIDIT NOLIYAL,AVIDIT NOLIYAL, ,AVIDIT NOLIYAL"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "G.A."
+  },
+  {
+   "name": "SENIOR SUPERINTENDENT OF POLICE",
+   "advocate": "G.A."
+  },
+  {
+   "name": "S.H.O.",
+   "advocate": "G.A."
+  },
+  {
+   "name": "JURESH KUMAR",
+   "advocate": ""
+  },
+  {
+   "name": "SURESH KUMAR",
+   "advocate": ""
+  },
+  {
+   "name": "UNION OF INDIA, THROUGH MINISTRY OF COMMUNICATIONS",
+   "advocate": "DEPUTY  S.G.,MANOJ KUMAR"
+  },
+  {
+   "name": "RESERVE BANK OF INDIA THROUGH GOVERNOR, CENTRAL OFFICE",
+   "advocate": ""
+  },
+  {
+   "name": "RESERVE BANK OF INDIA THHROUGH ITS CHIEF GENERAL MANAGER",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "STATE BANK OF INDIA THROUGH ITS CHAIRMAN, CORPORATE CENTRE",
+   "advocate": "DHARMENDRA BARTHWAL"
+  },
+  {
+   "name": "BANK OF BARODA THROUGH ITS CHAIRMAN",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "PUNJAB NATIONAL BANK THROUGH ITS CHAIRMAN",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "HDFC BANK THROUGH ITS MANAGING DIRECTOR",
+   "advocate": ""
+  },
+  {
+   "name": "AXIS BANK LIMITED THROUGH ITS MANAGING DIRECTOR",
+   "advocate": ""
+  },
+  {
+   "name": "ICICI BANK LIMITED THROUGH ITS MANAGING DIRECTOR",
+   "advocate": "MONIKA PANT"
+  },
+  {
+   "name": "INDIAN OVERSEAS BANK THROUGH ITS CHAIRMAN",
+   "advocate": ""
+  },
+  {
+   "name": "BHARTI AIRTEL LIMITED THROUGH ITS MANAGING DIRECTOR",
+   "advocate": "PANKAJ TANGWAN"
+  },
+  {
+   "name": "RELIANCE JIO INFOCOMM LIMITED THROUGH ITS MANAGING DIRECTOR",
+   "advocate": "SWALEHA HUSSAIN"
+  },
+  {
+   "name": "VODAFONE IDEA LIMITED THROUGH ITS MANAGING DIRECTOR",
+   "advocate": "SWALEHA HUSSAIN"
+  },
+  {
+   "name": "BHARAT SANCHAR NIGAM LIMITED THROUGH ITS MANAGING DIRECTOR",
+   "advocate": "ANJALI BHARGAVA"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2026-08-12",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-06-10",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-10-13",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-10-13",
+   "business_date": "2025-09-12",
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": "2025-09-12",
+   "business_date": "2025-09-11",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  },
+  {
+   "hearing_date": "2025-09-22",
+   "business_date": "2025-09-04",
+   "purpose": "ADMISSION MATTERS (TOP) -97",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-09-04",
+   "business_date": "2025-08-27",
+   "purpose": "PERSONAL APPEARANCE -4",
+   "judge": "",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST 2"
+  },
+  {
+   "hearing_date": "2025-08-27",
+   "business_date": "2025-08-26",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "SUPPLEMENTARY CAUSE LIST I"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2025-08-26",
+   "order_type": "WPPIL/172/2025",
+   "judge": "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4rl4KUXgsAbwVuLMhSPn%2Bm9klY6iHZyQPRyMhdKGM9Y&caseno=WPPIL/172/2025&cCode=1&cino=UKHC010131782025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-08-27",
+   "order_type": "WPPIL/172/2025",
+   "judge": "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4rl4KUXgsAbwVuLMhSPn%2Blonkj5IHvJO4eRK4JuigpV&caseno=WPPIL/172/2025&cCode=1&cino=UKHC010131782025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-09-04",
+   "order_type": "WPPIL/172/2025",
+   "judge": "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4rl4KUXgsAbwVuLMhSPn%2Bm9SzTKq2212VAx83fP7mJW&caseno=WPPIL/172/2025&cCode=1&cino=UKHC010131782025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-09-11",
+   "order_type": "WPPIL/172/2025",
+   "judge": "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4rl4KUXgsAbwVuLMhSPn%2BlIyQzaedQB4n0FD5DNZoji&caseno=WPPIL/172/2025&cCode=1&cino=UKHC010131782025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-09-12",
+   "order_type": "WPPIL/172/2025",
+   "judge": "Hon'ble Mr Justice G. Narendar,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4rl4KUXgsAbwVuLMhSPn%2Bl9kzSF3nCcwL4n3N00aery&caseno=WPPIL/172/2025&cCode=1&cino=UKHC010131782025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-06-10",
+   "order_type": "WPPIL/172/2025",
+   "judge": "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtm4rl4KUXgsAbwVuLMhSPn%2BnCR4HqvyR32gkXTSUGqjoR&caseno=WPPIL/172/2025&cCode=1&cino=UKHC010131782025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

@@ -1,24 +1,111 @@
 {
  "cnr_number": "UKHC010081142009",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "SPA",
+ "filing_number": "SPA /1004374/2009",
+ "filing_date": "2009-03-06",
+ "registration_number": "SPA /59/2009",
+ "registration_date": "2009-03-06",
+ "first_hearing_date": "2013-08-14",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2013-08-14",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ramesh Ranganathan",
+ "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "SENIOR SUPERINTENDENT OF POST OFFICES DEHRADUN",
+   "advocate": ""
+  },
+  {
+   "name": "1- SENIOR SUPERINTENDENT OF POST OFFICES,",
+   "advocate": ""
+  },
+  {
+   "name": "2- UNION OF INDIA,",
+   "advocate": ""
+  },
+  {
+   "name": "3- SENIOR SUPERINTENDENT OF POST,",
+   "advocate": ""
+  },
+  {
+   "name": "4- DEPUTY DIRECTOR GENERAL,",
+   "advocate": ""
+  },
+  {
+   "name": "5- OFFICER IN CHARGE,",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "SMT. ROSHNI DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "1- SMT. ROSHNI DEVI,",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2013-08-14",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ramesh Ranganathan",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-08-14",
+   "business_date": "2013-08-14",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-08-13",
+   "business_date": "2010-08-19",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-06-10",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-04-08",
+   "purpose": "FOR FINAL HEARING -40",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-03-02",
+   "purpose": "FOR FINAL HEARING (AFTER FRESH) -45",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2013-08-14",
+   "order_type": "SPA/59/2009",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=MGXjNlhHc3b4Zkl4Zse2fu3GtAfoE5CPA7I0IP%2FPEhCAXP0sS7u%2BpVdR8kOppFpx&caseno=SPA/59/2009&cCode=1&cino=UKHC010081142009&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

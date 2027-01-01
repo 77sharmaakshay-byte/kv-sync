@@ -1,24 +1,100 @@
 {
  "cnr_number": "UKHC010089442024",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPSB",
+ "filing_number": "WPSB /4040/2024",
+ "filing_date": "2024-06-14",
+ "registration_number": "WPSB /317/2024",
+ "registration_date": "2024-06-14",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2024-06-24",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari , Hon'ble Mr. Justice Pankaj Purohit",
+ "bench_type": "Division Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "ROOP KISHOR SHASTRI",
+   "advocate": "AJAY VEER PUNDIR"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "UNION OF INDIA",
+   "advocate": "DEPUTY  S.G."
+  },
+  {
+   "name": "UNIVERSITY GRANTAS COMMISSION",
+   "advocate": "ANJALI BHARGAVA"
+  },
+  {
+   "name": "CHANCELLOR",
+   "advocate": "ADITYA SINGH"
+  },
+  {
+   "name": "GURUKULA KANGRI",
+   "advocate": "ADITYA SINGH"
+  },
+  {
+   "name": "DR SATYA PAL SINGH",
+   "advocate": ""
+  },
+  {
+   "name": "DR SUNIL KUMAR",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2024-06-19",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-06-24",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2024-06-24",
+   "business_date": "2024-06-19",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2024-06-19",
+   "order_type": "WPSB/317/2024",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKewLrH0%2FpdwTVOh0RTSFw0qpAG8dyMwhVWXVtb0f0QT&caseno=WPSB/317/2024&cCode=1&cino=UKHC010089442024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-06-24",
+   "order_type": "WPSB/317/2024",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcKewLrH0%2FpdwTVOh0RTSFw2%2BV0qOebXhdF2syGa9iNO7&caseno=WPSB/317/2024&cCode=1&cino=UKHC010089442024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

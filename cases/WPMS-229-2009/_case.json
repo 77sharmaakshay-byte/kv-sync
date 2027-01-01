@@ -1,24 +1,82 @@
 {
  "cnr_number": "UKHC010063542009",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1007091/2009",
+ "filing_date": "2009-02-17",
+ "registration_number": "WPMS /229/2009",
+ "registration_date": "2009-02-17",
+ "first_hearing_date": "2009-05-04",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2009-05-04",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Sudhanshu Dhulia",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Almora",
+ "petitioners": [
+  {
+   "name": "SL - 4092P LT COL RANJODH SINGH",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "UNION OF INDIA and OTHERS",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2009-05-04",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Sudhanshu Dhulia",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2009-05-04",
+   "business_date": "2009-05-04",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-05-01",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2009-04-29",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2009-05-04",
+   "order_type": "WPMS/229/2009",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=MGXjNlhHc3b4Zkl4Zse2fpKVFrHB0DNbz%2F2ntytXfFEbhEg2SYhl533hiaklBjMO&caseno=WPMS/229/2009&cCode=1&cino=UKHC010063542009&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2009-05-04",
+   "order_type": "WPMS/229/2009",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=MGXjNlhHc3b4Zkl4Zse2fpKVFrHB0DNbz%2F2ntytXfFFwD0fstGbHTdOOmhIGkpVj&caseno=WPMS/229/2009&cCode=1&cino=UKHC010063542009&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
