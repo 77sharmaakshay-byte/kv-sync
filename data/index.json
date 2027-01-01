@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T05:05+00:00",
+ "generated_at": "2027-01-01T06:02+00:00",
  "dates": [
   "2026-12-24",
   "2026-12-23",
@@ -27335,6 +27335,16 @@
    "advocates": [],
    "next_date": null,
    "a": 1
+  },
+  {
+   "id": "ARBAP-1-2023",
+   "case_no": "ARBAP/1/2023",
+   "title": "M/S BALRAM SINGH THROUGH ITS PROPRIETOR v. BHARAT SANCHAR NIGAM LIMITED",
+   "advocates": [
+    "ANJALI BHARGAVA"
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "ARBAP-10-2026",
@@ -81649,6 +81659,19 @@
    "a": 2
   },
   {
+   "id": "C482-1011-2022",
+   "case_no": "C482/1011/2022",
+   "title": "VIJAYPAL SINGH v. STATE OF UTTARAKHAND",
+   "advocates": [
+    "ANJALI BHARGAVA, CHETNA BHARGAVA",
+    "ANJALI BHARGAVA,CHETNA BHARGAVA",
+    "G.A.",
+    "MAHAVIR KOHLI"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "C482-1012-2022",
    "case_no": "C482/1012/2022",
    "title": "MANOJ KUMAR v. STATE OF UTTARAKHAND",
@@ -108614,7 +108637,7 @@
    "case_no": "C528/1625/2026",
    "title": "ASHOK PATHAK v. STATE OF UTTARAKHAND",
    "advocates": [
-    "ANJALI BHARGAVA,CHETNA BHARGAVA,CHETNA BHARGAVA, ,R C TAMTA,CHETNA BHARGAVA",
+    "ANJALI BHARGAVA,R C TAMTA,R C TAMTA, ,CHETNA BHARGAVA,R C TAMTA",
     "G.A.,"
    ],
    "next_date": "2026-11-20",
@@ -124210,6 +124233,17 @@
    "case_no": "CLCON/291/2004",
    "title": "UMAPATI BHATT v. M.RAMCHANDRAN ADDL. CHIEF SEC. DEHRADUNand ORS.",
    "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "CLCON-291-2020",
+   "case_no": "CLCON/291/2020",
+   "title": "PARLEY SHRAMIK SANGH  SITARGANJ v. VIPIN KUMAR",
+   "advocates": [
+    "ANJALI BHARGAVA",
+    "D S MEHTA"
+   ],
    "next_date": null,
    "a": 2
   },
@@ -171591,18 +171625,6 @@
    "a": 2
   },
   {
-   "id": "SA-120-2022",
-   "case_no": "SA/120/2022",
-   "title": "KHURSHEED v. ZAHID",
-   "advocates": [
-    "ANJALI BHARGAVA",
-    "C S C",
-    "VINAY BHATT,MOHD SHAFY,MOHD SHAFY, MOHD SHAFY"
-   ],
-   "next_date": null,
-   "a": 2
-  },
-  {
    "id": "SA-121-2012",
    "case_no": "SA/121/2012",
    "title": "MUNIJA v. JAGDISH PRASAD CHAUHAN",
@@ -177486,14 +177508,6 @@
    "a": 1
   },
   {
-   "id": "SPA-18-2007",
-   "case_no": "SPA/18/2007",
-   "title": "CENTRAL SOIL and WATER CONSERVATION AND OTHERS v. BIHARI LAL AND OTHERS",
-   "advocates": [],
-   "next_date": null,
-   "a": 2
-  },
-  {
    "id": "SPA-18-2026",
    "case_no": "SPA/18/2026",
    "title": "PANNA VINAY SHAH v. MS ALLIED PLUS INFRA AND OTHERS PVT LTD",
@@ -181896,7 +181910,7 @@
     "ANJALI BHARGAVA",
     "C S RAWAT",
     "C.S.C.",
-    "IRUM ZEBA,RAFAT MUNIR ALI,RAFAT MUNIR ALI, ,DR. KARTIKEY HARI GUPTA,PALLAVI BAHUGUNA,RAFAT MUNIR ALI"
+    "IRUM ZEBA,DR. KARTIKEY HARI GUPTA,DR. KARTIKEY HARI GUPTA, ,RAFAT MUNIR ALI,PALLAVI BAHUGUNA,DR. KARTIKEY HARI GUPTA"
    ],
    "next_date": null,
    "a": 2
@@ -183294,6 +183308,18 @@
    ],
    "next_date": "2026-11-17",
    "a": 2
+  },
+  {
+   "id": "SPA-422-2026",
+   "case_no": "SPA/422/2026",
+   "title": "RAMPAL v. GRAM SABHA",
+   "advocates": [
+    "ANJALI BHARGAVA",
+    "ARVIND KUMAR SHARMA",
+    "C.S.C."
+   ],
+   "next_date": null,
+   "a": 1
   },
   {
    "id": "SPA-423-2023",
@@ -185253,6 +185279,14 @@
    "id": "SPA-59-2008",
    "case_no": "SPA/59/2008",
    "title": "COMMANDANT INDIAN MILITARY ACADEMY DEHRADUN v. MS VAN MALA VADHAWA",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "SPA-59-2009",
+   "case_no": "SPA/59/2009",
+   "title": "SENIOR SUPERINTENDENT OF POST OFFICES DEHRADUN v. SMT. ROSHNI DEVI",
    "advocates": [],
    "next_date": null,
    "a": 2
@@ -223433,14 +223467,6 @@
    "a": 1
   },
   {
-   "id": "WPMB-1423-2005",
-   "case_no": "WPMB/1423/2005",
-   "title": "PARENT TEACHER ASSOCIATION v. STATE AND ORS",
-   "advocates": [],
-   "next_date": null,
-   "a": 1
-  },
-  {
    "id": "WPMB-1436-2005",
    "case_no": "WPMB/1436/2005",
    "title": "JANTA CHINI SHRAMIK SANGH and ANOTHER v. STATE and ANOTHER",
@@ -230208,6 +230234,14 @@
     "BHAGWAT MEHRA,",
     "G D JOSHI, AMRISH AGRAWAL, P C PETSHALI"
    ],
+   "next_date": null,
+   "a": 1
+  },
+  {
+   "id": "WPMS-1017-2017",
+   "case_no": "WPMS/1017/2017",
+   "title": "M/s Syonarayanmal Ram Avtar AND ANOTHER v. Ashok Kumar Garg AND OTHERS",
+   "advocates": [],
    "next_date": null,
    "a": 1
   },
@@ -255039,6 +255073,14 @@
    "a": 1
   },
   {
+   "id": "WPMS-229-2009",
+   "case_no": "WPMS/229/2009",
+   "title": "SL - 4092P LT COL RANJODH SINGH v. UNION OF INDIA and OTHERS",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPMS-229-2020",
    "case_no": "WPMS/229/2020",
    "title": "VEENA GUPTA v. STATE OF UTTARAKHAND",
@@ -259422,7 +259464,7 @@
    "advocates": [
     "ANJALI BHARGAVA",
     "ARVIND KUMAR SHARMA",
-    "B D PANDE,H C PATHAK,H C PATHAK, ,ARVIND KUMAR SHARMA,H C PATHAK",
+    "B D PANDE,ARVIND KUMAR SHARMA,ARVIND KUMAR SHARMA, ,H C PATHAK,ARVIND KUMAR SHARMA",
     "C.S.C."
    ],
    "next_date": null,
@@ -296051,6 +296093,19 @@
    "a": 2
   },
   {
+   "id": "WPPIL-125-2024",
+   "case_no": "WPPIL/125/2024",
+   "title": "ABHISHEK BHANDARI v. UNION OF INDIA",
+   "advocates": [
+    "ANJALI BHARGAVA",
+    "DEPUTY  S.G.",
+    "DR. KARTIKEY HARI GUPTA",
+    "SANDEEP KOTHARI,SANGEETA KOTHARI,SANGEETA KOTHARI, ,SANGEETA KOTHARI"
+   ],
+   "next_date": null,
+   "a": 1
+  },
+  {
    "id": "WPPIL-125-2026",
    "case_no": "WPPIL/125/2026",
    "title": "SANJESH KUMAR v. STATE OF UTTARAKHAND",
@@ -296509,6 +296564,18 @@
    ],
    "next_date": "2026-10-13",
    "a": 1
+  },
+  {
+   "id": "WPPIL-146-2026",
+   "case_no": "WPPIL/146/2026",
+   "title": "RAVINDRA KUMAR v. STATE OF UTTARAKHAND",
+   "advocates": [
+    "ANJALI BHARGAVA",
+    "C.S.C.",
+    "G D JOSHI,SUJATA CHAND,SUJATA CHAND, ,SUJATA CHAND"
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPPIL-147-2025",
@@ -297195,6 +297262,24 @@
     "ANJALI BHARGAVA",
     "C.S.C.",
     "HIMANSHU PAL"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
+   "id": "WPPIL-172-2025",
+   "case_no": "WPPIL/172/2025",
+   "title": "SURENDRA KUMAR v. STATE OF UTTARAKHAND",
+   "advocates": [
+    "ANJALI BHARGAVA",
+    "ASHISH JOSHI",
+    "DEPUTY  S.G.,MANOJ KUMAR",
+    "DHARMENDRA BARTHWAL",
+    "G.A.",
+    "MONIKA PANT",
+    "PANKAJ TANGWAN",
+    "PRABHA NAITHANI,AVIDIT NOLIYAL,AVIDIT NOLIYAL, ,AVIDIT NOLIYAL",
+    "SWALEHA HUSSAIN"
    ],
    "next_date": null,
    "a": 2
@@ -300193,18 +300278,6 @@
    "a": 2
   },
   {
-   "id": "WPPIL-91-2026",
-   "case_no": "WPPIL/91/2026",
-   "title": "NASEEMA v. STATE OF UTTARAKHAND",
-   "advocates": [
-    "ANJALI BHARGAVA",
-    "Advocate- SIDDHANT TIWARI",
-    "C.S.C."
-   ],
-   "next_date": null,
-   "a": 2
-  },
-  {
    "id": "WPPIL-94-2009",
    "case_no": "WPPIL/94/2009",
    "title": "RANJIT SINGH and OTHERS v. STATE OF UTTARAKHAND and ANOTHER",
@@ -301407,7 +301480,7 @@
     "ANJALI BHARGAVA",
     "DILEEP CHANDRA MATHUR,HEMANT SINGH DANGWAL,HEMANT SINGH DANGWAL, ,HEMANT SINGH DANGWAL"
    ],
-   "next_date": null,
+   "next_date": "2027-02-25",
    "a": 1
   },
   {
@@ -308433,6 +308506,19 @@
    "a": 2
   },
   {
+   "id": "WPSB-317-2024",
+   "case_no": "WPSB/317/2024",
+   "title": "ROOP KISHOR SHASTRI v. UNION OF INDIA",
+   "advocates": [
+    "ADITYA SINGH",
+    "AJAY VEER PUNDIR",
+    "ANJALI BHARGAVA",
+    "DEPUTY  S.G."
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSB-318-2005",
    "case_no": "WPSB/318/2005",
    "title": "GOVIND SINGH PATWAL v. M.D. and ORS.",
@@ -309289,7 +309375,7 @@
    "advocates": [
     "ANJALI BHARGAVA",
     "C.S.C.",
-    "M C PANT,TULIKA SHARMA,TULIKA SHARMA, ,ABHISHEK PANT,ANUPRIYA KUKRETI,TULIKA SHARMA",
+    "M C PANT,ABHISHEK PANT,ABHISHEK PANT, ,TULIKA SHARMA,ANUPRIYA KUKRETI,ABHISHEK PANT",
     "SANDEEP KOTHARI"
    ],
    "next_date": null,
@@ -309325,7 +309411,7 @@
    "advocates": [
     "ANJALI BHARGAVA",
     "C.S.C.",
-    "M C PANT,ABHISHEK PANT,ABHISHEK PANT, ,TULIKA SHARMA,ANUPRIYA KUKRETI,ABHISHEK PANT",
+    "M C PANT,TULIKA SHARMA,TULIKA SHARMA, ,ABHISHEK PANT,ANUPRIYA KUKRETI,TULIKA SHARMA",
     "SANDEEP KOTHARI"
    ],
    "next_date": null,
@@ -311272,7 +311358,7 @@
     "AJAY VEER PUNDIR,",
     "AJAY VEER PUNDIR,NEETI RANA",
     "ANJALI BHARGAVA",
-    "ESHAN SACHDEVA,DEVENDRA SINGH,DEVENDRA SINGH, ,KRISHNA SHARMA,NAVNEET SINGH,DEVENDRA SINGH"
+    "ESHAN SACHDEVA,KRISHNA SHARMA,KRISHNA SHARMA, ,DEVENDRA SINGH,NAVNEET SINGH,KRISHNA SHARMA"
    ],
    "next_date": null,
    "a": 2
@@ -311301,7 +311387,7 @@
     "AJAY VEER PUNDIR,",
     "AJAY VEER PUNDIR,NEETI RANA",
     "ANJALI BHARGAVA",
-    "ESHAN SACHDEVA,DEVENDRA SINGH,DEVENDRA SINGH, ,KRISHNA SHARMA,NAVNEET SINGH,DEVENDRA SINGH"
+    "ESHAN SACHDEVA,KRISHNA SHARMA,KRISHNA SHARMA, ,DEVENDRA SINGH,NAVNEET SINGH,KRISHNA SHARMA"
    ],
    "next_date": null,
    "a": 2
@@ -313795,7 +313881,7 @@
     "M C PANT",
     "YOGESH KUMAR PACHOLIA"
    ],
-   "next_date": "2026-12-23",
+   "next_date": "2027-02-25",
    "a": 2
   },
   {
@@ -313834,7 +313920,7 @@
     "M C PANT",
     "YOGESH KUMAR PACHOLIA"
    ],
-   "next_date": "2026-12-23",
+   "next_date": "2027-02-25",
    "a": 2
   },
   {
@@ -315851,7 +315937,7 @@
     "AJAY VEER PUNDIR",
     "ANJALI BHARGAVA",
     "DEPUTY  S.G.,NEETI RANA",
-    "ESHAN SACHDEVA,DEVENDRA SINGH,DEVENDRA SINGH, ,KRISHNA SHARMA,NAVNEET SINGH,DEVENDRA SINGH",
+    "ESHAN SACHDEVA,KRISHNA SHARMA,KRISHNA SHARMA, ,DEVENDRA SINGH,NAVNEET SINGH,KRISHNA SHARMA",
     "HARSH VARDHAN DHANIK"
    ],
    "next_date": null,
@@ -316093,7 +316179,7 @@
     "AJAY VEER PUNDIR",
     "ANJALI BHARGAVA",
     "DEPUTY  S.G.",
-    "TAPAN SINGH,PITAMBAR SINGH,PITAMBAR SINGH, ,AVNEESH KUMAR,NIKHIL KUSHWAHA,PITAMBAR SINGH"
+    "TAPAN SINGH,AVNEESH KUMAR,AVNEESH KUMAR, ,PITAMBAR SINGH,NIKHIL KUSHWAHA,AVNEESH KUMAR"
    ],
    "next_date": null,
    "a": 1
@@ -316907,7 +316993,7 @@
    "title": "NEERAJ GAUTAM v. BHARAT SANCHAR NIGAM LIMITED BSNL",
    "advocates": [
     "ANJALI BHARGAVA",
-    "K K TIWARI,ASHUTOSH JOSHI,ASHUTOSH JOSHI, ,SURAJ PANDEY,ASHUTOSH JOSHI"
+    "K K TIWARI,SURAJ PANDEY,SURAJ PANDEY, ,ASHUTOSH JOSHI,SURAJ PANDEY"
    ],
    "next_date": null,
    "a": 2
@@ -317153,7 +317239,7 @@
     "ANJALI BHARGAVA",
     "DEPUTY  S.G.,",
     "HARSH VARDHAN DHANIK",
-    "NAVNEET SINGH,DEVENDRA SINGH,DEVENDRA SINGH, ,KRISHNA SHARMA,DEVENDRA SINGH"
+    "NAVNEET SINGH,KRISHNA SHARMA,KRISHNA SHARMA, ,DEVENDRA SINGH,KRISHNA SHARMA"
    ],
    "next_date": null,
    "a": 2
@@ -317180,7 +317266,7 @@
     "ANJALI BHARGAVA",
     "DEPUTY  S.G.,",
     "HARSH VARDHAN DHANIK",
-    "NAVNEET SINGH,DEVENDRA SINGH,DEVENDRA SINGH, ,KRISHNA SHARMA,DEVENDRA SINGH"
+    "NAVNEET SINGH,KRISHNA SHARMA,KRISHNA SHARMA, ,DEVENDRA SINGH,KRISHNA SHARMA"
    ],
    "next_date": null,
    "a": 2
@@ -317383,14 +317469,6 @@
     "C.S.C.",
     "SEEMA SAH,MANOJ SAH,MANOJ SAH, ,MANOJ SAH"
    ],
-   "next_date": null,
-   "a": 2
-  },
-  {
-   "id": "WPSB-69-2003",
-   "case_no": "WPSB/69/2003",
-   "title": "RAMESH SINGH RAWAT v. UNION OF INDIA and ORS.   Advocate- RAMAN KUMAR SHAH 1123",
-   "advocates": [],
    "next_date": null,
    "a": 2
   },
@@ -317725,6 +317803,18 @@
    "a": 2
   },
   {
+   "id": "WPSB-71-2025",
+   "case_no": "WPSB/71/2025",
+   "title": "DARSHANA PANT AND OTHERS v. STATE OF UTTARAKHAND",
+   "advocates": [
+    "ANJALI BHARGAVA",
+    "C.S.C.",
+    "SS YADAV"
+   ],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSB-710-2026",
    "case_no": "WPSB/710/2026",
    "title": "ISAM SINGH v. STATE OF UTTARAKHAND",
@@ -317856,7 +317946,7 @@
     "AJAY VEER PUNDIR",
     "ANJALI BHARGAVA",
     "DEPUTY  S.G.,",
-    "NAVNEET SINGH,DEVENDRA SINGH,DEVENDRA SINGH, ,KRISHNA SHARMA,DEVENDRA SINGH"
+    "NAVNEET SINGH,KRISHNA SHARMA,KRISHNA SHARMA, ,DEVENDRA SINGH,KRISHNA SHARMA"
    ],
    "next_date": null,
    "a": 1
@@ -317869,7 +317959,7 @@
     "A V PUNDIR",
     "ANJALI BHARGAVA",
     "DEPUTY  S.G.,",
-    "DEVENDRA SINGH,NAVNEET SINGH,NAVNEET SINGH, ,KRISHNA SHARMA,NAVNEET SINGH"
+    "DEVENDRA SINGH,KRISHNA SHARMA,KRISHNA SHARMA, ,NAVNEET SINGH,KRISHNA SHARMA"
    ],
    "next_date": null,
    "a": 1
@@ -318919,6 +319009,14 @@
    "a": 2
   },
   {
+   "id": "WPSB-84-2007",
+   "case_no": "WPSB/84/2007",
+   "title": "KALYAN SINGH GOSWAMI v. STATE AND ANR.",
+   "advocates": [],
+   "next_date": null,
+   "a": 2
+  },
+  {
    "id": "WPSB-84-2009",
    "case_no": "WPSB/84/2009",
    "title": "MRS. JYOTSANA v. STATE and ORS",
@@ -319367,6 +319465,18 @@
    ],
    "next_date": "2026-12-21",
    "a": 1
+  },
+  {
+   "id": "WPSB-97-2026",
+   "case_no": "WPSB/97/2026",
+   "title": "RAJESH KUMAR PANDEY v. UNION OF INDIA",
+   "advocates": [
+    "AJAY VEER PUNDIR",
+    "ANJALI BHARGAVA",
+    "DEPUTY  S.G."
+   ],
+   "next_date": null,
+   "a": 2
   },
   {
    "id": "WPSB-972-2002",
@@ -337345,6 +337455,16 @@
    "a": 2
   },
   {
+   "id": "WPSS-1742-2017",
+   "case_no": "WPSS/1742/2017",
+   "title": "HARI MOHAN JOSHI v. STATE OF UTTARAKHAND THROUGH SECRETARY SECONDARY EDUCATION   Advocate- ,RAKESH THAPLIYAL,C.S.C. 1123",
+   "advocates": [
+    "ANJALI BHARGAVA"
+   ],
+   "next_date": "2018-08-13",
+   "a": 1
+  },
+  {
    "id": "WPSS-1742-2024",
    "case_no": "WPSS/1742/2024",
    "title": "HARISH CHANDRA JOSHI v. STATE OF UTTARAKHAND",
@@ -345058,7 +345178,7 @@
     "ANJALI BHARGAVA",
     "DR. KARTIKEY HARI GUPTA"
    ],
-   "next_date": "2026-12-17",
+   "next_date": null,
    "a": 1
   },
   {
@@ -355420,18 +355540,6 @@
    ],
    "next_date": "2026-12-22",
    "a": 1
-  },
-  {
-   "id": "WPSS-2768-2026",
-   "case_no": "WPSS/2768/2026",
-   "title": "VIJAY KUMAR ROY v. HNB GARHWAL UNIVERSITY",
-   "advocates": [
-    "ABHIJAY NEGI,SNIGDHA TIWARI,SNIGDHA TIWARI, ,SNIGDHA TIWARI",
-    "ANJALI BHARGAVA",
-    "DR. KARTIKEY HARI GUPTA"
-   ],
-   "next_date": "2027-02-15",
-   "a": 2
   },
   {
    "id": "WPSS-2769-2026",
