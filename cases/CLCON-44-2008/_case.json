@@ -1,24 +1,73 @@
 {
  "cnr_number": "UKHC010062772008",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "CLCON",
+ "filing_number": "CLCON /1002815/2008",
+ "filing_date": "2008-03-13",
+ "registration_number": "CLCON /44/2008",
+ "registration_date": "2008-03-13",
+ "first_hearing_date": "2008-08-18",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2008-08-18",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice B. S. Verma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Udham Singh Nagar",
+ "petitioners": [
+  {
+   "name": "GURDEEP SINGH",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "SATISH CHANDRA",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2008-08-18",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice B. S. Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2008-08-18",
+   "business_date": "2008-08-18",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-07-21",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2008-06-18",
+   "purpose": "ORDER MATTERS (AFTER FRESH) -20",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2008-08-18",
+   "order_type": "CLCON/44/2008",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=FwQOg3skvbQQFLqpuCrwFKYlUekY%2FLK6mPopDJBWZR29c%2FZMvJe3KRDIKz%2ByXNkq&caseno=CLCON/44/2008&cCode=1&cino=UKHC010062772008&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

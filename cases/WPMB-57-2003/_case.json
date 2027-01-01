@@ -1,24 +1,108 @@
 {
  "cnr_number": "UKHC010067042003",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMB",
+ "filing_number": "WPMB /1006008/2003",
+ "filing_date": "2003-03-12",
+ "registration_number": "WPMB /57/2003",
+ "registration_date": "2003-03-12",
+ "first_hearing_date": "2006-05-02",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2006-05-02",
  "case_stage": "",
- "status": "",
+ "status": "Case disposed",
  "coram": "",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "OTHER",
+ "petitioners": [
+  {
+   "name": "RAJ KUMAR PANDHI",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE and ORS",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "5000-01-01",
+   "purpose": "",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-05-02",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2006-05-02",
+   "business_date": "2006-05-02",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2006-05-01",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2006-05-02",
+   "order_type": "WPMB/57/2003",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=cYEgRZPQMmW72oYryEOtrw4g4V0FKXAfdFA355P%2BNBWI%2BCnzz5rzWr5sHM15yZJ3&caseno=WPMB/57/2003&cCode=1&cino=UKHC010067042003&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

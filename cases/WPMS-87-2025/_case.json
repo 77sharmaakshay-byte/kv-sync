@@ -1,24 +1,68 @@
 {
  "cnr_number": "UKHC010004032025",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /202/2025",
+ "filing_date": "2025-01-07",
+ "registration_number": "WPMS /87/2025",
+ "registration_date": "2025-01-07",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2025-01-09",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "NEETU",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "GRAM SABHA KANHEWALI RAISING PARGANA GORDHANPUR TEHSIL LAKSAR DISTT HARIDWAR",
+   "advocate": "ANJALI BHARGAVA"
+  },
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "C.S.C."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 227 of the Constituion of India",
+   "sections": "227"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2025-01-09",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-01-09",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2025-01-09",
+   "order_type": "WPMS/87/2025",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=GAW01ZA12bSRM1HEREVtmxQ71J8AXSL0LlIhDYbz1YR7N1T%2FBrD%2Fyh%2BZNYCOtqd7&caseno=WPMS/87/2025&cCode=1&cino=UKHC010004032025&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

@@ -1,24 +1,56 @@
 {
  "cnr_number": "UKHC010054272012",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1007552/2012",
+ "filing_date": "2012-06-07",
+ "registration_number": "WPMS /1107/2012",
+ "registration_date": "2012-06-07",
+ "first_hearing_date": "2012-07-16",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2012-08-31",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice B. S. Verma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "GIRISH CHAND",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND and OTHERS",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
+ "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2012-08-31",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice B. S. Verma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2012-08-31",
+   "business_date": "2012-08-31",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-06-08",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
  "orders": []
 }

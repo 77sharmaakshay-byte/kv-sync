@@ -7,7 +7,7 @@
  "registration_date": "2018-02-21",
  "first_hearing_date": "2018-02-27",
  "next_hearing_date": null,
- "decision_date": "2019-04-23",
+ "decision_date": "2019-07-02",
  "case_stage": "",
  "status": "Case disposed",
  "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
@@ -30,6 +30,13 @@
  ],
  "acts": [],
  "history": [
+  {
+   "hearing_date": null,
+   "business_date": "2026-12-21",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
   {
    "hearing_date": null,
    "business_date": "2019-07-31",
@@ -104,6 +111,13 @@
    "hearing_date": null,
    "business_date": "2019-04-23",
    "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Lok Pal Singh",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-04-23",
+   "purpose": "Restored",
    "judge": "Hon'ble Mr. Justice Lok Pal Singh",
    "cause_list_type": ""
   },

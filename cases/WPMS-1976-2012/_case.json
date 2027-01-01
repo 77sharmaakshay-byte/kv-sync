@@ -1,24 +1,75 @@
 {
  "cnr_number": "UKHC010059052012",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1008517/2012",
+ "filing_date": "2012-09-18",
+ "registration_number": "WPMS /1976/2012",
+ "registration_date": "2012-09-18",
+ "first_hearing_date": "2012-09-19",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2012-09-19",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice B. S. Verma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Haridwar",
+ "petitioners": [
+  {
+   "name": "MOHD. AHSAN",
+   "advocate": ""
+  },
+  {
+   "name": "MOHD. AHSAN",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND and ORS.",
+   "advocate": ""
+  },
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "SUB DIVISIONAL MAGISTRATE",
+   "advocate": ""
+  },
+  {
+   "name": "KHEM SINGH",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2012-09-19",
+   "business_date": "2012-09-19",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2012-09-19",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice B. S. Verma",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2012-09-19",
+   "order_type": "WPMS/1976/2012",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=YcV8Rw5XTmLzpsK5MctzrEtnp36H9L7O7Cd04EOqq3nfXjweC960Yc3T7C%2BbhCMJ&caseno=WPMS/1976/2012&cCode=1&cino=UKHC010059052012&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

@@ -1,24 +1,133 @@
 {
  "cnr_number": "UKHC010097272010",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
- "first_hearing_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /1007118/2010",
+ "filing_date": "2010-11-19",
+ "registration_number": "WPMS /1961/2010",
+ "registration_date": "2010-11-19",
+ "first_hearing_date": "2017-08-03",
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2017-08-03",
  "case_stage": "",
- "status": "",
- "coram": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Rajiv Sharma",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "ASIAN EDUCATIONAL CHARITABLE SOCIETY",
+   "advocate": ""
+  },
+  {
+   "name": "ASIAN EDUCATIONAL CHARITABLE SOCIETY",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND AND ORS",
+   "advocate": ""
+  },
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "THE ASSISTANT COMMISSIIONER ASSESSMENT",
+   "advocate": ""
+  },
+  {
+   "name": "THE COMMISSIONER",
+   "advocate": ""
+  }
+ ],
  "acts": [],
- "history": [],
- "orders": []
+ "history": [
+  {
+   "hearing_date": "2017-08-03",
+   "business_date": "2017-08-03",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2017-08-03",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Rajiv Sharma",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2017-08-03",
+   "business_date": "2017-07-27",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2017-07-27",
+   "business_date": "2011-03-04",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2013-04-22",
+   "business_date": "2011-03-04",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-12-27",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-11-23",
+   "purpose": "FOR ADMISSION ( WRIT PETITION TOP ) -95",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-11-22",
+   "purpose": "FOR ADMISSION ( WRIT PETITION TOP ) -95",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2010-11-20",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2010-11-23",
+   "order_type": "WPMS/1961/2010",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdP7lP9vvO0s4KJuaSZYXxk%2FjiMI2%2FaBZcnV7zBoGqBMg&caseno=WPMS/1961/2010&cCode=1&cino=UKHC010097272010&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2017-08-03",
+   "order_type": "WPMS/1961/2010",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=nR0ZgoxyOblUDy2s9G9xdP7lP9vvO0s4KJuaSZYXxk%2F8zV5V3k8LmWZBdGOK23Iw&caseno=WPMS/1961/2010&cCode=1&cino=UKHC010097272010&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

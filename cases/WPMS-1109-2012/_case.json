@@ -1,56 +1,24 @@
 {
  "cnr_number": "UKHC010106982012",
- "case_type": "WPMS",
- "filing_number": "WPMS /1007554/2012",
- "filing_date": "2012-06-07",
- "registration_number": "WPMS /1109/2012",
- "registration_date": "2012-06-07",
- "first_hearing_date": "2012-07-16",
+ "case_type": "",
+ "filing_number": "",
+ "filing_date": null,
+ "registration_number": "",
+ "registration_date": null,
+ "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": "2012-08-30",
+ "decision_date": null,
  "case_stage": "",
- "status": "Case disposed",
- "coram": "Hon'ble Mr. Justice B. S. Verma",
+ "status": "",
+ "coram": "",
  "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "UTTARAKHAND",
- "district": "Haridwar",
- "petitioners": [
-  {
-   "name": "MOHD. AHSAN",
-   "advocate": ""
-  }
- ],
- "respondents": [
-  {
-   "name": "STATE OF UTTARAKHAND and OTHERS",
-   "advocate": ""
-  }
- ],
+ "state": "",
+ "district": "",
+ "petitioners": [],
+ "respondents": [],
  "acts": [],
- "history": [
-  {
-   "hearing_date": null,
-   "business_date": "2012-08-30",
-   "purpose": "Disposed",
-   "judge": "Hon'ble Mr. Justice B. S. Verma",
-   "cause_list_type": ""
-  },
-  {
-   "hearing_date": "2012-08-30",
-   "business_date": "2012-08-30",
-   "purpose": "ADMISSION MATTERS -25",
-   "judge": "",
-   "cause_list_type": ""
-  },
-  {
-   "hearing_date": null,
-   "business_date": "2012-06-08",
-   "purpose": "FRESH CASES FOR ADMISSION -3",
-   "judge": "",
-   "cause_list_type": ""
-  }
- ],
+ "history": [],
  "orders": []
 }
