@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/74/2023:2023-07-10-003",
+ "title": "FOZIYA versus STATE OF UTTARAKHAND",
+ "petitioner": "FOZIYA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/74/2023",
+ "case_type": "WPSB",
+ "decision_date": "2023-07-10",
+ "cnr": "UKHC010025462023",
+ "doc_kind": "order",
+ "order_type": "WPSB/74/2023",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Rakesh Thapliyal"
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXYzuFFp0gOIeDIzFMQFrEb83Hx1ZKIDdzewIHpJDWgGcv&caseno=WPSB/74/2023&cCode=1&cino=UKHC010025462023&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e27b4c527147d9a49f937d28fd88da47a2d165c90e6c17d8fb013052b7f5ceac",
+ "fetched_at": "2027-01-02T03:29:05+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/1/2021:2022-10-31-006",
+ "title": "DEVASHISH SINGH LATWAL versus RESERVE BANK OF INDIA",
+ "petitioner": "DEVASHISH SINGH LATWAL",
+ "respondent": "RESERVE BANK OF INDIA",
+ "case_no": "WPSB/1/2021",
+ "case_type": "WPSB",
+ "decision_date": "2022-10-31",
+ "cnr": "UKHC010000622021",
+ "doc_kind": "order",
+ "order_type": "WPSB/1/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ravindra Maithani"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNSfd90afZLpaPvxJOOTmJR%2FO2xV7%2F5IaDKurAxFUqqB&caseno=WPSB/1/2021&cCode=1&cino=UKHC010000622021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "93a0ca6950c6908a8e78c0ebc8867b3404fd9c248f2b016a41759e3ae94b059b",
+ "fetched_at": "2027-01-02T03:34:55+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/1/2021:2021-01-04-001",
+ "title": "DEVASHISH SINGH LATWAL versus RESERVE BANK OF INDIA",
+ "petitioner": "DEVASHISH SINGH LATWAL",
+ "respondent": "RESERVE BANK OF INDIA",
+ "case_no": "WPSB/1/2021",
+ "case_type": "WPSB",
+ "decision_date": "2021-01-04",
+ "cnr": "UKHC010000622021",
+ "doc_kind": "order",
+ "order_type": "WPSB/1/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Ravi Malimath,Hon'ble Mr. Justice Alok Kumar Verma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNSfd90afZLpaPvxJOOTmJSthXmqkAa9atuNHO7giREE&caseno=WPSB/1/2021&cCode=1&cino=UKHC010000622021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "a6e5dcd5982054d23c6c1095b994df019dc4eb6ca5a5599c49f70db134b9686b",
+ "fetched_at": "2027-01-02T03:34:50+00:00",
+ "fetched_by": "fetch_live.py"
+}

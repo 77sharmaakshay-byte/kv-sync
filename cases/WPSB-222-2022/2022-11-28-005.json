@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/222/2022:2022-11-28-005",
+ "title": "SHUBHENDU MISHRA versus STATE OF UTTARAKHAND",
+ "petitioner": "SHUBHENDU MISHRA",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPSB/222/2022",
+ "case_type": "WPSB",
+ "decision_date": "2022-11-28",
+ "cnr": "UKHC010057922022",
+ "doc_kind": "judgment",
+ "order_type": "WPSB/222/2022",
+ "judges": [
+  "Hon'ble Mr. Justice Vipin Sanghi,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=ecCMLaqftN0L%2B1WbQmpT0xczupRzS5v96U2vk5O0KTF%2B%2FOS1cSPuQEw9tFfHSLMT&caseno=WPSB/222/2022&cCode=1&cino=UKHC010057922022&state_code=15&court_code=1&&appFlag=",
+ "sha256": "97435fcce3e01177504f74bf6a3b62e29068435170c6d2fca2fdcac6bd8b0e55",
+ "fetched_at": "2027-01-02T03:34:44+00:00",
+ "fetched_by": "fetch_live.py"
+}

@@ -1,88 +1,24 @@
 {
  "cnr_number": "UKHC010182352026",
- "case_type": "WPSS",
- "filing_number": "WPSS /9484/2026",
- "filing_date": "2026-10-09",
- "registration_number": "WPSS /2639/2026",
- "registration_date": "2026-10-09",
+ "case_type": "",
+ "filing_number": "",
+ "filing_date": null,
+ "registration_number": "",
+ "registration_date": null,
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": "2026-10-16",
+ "decision_date": null,
  "case_stage": "",
- "status": "Case disposed",
- "coram": "Hon'ble Mr. Justice Rakesh Thapliyal",
- "bench_type": "Single Bench",
+ "status": "",
+ "coram": "",
+ "bench_type": "",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "UTTARAKHAND",
- "district": "Pithoragarh",
- "petitioners": [
-  {
-   "name": "RAKESH KUMAR",
-   "advocate": "I D PALIWAL"
-  }
- ],
- "respondents": [
-  {
-   "name": "UTTARAKHAND TRANSPORT CORPORATION",
-   "advocate": "ASHISH JOSHI"
-  },
-  {
-   "name": "REGIONAL MANAGER",
-   "advocate": "ASHISH JOSHI"
-  },
-  {
-   "name": "ASSISTANT GENERAL MANAGER",
-   "advocate": "ASHISH JOSHI"
-  }
- ],
- "acts": [
-  {
-   "act": "Under Article 226 of the Constituion of India",
-   "sections": "226"
-  }
- ],
- "history": [
-  {
-   "hearing_date": "2026-10-13",
-   "business_date": null,
-   "purpose": "FRESH CASES FOR ADMISSION -3",
-   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
-   "cause_list_type": "DAILY CAUSE LIST"
-  },
-  {
-   "hearing_date": null,
-   "business_date": "2026-10-16",
-   "purpose": "Disposed",
-   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
-   "cause_list_type": ""
-  },
-  {
-   "hearing_date": "2026-10-16",
-   "business_date": "2026-10-13",
-   "purpose": "FRESH CASES FOR ADMISSION -3",
-   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
-   "cause_list_type": "DAILY CAUSE LIST"
-  }
- ],
- "orders": [
-  {
-   "order_date": "2026-10-13",
-   "order_type": "WPSS/2639/2026",
-   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
-   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQiuonBgEUSeKwIOvwP62FpOb3pO9JNzWH7X00G0d6%2FaW&caseno=WPSS/2639/2026&cCode=1&cino=UKHC010182352026&state_code=15&court_code=1&&appFlag=",
-   "pdf_bytes": null,
-   "order_text": "",
-   "neutral_citation": ""
-  },
-  {
-   "order_date": "2026-10-16",
-   "order_type": "WPSS/2639/2026",
-   "judge": "Hon'ble Mr. Justice Rakesh Thapliyal",
-   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQiuonBgEUSeKwIOvwP62FpOm9fjpAA7FtkdSHI3s4ypS&caseno=WPSS/2639/2026&cCode=1&cino=UKHC010182352026&state_code=15&court_code=1&&appFlag=",
-   "pdf_bytes": null,
-   "order_text": "",
-   "neutral_citation": ""
-  }
- ]
+ "state": "",
+ "district": "",
+ "petitioners": [],
+ "respondents": [],
+ "acts": [],
+ "history": [],
+ "orders": []
 }

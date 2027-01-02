@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPSB/1/2021:2024-07-05-009",
+ "title": "DEVASHISH SINGH LATWAL versus RESERVE BANK OF INDIA",
+ "petitioner": "DEVASHISH SINGH LATWAL",
+ "respondent": "RESERVE BANK OF INDIA",
+ "case_no": "WPSB/1/2021",
+ "case_type": "WPSB",
+ "decision_date": "2024-07-05",
+ "cnr": "UKHC010000622021",
+ "doc_kind": "order",
+ "order_type": "WPSB/1/2021",
+ "judges": [
+  "Hon'ble Mr. Justice Manoj Kumar Tiwari,Hon'ble Mr. Justice Pankaj Purohit"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkNSfd90afZLpaPvxJOOTmJRyCPN1kNZAoCPhGgzNgtI0&caseno=WPSB/1/2021&cCode=1&cino=UKHC010000622021&state_code=15&court_code=1&&appFlag=",
+ "sha256": "98c189e244e8c40e8d8f85b7275464ba075ea549e51eec046018a2183fb7475a",
+ "fetched_at": "2027-01-02T03:34:58+00:00",
+ "fetched_by": "fetch_live.py"
+}
