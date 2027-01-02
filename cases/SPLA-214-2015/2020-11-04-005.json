@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:SPLA/214/2015:2020-11-04-005",
+ "title": "Brij Bhushan Dhiman versus M/s D.k.hardware",
+ "petitioner": "Brij Bhushan Dhiman",
+ "respondent": "M/s D.k.hardware",
+ "case_no": "SPLA/214/2015",
+ "case_type": "SPLA",
+ "decision_date": "2020-11-04",
+ "cnr": "UKHC010020882015",
+ "doc_kind": "order",
+ "order_type": "SPLA/214/2015",
+ "judges": [
+  "Sri Narayan Singh Dhanik, J."
+ ],
+ "case_status": "ADMISSION MATTERS -25",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=INbse7hXUgbFZEsTtCWBWVxT9DWNYd4JgrhciZMTHOz5jeQxdCgIGNIfix0tocbp&caseno=SPLA/214/2015&cCode=1&cino=UKHC010020882015&state_code=15&court_code=1&&appFlag=",
+ "sha256": "72f7da6322f1c49c59176a23d493fa406867c69581b10fdbda123afa821c5957",
+ "fetched_at": "2027-01-02T11:55:54+00:00",
+ "fetched_by": "fetch_live.py"
+}
