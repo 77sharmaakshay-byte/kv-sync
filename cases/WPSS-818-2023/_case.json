@@ -1,24 +1,129 @@
 {
  "cnr_number": "UKHC010084912023",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPSS",
+ "filing_number": "WPMS /3742/2023",
+ "filing_date": "2023-06-06",
+ "registration_number": "WPSS /818/2023",
+ "registration_date": "2023-06-06",
  "first_hearing_date": null,
- "next_hearing_date": null,
+ "next_hearing_date": "2024-10-23",
  "decision_date": null,
- "case_stage": "",
+ "case_stage": "ORDERS ON APPLICATIONS -22",
  "status": "",
- "coram": "",
- "bench_type": "",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "HARPAL SINGH",
+   "advocate": "B M PINGAL"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "UTTARAKHAND PUBLIC SERVICE COMMISSION",
+   "advocate": "ASHISH JOSHI,ALOK MAHRA"
+  },
+  {
+   "name": "UTTARAKHAND SUBORDINATE SERVICE SELECTION COMMISSION",
+   "advocate": "PRIYANKA AGARWAL,Devika Tiwari"
+  },
+  {
+   "name": "DIRECTOR GENERAL OF POLICE",
+   "advocate": "C.S.C."
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2023-06-07",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-10-23",
+   "business_date": "2024-08-14",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-08-14",
+   "business_date": "2024-06-14",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-06-14",
+   "business_date": "2024-02-27",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-02-27",
+   "business_date": "2023-11-09",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-11-09",
+   "business_date": "2023-09-20",
+   "purpose": "ORDER MATTERS -17",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2023-09-20",
+   "business_date": "2023-06-07",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2023-06-07",
+   "order_type": "WPSS/818/2023",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BsmZUDHTbIZ8x9fi97oAXkLjHhSN%2BdIcrX0xmQDmx%2BA&caseno=WPSS/818/2023&cCode=1&cino=UKHC010084912023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-06-07",
+   "order_type": "WPSS/818/2023",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BsmZUDHTbIZ8x9fi97oAXnD%2BVRlbW%2BfmXWDr3lZ3I1R&caseno=WPSS/818/2023&cCode=1&cino=UKHC010084912023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2023-09-20",
+   "order_type": "WPSS/818/2023",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=93SxxAyyCdlknlIHY9YXY%2BsmZUDHTbIZ8x9fi97oAXkZjZKZbuE%2BbRIaHFZWMPFT&caseno=WPSS/818/2023&cCode=1&cino=UKHC010084912023&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
