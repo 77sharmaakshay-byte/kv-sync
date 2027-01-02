@@ -6,7 +6,7 @@
  "registration_number": "WPPIL /228/2025",
  "registration_date": "2025-12-15",
  "first_hearing_date": null,
- "next_hearing_date": "2026-12-22",
+ "next_hearing_date": "2027-02-16",
  "decision_date": null,
  "case_stage": "URGENCY APPLICATIONS WITHOUT RECORD -238",
  "status": "",
@@ -55,6 +55,13 @@
    "hearing_date": "2025-12-17",
    "business_date": null,
    "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2027-02-16",
+   "business_date": "2026-12-22",
+   "purpose": "URGENCY APPLICATIONS WITHOUT RECORD -238",
    "judge": "",
    "cause_list_type": "DAILY CAUSE LIST"
   },

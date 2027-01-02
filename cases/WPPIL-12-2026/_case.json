@@ -1,24 +1,136 @@
 {
  "cnr_number": "UKHC010012802026",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPPIL",
+ "filing_number": "WPPIL /624/2026",
+ "filing_date": "2026-01-22",
+ "registration_number": "WPPIL /12/2026",
+ "registration_date": "2026-01-22",
  "first_hearing_date": null,
  "next_hearing_date": null,
  "decision_date": null,
- "case_stage": "",
+ "case_stage": "ADMISSION MATTERS -25",
  "status": "",
- "coram": "",
- "bench_type": "",
+ "coram": "Hon'ble Shri Justice Manoj Kumar Gupta , Hon'ble Mr. Justice Subhash Upadhyay",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "ANIL YADAV",
+   "advocate": "JAI KRISHNA PANDEY,D C S  RAWAT,D C S  RAWAT, ,AJAY JOSHI,KETAN JOSHI,D C S  RAWAT"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": ""
+  },
+  {
+   "name": "DISTRICT MAGISTRATE",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "NATIONAL HIGHWAYS AUTHORITY OF INDIA",
+   "advocate": "NARESH PANT"
+  },
+  {
+   "name": "PUBLICE WORKS DEPARTMENT",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "NAGAR NIGAM",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "NAGAR PALIKA",
+   "advocate": "AJAY SINGH BISHT"
+  },
+  {
+   "name": "JILA PANCHAYAT",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2026-01-23",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2026-04-08",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-04-08",
+   "business_date": "2026-03-11",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-03-11",
+   "business_date": "2026-02-24",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2026-02-24",
+   "business_date": "2026-01-23",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2026-01-23",
+   "order_type": "WPPIL/12/2026",
+   "judge": "Hon'ble Mr. Justice Alok Mahra",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQh18IPEk2z7mGQf20hfA%2BB8QdY4iOqCWcg4dOHVAYW1w&caseno=WPPIL/12/2026&cCode=1&cino=UKHC010012802026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-02-24",
+   "order_type": "WPPIL/12/2026",
+   "judge": "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQh18IPEk2z7mGQf20hfA%2BB%2BlzrM0I8Boi8OLG8yW56JJ&caseno=WPPIL/12/2026&cCode=1&cino=UKHC010012802026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-03-11",
+   "order_type": "WPPIL/12/2026",
+   "judge": "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQh18IPEk2z7mGQf20hfA%2BB9zDMkVjMfjWq%2BQ3IkdG2T8&caseno=WPPIL/12/2026&cCode=1&cino=UKHC010012802026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2026-04-08",
+   "order_type": "WPPIL/12/2026",
+   "judge": "Hon'ble Shri Justice Manoj Kumar Gupta,Hon'ble Mr. Justice Subhash Upadhyay",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=jeoyTc9%2Fpyo7bD4bcDGMQh18IPEk2z7mGQf20hfA%2BB%2B%2F6Z1URezgdvkfImm0ign%2B&caseno=WPPIL/12/2026&cCode=1&cino=UKHC010012802026&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }
