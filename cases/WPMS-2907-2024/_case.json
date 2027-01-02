@@ -1,24 +1,144 @@
 {
  "cnr_number": "UKHC010168092024",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /7843/2024",
+ "filing_date": "2024-10-21",
+ "registration_number": "WPMS /2907/2024",
+ "registration_date": "2024-10-21",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2025-08-04",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ravindra Maithani",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "VIDHYA PUSHP ACADEMY SOCIETY",
+   "advocate": "MANINDRA SINGH BHANDARI,PIYUSH GARG,PIYUSH GARG, ,PIYUSH GARG"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "DEPUTY REGISTRAR FIRMS SOCIETIES AND CHITS",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "CANARA BANK",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "ABHISHEK JAIN",
+   "advocate": "SIDDHARTH JAIN"
+  },
+  {
+   "name": "REKHA JAIN",
+   "advocate": "SIDDHARTH JAIN"
+  },
+  {
+   "name": "NIDHI JAIN",
+   "advocate": "SIDDHARTH JAIN"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2024-10-22",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2025-08-04",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2025-06-05",
+   "business_date": "2025-04-15",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "cause_list_type": "STAND OUT CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-04-15",
+   "business_date": "2025-01-07",
+   "purpose": "ORDERS ON APPLICATIONS (AFTER FRESH) -23",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-01-07",
+   "business_date": "2025-01-02",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2025-01-02",
+   "business_date": "2024-12-27",
+   "purpose": "ORDERS ON APPLICATIONS -22",
+   "judge": "Hon'ble Mr. Justice Alok Kumar Verma",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-12-27",
+   "business_date": "2024-10-23",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2024-10-23",
+   "business_date": "2024-10-22",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2024-10-22",
+   "order_type": "WPMS/2907/2024",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcCR39VRLya32XCt48EI1iTNpXNs0kdpIxngiuECFU7Y2&caseno=WPMS/2907/2024&cCode=1&cino=UKHC010168092024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2024-10-23",
+   "order_type": "WPMS/2907/2024",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcCR39VRLya32XCt48EI1iTMAXHroOIgZMjX2KGJZsjSb&caseno=WPMS/2907/2024&cCode=1&cino=UKHC010168092024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2025-08-04",
+   "order_type": "WPMS/2907/2024",
+   "judge": "Hon'ble Mr. Justice Ravindra Maithani",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcCR39VRLya32XCt48EI1iTNMpEoU7rQm99SAwRcciE4B&caseno=WPMS/2907/2024&cCode=1&cino=UKHC010168092024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

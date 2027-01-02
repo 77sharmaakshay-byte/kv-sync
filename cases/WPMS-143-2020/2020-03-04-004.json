@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/143/2020:2020-03-04-004",
+ "title": "SHANTI DEVI versus STATE OF UTTARAKHAND",
+ "petitioner": "SHANTI DEVI",
+ "respondent": "STATE OF UTTARAKHAND",
+ "case_no": "WPMS/143/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-03-04",
+ "cnr": "UKHC010008922020",
+ "doc_kind": "judgment",
+ "order_type": "WPMS/143/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJfor1x2q8DSyEO0JR4DBk5yagFUm8w2o7CAfFxSfxOw&caseno=WPMS/143/2020&cCode=1&cino=UKHC010008922020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "e91a48e29d8205eeabfec0ab85dfe72dc1ef18420c9f65f069765d973fbae09e",
+ "fetched_at": "2027-01-02T02:57:19+00:00",
+ "fetched_by": "fetch_live.py"
+}

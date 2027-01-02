@@ -1,24 +1,68 @@
 {
  "cnr_number": "UKHC010167352024",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /7821/2024",
+ "filing_date": "2024-10-21",
+ "registration_number": "WPMS /2890/2024",
+ "registration_date": "2024-10-21",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2024-10-22",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Pankaj Purohit",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Bageshwar",
+ "petitioners": [
+  {
+   "name": "MS SAHID CHICKEN SHOP BAGESHWAR",
+   "advocate": "GANESH KANDPAL,RAHUL ADHIKARI,RAHUL ADHIKARI, RAHUL ADHIKARI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "PUNJAB NATIONAL BANK BRANCH",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "CHIEF MANAGER",
+   "advocate": "ASHISH JOSHI"
+  }
+ ],
+ "acts": [
+  {
+   "act": "Under Article 226 of the Constituion of India",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2024-10-22",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2024-10-22",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2024-10-22",
+   "order_type": "WPMS/2890/2024",
+   "judge": "Hon'ble Mr. Justice Pankaj Purohit",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=TeYHI8kPdRUpkijhhxAbcEwLQO%2Bm0UWby8fB7QhKnnqaMBVmtGFEJapn43ShXxDB&caseno=WPMS/2890/2024&cCode=1&cino=UKHC010167352024&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

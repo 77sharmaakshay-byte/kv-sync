@@ -1,24 +1,80 @@
 {
  "cnr_number": "UKHC010173042019",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /8988/2019",
+ "filing_date": "2019-10-21",
+ "registration_number": "WPMS /3286/2019",
+ "registration_date": "2019-10-21",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2019-10-22",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "KUSUM LATA",
+   "advocate": "SAGAR KOTHARI,SHANKAR AGARWAL,SHANKAR AGARWAL, SHANKAR AGARWAL"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "SOMNATH",
+   "advocate": ""
+  },
+  {
+   "name": "CHANDRA DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "SHANTI SWAROOP",
+   "advocate": ""
+  },
+  {
+   "name": "NAGAR NIGAM THROUGH ITS EXECUTIVE OFFICER NAGAR NIGAM OFFICE DEHRADUN",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "STATE OF UTTARAKHAND THORUGH COLLECTOR DEHRADUN",
+   "advocate": "C.S.C."
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "227"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2019-10-22",
+   "business_date": null,
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2019-10-22",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2019-10-22",
+   "order_type": "WPMS/3286/2019",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=OLxd8ALUuCdEyg6JKuZhF80k9kpxBoIGOuABf%2F5t2vPZ%2FoBMQ33KAgGMhIOVOWeJ&caseno=WPMS/3286/2019&cCode=1&cino=UKHC010173042019&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

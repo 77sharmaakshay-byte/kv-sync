@@ -1,24 +1,139 @@
 {
  "cnr_number": "UKHC010051172021",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /2228/2021",
+ "filing_date": "2021-04-20",
+ "registration_number": "WPMS /924/2021",
+ "registration_date": "2021-04-20",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2021-07-29",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Nainital",
+ "petitioners": [
+  {
+   "name": "RAM KUMARI DEVI",
+   "advocate": "DUSHYANT MAINALI"
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "ALMORA URBAN COOPERATIVE BANK LTD",
+   "advocate": "SIDDHARTHA SAH"
+  },
+  {
+   "name": "AUTHORIZED OFFICER ALMORA URBAN COOPERATIVE BANK LIMITED",
+   "advocate": "SIDDHARTHA SAH"
+  },
+  {
+   "name": "SENIOR SUPERINTENDENT OF POLICE NAINITAL",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "NAGAR NIGAM HALDWANI KATHGODAM DISTT NAINITAL",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "RANBIR NAGAPL",
+   "advocate": ""
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2021-04-22",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2021-07-29",
+   "purpose": "Disposed",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2021-07-29",
+   "business_date": "2021-07-19",
+   "purpose": "ADMISSION MATTERS -25",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-07-19",
+   "business_date": "2021-06-10",
+   "purpose": "ADMISSION MATTERS (AFTER FRESH) -30",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-06-07",
+   "business_date": "2021-05-17",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2021-05-18",
+   "business_date": "2021-04-22",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Registrar (Judicial)",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2021-05-17",
+   "order_type": "WPMS/924/2021",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBQ1%2B%2FKRhmyZ5rUJ7LZl6a9NZghpHpb01%2B0C1gq6QiQG&caseno=WPMS/924/2021&cCode=1&cino=UKHC010051172021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-06-10",
+   "order_type": "WPMS/924/2021",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBQ1%2B%2FKRhmyZ5rUJ7LZl6a9%2FY%2F6aPM1AljOZXChFanO5&caseno=WPMS/924/2021&cCode=1&cino=UKHC010051172021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-07-19",
+   "order_type": "WPMS/924/2021",
+   "judge": "",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBQ1%2B%2FKRhmyZ5rUJ7LZl6a8AS7CJFOKqovNBdjekrG9z&caseno=WPMS/924/2021&cCode=1&cino=UKHC010051172021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2021-07-29",
+   "order_type": "WPMS/924/2021",
+   "judge": "Hon'ble Mr. Justice Manoj Kumar Tiwari",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=SyGYsRBm4sHyDpkpjdWXkBQ1%2B%2FKRhmyZ5rUJ7LZl6a%2B5AhZzeT%2Fb2w01FGSt7QPt&caseno=WPMS/924/2021&cCode=1&cino=UKHC010051172021&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

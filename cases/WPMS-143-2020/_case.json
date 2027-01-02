@@ -1,24 +1,152 @@
 {
  "cnr_number": "UKHC010008922020",
- "case_type": "",
- "filing_number": "",
- "filing_date": null,
- "registration_number": "",
- "registration_date": null,
+ "case_type": "WPMS",
+ "filing_number": "WPMS /467/2020",
+ "filing_date": "2020-01-14",
+ "registration_number": "WPMS /143/2020",
+ "registration_date": "2020-01-14",
  "first_hearing_date": null,
  "next_hearing_date": null,
- "decision_date": null,
+ "decision_date": "2020-03-04",
  "case_stage": "",
- "status": "",
- "coram": "",
- "bench_type": "",
+ "status": "Case disposed",
+ "coram": "Hon'ble Mr. Justice Ramesh Ranganathan , Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+ "bench_type": "Single Bench",
  "court_number_and_judge": "",
  "court_name": "",
- "state": "",
- "district": "",
- "petitioners": [],
- "respondents": [],
- "acts": [],
- "history": [],
- "orders": []
+ "state": "UTTARAKHAND",
+ "district": "Dehradun",
+ "petitioners": [
+  {
+   "name": "SHANTI DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "GUDDI DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "SARITA DEVI",
+   "advocate": ""
+  },
+  {
+   "name": "SUSHMA DEVI",
+   "advocate": ""
+  }
+ ],
+ "respondents": [
+  {
+   "name": "STATE OF UTTARAKHAND",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "PRINCIPAL SECRETARY DEPARTMENT OF REVENUE SECRETARIAT DEHRADUN",
+   "advocate": "C.S.C."
+  },
+  {
+   "name": "MUKHYA NAGAR AYUKT NAGAR NIGAM DEHRADUN",
+   "advocate": "ASHISH JOSHI"
+  },
+  {
+   "name": "DISTRICT MAGISTRATE DISTRICT DEHRADUN",
+   "advocate": "C.S.C."
+  }
+ ],
+ "acts": [
+  {
+   "act": "OTHER",
+   "sections": "226"
+  }
+ ],
+ "history": [
+  {
+   "hearing_date": "2020-01-15",
+   "business_date": null,
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-03-20",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": null,
+   "business_date": "2020-03-04",
+   "purpose": "Disposed",
+   "judge": "",
+   "cause_list_type": ""
+  },
+  {
+   "hearing_date": "2020-03-04",
+   "business_date": "2020-03-03",
+   "purpose": "FRESH CASES FOR ADMISSION -3",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-03-05",
+   "business_date": "2020-02-27",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "",
+   "cause_list_type": "DAILY CAUSE LIST"
+  },
+  {
+   "hearing_date": "2020-02-27",
+   "business_date": "2020-01-15",
+   "purpose": "FRESH CASES AS DEFECTIVE -236",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "cause_list_type": "DAILY CAUSE LIST"
+  }
+ ],
+ "orders": [
+  {
+   "order_date": "2020-01-15",
+   "order_type": "WPMS/143/2020",
+   "judge": "Sri Narayan Singh Dhanik, J.",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJfor1x2q8DSyEO0JR4DBk7bRbnEX2DRR7VmByoOjPv%2F&caseno=WPMS/143/2020&cCode=1&cino=UKHC010008922020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-02-27",
+   "order_type": "WPMS/143/2020",
+   "judge": "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJfor1x2q8DSyEO0JR4DBk7pb2he0ilwuGtYVhMtX6tD&caseno=WPMS/143/2020&cCode=1&cino=UKHC010008922020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-03-03",
+   "order_type": "WPMS/143/2020",
+   "judge": "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJfor1x2q8DSyEO0JR4DBk72%2FKc98VGlNaQbUPIvPWf1&caseno=WPMS/143/2020&cCode=1&cino=UKHC010008922020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-03-04",
+   "order_type": "WPMS/143/2020",
+   "judge": "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJfor1x2q8DSyEO0JR4DBk5yagFUm8w2o7CAfFxSfxOw&caseno=WPMS/143/2020&cCode=1&cino=UKHC010008922020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  },
+  {
+   "order_date": "2020-03-20",
+   "order_type": "WPMS/143/2020",
+   "judge": "Hon'ble Mr. Justice Ramesh Ranganathan,Hon'ble Mr. Justice Ramesh Chandra Khulbe",
+   "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjJfor1x2q8DSyEO0JR4DBk6puDibSvDuxWErP4FGnnDA&caseno=WPMS/143/2020&cCode=1&cino=UKHC010008922020&state_code=15&court_code=1&&appFlag=",
+   "pdf_bytes": null,
+   "order_text": "",
+   "neutral_citation": ""
+  }
+ ]
 }

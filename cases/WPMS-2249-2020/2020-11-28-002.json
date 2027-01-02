@@ -1,0 +1,22 @@
+{
+ "court": "UKHC",
+ "source": "uk-live",
+ "source_key": "ukhc-live:WPMS/2249/2020:2020-11-28-002",
+ "title": "KUSUM LATA versus SOMNATH",
+ "petitioner": "KUSUM LATA",
+ "respondent": "SOMNATH",
+ "case_no": "WPMS/2249/2020",
+ "case_type": "WPMS",
+ "decision_date": "2020-11-28",
+ "cnr": "UKHC010121412020",
+ "doc_kind": "order",
+ "order_type": "WPMS/2249/2020",
+ "judges": [
+  "Hon'ble Mr. Justice Sharad Kumar Sharma"
+ ],
+ "case_status": "Case disposed",
+ "pdf_url": "https://hcservices.ecourts.gov.in/hcservices/cases/display_pdf.php?filename=3omG2QVZB9ShlocKT35vjED1FeB%2FlSkyNeV8Ra2IpcwbHkFrMHayDI%2Bd5t8sA3EZ&caseno=WPMS/2249/2020&cCode=1&cino=UKHC010121412020&state_code=15&court_code=1&&appFlag=",
+ "sha256": "ea2275e0a23333a89a1c8292eb505d78d486fe70477f65232500051c3df75c90",
+ "fetched_at": "2027-01-02T02:55:32+00:00",
+ "fetched_by": "fetch_live.py"
+}
